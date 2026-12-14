@@ -14,7 +14,7 @@
       "title": "Uzbekistan: da Tashkent alla valle di Fergana lungo la Via della Seta",
       "subtitle": "Capitali timuridi, montagne del Tian Shan e regno della seta ikat",
       "notes": "Il treno Afrosiyob (Talgo spagnolo) collega Tashkent-Samarcanda in 2h10 e Samarcanda-Bukhara in 1h30 a 250 km/h. Prenotate i biglietti con diverse settimane di anticipo in alta stagione (spesso esauriti mesi prima). Il bazar Kumtepa di Margilan apre solo giovedì e domenica.",
-      "climate": "Periodo migliore: aprile-maggio e settembre-ottobre, temperature 20-28°C, cieli sereni. Evitate luglio-agosto (caldo torrido 40°C+ nei deserti di Bukhara e Samarcanda, aridità estrema). Inverno freddo (-5 a 5°C), primavera breve ma ideale per la Via della Seta.",
+      "climate": "Periodo migliore: aprile-maggio e settembre-ottobre, temperature 20-28°C, cieli sereni. Evitate luglio-agosto (caldo torrido 40°C+ nei deserti di Bukhara e Samarcanda, clima secco). Inverno freddo (-5 a 5°C), primavera breve ma ideale per la Via della Seta.",
       "specialties": [
         "Architettura timuride",
         "Via della Seta",
@@ -41,7 +41,7 @@
           "slice": 1,
           "region_code": "UZ-TAS",
           "suggested_days": 2,
-          "rating": 7,
+          "rating": 7.6,
           "night": {
             "place_id": "UZ::tashkent",
             "coords": [
@@ -58,7 +58,7 @@
           },
           "visits": [
             {
-              "text": "Il bazar Chorsu regna nel cuore della città vecchia sin dal Medioevo: la sua cupola turchese gigante domina l'intero quartiere. Sotto la calotta centrale si ammassano frutta secca, spezie, pane caldo e sete ikat su centinaia di bancarelle. Ci vogliono almeno due ore per esplorarlo senza fretta.",
+              "text": "Il bazar Chorsu si trova nel cuore della città vecchia sin dal Medioevo: la sua cupola turchese gigante domina l'intero quartiere. Sotto la calotta centrale si ammassano frutta secca, spezie, pane caldo e sete ikat su centinaia di bancarelle. Ci vogliono almeno due ore per esplorarlo senza fretta.",
               "place_id": "",
               "visit_duration_min": 120
             },
@@ -70,11 +70,11 @@
           ],
           "activities": [
             {
-              "text": "Prendete la metropolitana di Tashkent come se fosse un museo a cielo aperto: eredità sovietica degli anni '70-'80, ogni stazione è decorata in uno stile unico. Scendete ad Alisher Navoi per le volte in maiolica, a Pakhtakor per i mosaici floreali, a Kosmonavtlar per i cosmonauti in ceramica.",
+              "text": "Prendete la metropolitana di Tashkent come un vero e proprio museo: eredità sovietica degli anni '70-'80, ogni stazione è decorata in uno stile unico. Scendete ad Alisher Navoi per le volte in maiolica, a Pakhtakor per i mosaici floreali, a Kosmonavtlar per i cosmonauti in ceramica.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "conseil": "Evitate le ore di punta (8h-9h e 18h-19h)"
+                "consiglio": "Evitate le ore di punta (8h-9h e 18h-19h)"
               }
             },
             {
@@ -82,14 +82,23 @@
               "place_id": "",
               "activity_duration_min": 45
             }
-          ]
+          ],
+          "to_next_leg": {
+            "distance_km": 100,
+            "drive_min": 99,
+            "transport_mode": "car",
+            "road_type": "",
+            "method": "osrm"
+          },
+          "stay_at": "UZ::tashkent",
+          "stay_nights": 2
         },
         {
           "day": 2,
           "slice": 1,
           "region_code": "UZ-TAS",
           "suggested_days": 0.5,
-          "rating": 4.8,
+          "rating": 6.6,
           "night": {
             "place_id": "UZ::chimgan",
             "coords": [
@@ -116,9 +125,9 @@
               "place_id": "",
               "activity_duration_min": 240,
               "practical_info": {
-                "saison": "Aprile-ottobre",
-                "equipement": "Buone scarpe, acqua in abbondanza",
-                "difficulte": "Moderata - dislivello ~550 m"
+                "stagione": "Aprile-ottobre",
+                "attrezzatura": "Buone scarpe, acqua in abbondanza",
+                "difficoltà": "Moderata - dislivello ~550 m"
               }
             },
             {
@@ -128,19 +137,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 80,
-            "drive_min": 100,
+            "distance_km": 94,
+            "drive_min": 99,
             "transport_mode": "car",
             "road_type": "strada di montagna",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "UZ::tashkent",
+          "stay_nights": 0
         },
         {
           "day": 3,
           "slice": 1,
           "region_code": "UZ-TAS",
           "suggested_days": 2,
-          "rating": 7,
+          "rating": 7.6,
           "night": {
             "place_id": "UZ::tashkent",
             "coords": [
@@ -174,24 +185,26 @@
               "activity_duration_min": 30,
               "practical_info": {
                 "billet": "uzbekrailways.uz",
-                "conseil": "Prenotate 2-4 settimane prima in alta stagione"
+                "consiglio": "Prenotate 2-4 settimane prima in alta stagione"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 344,
-            "drive_min": 130,
-            "transport_mode": "car",
-            "road_type": "ferrovia ad alta velocità",
-            "method": "heuristic"
-          }
+            "distance_km": 354,
+            "drive_min": 220,
+            "transport_mode": "train",
+            "road_type": "treno",
+            "method": "qualifie-ia"
+          },
+          "stay_at": "UZ::tashkent",
+          "stay_nights": 1
         },
         {
           "day": 4,
           "slice": 1,
           "region_code": "UZ-SAM",
           "suggested_days": 2,
-          "rating": 9.6,
+          "rating": 9.8,
           "night": {
             "place_id": "UZ::samarkand",
             "coords": [
@@ -229,14 +242,16 @@
               "place_id": "",
               "activity_duration_min": 45
             }
-          ]
+          ],
+          "stay_at": "UZ::samarkand",
+          "stay_nights": 1
         },
         {
           "day": 5,
           "slice": 1,
           "region_code": "UZ-SAM",
           "suggested_days": 2,
-          "rating": 9.6,
+          "rating": 9.8,
           "night": {
             "place_id": "UZ::samarkand",
             "coords": [
@@ -270,12 +285,14 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 236,
-            "drive_min": 92,
-            "transport_mode": "car",
-            "road_type": "ferrovia ad alta velocità",
-            "method": "heuristic"
-          }
+            "distance_km": 277,
+            "drive_min": 197,
+            "transport_mode": "train",
+            "road_type": "treno",
+            "method": "qualifie-ia"
+          },
+          "stay_at": "UZ::samarkand",
+          "stay_nights": 1
         },
         {
           "day": 6,
@@ -323,19 +340,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 576,
-            "drive_min": 235,
-            "transport_mode": "car",
-            "road_type": "ferrovia ad alta velocità",
-            "method": "heuristic"
-          }
+            "distance_km": 950,
+            "drive_min": 920,
+            "transport_mode": "train",
+            "road_type": "treno",
+            "method": "qualifie-ia"
+          },
+          "stay_at": "UZ::bukhara",
+          "stay_nights": 1
         },
         {
           "day": 7,
           "slice": 1,
           "region_code": "UZ-FAR",
           "suggested_days": 0.5,
-          "rating": 4.5,
+          "rating": 5.6,
           "night": {
             "place_id": "UZ::fergana",
             "coords": [
@@ -351,7 +370,7 @@
           },
           "visits": [
             {
-              "text": "Rishtan (25 km da Fergana) è il villaggio mondiale della ceramica blu e bianca. I suoi artigiani utilizzano uno smalto minerale locale che produce un blu cobalto impossibile da riprodurre industrialmente: la tecnica risale al XII secolo, iscritta al patrimonio immateriale dell'UNESCO. Nei laboratori familiari si vedono girare il tornio, dipingere il pennello e cuocere nel forno di mattoni.",
+              "text": "Rishtan, a ovest di Fergana, è il villaggio della ceramica blu e bianca: calcolate un'andata e ritorno in giornata da Fergana. I suoi artigiani usano uno smalto minerale locale che dà un blu cobalto impossibile da riprodurre industrialmente - la tecnica risale al XII secolo ed è iscritta nel patrimonio immateriale dell'UNESCO. Nei laboratori di famiglia si vede girare il tornio, dipingere il pennello e cuocere nel forno di mattoni.",
               "place_id": "",
               "visit_duration_min": 120
             }
@@ -365,18 +384,20 @@
           ],
           "to_next_leg": {
             "distance_km": 14,
-            "drive_min": 25,
+            "drive_min": 15,
             "transport_mode": "car",
-            "road_type": "asfaltata",
-            "method": "heuristic"
-          }
+            "road_type": "asfalto",
+            "method": "osrm"
+          },
+          "stay_at": "UZ::fergana",
+          "stay_nights": 2
         },
         {
           "day": 8,
           "slice": 1,
           "region_code": "UZ-FAR",
           "suggested_days": 0.3,
-          "rating": 4.3,
+          "rating": 7,
           "night": {
             "place_id": "UZ::margilan",
             "coords": [
@@ -392,7 +413,7 @@
           },
           "visits": [
             {
-              "text": "La fabbrica Yodgorlik (\"ricordo\"), fondata nel 1972, è l'unica manifattura al mondo dove la seta ikat viene prodotta interamente a mano, dal bozzolo al tessuto finito. Vi si vedono le donne dipanare i bozzoli nell'acqua bollente, tingere i fili secondo la tecnica ikat a riserva, poi tessere su telai a braccia in legno. 450 dipendenti, 6.000 metri di tessuto al mese. La visita guidata è gratuita.",
+              "text": "La fabbrica Yodgorlik («ricordo»), fondata nel 1972, è una manifattura dove la seta ikat è prodotta interamente a mano, dal bozzolo al tessuto finito. Si vedono le donne dipanare i bozzoli nell'acqua bollente, tingere i fili con la tecnica a riserva ikat, poi tessere su telai a mano in legno. 450 dipendenti, 6.000 metri di tessuto al mese. La visita guidata è gratuita.",
               "place_id": "",
               "visit_duration_min": 90
             },
@@ -404,29 +425,31 @@
           ],
           "activities": [
             {
-              "text": "Il bazar Kumtepa, 5 km a ovest del centro, apre solo giovedì e domenica. Uomini in chapan negoziano rotoli di atlas e ikat attorno a tazze di tè, senza turisti all'orizzonte. Arrivate tra le 8h e le 11h per l'animazione massima.",
+              "text": "Il bazar Kumtepa, 5 km a ovest del centro, apre solo giovedì e domenica. Uomini in chapan negoziano rotoli di atlas e ikat attorno a tazze di tè, senza turisti all'orizzonte. Arrivate tra le 8 e le 11 per l'animazione massima.",
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "jours": "Solo giovedì e domenica",
-                "transport": "Taxi via Yandex, pochi dollari"
+                "giorni": "Solo giovedì e domenica",
+                "trasporto": "Taxi via Yandex, pochi dollari"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 430,
-            "drive_min": 210,
-            "transport_mode": "car",
-            "road_type": "ferrovia",
-            "method": "heuristic"
-          }
+            "distance_km": 233,
+            "drive_min": 392,
+            "transport_mode": "train",
+            "road_type": "treno",
+            "method": "qualifie-ia"
+          },
+          "stay_at": "UZ::fergana",
+          "stay_nights": 0
         },
         {
           "day": 9,
           "slice": 1,
           "region_code": "UZ-TAS",
           "suggested_days": 2,
-          "rating": 7,
+          "rating": 7.6,
           "night": {
             "place_id": "UZ::tashkent",
             "coords": [
@@ -441,7 +464,7 @@
           },
           "visits": [
             {
-              "text": "Ultima mezza giornata a Tashkent prima del volo di rientro. Se non avete ancora visitato il museo delle Arti Applicate (ex palazzo Polovtsev) o passeggiato sul viale Broadway, è il momento giusto. Altrimenti, tornate semplicemente al bazar Chorsu per portare a casa spezie e torrone alle mandorle.",
+              "text": "Ultima mezza giornata a Tashkent prima del volo di rientro. Se non avete ancora visitato il museo delle Arti Applicate (ex palazzo Polovtsev) o passeggiato sul viale Broadway, è il momento. Altrimenti, tornate semplicemente al bazar Chorsu per portare a casa spezie e torrone alle mandorle.",
               "place_id": "",
               "visit_duration_min": 90
             }
@@ -457,7 +480,9 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "UZ::tashkent",
+          "stay_nights": 1
         }
       ],
       "segments": [
@@ -510,15 +535,16 @@
         ]
       },
       "seo": {
-        "h1_title": "Uzbekistan: da Tashkent alla valle di Fergana lungo la Via della Seta",
-        "intro_paragraph": "Salite a bordo dell'Afrosiyob, il treno ad alta velocità uzbeko lanciato a 250 km/h, e visitate le tre grandi città timuridi in pochi giorni. Samarcanda e le sue cupole blu del Registan, Bukhara e il suo minareto Kalon vecchio di nove secoli, Tashkent e la sua metropolitana-museo sovietica: tre volti di un paese che ha conservato il suo splendore medievale vivendolo ancora oggi. La valle di Fergana, a est, aggiunge un altro capitolo: quello dei tessitori di seta ikat di Margilan, eredi di un sapere millenario.",
-        "seo_hook": "Samarcanda, Bukhara, Tashkent in treno ad alta velocità: tre capitali timuridi dove i monumenti millenari fermano il tempo.",
+        "h1_title": "Itinerario Uzbekistan 9 giorni: Samarcanda e Bukhara",
+        "intro_paragraph": "Salite a bordo dell'Afrosiyob, il treno ad alta velocità uzbeko lanciato a 250 km/h, e visitate le tre grandi città timuridi in pochi giorni. Samarcanda e le sue cupole blu del Registan, Bukhara e il suo minareto Kalon vecchio di nove secoli, Tashkent e la sua metropolitana-museo sovietica: tre volti di un paese che ha conservato il suo splendore medievale vivendolo ancora oggi. La valle di Fergana, a est, aggiunge un altro capitolo: quello dei tessitori di seta ikat di Margilan, eredi di un sapere di 2.000 anni.",
+        "seo_hook": "In 9 giorni si parte da Tashkent in treno ad alta velocità: Samarcanda, Bukhara e la valle di Fergana, dove a Margilan si tesse la seta ikat.",
         "featured_list": [
-          "Samarcanda: il Registan e le sue tre madrase timuridi patrimonio UNESCO",
-          "Bukhara: il minareto Kalon del 1127, unico monumento risparmiato da Gengis Khan",
-          "Tashkent: la metropolitana sovietica e il bazar Chorsu, due secoli in un solo quartiere",
-          "Chimgan: escursione alla Piccola Vetta (2.118 m), vista sul lago Charvak",
-          "Margilan: la fabbrica Yodgorlik, unica manifattura mondiale di seta ikat interamente manuale"
+          "Samarcanda: il Registan riunisce tre madrase costruite tra il 1420 e il 1660",
+          "Bukhara: il minareto Kalon del 1127 è alto 47,5 metri",
+          "Margilan: alla fabbrica Yodgorlik la seta ikat è tessuta a mano su telai in legno",
+          "Rishtan: le botteghe di ceramica usano una tecnica che risale al XII secolo",
+          "Tashkent: ogni stazione della metropolitana ha una decorazione sovietica diversa",
+          "Chimgan: il Piccolo Chimgan (2.118 m) si sale in 3-4 ore andata e ritorno"
         ],
         "places_taglines": {
           "UZ::tashkent": "Dove il bazar medievale di Chorsu incontra la metropolitana sovietica decorata nel cuore dell'Asia centrale",
@@ -556,8 +582,8 @@
         "highlights": [
           "Stagione migliore: aprile-maggio e settembre-ottobre, temperature miti e cieli limpidi. Estate torrida (fino a 40°C in luglio-agosto); l'estate va bene per le escursioni a Chimgan (più fresco) ma pesa in città.",
           "Il treno Afrosiyob (Talgo spagnolo) collega Tashkent-Samarcanda in 2h10 e Samarcanda-Bukhara in 1h30 a 250 km/h: prenotate con diverse settimane di anticipo, i posti si esauriscono rapidamente.",
-          "Samarcanda è una delle città più antiche al mondo (circa 2.750 anni); il suo centro storico è patrimonio mondiale UNESCO dal 2001.",
-          "Margilan è il terzo produttore mondiale di seta e l'unico luogo dove il khan-atlas (seta reale) viene ancora tessuto interamente a mano secondo tecniche millenarie.",
+          "Samarcanda ha circa 2.750 anni; il suo centro storico è iscritto nel Patrimonio mondiale dell'UNESCO dal 2001.",
+          "A Margilan il khan-atlas (seta reale) è ancora tessuto interamente a mano secondo tecniche vecchie di 2000 anni.",
           "Il minareto Kalon di Bukhara (1127) misura 47,5 metri e le sue fondamenta scendono a 13 metri: per questo è sopravvissuto ai terremoti e all'invasione mongola.",
           "Il bazar Kumtepa di Margilan apre solo giovedì e domenica: pianificate il vostro arrivo di conseguenza."
         ]

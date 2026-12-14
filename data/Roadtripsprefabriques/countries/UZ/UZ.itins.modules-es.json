@@ -41,7 +41,7 @@
           "slice": 1,
           "region_code": "UZ-TAS",
           "suggested_days": 2,
-          "rating": 7,
+          "rating": 7.6,
           "night": {
             "place_id": "UZ::tashkent",
             "coords": [
@@ -74,22 +74,31 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "conseil": "Evite las horas punta (8h-9h y 18h-19h)"
+                "consejo": "Evite las horas punta (8h-9h y 18h-19h)"
               }
             },
             {
-              "text": "Al atardecer, la plaza Amir Timur merece una visita por su iluminación y sus fuentes. La estatua ecuestre de Tamerlán trona en el centro de una rotonda rodeada de edificios representativos de las tres épocas de la ciudad: el hotel Uzbekistán de estilo brutalista soviético, el museo timúrida bajo cúpula turquesa, y la avenida peatonal Broadway que conduce a la plaza de la Independencia.",
+              "text": "Al atardecer, la plaza Amir Timur merece una visita por su iluminación y sus fuentes. La estatua ecuestre de Tamerlán preside el centro de una rotonda rodeada de edificios representativos de las tres épocas de la ciudad: el hotel Uzbekistán de estilo brutalista soviético, el museo timúrida bajo cúpula turquesa, y la avenida peatonal Broadway que conduce a la plaza de la Independencia.",
               "place_id": "",
               "activity_duration_min": 45
             }
-          ]
+          ],
+          "to_next_leg": {
+            "distance_km": 100,
+            "drive_min": 99,
+            "transport_mode": "car",
+            "road_type": "",
+            "method": "osrm"
+          },
+          "stay_at": "UZ::tashkent",
+          "stay_nights": 2
         },
         {
           "day": 2,
           "slice": 1,
           "region_code": "UZ-TAS",
           "suggested_days": 0.5,
-          "rating": 4.8,
+          "rating": 6.6,
           "night": {
             "place_id": "UZ::chimgan",
             "coords": [
@@ -116,9 +125,9 @@
               "place_id": "",
               "activity_duration_min": 240,
               "practical_info": {
-                "saison": "Abril a octubre",
-                "equipement": "Buen calzado, agua abundante",
-                "difficulte": "Moderada - desnivel ~550 m"
+                "temporada": "Abril a octubre",
+                "equipamiento": "Buen calzado, agua abundante",
+                "dificultad": "Moderada - desnivel ~550 m"
               }
             },
             {
@@ -128,19 +137,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 80,
-            "drive_min": 100,
+            "distance_km": 94,
+            "drive_min": 99,
             "transport_mode": "car",
             "road_type": "carretera de montaña",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "UZ::tashkent",
+          "stay_nights": 0
         },
         {
           "day": 3,
           "slice": 1,
           "region_code": "UZ-TAS",
           "suggested_days": 2,
-          "rating": 7,
+          "rating": 7.6,
           "night": {
             "place_id": "UZ::tashkent",
             "coords": [
@@ -162,7 +173,7 @@
               "visit_duration_min": 90
             },
             {
-              "text": "El museo de Artes Aplicadas ocupa el antiguo palacio del diplomático ruso Alexander Polovtsev, mezcla sorprendente de arquitectura rusa y oriental. Bordados de seda, cerámicas, instrumentos musicales y maderas talladas resumen la artesanía de las regiones uzbekas.",
+              "text": "El museo de Artes Aplicadas ocupa el antiguo palacio del diplomático ruso Alexandre Polovtsev, mezcla sorprendente de arquitectura rusa y oriental. Bordados de seda, cerámicas, instrumentos musicales y maderas talladas resumen la artesanía de las regiones uzbekas.",
               "place_id": "",
               "visit_duration_min": 60
             }
@@ -174,24 +185,26 @@
               "activity_duration_min": 30,
               "practical_info": {
                 "billet": "uzbekrailways.uz",
-                "conseil": "Reserve con 2 a 4 semanas de antelación en temporada alta"
+                "consejo": "Reserve con 2 a 4 semanas de antelación en temporada alta"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 344,
-            "drive_min": 130,
-            "transport_mode": "car",
-            "road_type": "tren de alta velocidad",
-            "method": "heuristic"
-          }
+            "distance_km": 354,
+            "drive_min": 220,
+            "transport_mode": "train",
+            "road_type": "tren",
+            "method": "qualifie-ia"
+          },
+          "stay_at": "UZ::tashkent",
+          "stay_nights": 1
         },
         {
           "day": 4,
           "slice": 1,
           "region_code": "UZ-SAM",
           "suggested_days": 2,
-          "rating": 9.6,
+          "rating": 9.8,
           "night": {
             "place_id": "UZ::samarkand",
             "coords": [
@@ -229,14 +242,16 @@
               "place_id": "",
               "activity_duration_min": 45
             }
-          ]
+          ],
+          "stay_at": "UZ::samarkand",
+          "stay_nights": 1
         },
         {
           "day": 5,
           "slice": 1,
           "region_code": "UZ-SAM",
           "suggested_days": 2,
-          "rating": 9.6,
+          "rating": 9.8,
           "night": {
             "place_id": "UZ::samarkand",
             "coords": [
@@ -270,12 +285,14 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 236,
-            "drive_min": 92,
-            "transport_mode": "car",
-            "road_type": "tren de alta velocidad",
-            "method": "heuristic"
-          }
+            "distance_km": 277,
+            "drive_min": 197,
+            "transport_mode": "train",
+            "road_type": "tren",
+            "method": "qualifie-ia"
+          },
+          "stay_at": "UZ::samarkand",
+          "stay_nights": 1
         },
         {
           "day": 6,
@@ -310,7 +327,7 @@
               "visit_duration_min": 60
             },
             {
-              "text": "La ciudadela del Arca, fortaleza-residencia de los emires desde el siglo V, domina la plaza desde sus 20 metros de altura. Palacio, prisión y lugar de ejecución: la historia del emirato de Bujará se lee aquí entera.",
+              "text": "La ciudadela Ark, fortaleza-residencia de los emires desde el siglo V, domina la plaza desde sus 20 metros de altura. Palacio, prisión y lugar de ejecución: la historia del emirato de Bujará se lee aquí entera.",
               "place_id": "",
               "visit_duration_min": 60
             }
@@ -323,19 +340,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 576,
-            "drive_min": 235,
-            "transport_mode": "car",
-            "road_type": "tren de alta velocidad",
-            "method": "heuristic"
-          }
+            "distance_km": 950,
+            "drive_min": 920,
+            "transport_mode": "train",
+            "road_type": "tren",
+            "method": "qualifie-ia"
+          },
+          "stay_at": "UZ::bukhara",
+          "stay_nights": 1
         },
         {
           "day": 7,
           "slice": 1,
           "region_code": "UZ-FAR",
           "suggested_days": 0.5,
-          "rating": 4.5,
+          "rating": 5.6,
           "night": {
             "place_id": "UZ::fergana",
             "coords": [
@@ -351,7 +370,7 @@
           },
           "visits": [
             {
-              "text": "Rishtan (25 km de Fergana) es el pueblo mundial de la cerámica azul y blanca. Sus artesanos utilizan un esmalte mineral local que produce un azul cobalto imposible de reproducir industrialmente: la técnica se remonta al siglo XII, inscrita en el patrimonio inmaterial de la UNESCO. En los talleres familiares, se ve girar el torno, pintar el pincel y cocer en el horno de ladrillo.",
+              "text": "Rishtan, al oeste de Fergana, es el pueblo de la cerámica azul y blanca: cuente con una excursión de ida y vuelta en el día desde Fergana. Sus artesanos usan un esmalte mineral local que produce un azul cobalto imposible de reproducir industrialmente - la técnica se remonta al siglo XII y está inscrita en el patrimonio inmaterial de la UNESCO. En los talleres familiares se ve girar el torno, pintar el pincel y cocer en el horno de ladrillo.",
               "place_id": "",
               "visit_duration_min": 120
             }
@@ -365,18 +384,20 @@
           ],
           "to_next_leg": {
             "distance_km": 14,
-            "drive_min": 25,
+            "drive_min": 15,
             "transport_mode": "car",
-            "road_type": "pavimentada",
-            "method": "heuristic"
-          }
+            "road_type": "asfalto",
+            "method": "osrm"
+          },
+          "stay_at": "UZ::fergana",
+          "stay_nights": 2
         },
         {
           "day": 8,
           "slice": 1,
           "region_code": "UZ-FAR",
           "suggested_days": 0.3,
-          "rating": 4.3,
+          "rating": 7,
           "night": {
             "place_id": "UZ::margilan",
             "coords": [
@@ -392,7 +413,7 @@
           },
           "visits": [
             {
-              "text": "La fábrica Yodgorlik («recuerdo»), fundada en 1972, es la única manufactura del mundo donde la seda ikat se produce enteramente a mano, del capullo al tejido acabado. Se ve a las mujeres devanar los capullos en agua hirviendo, teñir los hilos según la técnica de reserva ikat, y después tejer en telares manuales de madera. 450 empleados, 6.000 metros de tela al mes. La visita guiada es gratuita.",
+              "text": "La fábrica Yodgorlik («recuerdo»), fundada en 1972, es una manufactura donde la seda ikat se produce íntegramente a mano, del capullo al tejido acabado. Se ve a las mujeres devanar los capullos en agua hirviendo, teñir los hilos con la técnica de reserva ikat y luego tejer en telares manuales de madera. 450 empleados, 6.000 metros de tela al mes. La visita guiada es gratuita.",
               "place_id": "",
               "visit_duration_min": 90
             },
@@ -404,29 +425,31 @@
           ],
           "activities": [
             {
-              "text": "El bazar Kumtepa, a 5 km al oeste del centro, solo abre los jueves y domingos. Hombres con chapán negocian rollos de atlas e ikat alrededor de tazas de té, sin turistas a la vista. Llegue entre las 8h y las 11h para disfrutar del momento de máxima animación.",
+              "text": "El bazar Kumtepa, a 5 km al oeste del centro, solo abre los jueves y domingos. Hombres con chapán negocian rollos de atlas e ikat alrededor de tazas de té, sin turistas a la vista. Llegue entre las 8h y las 11h para la animación máxima.",
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "jours": "Jueves y domingos únicamente",
-                "transport": "Taxi vía Yandex, pocos dólares"
+                "días": "Jueves y domingos únicamente",
+                "transporte": "Taxi vía Yandex, pocos dólares"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 430,
-            "drive_min": 210,
-            "transport_mode": "car",
-            "road_type": "ferrocarril",
-            "method": "heuristic"
-          }
+            "distance_km": 233,
+            "drive_min": 392,
+            "transport_mode": "train",
+            "road_type": "tren",
+            "method": "qualifie-ia"
+          },
+          "stay_at": "UZ::fergana",
+          "stay_nights": 0
         },
         {
           "day": 9,
           "slice": 1,
           "region_code": "UZ-TAS",
           "suggested_days": 2,
-          "rating": 7,
+          "rating": 7.6,
           "night": {
             "place_id": "UZ::tashkent",
             "coords": [
@@ -457,7 +480,9 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "UZ::tashkent",
+          "stay_nights": 1
         }
       ],
       "segments": [
@@ -510,15 +535,16 @@
         ]
       },
       "seo": {
-        "h1_title": "Uzbekistán: de Taskent al valle de Fergana por la Ruta de la Seda",
+        "h1_title": "Ruta por Uzbekistán en 9 días: Samarcanda, Bujará",
         "intro_paragraph": "Suba a bordo del Afrosiyob, el tren de alta velocidad uzbeko lanzado a 250 km/h, y encadene las tres grandes ciudades timúridas en pocos días. Samarcanda y sus cúpulas azules del Registán, Bujará y su minarete Kalon de nueve siglos de antigüedad, Taskent y su metro-museo soviético: tres rostros de un país que ha conservado su esplendor medieval viviéndolo todavía. El valle de Fergana, al este, añade otro capítulo: el de los tejedores de seda ikat de Margilán, herederos de un saber hacer de 2.000 años.",
-        "seo_hook": "Samarcanda, Bujará, Taskent en tren de alta velocidad: tres capitales timúridas donde los monumentos milenarios te detienen en seco.",
+        "seo_hook": "Recorres la Ruta de la Seda etapa a etapa: el tren de alta velocidad te lleva a Samarcanda y Bujará; después, el valle de Fergana y los telares de Margilán.",
         "featured_list": [
-          "Samarcanda: el Registán y sus tres madrasas timúridas declaradas Patrimonio de la UNESCO",
-          "Bujará: el minarete Kalon de 1127, único monumento perdonado por Gengis Kan",
-          "Taskent: el metro soviético y el bazar Chorsu, dos siglos en un barrio",
-          "Chimgan: senderismo al Pequeño Pico (2.118 m), vista sobre el lago Charvak",
-          "Margilán: la fábrica Yodgorlik, única manufactura mundial de seda ikat enteramente manual"
+          "Samarcanda: el Registán reúne tres madrasas construidas entre 1420 y 1660",
+          "Bujará: el minarete Kalon de 1127 mide 47,5 metros",
+          "Margilán: en la fábrica Yodgorlik la seda ikat se teje a mano en telares de madera",
+          "Rishtan: sus talleres de cerámica usan una técnica que se remonta al siglo XII",
+          "Taskent: cada estación de metro está decorada en un estilo soviético distinto",
+          "Chimgan: el Pequeño Chimgan (2.118 m) se sube en 3 o 4 horas ida y vuelta"
         ],
         "places_taglines": {
           "UZ::tashkent": "Donde el bazar medieval de Chorsu convive con el metro soviético más hermoso de Asia Central",
@@ -556,8 +582,8 @@
         "highlights": [
           "Mejor temporada: abril-mayo y septiembre-octubre, temperaturas suaves y cielos despejados. Verano canicular (hasta 40°C en julio-agosto); el verano conviene para el senderismo en Chimgan (más fresco) pero pesa en la ciudad.",
           "El tren Afrosiyob (Talgo español) conecta Taskent-Samarcanda en 2h10 y Samarcanda-Bujará en 1h30 a 250 km/h: reserve con varias semanas de antelación, las plazas se agotan rápido.",
-          "Samarcanda es una de las ciudades más antiguas del mundo (aproximadamente 2.750 años); su centro histórico está inscrito en el Patrimonio Mundial de la UNESCO desde 2001.",
-          "Margilán es el tercer productor mundial de seda y el único lugar donde el khan-atlas (seda real) se teje todavía enteramente a mano según técnicas de 2.000 años de antigüedad.",
+          "Samarcanda tiene unos 2.750 años; su centro histórico está inscrito en el Patrimonio Mundial de la UNESCO desde 2001.",
+          "En Margilán, el khan-atlas (seda real) todavía se teje íntegramente a mano según técnicas de 2.000 años de antigüedad.",
           "El minarete Kalon de Bujará (1127) mide 47,5 metros y sus cimientos descienden a 13 metros: por eso sobrevivió a los terremotos y a la invasión mongola.",
           "El bazar Kumtepa de Margilán solo abre los jueves y domingos: planifique su llegada en consecuencia."
         ]

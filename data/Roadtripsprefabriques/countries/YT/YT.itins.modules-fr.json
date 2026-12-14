@@ -36,7 +36,7 @@
           "slice": 1,
           "region_code": "",
           "suggested_days": 0.5,
-          "rating": 6.2,
+          "rating": 7.2,
           "night": {
             "place_id": "YT::mamoudzou",
             "coords": [
@@ -109,8 +109,8 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "best_time": "11h-13h",
-                "tip": "Prévoir de la monnaie"
+                "meilleur moment": "11h-13h",
+                "astuce": "Prévoir de la monnaie"
               }
             },
             {
@@ -118,8 +118,8 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "duration": "~2h",
-                "booking": "Réservation conseillée auprès des clubs sur le ponton"
+                "durée": "~2h",
+                "réservation": "Réservation conseillée auprès des clubs sur le ponton"
               }
             },
             {
@@ -134,14 +134,16 @@
             "transport_mode": "car",
             "road_type": "",
             "method": "heuristic"
-          }
+          },
+          "stay_at": "YT::mamoudzou",
+          "stay_nights": 4
         },
         {
           "day": 2,
           "slice": 1,
           "region_code": "",
           "suggested_days": 0.5,
-          "rating": 6.2,
+          "rating": 7.2,
           "night": {
             "place_id": "YT::mamoudzou",
             "coords": [
@@ -183,7 +185,7 @@
               "visit_duration_min": 75
             },
             {
-              "text": "En direction du nord, les hauteurs de Kawéni dévoilent les vestiges de l'ancienne résidence des gouverneurs de Mayotte, bâtisse de style créole à quatre pentes avec varangues.",
+              "text": "Au nord du centre, Kawéni est le grand quartier d'activité de Mamoudzou, avec sa zone commerciale et ses entrepôts. En bordure du lagon, la mangrove de Kawéni étend ses palétuviers, où crabes et hérons se montrent à marée basse.",
               "place_id": "",
               "visit_duration_min": 45
             },
@@ -209,8 +211,8 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "duration": "~2h",
-                "tip": "Se renseigner sur les horaires de marée"
+                "durée": "~2h",
+                "astuce": "Se renseigner sur les horaires de marée"
               }
             },
             {
@@ -218,8 +220,8 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "duration": "~3h (trajet + plongée)",
-                "booking": "Réservation la veille recommandée"
+                "durée": "~3h (trajet + plongée)",
+                "réservation": "Réservation la veille recommandée"
               }
             },
             {
@@ -234,14 +236,16 @@
             "transport_mode": "car",
             "road_type": "",
             "method": "heuristic"
-          }
+          },
+          "stay_at": "YT::mamoudzou",
+          "stay_nights": 3
         },
         {
           "day": 3,
           "slice": 1,
           "region_code": "",
           "suggested_days": 0.5,
-          "rating": 6.2,
+          "rating": 7.2,
           "night": {
             "place_id": "YT::mamoudzou",
             "coords": [
@@ -304,8 +308,8 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "best_time": "Samedi ou dimanche, à partir de 11h",
-                "tip": "Apporter une contribution est bienvenu"
+                "meilleur moment": "Samedi ou dimanche, à partir de 11h",
+                "astuce": "Apporter une contribution est bienvenu"
               }
             },
             {
@@ -313,8 +317,8 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "duration": "~1h",
-                "booking": "Sur place au port de plaisance"
+                "durée": "~1h",
+                "réservation": "Sur place au port de plaisance"
               }
             },
             {
@@ -322,14 +326,23 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "to_next_leg": {
+            "distance_km": 5,
+            "drive_min": 50,
+            "transport_mode": "ferry",
+            "road_type": "ferry",
+            "method": "corrige-audit"
+          },
+          "stay_at": "YT::mamoudzou",
+          "stay_nights": 3
         },
         {
           "day": 4,
           "slice": 1,
           "region_code": "",
           "suggested_days": 0.5,
-          "rating": 5.9,
+          "rating": 7,
           "night": {
             "place_id": "YT::dzaoudzi",
             "coords": [
@@ -387,7 +400,7 @@
               "visit_duration_min": 30
             },
             {
-              "text": "Le MuMA (Musée de Mayotte), installé dans l'ancienne poste sur le Rocher, retrace l'histoire, la culture et le patrimoine de l'île. Comptez 1h30 à 2h pour la visite complète.",
+              "text": "Le MuMA (Musée de Mayotte) occupe l'ancienne caserne du Rocher, place de France, à deux pas de l'embarcadère de la barge. Le bâtiment est fermé au public depuis plusieurs années, fragilisé par les séismes puis privé de son toit par le cyclone Chido : renseignez-vous avant de venir, la façade coloniale se découvre depuis la place.",
               "place_id": "",
               "visit_duration_min": 90
             }
@@ -399,8 +412,8 @@
               "activity_duration_min": 60,
               "practical_info": {
                 "distance": "9 km (boucle complète)",
-                "duration": "~2h45",
-                "difficulty": "Modéré"
+                "durée": "~2h45",
+                "difficulté": "Modéré"
               }
             },
             {
@@ -408,7 +421,7 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Apporter masque et tuba, aucun équipement sur place"
+                "astuce": "Apporter masque et tuba, aucun équipement sur place"
               }
             },
             {
@@ -416,7 +429,7 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "duration": "~1h"
+                "durée": "~1h"
               }
             }
           ],
@@ -426,14 +439,16 @@
             "transport_mode": "car",
             "road_type": "",
             "method": "heuristic"
-          }
+          },
+          "stay_at": "YT::mamoudzou",
+          "stay_nights": 0
         },
         {
           "day": 5,
           "slice": 1,
           "region_code": "",
           "suggested_days": 0.5,
-          "rating": 5.9,
+          "rating": 7,
           "night": {
             "place_id": "YT::dzaoudzi",
             "coords": [
@@ -503,8 +518,8 @@
               "activity_duration_min": 60,
               "practical_info": {
                 "distance": "15 km (circuit complet)",
-                "duration": "~5h",
-                "difficulty": "Modéré"
+                "durée": "~5h",
+                "difficulté": "Modéré"
               }
             },
             {
@@ -512,7 +527,7 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "duration": "~30 min"
+                "durée": "~30 min"
               }
             },
             {
@@ -522,19 +537,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 6,
-            "drive_min": 7,
+            "distance_km": 42,
+            "drive_min": 71,
             "transport_mode": "car",
-            "road_type": "",
-            "method": "heuristic"
-          }
+            "road_type": "ferry",
+            "method": "qualifie-ia"
+          },
+          "stay_at": "YT::mamoudzou",
+          "stay_nights": 0
         },
         {
           "day": 6,
           "slice": 1,
           "region_code": "",
           "suggested_days": 0.3,
-          "rating": 4.7,
+          "rating": 6.1,
           "night": {
             "place_id": "YT::mtsamboro",
             "coords": [
@@ -597,9 +614,9 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "duration": "~4h (demi-journée)",
-                "booking": "Réservation auprès des prestataires à Mtsamboro",
-                "tip": "Apporter eau, nourriture et crème solaire : aucun ombrage sur les îlots"
+                "durée": "~4h (demi-journée)",
+                "réservation": "Réservation auprès des prestataires à Mtsamboro",
+                "astuce": "Apporter eau, nourriture et crème solaire : aucun ombrage sur les îlots"
               }
             },
             {
@@ -607,7 +624,7 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "best_time": "Juillet à octobre pour les baleines"
+                "meilleur moment": "Juillet à octobre pour les baleines"
               }
             },
             {
@@ -617,19 +634,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 24,
-            "drive_min": 29,
+            "distance_km": 39,
+            "drive_min": 51,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "YT::mamoudzou",
+          "stay_nights": 0
         },
         {
           "day": 7,
           "slice": 1,
           "region_code": "",
           "suggested_days": 0.3,
-          "rating": 5.4,
+          "rating": 6.7,
           "night": {
             "place_id": "YT::sada",
             "coords": [
@@ -697,8 +716,8 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "duration": "~1h",
-                "tip": "Vérifier les horaires de marée avant de partir"
+                "durée": "~1h",
+                "astuce": "Vérifier les horaires de marée avant de partir"
               }
             },
             {
@@ -706,7 +725,7 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Masque et tuba indispensables"
+                "astuce": "Masque et tuba indispensables"
               }
             },
             {
@@ -716,24 +735,26 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 17,
-            "drive_min": 20,
+            "distance_km": 12,
+            "drive_min": 18,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "YT::mamoudzou",
+          "stay_nights": 0
         },
         {
           "day": 8,
           "slice": 1,
           "region_code": "",
           "suggested_days": 0.3,
-          "rating": 5.4,
+          "rating": 5.5,
           "night": {
-            "place_id": "YT::sada",
+            "place_id": "YT::combani",
             "coords": [
-              -12.85,
-              45.103
+              -12.7872,
+              45.1326
             ],
             "map_keywords": [
               "Jardin botanique Coconi Mayotte",
@@ -796,8 +817,8 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "duration": "Journée complète ou demi-journée",
-                "booking": "Réservation obligatoire"
+                "durée": "Journée complète ou demi-journée",
+                "réservation": "Réservation obligatoire"
               }
             },
             {
@@ -805,8 +826,8 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "duration": "~2h",
-                "tip": "Chaussures d'eau recommandées"
+                "durée": "~2h",
+                "astuce": "Chaussures d'eau recommandées"
               }
             },
             {
@@ -815,25 +836,27 @@
               "activity_duration_min": 60,
               "practical_info": {
                 "distance": "~3 km",
-                "duration": "~45 min",
-                "difficulty": "Facile"
+                "durée": "~45 min",
+                "difficulté": "Facile"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 17,
-            "drive_min": 20,
+            "distance_km": 22,
+            "drive_min": 29,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "YT::mamoudzou",
+          "stay_nights": 0
         },
         {
           "day": 9,
           "slice": 1,
           "region_code": "",
           "suggested_days": 0.3,
-          "rating": 7,
+          "rating": 8.2,
           "night": {
             "place_id": "YT::bandrele",
             "coords": [
@@ -865,7 +888,7 @@
               "visit_duration_min": 75
             },
             {
-              "text": "Le sel de Bandrélé est unique au monde : il ne provient pas de l'évaporation d'eau de mer mais de la cuisson de la saumure concentrée dans le limon. Cette technique ancestrale d'origine bantoue se transmet de mère en fille.",
+              "text": "Le sel de Bandrélé ne provient pas de l'évaporation d'eau de mer mais de la cuisson de la saumure concentrée dans le limon. Cette technique ancestrale d'origine bantoue se transmet de mère en fille.",
               "place_id": "",
               "visit_duration_min": 20
             },
@@ -890,7 +913,7 @@
               "visit_duration_min": 20
             },
             {
-              "text": "La plage de N'Gouja est la plus célèbre de Mayotte. Sable fin sous les baobabs et badamiers, tortues vertes broutant les herbiers à quelques mètres du bord, et makis dans les branches.",
+              "text": "La plage de N'Gouja est la plus célèbre de Mayotte, à une quarantaine de minutes de route depuis Bandrélé. Sable fin sous les baobabs et badamiers, tortues vertes broutant les herbiers à quelques mètres du bord, et makis dans les branches.",
               "place_id": "",
               "visit_duration_min": 60
             }
@@ -901,17 +924,17 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "duration": "~30 min",
-                "best_time": "Le matin, durant les grandes marées (saison sèche)",
-                "booking": "Sur rendez-vous"
+                "durée": "~30 min",
+                "meilleur moment": "Le matin, durant les grandes marées (saison sèche)",
+                "réservation": "Sur rendez-vous"
               }
             },
             {
-              "text": "Snorkeling à N'Gouja : entrez dans l'eau transparente et nagez avec les tortues vertes qui broutent paisiblement les herbiers en pente douce.",
+              "text": "Snorkeling à N'Gouja, à une quarantaine de minutes de route depuis Bandrélé : entrez dans l'eau transparente et nagez avec les tortues vertes qui broutent paisiblement les herbiers en pente douce.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Rester à distance respectueuse des tortues"
+                "astuce": "Rester à distance respectueuse des tortues"
               }
             },
             {
@@ -919,7 +942,7 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "duration": "~2h aller-retour"
+                "durée": "~2h aller-retour"
               }
             }
           ],
@@ -929,14 +952,16 @@
             "transport_mode": "car",
             "road_type": "",
             "method": "heuristic"
-          }
+          },
+          "stay_at": "YT::mamoudzou",
+          "stay_nights": 0
         },
         {
           "day": 10,
           "slice": 1,
           "region_code": "",
           "suggested_days": 0.3,
-          "rating": 7,
+          "rating": 8.2,
           "night": {
             "place_id": "YT::bandrele",
             "coords": [
@@ -1005,8 +1030,8 @@
               "activity_duration_min": 60,
               "practical_info": {
                 "distance": "12 km aller-retour (version courte)",
-                "duration": "~4h",
-                "difficulty": "Facile"
+                "durée": "~4h",
+                "difficulté": "Facile"
               }
             },
             {
@@ -1014,8 +1039,8 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "best_time": "Mars à juin (pic en mai)",
-                "booking": "Contacter le Conseil départemental ou un prestataire agréé"
+                "meilleur moment": "Mars à juin (pic en mai)",
+                "réservation": "Contacter le Conseil départemental ou un prestataire agréé"
               }
             },
             {
@@ -1023,17 +1048,12 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Chaussures d'eau recommandées sur le platier corallien"
+                "astuce": "Chaussures d'eau recommandées sur le platier corallien"
               }
             }
           ],
-          "to_next_leg": {
-            "distance_km": 18,
-            "drive_min": 22,
-            "transport_mode": "car",
-            "road_type": "",
-            "method": "heuristic"
-          }
+          "stay_at": "YT::mamoudzou",
+          "stay_nights": 0
         }
       ],
       "segments": [
@@ -1083,15 +1103,16 @@
         "audience": []
       },
       "seo": {
-        "h1_title": "Circuit Mayotte : Lagon Géant et Îlots",
+        "h1_title": "Road trip Mayotte en 10 jours : lagon, tortues, Saziley",
         "intro_paragraph": "De Mamoudzou à la pointe Saziley, ce circuit de 10 jours explore le plus grand lagon fermé de l'océan Indien. Tortues marines, îlots de sable blanc, cratères volcaniques et plantations d'ylang-ylang composent un voyage entre nature sauvage et traditions mahoraises.",
-        "seo_hook": "Explorez le plus grand lagon fermé de l'océan Indien : 1 500 km² de barrière corallienne, îlots de sable blanc, tortues marines et cratères volcaniques.",
+        "seo_hook": "Ce circuit de 10 jours relie Mamoudzou à la pointe Saziley : Petite-Terre et le lac Dziani, les îlots Choizil, tortues vertes de N'Gouja.",
         "featured_list": [
-          "Lac Dziani Dzaha, cratère volcanique aux eaux vert émeraude",
-          "Îlots Choizil, bancs de sable blanc et snorkeling en eau limpide",
-          "Plage de N'Gouja, nage avec les tortues vertes sous les baobabs",
-          "Écomusée du sel de Bandrélé et les mamas shingo",
-          "Pointe Saziley, 700 baobabs et observation de la ponte des tortues"
+          "Lac Dziani Dzaha : un cratère volcanique éteint depuis environ 7 000 ans",
+          "Plages de Moya : d'anciens cratères effondrés formant des criques quasi circulaires",
+          "Îlots Choizil : un banc de sable émerge entre les deux îlots à marée basse",
+          "Bandrélé : les mamas shingo produisent le sel en faisant cuire la saumure",
+          "Combani : l'huile essentielle d'ylang-ylang entre dans la parfumerie",
+          "Pointe Saziley : dix plages accueillent la ponte des tortues vertes"
         ],
         "places_taglines": {
           "YT::mamoudzou": "Capitale vibrante entre marché couvert et lagon",

@@ -42,7 +42,7 @@
           "slice": 1,
           "region_code": "DK-84",
           "suggested_days": 3,
-          "rating": 9.8,
+          "rating": 10,
           "night": {
             "place_id": "DK::copenhagen",
             "coords": [
@@ -69,7 +69,7 @@
               "visit_duration_min": 90
             },
             {
-              "text": "Christiansborg Palace, home of the Danish Parliament on the island of Slotsholmen, has burned down twice—in 1794 during a court ball when candles set fire to the decorations, and again in 1884 during renovation work. The current building, in gray granite, was completed in 1928. Climb to the top of the tower (106 meters) for a 360° view of the city—it's the only vantage point from which you can see the harbor, copper roofs, and modern districts all at once.",
+              "text": "Christiansborg, the parliament palace on the island of Slotsholmen, has burned down twice - in 1794 during a court ball when candles set fire to the decorations, then in 1884 during renovation work. The current building, in gray granite, was completed in 1928. Climb to the top of the tower (106 meters) for a 360° view over the city, the harbor, the copper roofs and the modern districts.",
               "place_id": "",
               "visit_duration_min": 75
             }
@@ -89,14 +89,16 @@
                 "booking": "Departure from Nyhavn quay, several companies available"
               }
             }
-          ]
+          ],
+          "stay_at": "DK::copenhagen",
+          "stay_nights": 2
         },
         {
           "day": 2,
           "slice": 1,
           "region_code": "DK-84",
           "suggested_days": 3,
-          "rating": 9.8,
+          "rating": 10,
           "night": {
             "place_id": "DK::copenhagen",
             "coords": [
@@ -123,7 +125,7 @@
               "visit_duration_min": 45
             },
             {
-              "text": "Freetown Christiania, an autonomous neighborhood founded in 1971 by squatters in a former military barracks. Around 900 people live here according to their own rules. The main street, Pusher Street, is the only zone in the neighborhood where photography is prohibited. The colorful buildings, artisan workshops, and communal spaces make it a place unlike any other.",
+              "text": "Freetown Christiania, a self-governing district founded in 1971 by squatters in a former military barracks. Around 900 people live there by their own rules. The colorful buildings, craft workshops and community spaces make it a place apart.",
               "place_id": "",
               "visit_duration_min": 60
             }
@@ -134,14 +136,24 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "to_next_leg": {
+            "distance_km": 47,
+            "drive_min": 45,
+            "transport_mode": "car",
+            "road_type": "E47 along the Øresund",
+            "method": "corrige-audit",
+            "justification": "Trajet absent : Copenhague-Helsingør par la E47, ou la Strandvejen plus lente, 47 km en trois quarts d heure."
+          },
+          "stay_at": "DK::copenhagen",
+          "stay_nights": 2
         },
         {
           "day": 3,
           "slice": 1,
           "region_code": "DK-84",
           "suggested_days": 0.5,
-          "rating": 8.7,
+          "rating": 8.3,
           "night": {
             "place_id": "DK::helsingor",
             "coords": [
@@ -157,7 +169,7 @@
           },
           "visits": [
             {
-              "text": "Frederiksborg Castle in Hillerød, built between 1602 and 1620 by Christian IV, is the largest Renaissance castle in Scandinavia—set on three islets in the middle of a lake. The king demolished his father's manor to build this palace with towers and spires in red brick. A fire in 1859 destroyed much of the interiors, but brewer J.C. Jacobsen (founder of Carlsberg) financed the restoration. Since 1878, the castle has housed the Museum of National History: 500 years of Danish history through royal portraits, tapestries, and period furniture. The chapel from 1617 survived the fire and remains the coronation site for Danish monarchs.",
+              "text": "Frederiksborg Castle in Hillerød (about 25 km from Helsingør, 30 minutes by road), built between 1602 and 1620 by Christian IV, is the largest Renaissance castle in Scandinavia - set on three islets in the middle of a lake. The king had his father's manor house demolished to build in its place this red-brick palace with towers and spires. A fire in 1859 destroyed much of the interiors, but the brewer J. C. Jacobsen (founder of Carlsberg) funded the restoration. Since 1878, the castle has housed the Museum of National History of Denmark: 500 years of history through royal portraits, tapestries and period furniture. The 1617 chapel survived the fire and remains the place where Danish kings are anointed.",
               "place_id": "",
               "visit_duration_min": 90
             },
@@ -174,25 +186,27 @@
           ],
           "activities": [
             {
-              "text": "Walk along the ramparts of Kronborg with views over the Øresund strait and the Swedish coast. In summer, international troupes including the Royal Shakespeare Company perform Hamlet outdoors in front of the castle.",
+              "text": "Walk along the ramparts of Kronborg with views over the Øresund strait and the Swedish coast. In August, HamletScenen's Shakespeare Festival stages open-air performances in front of the castle, played by Danish and international companies.",
               "place_id": "",
               "activity_duration_min": 30
             }
           ],
           "to_next_leg": {
-            "distance_km": 65,
-            "drive_min": 50,
+            "distance_km": 72,
+            "drive_min": 60,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::copenhagen",
+          "stay_nights": 0
         },
         {
           "day": 4,
           "slice": 1,
           "region_code": "DK-85",
           "suggested_days": 0.5,
-          "rating": 8,
+          "rating": 7.8,
           "night": {
             "place_id": "DK::roskilde",
             "coords": [
@@ -208,7 +222,7 @@
           },
           "visits": [
             {
-              "text": "Roskilde Cathedral, inscribed as a UNESCO World Heritage Site since 1995. Its brick construction began around 1170, making it the first Gothic brick cathedral in Scandinavia—a considerable technical challenge at the time. With its vaults rising 25 meters high, it served as a model for numerous churches around the Baltic Sea. Forty Danish kings and queens are buried here, including Margaret I, the queen who unified the three Scandinavian kingdoms in the 14th century. The tomb of Queen Margrethe II (who passed away in 2025) is already in place.",
+              "text": "Roskilde Cathedral, a UNESCO World Heritage Site since 1995. Its brick construction began around 1170, making it the first Gothic brick cathedral in Scandinavia - a considerable technical challenge at the time. With its vaults 25 meters high, it served as a model for many churches around the Baltic Sea. Forty kings and queens of Denmark are buried here, including Margaret I, the queen who united the three Scandinavian kingdoms in the 14th century.",
               "place_id": "",
               "visit_duration_min": 75
             },
@@ -235,19 +249,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 35,
-            "drive_min": 35,
+            "distance_km": 36,
+            "drive_min": 38,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::copenhagen",
+          "stay_nights": 0
         },
         {
           "day": 5,
           "slice": 1,
           "region_code": "DK-84",
           "suggested_days": 3,
-          "rating": 9.8,
+          "rating": 10,
           "night": {
             "place_id": "DK::copenhagen",
             "coords": [
@@ -279,14 +295,23 @@
               "place_id": "",
               "activity_duration_min": 120
             }
-          ]
+          ],
+          "to_next_leg": {
+            "distance_km": 162,
+            "drive_min": 118,
+            "transport_mode": "car",
+            "road_type": "",
+            "method": "osrm"
+          },
+          "stay_at": "DK::copenhagen",
+          "stay_nights": 1
         },
         {
           "day": 6,
           "slice": 1,
           "region_code": "DK-83",
           "suggested_days": 1,
-          "rating": 7,
+          "rating": 7.3,
           "night": {
             "place_id": "DK::odense",
             "coords": [
@@ -325,24 +350,26 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 95,
-            "drive_min": 75,
+            "distance_km": 105,
+            "drive_min": 85,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::odense",
+          "stay_nights": 1
         },
         {
           "day": 7,
           "slice": 1,
           "region_code": "DK-83",
-          "suggested_days": 3,
-          "rating": 9.8,
+          "suggested_days": 1,
+          "rating": 9.2,
           "night": {
-            "place_id": "DK::copenhagen",
+            "place_id": "DK::billund",
             "coords": [
-              55.6761,
-              12.5683
+              55.7247,
+              9.1196
             ],
             "map_keywords": [
               "LEGO House Billund",
@@ -367,7 +394,9 @@
                 "booking": "Online reservation recommended in summer"
               }
             }
-          ]
+          ],
+          "stay_at": "DK::billund",
+          "stay_nights": 1
         }
       ],
       "segments": [
@@ -419,21 +448,23 @@
         "audience": []
       },
       "seo": {
-        "h1_title": "Essential Denmark: Copenhagen, Kronborg & Roskilde",
+        "h1_title": "Denmark with kids: 7-day itinerary, Copenhagen to LEGOLAND",
         "intro_paragraph": "Two days in Copenhagen for Nyhavn, Rosenborg, and Tivoli, then Hamlet's castle in Helsingør, the baroque gardens of Frederiksborg, and the five Viking ships of Roskilde. A compact loop that concentrates the best of Denmark in five days—with an Andersen and LEGO extension for families.",
-        "seo_hook": "A canal dug by prisoners of war, the castle where forty kings rest, ships sunk to protect the city: Denmark tells its story through stone and fjords.",
+        "seo_hook": "This 7-day road trip with kids runs from Copenhagen to Billund: Kronborg, the Roskilde Viking ships, Andersen's Odense and LEGO House, stage by stage.",
         "featured_list": [
-          "Copenhagen: Nyhavn and the Crown Jewels",
-          "Helsingør: Hamlet's UNESCO-listed castle",
-          "Hillerød: baroque gardens and national museum",
-          "Roskilde: Viking ships and royal cathedral"
+          "Copenhagen: Tivoli Gardens inspired Walt Disney's Disneyland",
+          "Helsingør: Kronborg collected the Sound toll from Baltic-bound ships",
+          "Hillerød: Frederiksborg is Scandinavia's largest Renaissance castle",
+          "Roskilde: five Viking ships were sunk around 1070 to block the fjord",
+          "Odense: the Andersen museum by Kengo Kuma opened in 2021",
+          "Billund: LEGO House displays a fountain of 25 million bricks"
         ],
         "places_taglines": {
-          "DK::copenhagen": "Where cobbled lanes meet colorful canals and Renaissance palaces whisper royal secrets",
-          "DK::helsingor": "Home to Hamlet's castle, where the Sound narrows and history echoes through stone",
-          "DK::roskilde": "Where forty Danish monarchs sleep beneath Gothic vaults and Viking longships rise from the fjord",
-          "DK::odense": "Birthplace of fairy tales, where cobblestones remember the footsteps of Hans Christian Andersen",
-          "DK::billund": "Where childhood imagination took plastic form and millions of bricks became a world of wonder"
+          "DK::copenhagen": "The Round Tower is climbed by a spiral ramp, not stairs.",
+          "DK::helsingor": "In August, Shakespeare plays are staged below the castle.",
+          "DK::roskilde": "Forty Danish kings and queens rest inside the brick cathedral.",
+          "DK::odense": "The crypt of Sankt Knud holds the remains of King Canute IV.",
+          "DK::billund": "LEGOLAND opened in 1968 right beside the LEGO factory."
         }
       },
       "seo_keywords": [
@@ -471,7 +502,7 @@
       "dept_code": "DK",
       "dept_name": "Denmark",
       "title": "Denmark Off the Beaten Path: Møn, Ærø, Thy, Læsø & Silkeborg",
-      "subtitle": "What Danes who know their own country visit: chalk cliffs, a timeless island, seaweed houses, dunes full of bunkers, the bog man.",
+      "subtitle": "What Danes who know their own country visit: chalk cliffs, a timeless island, seaweed houses, bunkers in the dunes, the bog man.",
       "notes": "",
       "climate": "Best time: June-August, temperatures 17-22°C, long sunny days. Avoid November-March (cold, wet, very short days, constant wind). Bring windproof layers even in summer, especially on islands and coasts.",
       "specialties": [
@@ -501,7 +532,7 @@
           "slice": 1,
           "region_code": "DK-84",
           "suggested_days": 3,
-          "rating": 9.8,
+          "rating": 10,
           "night": {
             "place_id": "DK::copenhagen",
             "coords": [
@@ -518,7 +549,7 @@
           },
           "visits": [
             {
-              "text": "Superkilen, the public park in Nørrebro inaugurated in 2012 and designed by art collective Superflex in collaboration with Bjarke Ingels Group. Its 750 meters stretch through one of Denmark's most multicultural neighborhoods—60 nationalities call it home. The park divides into three color-coded zones (red, black, green), and each piece of equipment was chosen with residents: a Moroccan fountain, an Armenian bench, Japanese trash bins. It's a snapshot of today's Copenhagen, not the 19th-century postcard version.",
+              "text": "Superkilen, the public park in Nørrebro inaugurated in 2012 and designed by art collective Superflex in collaboration with Bjarke Ingels Group. Its 750 meters stretch through one of Denmark's most multicultural neighborhoods—60 nationalities call it home. The park divides into three color-coded zones (red, black, green), and each piece of equipment was chosen with residents: a Moroccan fountain, an Armenian bench, Japanese trash bins. It's a snapshot of today's Copenhagen, not the 19th century.",
               "place_id": "",
               "visit_duration_min": 45
             },
@@ -541,19 +572,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 90,
-            "drive_min": 70,
+            "distance_km": 119,
+            "drive_min": 95,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::copenhagen",
+          "stay_nights": 1
         },
         {
           "day": 2,
           "slice": 1,
           "region_code": "DK-85",
           "suggested_days": 0.3,
-          "rating": 4.7,
+          "rating": 7.3,
           "night": {
             "place_id": "DK::stege",
             "coords": [
@@ -569,7 +602,7 @@
           },
           "visits": [
             {
-              "text": "Møns Klint, inscribed as a UNESCO World Heritage site in 2025. These chalk cliffs soar 128 meters above the Baltic Sea across six kilometers—Denmark's tallest, and Northern Europe's most spectacular after Étretat. The chalk is composed entirely of microscopic shells from unicellular algae that died 70 million years ago during the Cretaceous. The sea continues eroding the cliffs, liberating fossils of sea urchins, belemnites, and sea lilies into the pebbled beach. You descend 497 steps to the shore where you can hunt for fossils yourself. Peregrine falcons, absent from Denmark for 30 years, now nest again in the cliff faces.",
+              "text": "Møns Klint, inscribed on the UNESCO World Heritage List in 2025, about 20 km from Stege, 20 minutes by road. These white chalk cliffs rise 128 meters above the Baltic Sea along 6 kilometers of coastline - the highest in Denmark. The chalk is made entirely of tiny shells of single-celled algae that died 70 million years ago, during the Cretaceous. The sea then kept eroding the cliffs, releasing fossils of sea urchins, belemnites and sea lilies into the beach pebbles. You go down 497 steps to the beach, where you can hunt for fossils yourself. Peregrine falcons, absent from Denmark for 30 years, nest in the cliff faces once again.",
               "place_id": "",
               "visit_duration_min": 120
             },
@@ -597,19 +630,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 155,
-            "drive_min": 115,
+            "distance_km": 156,
+            "drive_min": 138,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::stege",
+          "stay_nights": 1
         },
         {
           "day": 3,
           "slice": 1,
           "region_code": "DK-83",
           "suggested_days": 1,
-          "rating": 7,
+          "rating": 7.3,
           "night": {
             "place_id": "DK::odense",
             "coords": [
@@ -648,19 +683,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 35,
-            "drive_min": 110,
-            "transport_mode": "car",
+            "distance_km": 75,
+            "drive_min": 235,
+            "transport_mode": "ferry",
             "road_type": "ferry",
-            "method": "heuristic"
-          }
+            "method": "qualifie-ia"
+          },
+          "stay_at": "DK::odense",
+          "stay_nights": 1
         },
         {
           "day": 4,
           "slice": 1,
           "region_code": "DK-83",
           "suggested_days": 0.3,
-          "rating": 6,
+          "rating": 7.2,
           "night": {
             "place_id": "DK::aeroskobing",
             "coords": [
@@ -704,19 +741,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 130,
-            "drive_min": 175,
-            "transport_mode": "car",
+            "distance_km": 150,
+            "drive_min": 300,
+            "transport_mode": "ferry",
             "road_type": "ferry",
-            "method": "heuristic"
-          }
+            "method": "qualifie-ia"
+          },
+          "stay_at": "DK::aeroskobing",
+          "stay_nights": 1
         },
         {
           "day": 5,
           "slice": 1,
           "region_code": "DK-83",
           "suggested_days": 0.5,
-          "rating": 7,
+          "rating": 6.9,
           "night": {
             "place_id": "DK::ribe",
             "coords": [
@@ -754,24 +793,26 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 60,
-            "drive_min": 50,
+            "distance_km": 21,
+            "drive_min": 36,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::ribe",
+          "stay_nights": 2
         },
         {
           "day": 6,
           "slice": 1,
           "region_code": "DK-83",
           "suggested_days": 0.5,
-          "rating": 7,
+          "rating": 7.6,
           "night": {
-            "place_id": "DK::ribe",
+            "place_id": "DK::mando",
             "coords": [
-              55.3317,
-              8.7621
+              55.2812,
+              8.5553
             ],
             "map_keywords": [
               "Mandø Island Denmark",
@@ -803,24 +844,26 @@
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "best_period": "August–October for massive bird concentrations"
+                "best period": "August–October for massive bird concentrations"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 250,
-            "drive_min": 175,
+            "distance_km": 244,
+            "drive_min": 234,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::ribe",
+          "stay_nights": 0
         },
         {
           "day": 7,
           "slice": 1,
           "region_code": "DK-81",
           "suggested_days": 0.3,
-          "rating": 3.6,
+          "rating": 7.5,
           "night": {
             "place_id": "DK::thisted",
             "coords": [
@@ -836,7 +879,7 @@
           },
           "visits": [
             {
-              "text": "Hanstholm Fortress, Northern Europe's largest WWII fortification. On the night of April 9, 1940, the Germans laid mines in the Skagerrak. The main battery featured four 38 cm guns (110 tons each, identical to the Bismarck's) with a 55 km range, to seal access to the Baltic Sea. The complex eventually comprised 450 bunkers. The Bunkermuseum, installed in a giant 2,500 m² bunker, has restored the quarters of the 90 soldiers who lived there. In summer, a narrow-gauge ammunition train runs between bunkers.",
+              "text": "Today, you discover Hanstholm Fortress and the dunes of Thy National Park. In the evening, you sleep in nearby Thisted. Hanstholm Fortress, Northern Europe's largest WWII fortification. On the night of April 9, 1940, the Germans laid mines in the Skagerrak. The main battery featured four 38 cm guns (110 tons each, identical to the Bismarck's) with a 55 km range, to seal access to the Baltic Sea. The complex eventually comprised 450 bunkers. The Bunkermuseum, installed in a giant 2,500 m² bunker, has restored the quarters of the 90 soldiers who lived there. In summer, a narrow-gauge ammunition train runs between bunkers.",
               "place_id": "",
               "visit_duration_min": 120
             },
@@ -848,7 +891,7 @@
           ],
           "activities": [
             {
-              "text": "Hiking through Thy National Park's coastal dunes—marked trails along the North Sea with views of Atlantic rollers. Wildlife: sea otters, foxes, deer, migratory birds.",
+              "text": "Hiking in the coastal dunes of Thy National Park - waymarked trails along the North Sea, with views of the Atlantic rollers. Wildlife: foxes, deer, migratory birds.",
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
@@ -858,19 +901,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 70,
-            "drive_min": 55,
+            "distance_km": 92,
+            "drive_min": 90,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::thisted",
+          "stay_nights": 1
         },
         {
           "day": 8,
           "slice": 1,
           "region_code": "DK-81",
           "suggested_days": 1,
-          "rating": 5.8,
+          "rating": 6.2,
           "night": {
             "place_id": "DK::aalborg",
             "coords": [
@@ -904,12 +949,14 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 45,
-            "drive_min": 135,
-            "transport_mode": "car",
+            "distance_km": 98,
+            "drive_min": 257,
+            "transport_mode": "ferry",
             "road_type": "ferry",
-            "method": "heuristic"
-          }
+            "method": "qualifie-ia"
+          },
+          "stay_at": "DK::aalborg",
+          "stay_nights": 1
         },
         {
           "day": 9,
@@ -953,19 +1000,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 80,
-            "drive_min": 155,
-            "transport_mode": "car",
+            "distance_km": 150,
+            "drive_min": 285,
+            "transport_mode": "ferry",
             "road_type": "ferry",
-            "method": "heuristic"
-          }
+            "method": "qualifie-ia"
+          },
+          "stay_at": "DK::laeso",
+          "stay_nights": 1
         },
         {
           "day": 10,
           "slice": 1,
           "region_code": "DK-81",
           "suggested_days": 0.3,
-          "rating": 3.6,
+          "rating": 6.3,
           "night": {
             "place_id": "DK::mariager",
             "coords": [
@@ -987,19 +1036,19 @@
               "visit_duration_min": 60
             },
             {
-              "text": "Hohøj, Scandinavia's largest Bronze Age burial mound, 2 km southeast of Mariager on a 110-meter-high hill. The mound measures roughly 60 meters in diameter and 9 meters high. From its summit, views extend to Mariager Fjord.",
+              "text": "Hohøj, the largest Bronze Age burial mound in Denmark, 2 km south-east of Mariager, on a hill 110 meters above sea level. The mound measures about 60 meters in diameter and 9 meters in height. From its top, the view stretches to Mariager Fjord.",
               "place_id": "",
               "visit_duration_min": 45
             },
             {
-              "text": "Mariager Fjord, Jutland's longest at 35 km, penetrating inland from the Kattegat Sea. The paddle steamer Svanen (the Swan) offers daily fjord cruises in summer.",
+              "text": "Mariager Fjord, the longest in Jutland at 35 km, reaching inland from the Kattegat. The excursion boat Svanen (the Swan) offers daily cruises on the fjord in summer.",
               "place_id": "",
               "visit_duration_min": 45
             }
           ],
           "activities": [
             {
-              "text": "Fjord cruise aboard the historic paddle steamer Svanen, built in 1908—one of Denmark's few remaining paddle steamers in service.",
+              "text": "Cruise on Mariager Fjord aboard the excursion boat Svanen, which calls at Mariager, Bramslev Bakker and Hobro.",
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
@@ -1009,19 +1058,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 90,
-            "drive_min": 70,
+            "distance_km": 99,
+            "drive_min": 74,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::mariager",
+          "stay_nights": 1
         },
         {
           "day": 11,
           "slice": 1,
           "region_code": "DK-82",
           "suggested_days": 0.5,
-          "rating": 4.6,
+          "rating": 5.6,
           "night": {
             "place_id": "DK::silkeborg",
             "coords": [
@@ -1042,7 +1093,7 @@
               "visit_duration_min": 90
             },
             {
-              "text": "Silkeborg lakes—the Central Jutland lake district where 40 lakes connect via rivers through a landscape of beech forests and 100-meter hills. It's Denmark's wildest and least populated region, sometimes called 'the Alps of Jutland'—a local exaggeration, but the contrast with the flat rest of the country is real.",
+              "text": "The Silkeborg lakes - the lake district of Central Jutland, where 40 lakes are linked by rivers in a landscape of beech forests and 100-meter hills. It is sometimes called “the Alps of Jutland” - a local exaggeration, but the contrast with the rest of the flat country is real.",
               "place_id": "",
               "visit_duration_min": 45
             }
@@ -1058,7 +1109,7 @@
               }
             },
             {
-              "text": "Hiking or cycling in the forests and hills of Himmelbjerget ('sky mountain') 15 km from Silkeborg—the region's high point at 147 meters, with a 19th-century watchtower and lake views.",
+              "text": "Hiking or cycling in the forests and hills of Himmelbjerget (“the sky mountain”) 15 km from Silkeborg - summit at 147 meters, with a 19th-century lookout tower and views over the lakes.",
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
@@ -1068,19 +1119,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 50,
-            "drive_min": 45,
+            "distance_km": 60,
+            "drive_min": 59,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::silkeborg",
+          "stay_nights": 1
         },
         {
           "day": 12,
           "slice": 1,
           "region_code": "DK-82",
           "suggested_days": 0.5,
-          "rating": 6.4,
+          "rating": 7,
           "night": {
             "place_id": "DK::vejle",
             "coords": [
@@ -1114,19 +1167,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 255,
-            "drive_min": 170,
+            "distance_km": 235,
+            "drive_min": 160,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::vejle",
+          "stay_nights": 1
         },
         {
           "day": 13,
           "slice": 1,
           "region_code": "DK-84",
           "suggested_days": 3,
-          "rating": 9.8,
+          "rating": 10,
           "night": {
             "place_id": "DK::copenhagen",
             "coords": [
@@ -1152,7 +1207,9 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "DK::copenhagen",
+          "stay_nights": 1
         }
       ],
       "segments": [
@@ -1221,27 +1278,29 @@
         "audience": []
       },
       "seo": {
-        "h1_title": "Denmark Off the Beaten Path: Møn, Ærø, Thy, Læsø & Silkeborg",
-        "intro_paragraph": "UNESCO-listed white chalk cliffs of Møn, the perfectly frozen-in-time 18th-century village of Ærøskøbing, the tractor-bus crossing to Mandø island before the tide rises, 450 bunkers in the dunes of Thy, the world's only seaweed-roofed houses on Læsø, the rose town of Mariager, Tollund Man who died in 380 BC yet whose face remains intact. This Denmark, foreigners hardly know.",
-        "seo_hook": "UNESCO chalk cliffs, 300-year seaweed roofs, 2,400-year mummy with intact fingerprints: Denmark off the beaten path reveals its secrets.",
+        "h1_title": "Denmark itinerary: 13 days off the beaten path via Møn, Ærø",
+        "intro_paragraph": "UNESCO-listed white chalk cliffs of Møn, the intact 18th-century village of Ærøskøbing, the tractor-bus crossing to Mandø island before the tide rises, 450 bunkers in the dunes of Thy, the seaweed-roofed houses of Læsø, the rose town of Mariager, Tollund Man who died in 380 BC yet whose face remains intact. This Denmark, foreigners hardly know.",
+        "seo_hook": "This 13-day road trip leaves Copenhagen for Møn, Ærø, Mandø and Læsø: what to see beyond the capital, day by day, with the driving times.",
         "featured_list": [
-          "Møns Klint: UNESCO-listed 128-meter chalk cliffs",
-          "Ærøskøbing: Denmark's best-preserved 18th-century village",
-          "Læsø: the world's only seaweed-thatched houses",
-          "Tollund Man: the world's best-preserved bog body"
+          "Møns Klint: chalk cliffs rise 128 metres above the Baltic Sea",
+          "Ærøskøbing: rebuilt after the 1629 fire and untouched ever since",
+          "Mandø: a tractor bus crosses a road that floods at high tide",
+          "Læsø: salt is boiled again using medieval methods",
+          "Hanstholm: the largest German fortification in Northern Europe",
+          "Silkeborg: Tollund Man was lifted from the bog in 1950"
         ],
         "places_taglines": {
-          "DK::copenhagen": "Where Renaissance palaces meet the vibrant neighborhoods of Nørrebro",
-          "DK::stege": "Gateway to the UNESCO-listed chalk cliffs of Møn",
-          "DK::odense": "Birthplace of Hans Christian Andersen and his fairy tales",
-          "DK::aeroskobing": "Denmark's best-preserved 18th-century town on a bridgeless island",
-          "DK::ribe": "Scandinavia's oldest town with its 12th-century Romanesque cathedral",
-          "DK::thisted": "Gateway to Thy National Park and Hanstholm's Atlantic Wall bunkers",
-          "DK::aalborg": "Limfjord city guarding Scandinavia's largest Viking cemetery",
-          "DK::laeso": "Kattegat island crowned with the world's only seaweed-thatched houses",
-          "DK::mariager": "The rose town with medieval lanes on Jutland's longest fjord",
-          "DK::silkeborg": "Capital of Jutland's lake district sheltering Tollund Man from 380 BC",
-          "DK::vejle": "Fjord town hosting Olafur Eliasson's Fjordenhus rising from the water"
+          "DK::copenhagen": "Reffen gathers some fifty world kitchens inside recycled containers.",
+          "DK::stege": "Stege still keeps its medieval gate and half-timbered centre.",
+          "DK::odense": "Andersen was born in 1805 in this small yellow house.",
+          "DK::aeroskobing": "Flaske-Peter built more than 1,700 ships in bottles here.",
+          "DK::ribe": "Founded around 710, Ribe remains Scandinavia's oldest town.",
+          "DK::thisted": "Denmark's first national park protects these shifting coastal dunes.",
+          "DK::aalborg": "Lindholm Høje holds 682 Viking graves north of the city.",
+          "DK::laeso": "The houses of Østerby wear seaweed roofs found nowhere else.",
+          "DK::mariager": "Hohøj is Denmark's largest Bronze Age burial mound.",
+          "DK::silkeborg": "Himmelbjerget reaches 147 metres and overlooks the lakes.",
+          "DK::vejle": "Olafur Eliasson's Fjordenhus stands in the waters of the fjord."
         }
       },
       "seo_keywords": [
@@ -1312,7 +1371,7 @@
           "slice": 1,
           "region_code": "DK-84",
           "suggested_days": 3,
-          "rating": 9.8,
+          "rating": 10,
           "night": {
             "place_id": "DK::copenhagen",
             "coords": [
@@ -1361,14 +1420,16 @@
             "transport_mode": "car",
             "road_type": "",
             "method": "heuristic"
-          }
+          },
+          "stay_at": "DK::copenhagen",
+          "stay_nights": 2
         },
         {
           "day": 2,
           "slice": 1,
           "region_code": "DK-84",
           "suggested_days": 3,
-          "rating": 9.8,
+          "rating": 10,
           "night": {
             "place_id": "DK::copenhagen",
             "coords": [
@@ -1406,14 +1467,24 @@
               "place_id": "",
               "activity_duration_min": 90
             }
-          ]
+          ],
+          "to_next_leg": {
+            "distance_km": 47,
+            "drive_min": 45,
+            "transport_mode": "car",
+            "road_type": "E47 along the Øresund",
+            "method": "corrige-audit",
+            "justification": "Trajet absent : Copenhague-Helsingør par la E47, ou la Strandvejen plus lente, 47 km en trois quarts d heure."
+          },
+          "stay_at": "DK::copenhagen",
+          "stay_nights": 1
         },
         {
           "day": 3,
           "slice": 1,
           "region_code": "DK-84",
           "suggested_days": 0.5,
-          "rating": 8.7,
+          "rating": 8.3,
           "night": {
             "place_id": "DK::helsingor",
             "coords": [
@@ -1429,17 +1500,17 @@
           },
           "visits": [
             {
-              "text": "Frederiksborg Castle in Hillerød, built between 1602 and 1620 by Christian IV - the largest Renaissance castle in Scandinavia, set on three islets in the middle of a lake. A fire in 1859 destroyed the interiors, but brewer J.C. Jacobsen (founder of Carlsberg) financed the restoration. Since 1878, it has housed the Museum of National History: 500 years of royal portraits, tapestries, and furniture. The chapel from 1617 survived the fire and remains the coronation site for Danish monarchs.",
+              "text": "Frederiksborg Castle in Hillerød, approximately 26 km from Helsingør, a 25-minute drive, was built between 1602 and 1620 by Christian IV. It is Scandinavia's largest Renaissance castle, set on three islets in the middle of a lake. A fire in 1859 destroyed the interiors, but brewer J. C. Jacobsen, founder of Carlsberg, financed the restoration. Since 1878, it has housed the Museum of National History: 500 years of royal portraits, tapestries and furniture. The chapel, dating from 1617, survived the fire and remains the coronation site of Danish kings.",
               "place_id": "",
               "visit_duration_min": 90
             },
             {
-              "text": "Frederiksborg's Baroque Garden, created in the 1720s and restored identically in 1996, descends in four terraces toward the lake with a central cascade. Clipped hedges form the monograms of four sovereigns in boxwood. An optical illusion: the pathways narrow as they descend to make the garden appear larger than it is.",
+              "text": "Frederiksborg's Baroque Garden, approximately 26 km from Helsingør, a 25-minute drive, was created in the 1720s and faithfully restored in 1996. It descends towards the lake in four terraces with a central cascade. The clipped hornbeam hedges form the boxwood monograms of four sovereigns. An optical illusion: the paths narrow as they descend, making the garden appear larger than it is.",
               "place_id": "",
               "visit_duration_min": 45
             },
             {
-              "text": "Kronborg Castle in Helsingør, inscribed as a UNESCO World Heritage Site in 2000. At the narrowest point of the Øresund - 4 km between Denmark and Sweden - Danish kings collected the 'Sound Dues' from 1420, a tax imposed on all ships entering the Baltic Sea. Frederick II transformed it into a Renaissance castle between 1574 and 1585. A fire in 1629 destroyed everything except the chapel; Christian IV rebuilt it. In 1658, the Swedes occupied and plundered the castle. Shakespeare probably never visited Kronborg, but accounts of the extravagant feasts held there - the Great Hall at 62 meters is the longest in Northern Europe - traveled across Europe and inspired Hamlet. In the casemates, a statue depicts Holger the Dane, the legendary knight said to awaken if Denmark is threatened.",
+              "text": "Kronborg Castle in Helsingør was inscribed on the UNESCO World Heritage List in 2000. At the narrowest point of the Øresund, 4 km between Denmark and Sweden, Danish kings collected the “Sound Dues” from 1420, a tax imposed on every ship entering the Baltic Sea. Frederick II transformed it into a Renaissance castle between 1574 and 1585. A fire in 1629 destroyed everything except the chapel; Christian IV rebuilt it. In 1658, the Swedes occupied and looted the castle. Shakespeare probably never visited Kronborg, but stories of the extravagant celebrations held there, in its 62-metre Renaissance banqueting hall, travelled across Europe and inspired Hamlet. In the casemates, a statue depicts Holger the Dane, the legendary knight said to awaken if Denmark is threatened.",
               "place_id": "",
               "visit_duration_min": 90
             }
@@ -1452,19 +1523,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 65,
-            "drive_min": 50,
+            "distance_km": 72,
+            "drive_min": 60,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::copenhagen",
+          "stay_nights": 0
         },
         {
           "day": 4,
           "slice": 1,
           "region_code": "DK-85",
           "suggested_days": 0.5,
-          "rating": 8,
+          "rating": 7.8,
           "night": {
             "place_id": "DK::roskilde",
             "coords": [
@@ -1502,19 +1575,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 170,
-            "drive_min": 130,
+            "distance_km": 128,
+            "drive_min": 104,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::roskilde",
+          "stay_nights": 1
         },
         {
           "day": 5,
           "slice": 1,
           "region_code": "DK-83",
           "suggested_days": 1,
-          "rating": 7,
+          "rating": 7.3,
           "night": {
             "place_id": "DK::odense",
             "coords": [
@@ -1553,19 +1628,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 184,
-            "drive_min": 135,
+            "distance_km": 147,
+            "drive_min": 106,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::odense",
+          "stay_nights": 1
         },
         {
           "day": 6,
           "slice": 1,
           "region_code": "DK-82",
           "suggested_days": 1.5,
-          "rating": 7.2,
+          "rating": 7.7,
           "night": {
             "place_id": "DK::aarhus",
             "coords": [
@@ -1598,14 +1675,16 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "DK::aarhus",
+          "stay_nights": 1
         },
         {
           "day": 7,
           "slice": 1,
           "region_code": "DK-82",
           "suggested_days": 1.5,
-          "rating": 7.2,
+          "rating": 7.7,
           "night": {
             "place_id": "DK::aarhus",
             "coords": [
@@ -1645,19 +1724,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 100,
-            "drive_min": 75,
+            "distance_km": 119,
+            "drive_min": 81,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::aarhus",
+          "stay_nights": 1
         },
         {
           "day": 8,
           "slice": 1,
           "region_code": "DK-81",
           "suggested_days": 1,
-          "rating": 5.8,
+          "rating": 6.2,
           "night": {
             "place_id": "DK::aalborg",
             "coords": [
@@ -1674,12 +1755,12 @@
           },
           "visits": [
             {
-              "text": "Lindholm Høje, just north of Aalborg - Scandinavia's largest Viking cemetery, with 682 graves dug between 400 and 1000 AD. Stones arranged in the shape of a ship's hull mark male burials; rounder forms indicate women's graves. Sand drifts covered the site in the 11th century and preserved it intact until excavations in 1952-1958. The adjacent museum displays two superimposed Viking villages - one from the 8th century, the other from the 11th - and skeletons discovered on site. Arab silver coins testify to the trading network that connected Aalborg to the wider world.",
+              "text": "Lindholm Høje, just north of Aalborg, contains 682 graves from the Germanic Iron Age and the Viking Age, created between AD 400 and 1000. Stones arranged in the shape of a ship's hull mark male burials, while rounder shapes indicate those of women. Drifting sand covered the site in the 11th century and preserved it intact until the excavations of 1952–1958. The adjacent museum presents two superimposed Viking settlements, one from the 8th century and the other from the 11th, along with finds made on the site. Arabic silver coins attest to the trading network that connected Aalborg with the wider world.",
               "place_id": "",
               "visit_duration_min": 90
             },
             {
-              "text": "Aalborghus Castle, a Renaissance fortress built between 1539 and 1555 under Christian III, on the edge of the Limfjord. One of the few medieval fortresses still standing in Denmark, with its moats and underground dungeons visible on guided tours.",
+              "text": "Aalborghus Castle, a Renaissance fortress built between 1539 and 1555 under Christian III, stands beside the Limfjord. The courtyard and ramparts are accessible throughout the year; the casemates and underground dungeons open to the public in summer.",
               "place_id": "",
               "visit_duration_min": 45
             },
@@ -1697,19 +1778,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 49,
-            "drive_min": 59,
+            "distance_km": 108,
+            "drive_min": 86,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::aalborg",
+          "stay_nights": 1
         },
         {
           "day": 9,
           "slice": 1,
           "region_code": "DK-81",
           "suggested_days": 0.5,
-          "rating": 6.3,
+          "rating": 7.6,
           "night": {
             "place_id": "DK::skagen",
             "coords": [
@@ -1726,7 +1809,7 @@
           },
           "visits": [
             {
-              "text": "Skagens Museum, founded in 1908 in the dining room of Brøndums Hotel - the inn where the Skagen Painters had gathered since the 1870s. This historic room, with its portraits on the walls, is preserved unchanged. The artists' colony, led by P.S. Krøyer, Anna and Michael Ancher, Laurits Tuxen, and Swedish and Norwegian painters, came each summer to Skagen to paint en plein air in the particular light of northern Jutland - the famous 'blue hour' of evening when sea and sky merge. Krøyer created his celebrated painting 'Summer Evening on Skagen's Southern Beach' (1899) here. The museum now holds over 1,900 works.",
+              "text": "Skagens Museum, founded in 1908 in the dining room of Brøndums Hotel - the inn where the Skagen Painters had gathered since the 1870s. This historic room, with its portraits on the walls, is preserved unchanged. The artists' colony, led by P.S. Krøyer, Anna and Michael Ancher, Laurits Tuxen, and Swedish and Norwegian painters, came each summer to Skagen to paint en plein air in the particular light of northern Jutland - the famous “blue hour” of evening when sea and sky merge. Krøyer created his celebrated painting “Summer Evening on Skagen's Beach” (1899) here. The museum now holds over 1,900 works.",
               "place_id": "",
               "visit_duration_min": 90
             },
@@ -1736,7 +1819,7 @@
               "visit_duration_min": 45
             },
             {
-              "text": "Den Tilsandede Kirke, the sand-buried church, built in the 14th century - the region's largest at the time. Dunes began invading it in the 17th century despite attempts to clear them. In 1795, the church was closed and its precious possessions evacuated. Today only the tower emerges from the dunes.",
+              "text": "Den Tilsandede Kirke, the sand-buried church, built in the 14th century - the region's largest at the time. Dunes began invading it in the 17th century despite attempts to clear them. In 1795, the church was closed and its precious possessions evacuated. Today only the steeple emerges from the dunes.",
               "place_id": "",
               "visit_duration_min": 30
             }
@@ -1753,19 +1836,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 110,
-            "drive_min": 90,
+            "distance_km": 184,
+            "drive_min": 159,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::skagen",
+          "stay_nights": 1
         },
         {
           "day": 10,
           "slice": 1,
           "region_code": "DK-81",
           "suggested_days": 0.3,
-          "rating": 4.5,
+          "rating": 7.3,
           "night": {
             "place_id": "DK::hanstholm",
             "coords": [
@@ -1786,14 +1871,14 @@
               "visit_duration_min": 120
             },
             {
-              "text": "Thy National Park, Denmark's first national park (2008), extends around Hanstholm - shifting dunes, heather moorland, wild beaches, and stone pine plantations. The bunkers blend into the dune landscape, creating a unique atmosphere between military history and preserved nature.",
+              "text": "Thy National Park, Denmark's first national park (2008), extends around Hanstholm - shifting dunes, heather moorland, wild beaches, and Swiss pine plantations. The bunkers blend into the dune landscape, creating a unique atmosphere between military history and preserved nature.",
               "place_id": "",
               "visit_duration_min": 45
             }
           ],
           "activities": [
             {
-              "text": "Hike through the dunes of Thy National Park along the North Sea coast - marked trails, coastal wildlife (sea otters, roe deer, migratory birds).",
+              "text": "Hike through the dunes of Thy National Park along the North Sea coast: marked trails, coastal wildlife, roe deer and migratory birds.",
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
@@ -1803,19 +1888,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 189,
-            "drive_min": 150,
+            "distance_km": 245,
+            "drive_min": 220,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::hanstholm",
+          "stay_nights": 1
         },
         {
           "day": 11,
           "slice": 1,
           "region_code": "DK-83",
           "suggested_days": 0.5,
-          "rating": 7,
+          "rating": 6.9,
           "night": {
             "place_id": "DK::ribe",
             "coords": [
@@ -1832,7 +1919,7 @@
           },
           "visits": [
             {
-              "text": "Ribe, Scandinavia's oldest town, founded around 710 as a trading market between Frisians and Scandinavians. The cathedral, whose construction in Cologne tufa stone (stone was locally scarce) began in 1110, is Denmark's best-preserved Romanesque monument - the only five-naved one. The Citizens' Tower (Borgertårnet), from the 14th century, served as the town's watchtower and in 1644 they hoisted cannons up to fire on Swedish ships. Climb the 248 steps to see the Wadden Sea marshes on the horizon. The tomb chamber of King Christopher I, buried here in 1259, contains Northern Europe's oldest royal sarcophagus.",
+              "text": "Ribe, Scandinavia's oldest town, was founded around 710 as a trading market between Frisians and Scandinavians. The cathedral, whose construction in tuff from Cologne began in 1110 because stone was scarce locally, is Denmark's best-preserved Romanesque monument and the only one with five aisles. The 14th-century Citizens' Tower, Borgertårnet, served as the town's watchtower, and in 1644 cannons were hauled up it to fire on Swedish ships. Climb the 248 steps to see the Wadden Sea marshes on the horizon. The sarcophagus of King Christopher I, buried here in 1259, bears northern Europe's oldest royal tombstone.",
               "place_id": "",
               "visit_duration_min": 90
             },
@@ -1853,24 +1940,26 @@
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "best_period": "August-October for flocks of dunlins and avocets"
+                "best period": "August-October for flocks of dunlins and avocets"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 75,
-            "drive_min": 55,
+            "distance_km": 83,
+            "drive_min": 70,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::ribe",
+          "stay_nights": 1
         },
         {
           "day": 12,
           "slice": 1,
           "region_code": "DK-83",
           "suggested_days": 0.5,
-          "rating": 6.4,
+          "rating": 7,
           "night": {
             "place_id": "DK::vejle",
             "coords": [
@@ -1891,7 +1980,7 @@
               "visit_duration_min": 45
             },
             {
-              "text": "Vejle Church (Skt. Nicolai Kirke), built in the 13th century. In a glass sarcophagus preserved in the church, you can see the mummy of the 'Haraldskær Woman', a Viking queen discovered in a peat bog in 1835, who died around 490 AD - one of Denmark's best-preserved bog bodies.",
+              "text": "St Nicholas' Church in Vejle, Skt. Nicolai Kirke, was built in the 13th century. It preserves the coffin donated by King Frederick VI for the Haraldskær Woman, discovered in a peat bog in 1835 and initially believed to be a Viking queen. The body, dated to around 490 BC, has not been displayed in the church since 2012: it is now exhibited at Vejle's Kulturmuseet, in the former Spinderihallerne spinning mill.",
               "place_id": "",
               "visit_duration_min": 45
             }
@@ -1904,19 +1993,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 230,
-            "drive_min": 155,
+            "distance_km": 235,
+            "drive_min": 160,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::vejle",
+          "stay_nights": 1
         },
         {
           "day": 13,
           "slice": 1,
           "region_code": "DK-84",
           "suggested_days": 3,
-          "rating": 9.8,
+          "rating": 10,
           "night": {
             "place_id": "DK::copenhagen",
             "coords": [
@@ -1942,7 +2033,9 @@
               "place_id": "",
               "activity_duration_min": 120
             }
-          ]
+          ],
+          "stay_at": "DK::copenhagen",
+          "stay_nights": 1
         }
       ],
       "segments": [
@@ -2011,26 +2104,28 @@
         "audience": []
       },
       "seo": {
-        "h1_title": "Denmark Road Trip: Copenhagen to Skagen",
+        "h1_title": "Denmark itinerary: 13 days via Aarhus and Skagen",
         "intro_paragraph": "Copenhagen and its canals, the castles of Frederiksborg and Kronborg, the Viking ships of Roskilde, Odense and Andersen, Aarhus with its rainbow over the rooftops, the Viking cemetery at Lindholm Høje, Skagen and its impressionist painters, World War II bunkers in the dunes of Thy, Ribe and its medieval alleyways, Vejle and its architecture in the fjord.",
-        "seo_hook": "Two seas colliding, 700 Viking graves, Hamlet's castle, a rainbow over the rooftops: Denmark surprises at every turn.",
+        "seo_hook": "This 13-day loop starts and ends in Copenhagen, taking in Roskilde, Odense, Aarhus, Skagen and Ribe, with stops laid out day by day.",
         "featured_list": [
-          "Copenhagen: Crown Jewels and historic canals",
-          "Kronborg: Hamlet's castle, a UNESCO World Heritage Site",
-          "Skagen: Impressionist painters and the meeting of two seas",
-          "Hanstholm: Northern Europe's largest Atlantic fortress"
+          "Kronborg: Hamlet's castle joined the UNESCO World Heritage list in 2000",
+          "Roskilde: five Viking ships were sunk around 1070 to block the fjord",
+          "Aarhus: Eliasson's panoramic rainbow sits on the roof of the ARoS museum",
+          "Lindholm Høje: 682 Iron Age and Viking graves north of Aalborg",
+          "Grenen: the North Sea and the Baltic meet at Denmark's northern tip",
+          "Hanstholm: 450 bunkers scattered through the dunes of Thy National Park"
         ],
         "places_taglines": {
-          "DK::copenhagen": "Where Renaissance palaces line 17th-century canals painted in watercolor hues",
-          "DK::helsingor": "The harbor town where Hamlet's castle guards the narrow strait to Sweden",
-          "DK::roskilde": "Where Viking longships rest beneath Gothic vaults and forty royal tombs",
-          "DK::odense": "The cobblestone birthplace where fairy tales first took flight",
-          "DK::aarhus": "Where a circular rainbow crowns Denmark's second city",
-          "DK::aalborg": "Gateway to 682 stone ships marking the graves of Viking ancestors",
-          "DK::skagen": "Where two seas collide and painters captured the eternal blue hour",
-          "DK::hanstholm": "Where 450 concrete giants sleep beneath the windswept dunes",
-          "DK::ribe": "Where Romanesque towers rise above Denmark's oldest cobblestones",
-          "DK::vejle": "Where sculptural architecture floats between fjord and sky"
+          "DK::copenhagen": "Swedish prisoners of war dug the Nyhavn canal in the 1670s.",
+          "DK::helsingor": "Danish kings collected the Sound toll here from 1420 onwards.",
+          "DK::roskilde": "Forty kings and queens lie buried in Roskilde Cathedral.",
+          "DK::odense": "Andersen was born here in 1805, in the small yellow house.",
+          "DK::aarhus": "Den Gamle By recreates a market town in 1864, 1927 and 1974.",
+          "DK::aalborg": "The Jens Bang house dates from 1624 and borders cobbled streets.",
+          "DK::skagen": "Skagen's painters gathered at Brøndums Hotel from the 1870s.",
+          "DK::hanstholm": "German troops mined the Skagerrak in April 1940.",
+          "DK::ribe": "Ribe was founded around 710 as a Frisian trading market.",
+          "DK::vejle": "Eliasson's Fjordenhus stands partly in the fjord waters."
         }
       },
       "seo_keywords": [
@@ -2055,7 +2150,7 @@
           "Frederiksborg (Baroque) and Kronborg (Hamlet/UNESCO) castles in one day",
           "Five 11th-century Viking ships at Roskilde museum",
           "Eliasson's rainbow panorama crowning ARoS in Aarhus",
-          "682 Viking graves at Lindholm Høje, Scandinavia's largest Viking cemetery",
+          "682 Iron Age and Viking Age graves at Lindholm Høje",
           "Two seas meeting at Grenen, Denmark's northernmost point",
           "Hanstholm Fortress - 450 bunkers in the dunes of Thy National Park",
           "Eliasson's Fjordenhus, one of his rare architectural constructions"
@@ -2071,8 +2166,8 @@
       "dept_code": "DK",
       "dept_name": "Denmark",
       "title": "Grand Denmark Tour: Zealand, Funen & Jutland in 15 days",
-      "subtitle": "From Copenhagen to Helsingør, this route links Zealand, Funen, and Jutland across 20 unforgettable stops.",
-      "notes": "The journey between Møns Klint and Odense requires crossing the Great Belt via the E20 motorway (toll bridge included in the fee). Plan an overnight in Jelling midway: the monuments close early, and the site deserves the serenity of morning light.",
+      "subtitle": "From Copenhagen to Helsingør, this route links Zealand, Funen, and Jutland across 20 stops.",
+      "notes": "The journey between Møns Klint and Odense requires crossing the Great Belt via the E20 motorway (toll bridge included in the fee). Plan an overnight in Jelling midway: the monuments close early, and the site deserves the serenity of morning.",
       "climate": "Best period: May to September, temperatures 15-22°C, long daylight hours. Avoid November-March: damp cold (0-5°C), constant wind, darkness. Summer remains changeable: bring waterproofs even in July-August.",
       "specialties": [
         "Viking heritage",
@@ -2100,7 +2195,7 @@
           "slice": 1,
           "region_code": "DK-84",
           "suggested_days": 3,
-          "rating": 9.8,
+          "rating": 10,
           "night": {
             "place_id": "DK::copenhagen",
             "coords": [
@@ -2145,7 +2240,7 @@
               }
             },
             {
-              "text": "Copenhageners know it: the King's Gardens (Kongens Have) around Rosenborg are where you picnic when the weather's fine. Free, open year-round, bordered by roses and beech trees. It's also the only spot in the capital where you can watch the royal guards make their junction at noon.",
+              "text": "Copenhageners know it: the King's Garden (Kongens Have) around Rosenborg is the place to picnic when the weather is fine. Free, open all year round, lined with rose bushes and beech trees.",
               "place_id": "",
               "activity_duration_min": 45,
               "practical_info": {
@@ -2162,19 +2257,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 32,
-            "drive_min": 40,
+            "distance_km": 35,
+            "drive_min": 37,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::copenhagen",
+          "stay_nights": 1
         },
         {
           "day": 2,
           "slice": 1,
           "region_code": "DK-84",
           "suggested_days": 0.5,
-          "rating": 8,
+          "rating": 7.8,
           "night": {
             "place_id": "DK::roskilde",
             "coords": [
@@ -2188,7 +2285,7 @@
           },
           "visits": [
             {
-              "text": "Nearly forty monarchs rest beneath the Gothic vaults of Roskilde Cathedral—nowhere else in the world have so many members of a single royal family been buried in the same place. This red-brick cathedral, a UNESCO site, was built in the 12th century and continuously expanded until the 19th. The royal chapels, each in a different style, tell four centuries of Danish glory. Adult admission around 70 DKK.",
+              "text": "Nearly forty monarchs rest beneath the Gothic vaults of Roskilde Cathedral. This red-brick cathedral, a UNESCO World Heritage Site, was built in the 12th century and kept being enlarged until the 19th. The royal chapels, each in a different style, tell the story of four centuries of Danish glory. Adult: around 70 DKK.",
               "place_id": "",
               "visit_duration_min": 60
             },
@@ -2209,12 +2306,14 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 82,
-            "drive_min": 75,
+            "distance_km": 67,
+            "drive_min": 60,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::trelleborg",
+          "stay_nights": 0
         },
         {
           "day": 3,
@@ -2256,12 +2355,14 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 105,
-            "drive_min": 95,
+            "distance_km": 113,
+            "drive_min": 117,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::trelleborg",
+          "stay_nights": 2
         },
         {
           "day": 4,
@@ -2292,7 +2393,7 @@
               "visit_duration_min": 90
             },
             {
-              "text": "They say here that Denmark was born at Møns Klint—'there's a reason people say Denmark was born here: it's very, very ancient.' The beach at the foot of the cliffs is a mine of Cretaceous chalk fossils. Twenty orchid species grow in the limestone meadows above. The area is classified Natura 2000; stay on marked paths.",
+              "text": "They say here that Denmark was born at Møns Klint—“there's a reason people say Denmark was born here: it's very, very ancient.” The beach at the foot of the cliffs is a mine of Cretaceous chalk fossils. Twenty orchid species grow in the limestone meadows above. The area is classified Natura 2000; stay on marked paths.",
               "place_id": "",
               "visit_duration_min": 60
             }
@@ -2316,19 +2417,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 185,
-            "drive_min": 165,
+            "distance_km": 178,
+            "drive_min": 161,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::mons-klint",
+          "stay_nights": 1
         },
         {
           "day": 5,
           "slice": 1,
           "region_code": "DK-83",
           "suggested_days": 1,
-          "rating": 7,
+          "rating": 7.3,
           "night": {
             "place_id": "DK::odense",
             "coords": [
@@ -2390,12 +2493,14 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 35,
-            "drive_min": 40,
+            "distance_km": 32,
+            "drive_min": 28,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::odense",
+          "stay_nights": 1
         },
         {
           "day": 6,
@@ -2416,7 +2521,7 @@
           },
           "visits": [
             {
-              "text": "Egeskov Castle was completed in 1554 on oak piles driven into a lake—the name means 'oak forest.' It's the best-preserved Renaissance moated castle in Europe, still inhabited by the Ahlefeldt-Laurvig-Bille comital family. The verdigris copper towers, French gardens, and attached theme park make it a destination for all ages. Allow half a day minimum.",
+              "text": "Egeskov Castle was completed in 1554 on oak piles driven into a lake—the name means “oak forest.” It's the best-preserved Renaissance moated castle in Europe, still inhabited by the Ahlefeldt-Laurvig-Bille comital family. The verdigris copper towers, French gardens, and attached theme park make it a destination for all ages. Allow half a day minimum.",
               "place_id": "",
               "visit_duration_min": 120
             },
@@ -2437,19 +2542,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 60,
-            "drive_min": 55,
+            "distance_km": 21,
+            "drive_min": 24,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::odense",
+          "stay_nights": 0
         },
         {
           "day": 7,
           "slice": 1,
           "region_code": "DK-83",
           "suggested_days": 0.3,
-          "rating": 4.2,
+          "rating": 5.7,
           "night": {
             "place_id": "DK::faaborg",
             "coords": [
@@ -2484,19 +2591,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 120,
-            "drive_min": 105,
+            "distance_km": 155,
+            "drive_min": 127,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::ribe",
+          "stay_nights": 0
         },
         {
           "day": 8,
           "slice": 1,
           "region_code": "DK-83",
           "suggested_days": 0.5,
-          "rating": 7,
+          "rating": 6.9,
           "night": {
             "place_id": "DK::ribe",
             "coords": [
@@ -2515,7 +2624,7 @@
               "visit_duration_min": 60
             },
             {
-              "text": "Ribe Viking Centre, 3 km from town, is livelier than a museum—artisans, warriors, and merchants in costume recreate daily life from the Viking era (710-980 CE). Forge, archery, feasts reconstructed in season. Open mid-April to mid-October. Far more immersive than collections behind glass.",
+              "text": "The Ribe Vikingecenter, 3 km from the centre, is livelier than a museum - craftsmen, warriors and merchants in costume recreate daily life in the Viking Age (710-980 AD). Forge, archery, re-enacted feasts in season. Open from late April to mid-October. Far more immersive than display-case collections.",
               "place_id": "",
               "visit_duration_min": 90
             },
@@ -2535,7 +2644,7 @@
               }
             },
             {
-              "text": "In July, the Viking market transforms the town for a full week. Several hundred reenactors invade the Viking Centre and town centre. Outside July, weekends from May to September are enough to see costumed demonstrations at the Viking Centre.",
+              "text": "In late April and early May, the Viking market transforms the town for a whole week. Several hundred re-enactors take over the Vikingecenter and the town centre. Outside the market, weekdays from May to September are enough to see costumed activities at the Vikingecenter.",
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
@@ -2544,12 +2653,14 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 12,
+            "distance_km": 13,
             "drive_min": 20,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::ribe",
+          "stay_nights": 2
         },
         {
           "day": 9,
@@ -2570,7 +2681,7 @@
           },
           "visits": [
             {
-              "text": "The Wadden Sea Centre opened in its current form in 2017, designed by Dorte Mandrup—architecture that seems laid directly on the mudflats, with local materials and wide windows onto the marshes. It's the official interpretation centre for the Wadden Sea, a UNESCO site. The 2,800 m² exhibition is organised around bird migrations—10 to 12 million migratory birds stopover here each year.",
+              "text": "The Wadden Sea Centre opened in its current form in 2017, designed by Dorte Mandrup—architecture that seems laid directly on the mudflats, with local materials and wide windows onto the marshes. It's the official interpretation centre for the Wadden Sea, a UNESCO site. The 2,800 m² exhibition is organised around bird migrations—10 to 12 million migratory birds stop over here each year.",
               "place_id": "",
               "visit_duration_min": 90
             },
@@ -2591,19 +2702,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 130,
-            "drive_min": 110,
+            "distance_km": 107,
+            "drive_min": 113,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::ribe",
+          "stay_nights": 0
         },
         {
           "day": 10,
           "slice": 1,
           "region_code": "DK-83",
           "suggested_days": 0.3,
-          "rating": 4.7,
+          "rating": 5.7,
           "night": {
             "place_id": "DK::hvide-sande",
             "coords": [
@@ -2638,12 +2751,14 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 95,
-            "drive_min": 85,
+            "distance_km": 250,
+            "drive_min": 225,
             "transport_mode": "car",
             "road_type": "scenic road",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::hvide-sande",
+          "stay_nights": 1
         },
         {
           "day": 11,
@@ -2685,19 +2800,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 25,
-            "drive_min": 30,
+            "distance_km": 13,
+            "drive_min": 14,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::lokken",
+          "stay_nights": 0
         },
         {
           "day": 12,
           "slice": 1,
           "region_code": "DK-81",
           "suggested_days": 0.3,
-          "rating": 4.9,
+          "rating": 5.4,
           "night": {
             "place_id": "DK::lokken",
             "coords": [
@@ -2711,12 +2828,12 @@
           },
           "visits": [
             {
-              "text": "Some 500 white bathing cabins line Løkken's sand like pearls on a string—that's why they call it 'the white town.' These white-painted wooden structures deserve as much attention as the beach itself. The sand extends 10 km, fine and pale, with Blue Flag certification for water quality. You can drive directly onto the beach.",
+              "text": "Some 500 white bathing cabins line Løkken's sand like pearls on a string—that's why they call it “the white town.” These white-painted wooden structures deserve as much attention as the beach itself. The sand extends 10 km, fine and pale, with Blue Flag certification for water quality. You can drive directly onto the beach.",
               "place_id": "",
               "visit_duration_min": 60
             },
             {
-              "text": "Løkken is one of the few places in Denmark where fish still lands on an open beach, straight from fishing boats. A few trawlers still haul their catch onto the sand late afternoon. The fishermen sell from the boat—cod, plaice, shrimp depending on season. You can sign up via SMS to be notified of arrivals.",
+              "text": "Løkken is one of the few places in Denmark where fish still lands on an open beach, straight from fishing boats. A few trawlers still haul their catch onto the sand late afternoon. The fishermen sell straight from the crate—cod, plaice, shrimp depending on season. You can sign up via SMS to be notified of arrivals.",
               "place_id": "",
               "visit_duration_min": 45
             }
@@ -2732,19 +2849,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 90,
-            "drive_min": 80,
+            "distance_km": 79,
+            "drive_min": 78,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::lokken",
+          "stay_nights": 1
         },
         {
           "day": 13,
           "slice": 1,
           "region_code": "DK-81",
           "suggested_days": 0.5,
-          "rating": 6.3,
+          "rating": 7.6,
           "night": {
             "place_id": "DK::skagen",
             "coords": [
@@ -2763,7 +2882,7 @@
               "visit_duration_min": 60
             },
             {
-              "text": "Skagen Art Museums tells the golden age of Skagen painting: in the 1880s-1900s, dozens of Scandinavian painters converged here, drawn by the peculiar light of this headland. Paintings by P.S. Krøyer and Anna Ancher—whose house is still visible in town—capture this light with strange precision. The museum reopens eyes to the 19th century.",
+              "text": "Skagen Art Museums tells the golden age of Skagen painting: in the 1880s-1900s, dozens of Scandinavian painters converged here, drawn by the peculiar light of this headland. Paintings by P.S. Krøyer and Anna Ancher—whose house is still visible in town—capture this light with strange precision. The museum opens your eyes anew to the 19th century.",
               "place_id": "",
               "visit_duration_min": 90
             },
@@ -2792,19 +2911,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 110,
-            "drive_min": 95,
+            "distance_km": 107,
+            "drive_min": 84,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::skagen",
+          "stay_nights": 1
         },
         {
           "day": 14,
           "slice": 1,
           "region_code": "DK-81",
           "suggested_days": 1,
-          "rating": 5.8,
+          "rating": 6.2,
           "night": {
             "place_id": "DK::aalborg",
             "coords": [
@@ -2819,7 +2940,7 @@
           },
           "visits": [
             {
-              "text": "Lindholm Høje gathers 682 graves dating from the 6th to 10th centuries—the burial site remained sand-buried for centuries, which perfectly preserved it. Among the burials, ship-shaped stone formations mark the graves of high-ranking Vikings. The adjacent museum explains daily life on this site with 3D animations. The outdoor site is free, the museum is paid.",
+              "text": "Lindholm Høje gathers 682 graves dating from the 6th to 10th centuries—the burial site remained sand-buried for centuries, which perfectly preserved it. Among the burials, ship-shaped stone formations mark the graves of high-ranking Vikings. The adjacent museum explains daily life on this site with 3D animations. The outdoor site is free; the museum charges admission.",
               "place_id": "",
               "visit_duration_min": 90
             },
@@ -2853,19 +2974,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 30,
-            "drive_min": 30,
+            "distance_km": 59,
+            "drive_min": 43,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::aalborg",
+          "stay_nights": 1
         },
         {
           "day": 15,
           "slice": 1,
           "region_code": "DK-81",
           "suggested_days": 0.3,
-          "rating": 5.9,
+          "rating": 8.4,
           "night": {
             "place_id": "DK::fyrkat",
             "coords": [
@@ -2900,19 +3023,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 95,
-            "drive_min": 80,
+            "distance_km": 67,
+            "drive_min": 52,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::aarhus",
+          "stay_nights": 0
         },
         {
           "day": 16,
           "slice": 1,
           "region_code": "DK-82",
           "suggested_days": 1.5,
-          "rating": 7.2,
+          "rating": 7.7,
           "night": {
             "place_id": "DK::aarhus",
             "coords": [
@@ -2965,7 +3090,7 @@
               }
             },
             {
-              "text": "Aarhus students have a word for their city: 'cosmopolitan.' It's Denmark's second-largest city, and youngest by university population. The Latin Quarter, around the cathedral, concentrates natural wine bars, bookshops, and independent cafés. Best atmosphere on weekdays.",
+              "text": "Aarhus students have a word for their city: “cosmopolitan.” It's Denmark's second-largest city, and youngest by university population. The Latin Quarter, around the cathedral, concentrates natural wine bars, bookshops, and independent cafés. Best atmosphere on weekdays.",
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
@@ -2974,12 +3099,14 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 12,
-            "drive_min": 20,
+            "distance_km": 13,
+            "drive_min": 25,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::aarhus",
+          "stay_nights": 2
         },
         {
           "day": 17,
@@ -3000,7 +3127,7 @@
           },
           "visits": [
             {
-              "text": "Moesgaard Museum is perhaps Jutland's strangest building. Designed by Henning Larsen and opened in 2014, its gently sloping grass-covered roof seems to push out of the wooded hillside. In winter, it becomes a sledding slope. In summer, a Viking market and concerts are held there. Inside: 15,000 m² of exhibitions on Scandinavian prehistory.",
+              "text": "Moesgaard Museum is perhaps Jutland's strangest building. Designed by Henning Larsen and opened in 2014, its gently sloping grass-covered roof seems to grow out of the wooded hillside. In winter, it becomes a sledding slope. In summer, a Viking market and concerts are held there. Inside: 15,000 m² of exhibitions on Scandinavian prehistory.",
               "place_id": "",
               "visit_duration_min": 90
             },
@@ -3021,19 +3148,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 45,
-            "drive_min": 45,
+            "distance_km": 56,
+            "drive_min": 53,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::aarhus",
+          "stay_nights": 0
         },
         {
           "day": 18,
           "slice": 1,
           "region_code": "DK-82",
           "suggested_days": 0.5,
-          "rating": 4.6,
+          "rating": 5.6,
           "night": {
             "place_id": "DK::silkeborg",
             "coords": [
@@ -3047,12 +3176,12 @@
           },
           "visits": [
             {
-              "text": "The Tollund Man looks at you—and he really does look at you. His face, preserved since 405-384 BCE in a peat bog, is so expressive that in 1950 the workers who discovered him called the police, convinced they'd found a recent murder. The original head is at Museum Silkeborg since 1952; the rest of the body has been reconstructed for the exhibition. Enter the room directly, skip the rest if you're pressed for time.",
+              "text": "The Tollund Man looks at you—and he really does look at you. His face, preserved since 405-384 BCE in a peat bog, is so expressive that in 1950 the workers who discovered him called the police, convinced they'd found a recent murder. The original head has been at Museum Silkeborg since 1952; the rest of the body has been reconstructed for the exhibition. Enter the room directly, skip the rest if you're pressed for time.",
               "place_id": "",
               "visit_duration_min": 60
             },
             {
-              "text": "Museum Silkeborg also houses the Elling Woman, recovered from the same bog as the Tollund Man. The two bodies are contemporary. The museum traces the Stone, Bronze, Iron Ages, and Viking era through regional collections. Silkeborg's historic paper mill—first of a long series in Denmark—is also presented.",
+              "text": "Museum Silkeborg also houses the Elling Woman, found in the same bog as the Tollund Man. The two bodies are contemporary. The museum traces the Stone, Bronze and Iron Ages and the Viking Age through regional collections. Silkeborg's historic paper mill is also presented.",
               "place_id": "",
               "visit_duration_min": 45
             }
@@ -3068,12 +3197,14 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 60,
-            "drive_min": 55,
+            "distance_km": 59,
+            "drive_min": 57,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::silkeborg",
+          "stay_nights": 1
         },
         {
           "day": 19,
@@ -3094,7 +3225,7 @@
           },
           "visits": [
             {
-              "text": "These two runestones are Denmark's birth certificate—inscribed as a UNESCO site in 1994, they date from the 10th century and tell of Christianisation and the country's unification by Harald Bluetooth around 965. The larger bears the inscription: 'Harald who conquered all Denmark and Norway and made the Danes Christians.' The face of Christ carved on this stone has appeared in every Danish passport ever since.",
+              "text": "These two runestones are Denmark's birth certificate—inscribed as a UNESCO site in 1994, they date from the 10th century and tell of Christianisation and the country's unification by Harald Bluetooth around 965. The larger bears the inscription: “Harald who conquered all Denmark and Norway and made the Danes Christians.” The face of Christ carved on this stone has appeared in every Danish passport ever since.",
               "place_id": "",
               "visit_duration_min": 60
             },
@@ -3115,19 +3246,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 285,
-            "drive_min": 215,
+            "distance_km": 288,
+            "drive_min": 204,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::jelling",
+          "stay_nights": 1
         },
         {
           "day": 20,
           "slice": 1,
           "region_code": "DK-84",
           "suggested_days": 0.5,
-          "rating": 8.7,
+          "rating": 8.3,
           "night": {
             "place_id": "DK::helsingor",
             "coords": [
@@ -3146,7 +3279,7 @@
               "visit_duration_min": 90
             },
             {
-              "text": "Shakespeare probably never set foot in Kronborg—there's no proof. Yet his play 'Hamlet' immortalised this castle under the name Elsinore. The tradition of performing Hamlet in the castle itself goes back 200 years. International companies still perform there every summer in the inner courtyard.",
+              "text": "Shakespeare probably never set foot in Kronborg—there's no proof. Yet his play “Hamlet” immortalised this castle under the name Elsinore. The tradition of performing Hamlet in the castle itself goes back 200 years. International companies still perform there every summer in the inner courtyard.",
               "place_id": "",
               "visit_duration_min": 30
             }
@@ -3160,7 +3293,9 @@
                 "tip": "Entrance ticket: 135 DKK adult; included in Copenhagen Card; station 5 min walk"
               }
             }
-          ]
+          ],
+          "stay_at": "DK::helsingor",
+          "stay_nights": 0
         }
       ],
       "segments": [
@@ -3249,36 +3384,37 @@
         ]
       },
       "seo": {
-        "h1_title": "Grand Denmark Tour: Zealand, Funen & Jutland in 15 days",
+        "h1_title": "Denmark itinerary 15 days: Copenhagen, Funen, Skagen",
         "intro_paragraph": "This 15-day circuit crosses Denmark from north to south, from Copenhagen to the dunes of Rubjerg Knude, via the chalk cliffs of Møns Klint, the castles of Funen, and the Viking fortresses of Jutland. Twenty stages, three great islands, one thread: the story of a country that invented everything between the 9th and 20th centuries.",
-        "seo_hook": "Møns Klint, Jelling UNESCO, ARoS, and Grenen: 15 days linking Copenhagen, Funen, and Jutland through Denmark's finest sites.",
+        "seo_hook": "This 15-day Denmark road trip covers 20 stops with driving times: Møns Klint chalk cliffs, Egeskov, Ribe, Skagen's Grenen and Kronborg.",
         "featured_list": [
-          "Møns Klint: chalk cliffs at 128 m, Dark Sky Park since 2017, free fossils on the beach",
-          "Jelling: Harald Bluetooth's runestones, Denmark's birth certificate (UNESCO 1994)",
-          "Grenen at Skagen: two seas visible from one point, swimming forbidden due to currents",
-          "ARoS Aarhus: 150-m rainbow walkway by Olafur Eliasson on a museum founded in 1859"
+          "Møns Klint: 497 steps lead down to the fossil beach",
+          "Jelling: two 10th-century runestones, UNESCO-listed since 1994",
+          "Grenen: a 4 km sand spit where the Skagerrak meets the Kattegat",
+          "Aarhus: Your Rainbow Panorama runs 150 m around the ARoS roof",
+          "Rubjerg Knude: the lighthouse was moved 70 metres on rails in 2019"
         ],
         "places_taglines": {
-          "DK::copenhagen": "Royal capital where Renaissance towers meet canal-side colour and Europe's oldest working observatory",
-          "DK::roskilde": "Nearly 40 monarchs beneath the UNESCO cathedral and five Viking longships on the fjord edge",
-          "DK::trelleborg": "Harald Bluetooth's perfectly circular fortress from 980, UNESCO-listed in 2023",
-          "DK::mons-klint": "Chalk cliffs rising 128 metres, 70 million years of geology, and skies untouched by light pollution",
-          "DK::odense": "Where Andersen was born, Gothic spires rise, and Kengo Kuma buried a museum beneath the earth",
-          "DK::egeskov": "Renaissance castle from 1554 on oak piles, Europe's best-preserved moated fortress",
-          "DK::faaborg": "Market town from 1229, museum of Funen painters, and ferries to the archipelago",
-          "DK::ribe": "One of Scandinavia's oldest towns, dated to 705, with a 12th-century cathedral",
-          "DK::vadehavscentret": "Gateway to the UNESCO Wadden Sea, Dorte Mandrup architecture on the mudflats",
-          "DK::hvide-sande": "Lighthouse from 1906 built after a maritime disaster, 159 steps, sea and fjord in one glance",
-          "DK::rubjerg-knude": "Lighthouse moved 70 metres in 2019, destined to fall into the sea by 2060 anyway",
-          "DK::lokken": "Five hundred white cabins along 10 km of sand, fish landed on the beach late afternoon",
-          "DK::skagen": "Denmark's northern tip where the Skagerrak and Kattegat collide beneath visitors' feet",
-          "DK::aalborg": "Six hundred eighty-two Viking graves at Lindholm Høje and Utzon's last building on the quays",
-          "DK::fyrkat": "Harald Bluetooth's second ring fortress, UNESCO 2023, rising from the Hobro meadows",
-          "DK::aarhus": "ARoS, 150-m glass rainbow; Den Gamle By; Domkirken, Denmark's longest cathedral",
-          "DK::moesgaard": "Prehistory museum beneath a grass roof by Henning Larsen, sledding slope in winter",
-          "DK::silkeborg": "The Tollund Man, dead around 400 BCE, looks at you from Museum Silkeborg",
-          "DK::jelling": "Runestones from 965, UNESCO-listed, Christ's face in every Danish passport since",
-          "DK::helsingor": "UNESCO Kronborg from 1574, Hamlet's setting; Holger Danske sleeps in the casemates"
+          "DK::copenhagen": "The Rundetårn, built in 1642, still overlooks Copenhagen's rooftops.",
+          "DK::roskilde": "Nearly forty monarchs rest beneath the vaults of Roskilde Domkirke.",
+          "DK::trelleborg": "Harald Bluetooth built this perfectly round fortress around the year 980.",
+          "DK::mons-klint": "Møn and Nyord earned Scandinavia's first Dark Sky certificate in 2017.",
+          "DK::odense": "Two thirds of the H.C. Andersens Hus lie beneath the ground.",
+          "DK::egeskov": "Egeskov Slot has stood on oak piles in a lake since 1554.",
+          "DK::faaborg": "Faaborg's leaning bell tower has rung since the 15th century.",
+          "DK::ribe": "The Ribe Vikingecenter revives the Viking town with costumed craftsmen and warriors.",
+          "DK::vadehavscentret": "Dorte Mandrup's Vadehavscentret opened in its current form in 2017.",
+          "DK::hvide-sande": "From Lyngvig Fyr, the sea and fjord come into view.",
+          "DK::rubjerg-knude": "The lighthouse stood 200 metres from the edge when built in 1900.",
+          "DK::lokken": "Some 500 white bathing cabins line the sand at Løkken.",
+          "DK::skagen": "Skagen's painters captured this northern light between 1880 and 1900.",
+          "DK::aalborg": "The Utzon Center was the last building Jørn Utzon designed.",
+          "DK::fyrkat": "The Fyrkatstien trail runs 2.6 km from Hobro to the ramparts.",
+          "DK::aarhus": "Domkirken stretches 93 metres, making it Denmark's longest cathedral.",
+          "DK::moesgaard": "The evolution staircase descends from Lucy to the Danish Middle Ages.",
+          "DK::silkeborg": "Museum Silkeborg keeps the Tollund Man beside the Elling Woman.",
+          "DK::jelling": "Kongernes Jelling explains the history of the neighbouring monuments.",
+          "DK::helsingor": "Kronborg's casemates hold the statue of the legendary Holger Danske."
         }
       },
       "seo_keywords": [

@@ -14,7 +14,7 @@
       "title": "Voyage Saint-Martin : Plages et Pic Paradis",
       "subtitle": "Sept jours sur la partie française de l'île : fort colonial, forêt tropicale, capital gastronomique et plages de sable blanc entre mer des Caraïbes et Atlantique.",
       "notes": "Circuit côté français de Saint-Martin : Marigot et son fort colonial de 1789, plages sauvages des Terres Basses, randonnée au Pic Paradis (424 m), capitale gastronomique de Grand-Case, plages et îlet Pinel à Orient Bay.",
-      "climate": "Meilleure période : décembre à mai, températures de 24 à 29°C, peu de pluie. Évitez août à novembre (saison cyclonique, risque d'ouragans et pluies diluviennes). Juillet-août restent acceptables mais très chauds et humides.",
+      "climate": "Meilleure période : décembre à mai, températures de 24 à 29°C, peu de pluie. Évitez août à novembre (saison cyclonique, risque d'ouragans et pluies diluviennes). Juin et juillet restent acceptables mais très chauds et humides.",
       "specialties": [
         "Accras de morue et colombo de poulet aux lolos",
         "Langouste grillée sur la plage",
@@ -41,7 +41,7 @@
           "slice": 1,
           "region_code": "MF",
           "suggested_days": 0.3,
-          "rating": 6.9,
+          "rating": 7.7,
           "night": {
             "place_id": "MF::marigot",
             "coords": [
@@ -95,8 +95,8 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "best_time": "8h-13h",
-                "tip": "Mercredi et samedi : criée aux poissons dès 6h"
+                "meilleur moment": "8h-13h",
+                "astuce": "Mercredi et samedi : criée aux poissons dès 6h"
               }
             },
             {
@@ -104,7 +104,7 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Pas de réservation possible. Arrivez avant midi."
+                "astuce": "Pas de réservation possible. Arrivez avant midi."
               }
             },
             {
@@ -112,14 +112,16 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "MF::marigot",
+          "stay_nights": 3
         },
         {
           "day": 2,
           "slice": 1,
           "region_code": "MF",
           "suggested_days": 0.3,
-          "rating": 6.9,
+          "rating": 7.7,
           "night": {
             "place_id": "MF::marigot",
             "coords": [
@@ -147,7 +149,7 @@
               "visit_duration_min": 120
             },
             {
-              "text": "Continuez vers Baie Longue, à l'extrémité ouest des Terres Basses. Deux kilomètres de sable blanc dans un cadre encore sauvage, sans aménagement. Par temps clair depuis la plage, Saba se découpe à l'horizon à environ 40 km. Un spectacle que peu de visiteurs prennent le temps de chercher.",
+              "text": "Continuez vers Baie Longue, à l'extrémité ouest des Terres Basses. Deux kilomètres de sable blanc dans un cadre encore préservé. Par temps clair depuis la plage, Saba se découpe à l'horizon à environ 40 km. Un spectacle que peu de visiteurs prennent le temps de chercher.",
               "place_id": "",
               "visit_duration_min": 90
             },
@@ -168,7 +170,7 @@
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "tip": "Prévoir eau, parasol et nourriture. Pas de restaurant ni de location d'équipement à Baie Rouge."
+                "astuce": "Prévoir eau, parasol et nourriture. Pas de restaurant ni de location d'équipement à Baie Rouge."
               }
             },
             {
@@ -178,19 +180,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 8.5,
-            "drive_min": 18,
+            "distance_km": 4,
+            "drive_min": 10,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "MF::marigot",
+          "stay_nights": 2
         },
         {
           "day": 3,
           "slice": 1,
           "region_code": "MF",
           "suggested_days": 0.3,
-          "rating": 6.9,
+          "rating": 7.7,
           "night": {
             "place_id": "MF::marigot",
             "coords": [
@@ -234,9 +238,9 @@
               "activity_duration_min": 120,
               "practical_info": {
                 "distance": "4 km boucle",
-                "duration": "~1h30-2h",
-                "difficulty": "Modéré à difficile",
-                "tip": "Chaussures fermées obligatoires, 1,5L d'eau minimum. Départ conseillé avant 9h pour éviter la chaleur."
+                "durée": "~1h30-2h",
+                "difficulté": "Modéré à difficile",
+                "astuce": "Chaussures fermées obligatoires, 1,5L d'eau minimum. Départ conseillé avant 9h pour éviter la chaleur."
               }
             },
             {
@@ -244,8 +248,8 @@
               "place_id": "",
               "activity_duration_min": 75,
               "practical_info": {
-                "duration": "~1h",
-                "tip": "Arrivez tôt. Chaussures fermées exigées, pas de sandales."
+                "durée": "~1h",
+                "astuce": "Arrivez tôt. Chaussures fermées exigées, pas de sandales."
               }
             },
             {
@@ -255,19 +259,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 5.4,
-            "drive_min": 11,
+            "distance_km": 6,
+            "drive_min": 12,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "MF::marigot",
+          "stay_nights": 2
         },
         {
           "day": 4,
           "slice": 1,
           "region_code": "MF",
           "suggested_days": 0.5,
-          "rating": 6.5,
+          "rating": 7.1,
           "night": {
             "place_id": "MF::grand-case",
             "coords": [
@@ -311,8 +317,8 @@
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "duration": "~2h",
-                "tip": "Apportez votre masque et tuba. Interdit de débarquer sur le rocher."
+                "durée": "~2h",
+                "astuce": "Apportez votre masque et tuba. Interdit de débarquer sur le rocher."
               }
             },
             {
@@ -320,8 +326,8 @@
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "best_time": "À partir de 18h",
-                "tip": "Pas de réservation aux lolos. Flânez d'abord pour comparer les grills avant de vous installer."
+                "meilleur moment": "À partir de 18h",
+                "astuce": "Pas de réservation aux lolos. Flânez d'abord pour comparer les grills avant de vous installer."
               }
             },
             {
@@ -329,14 +335,16 @@
               "place_id": "",
               "activity_duration_min": 45
             }
-          ]
+          ],
+          "stay_at": "MF::marigot",
+          "stay_nights": 0
         },
         {
           "day": 5,
           "slice": 1,
           "region_code": "MF",
           "suggested_days": 0.5,
-          "rating": 6.5,
+          "rating": 7.1,
           "night": {
             "place_id": "MF::grand-case",
             "coords": [
@@ -380,9 +388,9 @@
               "activity_duration_min": 90,
               "practical_info": {
                 "distance": "~3 km aller-retour",
-                "duration": "~1h30",
-                "difficulty": "Facile à modéré",
-                "tip": "Chaussures de marche recommandées. Emportez de l'eau."
+                "durée": "~1h30",
+                "difficulté": "Facile à modéré",
+                "astuce": "Chaussures de marche recommandées. Emportez de l'eau."
               }
             },
             {
@@ -390,25 +398,27 @@
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "duration": "~1h-2h",
-                "tip": "Location sur la plage de Grand-Case, pas de réservation nécessaire."
+                "durée": "~1h-2h",
+                "astuce": "Location sur la plage de Grand-Case, pas de réservation nécessaire."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 8.2,
-            "drive_min": 16,
+            "distance_km": 5,
+            "drive_min": 7,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "MF::marigot",
+          "stay_nights": 0
         },
         {
           "day": 6,
           "slice": 1,
           "region_code": "MF",
           "suggested_days": 0.5,
-          "rating": 6,
+          "rating": 6.6,
           "night": {
             "place_id": "MF::baie-orientale",
             "coords": [
@@ -451,8 +461,8 @@
               "place_id": "",
               "activity_duration_min": 240,
               "practical_info": {
-                "duration": "Journée entière conseillée",
-                "tip": "Pas de réservation. Dernier retour en fin d'après-midi - vérifiez l'horaire sur place."
+                "durée": "Journée entière conseillée",
+                "astuce": "Pas de réservation. Dernier retour en fin d'après-midi - vérifiez l'horaire sur place."
               }
             },
             {
@@ -460,7 +470,7 @@
               "place_id": "",
               "activity_duration_min": 75,
               "practical_info": {
-                "tip": "Zone balisée par des bouées. Snorkeling autorisé autour des bouées, pas à l'intérieur."
+                "astuce": "Zone balisée par des bouées. Snorkeling autorisé autour des bouées, pas à l'intérieur."
               }
             },
             {
@@ -468,18 +478,20 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "duration": "~20 min par trajet",
-                "tip": "La baie est généralement calme mais vérifiez les conditions de vent."
+                "durée": "~20 min par trajet",
+                "astuce": "La baie est généralement calme mais vérifiez les conditions de vent."
               }
             }
-          ]
+          ],
+          "stay_at": "MF::marigot",
+          "stay_nights": 0
         },
         {
           "day": 7,
           "slice": 1,
           "region_code": "MF",
           "suggested_days": 0.5,
-          "rating": 6,
+          "rating": 6.6,
           "night": {
             "place_id": "MF::baie-orientale",
             "coords": [
@@ -522,8 +534,8 @@
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "duration": "~2h",
-                "tip": "Réservation la veille conseillée. Accompagné d'un moniteur diplômé."
+                "durée": "~2h",
+                "astuce": "Réservation la veille conseillée. Accompagné d'un moniteur diplômé."
               }
             },
             {
@@ -531,7 +543,7 @@
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "tip": "Cours et location d'équipement disponibles sur la plage du Galion."
+                "astuce": "Cours et location d'équipement disponibles sur la plage du Galion."
               }
             },
             {
@@ -539,7 +551,9 @@
               "place_id": "",
               "activity_duration_min": 90
             }
-          ]
+          ],
+          "stay_at": "MF::marigot",
+          "stay_nights": 0
         }
       ],
       "segments": [
@@ -597,15 +611,16 @@
         ]
       },
       "seo": {
-        "h1_title": "Voyage Saint-Martin : Plages et Pic Paradis",
+        "h1_title": "Saint-Martin aux Antilles en 7 jours : Marigot, Grand-Case",
         "intro_paragraph": "Saint-Martin côté français se découvre en sept jours, de la capitale créole de Marigot aux eaux turquoise d'Orient Bay. Entre l'ascension du Pic Paradis à 424 mètres, les lolos gastronomiques de Grand-Case et les récifs de l'Îlet Pinel en Réserve Naturelle, l'île aux 37 plages condense tout ce que les Caraïbes ont de meilleur sur 53 km².",
-        "seo_hook": "Fort Louis de 1789, Pic Paradis à 424 m, lolos de Grand-Case et 37 plages entre Caraïbes et Atlantique : découvrez Saint-Martin français en 7 jours.",
+        "seo_hook": "Ce road trip de 7 jours relie Marigot à Orient Bay : Fort Louis, plages des Terres Basses, Pic Paradis à 424 m et navette vers l'Îlet Pinel.",
         "featured_list": [
-          "Fort Louis de Marigot : fort construit en 1789 dominant la baie et Anguilla",
-          "Pic Paradis : randonnée en forêt tropicale jusqu'au point culminant de l'île à 424 m",
-          "Grand-Case : capitale gastronomique des Caraïbes avec lolos et restaurants étoilés",
-          "Îlet Pinel : île protégée en Réserve Naturelle accessible en 5 min de navette",
-          "37 plages entre mer des Caraïbes et Atlantique, dont Baie Rouge et Orient Bay"
+          "Marigot : 91 marches mènent au Fort Louis de 1789, qui domine la baie",
+          "Terres Basses : le sable de Baie Rouge prend une teinte rosée au soleil couchant",
+          "Loterie Farm : 55 hectares de forêt tropicale au pied du Pic Paradis (424 m)",
+          "Grand-Case : quatre lolos grillent langoustes et ribs en pleine rue dès 18h",
+          "Îlet Pinel : un sentier botanique d'1,5 km traverse l'îlet de plage en plage",
+          "Le Galion : la barrière de corail garde des eaux calmes pour le kitesurf"
         ],
         "places_taglines": {
           "MF::marigot": "Capitale créole aux maisons colorées dominée par le Fort Louis de 1789",

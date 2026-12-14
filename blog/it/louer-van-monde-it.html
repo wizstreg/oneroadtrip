@@ -25,13 +25,15 @@
 <title>Noleggiare un van in giro per il mondo: la guida completa prima di prenotare</title>
 <meta name="description" content="Dove si noleggia davvero un van, quale patente serve, assicurazione, cauzione, chilometraggio, riconsegna in un'altra sede e dove si può dormire legalmente. Un giro paese per paese.">
 
-<link rel="canonical" href="https://www.oneroadtrip.com/blog/it/louer-van-monde.html">
+<link rel="canonical" href="https://www.oneroadtrip.com/blog/it/louer-van-monde-it.html">
 
 <link rel="alternate" hreflang="fr" href="https://www.oneroadtrip.com/blog/fr/louer-van-monde.html">
-<link rel="alternate" hreflang="en" href="https://www.oneroadtrip.com/blog/en/louer-van-monde.html">
-<link rel="alternate" hreflang="es" href="https://www.oneroadtrip.com/blog/es/louer-van-monde.html">
-<link rel="alternate" hreflang="it" href="https://www.oneroadtrip.com/blog/it/louer-van-monde.html">
-<link rel="alternate" hreflang="pt" href="https://www.oneroadtrip.com/blog/pt/louer-van-monde.html">
+<link rel="alternate" hreflang="en" href="https://www.oneroadtrip.com/blog/en/louer-van-monde-en.html">
+<link rel="alternate" hreflang="es" href="https://www.oneroadtrip.com/blog/es/louer-van-monde-es.html">
+<link rel="alternate" hreflang="it" href="https://www.oneroadtrip.com/blog/it/louer-van-monde-it.html">
+<link rel="alternate" hreflang="pt" href="https://www.oneroadtrip.com/blog/pt/louer-van-monde-pt.html">
+<link rel="alternate" hreflang="nl" href="https://www.oneroadtrip.com/blog/nl/louer-van-monde-nl.html">
+<link rel="alternate" hreflang="de" href="https://www.oneroadtrip.com/blog/de/louer-van-monde-de.html">
 <link rel="alternate" hreflang="x-default" href="https://www.oneroadtrip.com/blog/fr/louer-van-monde.html">
 
 <meta property="og:type" content="article">
@@ -39,7 +41,7 @@
 <meta property="og:site_name" content="OneRoadTrip">
 <meta property="og:title" content="Noleggiare un van in giro per il mondo: la guida completa prima di prenotare">
 <meta property="og:description" content="Dove noleggiare davvero un van, quale patente, assicurazione, chilometraggio, riconsegna in un'altra sede e dove dormire legalmente. Un giro paese per paese.">
-<meta property="og:url" content="https://www.oneroadtrip.com/blog/it/louer-van-monde.html">
+<meta property="og:url" content="https://www.oneroadtrip.com/blog/it/louer-van-monde-it.html">
 <meta property="og:image" content="https://wsrv.nl/?url=photos.oneroadtrip.com/blog/vans/hero-van.jpg&amp;w=1200&amp;h=630&amp;fit=cover&amp;output=jpg&amp;q=85">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -114,9 +116,9 @@
     .header-row-1 span[style*="opacity:0.85"]{display:none;}
   }
   @media (max-width:520px){
-    body > div[style*="display:flex"]:first-of-type{flex-direction:column;}
-    body > div[style*="display:flex"]:first-of-type > div{width:100% !important;padding:32px 20px !important;}
-    body > div[style*="display:flex"]:first-of-type > img{width:100% !important;height:220px;}
+    .ort-hero{flex-direction:column;}
+    .ort-hero > div{width:100% !important;padding:32px 20px !important;}
+    .ort-hero > img{width:100% !important;height:220px;}
     div[style*="grid-template-columns:1fr 1fr"]{grid-template-columns:1fr !important;}
     .half-row{flex-direction:column;}
     .half-row img{width:100% !important;}
@@ -140,7 +142,7 @@
   </div>
 </header>
 
-<div style="display:flex;">
+<div class="ort-hero" style="display:flex;">
   <div style="width:46%;padding:70px 40px;background:#113f7a;color:#fff;">
     <div class="hero-tag">Viaggiare in van</div>
     <span style="font-size:12px;letter-spacing:2px;text-transform:uppercase;opacity:0.85;">Guida pratica · Noleggio van</span>
@@ -162,7 +164,6 @@
       <a href="#s06">06 · Giro dei noleggi paese per paese</a>
       <a href="#s07">07 · Dove dormire legalmente</a>
       <a href="#s08">08 · Il van, e poi? L'itinerario</a>
-      <a href="#s09">09 · Crediti fotografici</a>
     </div>
   </div>
 </div>
@@ -405,14 +406,13 @@
   </div>
 </div>
 
-<!-- ============ S09 CREDITS ============ -->
-<div id="s09" style="padding:40px 0 60px;">
+
+<!-- ============ CREDITS ============ -->
+<div style="padding:20px 0 60px;">
   <div class="col">
-    <div class="sec-head"><span class="sec-num">09</span><h2 class="sec-title">Crediti fotografici</h2></div>
-    <button class="credit-btn" onclick="document.getElementById('creditsBox').classList.toggle('show');this.textContent=document.getElementById('creditsBox').classList.contains('show')?'Crediti fotografici ▲':'Crediti fotografici ▼'">Crediti fotografici ▼</button>
+    <button class="credit-btn" onclick="var b=document.getElementById('creditsBox');b.classList.toggle('show');this.textContent=b.classList.contains('show')?'Crediti fotografici ▲':'Crediti fotografici ▼'">Crediti fotografici ▼</button>
     <div id="creditsBox" class="credit-box">
-      Crediti da completare al momento del caricamento delle foto su photos.oneroadtrip.com/blog/vans/<br>
-      Per ogni immagine, indica: nome del file, autore, licenza (es. CC BY-SA 4.0, Unsplash, pubblico dominio).
+      Immagini generate dall'intelligenza artificiale.<br>
     </div>
   </div>
 </div>
@@ -435,7 +435,7 @@
   "dateModified": "2026-07-21",
   "author": {"@type": "Organization", "name": "OneRoadTrip", "url": "https://www.oneroadtrip.com"},
   "publisher": {"@type": "Organization", "name": "OneRoadTrip", "url": "https://www.oneroadtrip.com"},
-  "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.oneroadtrip.com/blog/it/louer-van-monde.html"}
+  "mainEntityOfPage": {"@type": "WebPage", "@id": "https://www.oneroadtrip.com/blog/it/louer-van-monde-it.html"}
 }
 </script>
 
@@ -458,10 +458,77 @@
 </script>
 
 
+<!-- ort-tp-badge-v1 -->
+<script>(function ortTpBadge(){
+  if(!(window.matchMedia&&matchMedia('(min-width:901px)').matches))return;
+  var lang=(document.documentElement.lang||'fr').slice(0,2).toLowerCase();
+  var T={fr:'Noter sur Trustpilot',en:'Rate on Trustpilot',es:'Valorar en Trustpilot',it:'Valuta su Trustpilot',pt:'Avaliar no Trustpilot',de:'Auf Trustpilot bewerten',nl:'Beoordelen op Trustpilot',ar:'قيّمنا على Trustpilot'};
+  var url=lang==='fr'?'https://fr.trustpilot.com/review/oneroadtrip.com':'https://www.trustpilot.com/review/oneroadtrip.com';
+  var calme=!!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches);
+  function add(){
+    if(document.getElementById('ortTp'))return;
+    var st=document.createElement('style');
+    st.textContent='#ortTp{position:fixed;left:16px;bottom:16px;z-index:10048;display:inline-flex;align-items:center;gap:7px;padding:9px 16px;background:#00b67a;color:#fff!important;border:0;border-radius:999px;box-shadow:0 6px 18px rgba(0,80,50,.3);font:700 14px/1.2 Inter,system-ui,sans-serif;text-decoration:none!important}'
+      +'#ortTp:hover{background:#00995f}'
+      +'#ortTp b{color:#fff;font-size:17px;line-height:1}'
+      +'#ortTp.pulse{animation:ortTpPulse 1.1s ease-in-out 2}'
+      +'@keyframes ortTpPulse{0%,100%{transform:scale(1);box-shadow:0 6px 18px rgba(0,80,50,.3)}50%{transform:scale(1.08);box-shadow:0 0 0 9px rgba(0,182,122,.28)}}'
+      +'[dir="rtl"] #ortTp{left:auto;right:16px}'
+      +'#ortTp:focus-visible{outline:3px solid #e49d16;outline-offset:2px}'
+      +'@media print{#ortTp{display:none}}';
+    document.head.appendChild(st);
+    var a=document.createElement('a');a.id='ortTp';a.href=url;a.target='_blank';a.rel='noopener';
+    var s=document.createElement('b');s.setAttribute('aria-hidden','true');s.textContent='★';
+    a.appendChild(s);a.appendChild(document.createTextNode(T[lang]||T.en));
+    document.body.appendChild(a);
+    if(calme)return;
+    var survol=false;
+    a.addEventListener('mouseenter',function(){survol=true;});
+    a.addEventListener('mouseleave',function(){survol=false;});
+    function pulse(){if(survol||document.visibilityState==='hidden')return;a.classList.remove('pulse');void a.offsetWidth;a.classList.add('pulse');}
+    setTimeout(pulse,4000);setInterval(pulse,60000);
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',add);else add();
+})();</script>
+<!-- /ort-tp-badge-v1 -->
+
+
+
+<!-- ort-credits-photos-v1 -->
+<style>#ort-credits{max-width:1100px;margin:24px auto;padding:12px 16px;font:12px/1.5 system-ui,sans-serif;color:#666}#ort-credits h2{font-size:13px;margin:0 0 6px;color:#444}#ort-credits ul{margin:0;padding:0;list-style:none}#ort-credits a{color:#666}.ort-ia-wrap{position:relative}.ort-ia-badge{position:absolute;left:8px;bottom:8px;z-index:5;background:rgba(0,0,0,.65);color:#fff;font:600 11px/1.2 system-ui,sans-serif;padding:3px 7px;border-radius:4px;pointer-events:none}</style>
+<section id="ort-credits" data-lang="it" hidden><h2>Crediti fotografici</h2><ul></ul></section>
+<script>
+(function(){try{
+  var T={"titre":"Crediti fotografici","modif":"ritagliata e convertita","source":"fonte","par":"di","ia":"Non è disponibile alcuna bella foto libera da diritti per questo luogo. Abbiamo usato un'IA per proporvi un'immagine il più fedele possibile a ciò che scoprirete. Non è una fotografia.","badge":"Immagine IA"},box=document.getElementById("ort-credits");if(!box)return;var ul=box.querySelector("ul");
+  var RE=/photos\.oneroadtrip\.com(?:\/|%2F)([A-Za-z0-9_-]+)(?:\/|%2F)([A-Za-z0-9._~-]+?\.(?:webp|jpe?g|png))/i;
+  var faits={},pays={};
+  [].forEach.call(ul.querySelectorAll("li[data-u]"),function(li){faits[li.getAttribute("data-u")]=1;});
+  function e(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+  var IA={};[].forEach.call(ul.querySelectorAll("li[data-ia]"),function(li){IA[li.getAttribute("data-u")]=1;});
+  function badge(el){try{if(el.getAttribute("data-ia-done"))return;el.setAttribute("data-ia-done","1");var p=el.parentNode;if(!p)return;if(getComputedStyle(p).position==="static")p.classList.add("ort-ia-wrap");var b=document.createElement("span");b.className="ort-ia-badge";b.textContent=T.badge;p.appendChild(b);}catch(x){}}
+  function ajoute(u,c){if(faits[u]||!c)return;faits[u]=1;var li=document.createElement("li");li.setAttribute("data-u",u);
+    if(c.ia){IA[u]=1;li.setAttribute("data-ia","1");li.textContent=u.split("/").pop()+" : "+T.ia;ul.appendChild(li);box.hidden=false;return;}
+    var lic=c.licence_url?'<a href="'+e(c.licence_url)+'" rel="license noopener" target="_blank">'+e(c.licence)+'</a>':e(c.licence);
+    var src=c.page?' · <a href="'+e(c.page)+'" rel="noopener" target="_blank">'+T.source+'</a>':"";
+    li.innerHTML=e(u.split("/").pop())+" : "+T.par+" "+e(c.auteur||"?")+", "+lic+src+" · "+T.modif;ul.appendChild(li);box.hidden=false;}
+  function charge(cc,cb){if(pays[cc]){pays[cc].then(cb);return;}pays[cc]=fetch("/credits-photos/"+cc+".json").then(function(r){return r.ok?r.json():{};}).catch(function(){return {};});pays[cc].then(cb);}
+  function voit(s,el){if(!s)return;var m=RE.exec(s);if(!m)return;var u="https://photos.oneroadtrip.com/"+m[1]+"/"+m[2];
+    if(IA[u]){if(el&&el.tagName==="IMG")badge(el);return;}
+    if(faits[u])return;charge(m[1],function(d){ajoute(u,d[m[2]]);if(IA[u]&&el&&el.tagName==="IMG")badge(el);});}
+  function scan(n){try{(n.querySelectorAll?[n].concat([].slice.call(n.querySelectorAll("img,[style]"))):[]).forEach(function(el){if(el.getAttribute){voit(el.getAttribute("src"),el);voit(el.getAttribute("style"),el);}});}catch(x){}}
+  scan(document.body);
+  if(window.MutationObserver)new MutationObserver(function(ms){ms.forEach(function(m){if(m.type==="attributes")scan(m.target);else [].forEach.call(m.addedNodes,scan);});}).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:["src","style"]});
+}catch(e){}})();
+</script>
+<!-- /ort-credits-photos-v1 -->
 <!-- ort-page-tracking-v1 -->
 <script>
 (function(){try{
   if(window.__ortTrackStarted)return; window.__ortTrackStarted=true;
+  /* Rien n'est envoye depuis le site local (tests) ni depuis un appareil marque "ne pas me compter"
+     (ouvrir une page avec ?ort_no_stats=1 pour marquer l'appareil, ?ort_no_stats=0 pour annuler). */
+  var LH=location.hostname||"";if(location.protocol==="file:"||LH==="localhost"||LH==="[::1]"||/^127\./.test(LH)||/^192\.168\./.test(LH)||/^10\./.test(LH))return;
+  try{var NQ=new URLSearchParams(location.search).get("ort_no_stats");if(NQ==="1")localStorage.setItem("ort_no_stats","1");if(NQ==="0")localStorage.removeItem("ort_no_stats");if(localStorage.getItem("ort_no_stats")==="1")return;}catch(e){}
   var openTs=Date.now(),maxScroll=0,sent=false;
   function device(){try{var w=window.innerWidth||0;return (/Mobi|Android|iPhone|iPad|iPod/i.test(navigator.userAgent)||w<=900)?"mobile":"desktop";}catch(e){return "unknown";}}
   function campaign(){try{var p=new URLSearchParams(location.search);var c=p.get("utm_campaign")||p.get("utm_source")||p.get("src")||"";return c?String(c).slice(0,80):"(direct)";}catch(e){return "(direct)";}}

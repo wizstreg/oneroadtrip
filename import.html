@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- ORT Import v3.15 - Build 2026-11-07 - Prompt v22: règle CLARTÉ D'ABORD (phrases comprises à la première lecture, mots rares expliqués, curiosités expliquées, jargon IA interdit) dans tous les prompts de rédaction et d'audit. Prompt v21 : contrôle bloquant (incontournables, temps prévu = contenu, étapes vides, villes du titre, nuits, sites fermés), verdict À REFAIRE -->
+<!-- ORT Import v3.17 - Build 2026-11-27 - Barrage Claude à l'import retiré : les phrases obscures sont contrôlées par l'auditeur, plus par l'import. Prompt v24 : itin_id et id toujours créés en anglais, jamais en français. Prompt v23: règle PHRASES OBSCURES (style télégraphique, saut de logique, renvoi vague, formule bizarre, fait sous-entendu, note de travail) dans les prompts. Prompt v22: règle CLARTÉ D'ABORD (phrases comprises à la première lecture, mots rares expliqués, curiosités expliquées, jargon IA interdit) dans tous les prompts de rédaction et d'audit. Prompt v21 : contrôle bloquant (incontournables, temps prévu = contenu, étapes vides, villes du titre, nuits, sites fermés), verdict À REFAIRE -->
 <html lang="fr" data-page="import_ia">
 <head>
 <!-- ort-pwa-injected-v1 -->
@@ -793,6 +793,7 @@ const CLARITY_PROMPT_RULES = `CLARTÉ D'ABORD : RÈGLE PRIORITAIRE SUR TOUTES LE
 - Aucune allusion que le lecteur doit deviner. Refusés : « les Beatles n'y ont pas fait salle comble, cas unique de leur tournée », « trois marches se disputent l'honneur », « capitale sur le papier », « un piment dont la pointe pousse vers le soleil ». Soit tu expliques en clair, soit tu retires.
 - Pas d'empilement de chiffres. Garde ceux qui servent au voyageur (hauteur, distance de marche, prix, horaires, date clé) ; retire les chiffres décoratifs.
 - Jargon IA interdit, zéro occurrence : niché, écrin, joyau, pépite, havre de paix, véritable, emblématique, mythique, authentique, incarne, témoigne de, se dresse fièrement, s'offre à vous, se dévoile, invite à, regorge, ode à, voyage dans le temps, à couper le souffle, envoûtant, féerique, majestueux, fascinant. Dis concrètement ce qu'on voit et ce qu'on fait.
+- PHRASES OBSCURES, interdites : chaque phrase a un verbe et dit clairement le lien entre ses idées. Refusés : le style télégraphique (« Péage en voiture et ponts à reconstruire : vérifiez les fermetures avant de partir. ») ; le saut de logique entre deux idées collées par deux-points (« Aucune voiture au-delà du parking : prenez de l'eau, l'ombre est rare. ») ; le renvoi que le lecteur ne peut pas résoudre (« l'Atlantis, plus loin sur la route », « le marché voisin », « celui-là ») ; la formule bizarre ou fausse au pied de la lettre (« Le plus beau moment d'Arcadia se passe à l'étage. ») ; le fait sous-entendu à deviner (« La circulation sur Ocean Drive change souvent depuis 2020. ») ; toute note de travail laissée dans le texte (« à corriger », « à vérifier », « le routeur », « l'admin »). Accepté : « Le passage est payant en voiture, gratuit à pied et à vélo. »
 - Test final, texte par texte : un lecteur qui n'a jamais entendu parler du lieu sait-il ce qu'il va voir et comprend-il chaque phrase sans relire ? Sinon, réécris avant de livrer.`;
 
 const PROMPTS = {
@@ -890,11 +891,12 @@ Structure attendue de chaque entrée \`days_plan\` :
     "stay_at": "",
     "stay_nights": null
     (\`stay_at\` et \`stay_nights\` : où l'on dort ce soir-là et combien de nuits cette entrée porte. Vides en mission 0, c'est le concepteur qui les pose ; les règles sont dans la mission 2, point 1c.)
-    (\`method\` : "heuristic" sur route goudronnee, "piste" si la route n'est pas revetue, "direct" si vol/ferry/bateau, "corrige-audit" pour une excursion sur place, meme place_id sur deux nuits consecutives : on garde la distance reelle de la boucle, jamais 0, jamais "heuristic")
+    (\`method\` : "heuristic" sur route goudronnee, "piste" si la route n'est pas revetue, "direct" pour tout trajet hors voiture (marche, train, ferry, bateau, vol), jamais "heuristic", "corrige-audit" pour une excursion sur place, meme place_id sur deux nuits consecutives : on garde la distance reelle de la boucle, jamais 0, jamais "heuristic")
   }
 
 Le JSON complet contient aussi :
 - \`itin_id\`, \`id\`, \`language: "${targetLang}"\`, \`created_at\`, \`source_url: ""\`, \`dept_code\`, \`dept_name\`
+- 🚨 \`itin_id\` et \`id\` sont TOUJOURS créés en ANGLAIS, quelle que soit la langue du roadtrip, JAMAIS en français : la région et le slug sont des mots anglais, en minuscules, sans accent, reliés par des tirets. ✅ ES::andalusia::white-villages-loop ❌ ES::andalousie::boucle-des-villages-blancs
 - \`title\`, \`seo.h1_title\` remplis (titre simple, pas besoin d'optimisation SEO à ce stade)
 - \`subtitle: ""\`, \`notes: ""\`, \`climate: ""\`, \`specialties: []\`, \`practical_context: {best_months: [], highlights: []}\`
 - \`estimated_days_base\` cohérent avec la durée annoncée
@@ -1036,7 +1038,7 @@ Test de tranchage : une fois le suffixe d'État vérifié lorsqu'il est requis, 
 - Textes manquant de hook (sensoriel, opinion, comparaison, contradiction, conditionnel).
 - Textes manquant de détail pratique (horaire, prix, warning, tuyau local).
 - Textes > 100 mots / 4 lignes à l'écran.
-- Phrases incompréhensibles à la première lecture (faits sans lien collés, allusion à deviner, mot rare ou anglais non expliqué, curiosité non expliquée) et jargon IA (niché, écrin, emblématique, incarne, témoigne de, s'offre à vous, se dévoile, regorge...). Règle CLARTÉ D'ABORD : citer chaque phrase mot pour mot et la faire réécrire. Ce défaut passe avant la distribution des patterns.
+- Phrases incompréhensibles à la première lecture (faits sans lien collés, allusion à deviner, mot rare ou anglais non expliqué, curiosité non expliquée, style télégraphique sans verbe, saut de logique entre deux idées collées par deux-points, renvoi vague comme « plus loin sur la route », formule bizarre, fait sous-entendu, note de travail restée dans le texte) et jargon IA (niché, écrin, emblématique, incarne, témoigne de, s'offre à vous, se dévoile, regorge...). Règle CLARTÉ D'ABORD : citer chaque phrase mot pour mot et la faire réécrire. Ce défaut passe avant la distribution des patterns.
 
 **Méthode de comptage** : vérifie par **échantillonnage pondéré vers la fin du JSON** :
 
@@ -1071,11 +1073,11 @@ Le champ \`climate\` (top-level) doit contenir 2-3 phrases dans la langue cible 
 
 **12 bis. method — doit dire ce qu'on a le droit de recalculer**
 - **method** vaut "heuristic", "piste", "direct" ou "corrige-audit". Toute autre valeur à ce stade est à rejeter.
-- "heuristic" : route goudronnée, distance estimée, elle sera recalculée automatiquement avant la mise en ligne.
+- "heuristic" : trajet en voiture (transport_mode "car") sur route goudronnée, distance estimée, elle sera recalculée automatiquement avant la mise en ligne. Jamais pour un autre mode de transport.
 - "piste" : route non revêtue. Le recalcul automatique est interdit, il ferait faire un détour de plusieurs centaines de kilomètres par le goudron. La distance et la durée écrites ici sont conservées telles quelles.
-- "direct" : aucune route, vol, ferry ou bateau. Pas de recalcul non plus.
+- "direct" : tout trajet hors voiture, c'est-à-dire marche, train (métro et tram compris), ferry, bateau ou vol. Pas de recalcul non plus : le routeur voiture mettrait des temps de voiture sur une marche.
 - "corrige-audit" : excursion sur place, même place_id sur deux nuits consécutives. Le trajet part et revient au même lieu, il ne sera jamais recalculé. La distance et la durée réelles de la boucle sont conservées, jamais 0.
-- À contrôler : un road_type qui parle de piste, gravier, sable ou 4x4 avec method "heuristic" est une erreur, il faut "piste". Un même place_id sur deux nuits consécutives avec method "heuristic" ou distance 0 est une erreur, il faut "corrige-audit" et la distance réelle.
+- À contrôler : un road_type qui parle de piste, gravier, sable ou 4x4 avec method "heuristic" est une erreur, il faut "piste". Un même place_id sur deux nuits consécutives avec method "heuristic" ou distance 0 est une erreur, il faut "corrige-audit" et la distance réelle. Un transport_mode autre que "car" (walk, train, ferry, boat, flight) avec method "heuristic" est une erreur, il faut "direct".
 
 **13. map_keywords — mauvaise langue**
 - Pays à alphabet latin ou anglais (Espagne, Italie, France, UK, US, Allemagne, etc.) → **map_keywords** en langue locale du pays. Pas en français pour l'Italie. Pas en anglais pour la France.
@@ -1109,7 +1111,7 @@ Le champ \`climate\` (top-level) doit contenir 2-3 phrases dans la langue cible 
 - Compter les caractères et signaler chaque dépassement avec le nombre réel constaté.
 
 **17. meta.themes / meta.audience hors liste fermée**
-- **meta.themes** : exactement 2 valeurs, prises mot pour mot dans cette liste : "Montagne", "Mer & Côtes", "Ville & Histoire", "Nature", "Culture", "Gastronomie & Vin", "Aventure & Outdoor", "Route & Exploration", "Insolite & Hors sentiers battus", "Faune & Vie sauvage", "Spiritualité & Religion", "Bien-être & Détente". Signaler toute valeur inventée, traduite, ou hors liste, et tout compte différent de 2.
+- **meta.themes** : exactement 2 valeurs, prises mot pour mot dans cette liste : "Montagne", "Mer & Côtes", "Ville & Histoire", "Nature", "Culture", "Gastronomie & Vin", "Aventure & Outdoor", "Route & Exploration", "Insolite & Hors sentiers battus", "Faune & Vie sauvage", "Spiritualité & Religion", "Bien-être & Détente". Signaler toute valeur inventée, traduite, ou hors liste, et tout compte différent de 2. Seule exception : le label "Spéciaux", ajouté en 3e valeur quand le road trip suit un film, une série, un jeu vidéo, un livre ou un événement (GTA 6, L'Odyssée, marchés de Noël...). Il n'est pas hors liste. Signaler son absence sur un road trip de ce type.
 - **meta.audience** : 2 à 4 valeurs prises dans : "couples", "solo", "familles", "seniors", "culture", "nature", "histoire", "aventure", "gastronomie". Signaler toute valeur hors liste.
 
 **18. notes — champ visible pollué**
@@ -1453,7 +1455,7 @@ JSON skeleton (every field mandatory):
   - ❌ Too long: [a 200-char sentence]
   - ✅ Target: "Aqueduc de Ségovie, université de Salamanque, vitraux de León et cathédrale de Burgos : 14 jours à travers les trésors médiévaux de Castille-et-León." (149 chars)
 - **subtitle**: 80-120 characters. Complete sentence with a verb. Describes the route angle. Not a keyword list. 🚨 MUST contain the duration N, written as in the title (e.g. "En 3 jours, reliez Freiberg au Fichtelberg par..."). A subtitle without N = INVALID JSON.
-- **itin_id / id**: same value, format CC::region::slug (CC = ISO 3166-1 alpha-2 uppercase).
+- **itin_id / id**: same value, format CC::region::slug (CC = ISO 3166-1 alpha-2 uppercase). 🚨 ALWAYS created in ENGLISH, whatever the language of the roadtrip, NEVER in French: region and slug are English words, lowercase, ASCII, hyphens. ✅ ES::andalusia::white-villages-loop ❌ ES::andalousie::boucle-des-villages-blancs
 - **dept_code**: real regional code ("FR-06", "IT-RM", "US-AL"). Never "CC", "XX".
 - **specialties**: 2-4 themes in "${targetLang}".
 - **climate**: 2-3 sentences in "${targetLang}", actionable style. Best period (months + °C range), what to AVOID (extreme heat, monsoon, hurricane season, freezing roads, etc.), local specifics if relevant (sirocco, altitude cold, humidity). Speak to the traveler ("visit", "avoid", "plan"). NO poetic bullshit, NO "agréable toute l'année". Example FR: "Meilleure période : avril-juin et septembre-octobre, 18 à 25°C, peu d'humidité. Évitez juillet-août (chaleur lourde, orages quotidiens). Hiver doux mais pluvieux."
@@ -1461,7 +1463,7 @@ JSON skeleton (every field mandatory):
 - **estimated_days_base** = round(SUM(suggested_days) + transport_days). N must appear identically in: title, subtitle, h1_title, intro_paragraph, seo_hook, seo_keywords line, segments[last].to_day, variants[0].to_day, variants[0].label "Var Nj". ⚠️ NOT in days_plan[last].day — that field is a sequential step index (1,2,3...COUNT_DAYS), unrelated to N. COUNT_DAYS can be > N.
 - **segments[last].to_day** = the step index of the last days_plan entry (= COUNT_DAYS, e.g. 15 for a trip with 15 mapped places). This is NOT N. It equals days_plan[last].day. The range in segments maps step indices, not calendar days.
 - **best_months**: lowercase in "${targetLang}".
-- **meta.themes** = ALWAYS FRENCH, EXACTLY 2 from: "Montagne", "Mer & Côtes", "Ville & Histoire", "Nature", "Culture", "Gastronomie & Vin", "Aventure & Outdoor", "Route & Exploration", "Insolite & Hors sentiers battus", "Faune & Vie sauvage", "Spiritualité & Religion", "Bien-être & Détente". No invention, no translation.
+- **meta.themes** = ALWAYS FRENCH, EXACTLY 2 from: "Montagne", "Mer & Côtes", "Ville & Histoire", "Nature", "Culture", "Gastronomie & Vin", "Aventure & Outdoor", "Route & Exploration", "Insolite & Hors sentiers battus", "Faune & Vie sauvage", "Spiritualité & Religion", "Bien-être & Détente". No invention, no translation. If the trip follows a film, a series, a video game, a book or an event (e.g. GTA 6, The Odyssey, Christmas markets), add "Spéciaux" as a 3rd value, written exactly like this.
 - **meta.audience** = ALWAYS FRENCH, 2-4 from: "couples", "solo", "familles", "seniors", "culture", "nature", "histoire", "aventure", "gastronomie".
 - **variants[0].label** = STRICTLY "Var Nj" where N = estimated_days_base. No "complète", no "(Xj effectifs)".
 - **rating** = always 0.
@@ -1574,11 +1576,11 @@ The slug = the place's REAL name on a map. If it's neither a real municipality n
    - Example, N = 3: Nice (1) stay_at Nice, 1 night; Saint-Paul (0.3) stay_at Antibes, 0; Antibes (1) stay_at Antibes, 2 nights (the Saint-Paul evening plus its own); Cannes (0.5, last) stay_at Cannes, 0. Sum = 3.
 
 7 bis. **method**: STRICTLY one of "heuristic", "piste", "direct", "corrige-audit". This field tells the production chain what it may recompute.
-   - "heuristic" — paved road, your distance is an estimate, the router will replace it before publication. Default for normal driving.
+   - "heuristic" — car leg (transport_mode "car") on a paved road, your distance is an estimate, the router will replace it before publication. Default for normal driving, NEVER for any other transport mode.
    - "piste" — unpaved road, gravel, sand, 4x4 track. The router is FORBIDDEN here: it would reroute the traveller several hundred kilometres round by the tarmac. Your distance and drive_min are kept as written, so estimate them carefully (typical speed 30 to 50 km/h on gravel, 20 to 30 km/h on sand).
-   - "direct" — no road at all: flight, ferry, boat. No recompute either.
+   - "direct" — every leg that is not by car: walk, train (metro and tram included), ferry, boat, flight. No recompute either: the car router would put car times on a walk.
    - "corrige-audit" : local excursion, same place_id on two consecutive nights. The leg starts and ends at the same place, it will never be routed. Distance and drive_min are kept as written, so give the real length of the loop, never 0.
-   - Consistency rule: if road_type mentions a piste, gravel, sand or 4x4, method MUST be "piste", never "heuristic". If the next night has the same place_id, method MUST be "corrige-audit", never "heuristic".
+   - Consistency rule: if road_type mentions a piste, gravel, sand or 4x4, method MUST be "piste", never "heuristic". If the next night has the same place_id, method MUST be "corrige-audit", never "heuristic". If transport_mode is not "car" (walk, train, ferry, boat, flight), method MUST be "direct", never "heuristic".
    - Never write "osrm": that value is set by the production script itself, never by you.
 
 8. **map_keywords**: JSON array (not string). 1-3 keywords per day, in the LOCAL LANGUAGE of the country if Latin or English alphabet (Spanish in Spain, Italian in Italy, English in UK/US, French in France). For NON-Latin scripts (Poland, Greece, Russia, China, Japan, Thailand, Arab world, etc.) → use ENGLISH. **Bilingual regions — explicit rules**: Ireland, Wales, Scotland, Brittany → ENGLISH (not Gaelic/Welsh/Breton). Catalonia, Basque Country, Galicia (Spain) → SPANISH (not Catalan/Basque/Galician). Corsica → FRENCH. Quebec → FRENCH. Reason: Google Maps indexes the dominant tourist language best. Format: "Exact Place Name + City". Examples: Spain ["Castillo de Morella", "Murallas de Morella"]. Italy ["Villa d'Este Tivoli", "Villa Adriana Tivoli"]. Poland ["Wawel Castle Krakow", "Main Market Square Krakow"] (English, NOT "Zamek Wawelski Kraków"). Wales ["Conwy Castle Conwy", "Pentre Ifan Newport"] (English, NOT "Castell Conwy"). Catalonia ["Sagrada Familia Barcelona", "Park Güell Barcelona"] (Spanish, NOT "Família Sagrada").
@@ -1711,7 +1713,7 @@ CHECK each of the 9 emplacements before output. If even ONE differs, REWRITE.
 - [ ] **PLACE_ID FORMAT:** every night.place_id = a real municipality slug OR a named natural/archaeological site slug (waterfall, cave, pass, lake, ruin) with its own coords. No "-centre", "-vieille-ville", "-airport", "-trek", "-ski", "-stop", "-return", "-day2", no city districts (except kind (c) in a city visit), no stations. If it's neither a real place nor a named site on the map, don't invent it.
 - [ ] suggested_days realistic decimals.
 - [ ] **TIME = CONTENT GATE:** every entry with suggested_days ≥ 0.5 has content + drive between 70% and 130% of suggested_days × 420 min; total content ≥ 240 min × N; no logistic entry above 0.1; every title city or capital ≥ 300 min of named visits per day; must-sees present or justified; no closed site kept as a visit.
-- [ ] meta.themes = 2 French values verbatim. meta.audience = French.
+- [ ] meta.themes = 2 French values verbatim, plus "Spéciaux" as a 3rd value if the trip follows a film, series, video game, book or event. meta.audience = French.
 - [ ] **climate FILLED**: 2-3 sentences in "fr", best period (months + °C), what to avoid, actionable. Not empty, not "agréable toute l'année", not in another language.
 - [ ] Every text: hook + facts + practical. No encyclopedia opener. No "Vous entrez/découvrez".
 - [ ] **POI NAME (Rule A+):** every visit/activity text names its POI explicitly within the first two sentences. A text without a named place = INVALID.
@@ -1721,7 +1723,7 @@ CHECK each of the 9 emplacements before output. If even ONE differs, REWRITE.
 - [ ] **CLARTÉ D'ABORD:** every sentence understood at first reading, one idea per sentence, every rare, technical or foreign word explained, no riddle-like allusion, zero AI jargon word.
 - [ ] map_keywords = JSON array on every day. Local language if Latin/English alphabet, English if non-Latin script.
 - [ ] road_type: short readable text in the itinerary language, max 60 chars, or empty. NEVER an English code (mountain_pass, gravel, scenic_road, seasonal, paved, mixed). NEVER the vehicle alone (car, train, ferry, walk). Road numbers unchanged (D652, BR-101).
-- [ ] method ∈ {heuristic, piste, direct, corrige-audit}. "piste" on every unpaved leg, "direct" on flight/ferry/boat, "corrige-audit" with the real loop distance on every same-place_id excursion, "heuristic" on tarmac. Never "osrm".
+- [ ] method ∈ {heuristic, piste, direct, corrige-audit}. "piste" on every unpaved leg, "direct" on every non-car leg (walk, train, ferry, boat, flight), "corrige-audit" with the real loop distance on every same-place_id excursion, "heuristic" only on car legs on tarmac. Never "osrm".
 - [ ] Drive > 2h → intermediate stop inserted.
 - [ ] transport_mode ∈ {car, train, flight, ferry, boat, walk}.
 - [ ] places_taglines = one per UNIQUE night.place_id used.
@@ -1951,7 +1953,7 @@ Format:
        ⚠️ Any vehicle name alone (car, train, ferry, boat, walk, flight) as road_type → INVALID, rewrite or empty.
        ⚠️ Any value longer than 60 characters → shorten.
        method values found (list with count): [list]
-       ⚠️ Any value NOT in {heuristic, piste, direct, corrige-audit} → INVALID. Any leg whose road_type mentions piste/gravel/sand/4x4 but carries method "heuristic" → REWRITE to "piste". Any leg where the next night has the same place_id but carries method "heuristic" or distance_km 0 → REWRITE to "corrige-audit" with the real loop distance.
+       ⚠️ Any value NOT in {heuristic, piste, direct, corrige-audit} → INVALID. Any leg whose road_type mentions piste/gravel/sand/4x4 but carries method "heuristic" → REWRITE to "piste". Any leg where the next night has the same place_id but carries method "heuristic" or distance_km 0 → REWRITE to "corrige-audit" with the real loop distance. Any leg whose transport_mode is not "car" but carries method "heuristic" → REWRITE to "direct".
        map_keywords language sample (3 entries):
        - Day [N]: [sample keywords] → language: [local/English]
        - Day [N]: [sample keywords] → language: [local/English]
@@ -2046,8 +2048,8 @@ CLARITY_PROMPT_RULES,
 "",
 "STRUCTURE À PRODUIRE",
 "Objet racine : { \"schema\":\"creator-v1\", \"generated_at\":ISO, \"itins\":[ UN itin ] }.",
-"L'itin contient : itin_id et id (= \"{cc}::creator::{slug-du-titre}\"), language, created_at, source_url (site de l'auteur), article_url (URL de l'article si visible), title, subtitle, notes, country (code 2 lettres), cover_photo, estimated_days_base, pacing_rules (valeurs par défaut), practical_context{best_months,highlights}, days_plan[], segments, variants, regions:[], meta{themes:[],audience:[]}, seo{...vide...}, seo_keywords:[], creator{name,email,bio,website,photo,socials{}}, theme_colors, template (\"T3\" par défaut), source:\"creator\", partner_links{flight,car,van,extra1,extra2}, _pending{seo:true,pacing:true,segments:true,variants:true}.",
-"Chaque étape de days_plan : { day, slice:1, region_code:\"\", suggested_days (nb de jours/nuits indiqué), rating:0, night:{ place_id:\"{cc}::{slug-ville}\" (aux US, CA, AU, BR, MX, IN le slug se termine par le code de l'État en minuscules : US::charleston-sc, CA::victoria-bc, villes comme sites), coords:[lat,lon] réelles de la ville (en visite de ville : celles du lieu, une étape par lieu), map_keywords:[ville] }, stay_at:\"\" (place_id de l'étape où l'auteur dort ce soir-là si l'article le dit, sinon vide), stay_nights:null (nuits passées à cette étape si l'article le dit, sinon null), visits:[{ text (description de l'étape par l'auteur), place_id:\"\", visit_duration_min:null, name (nom de la ville/lieu), photo:\"\", tips:[] }], activities:[ les excursions/expériences citées ; si widget GetYourGuide, mets le nom + note le tour id et le partner id dans practical_info.tip ], hotels:[{ name (texte du lien), affiliate_url (le lien), price:\"\", image_url:\"\", text:\"\", kind }], restaurants:[{ name, meal:\"lunch\", affiliate_url, text:\"\" }], photos:[ URLs des images de la galerie de l'étape ], place_tips (liens 'que faire' au format [texte](url)), to_next_leg:{ distance_km:null, drive_min (depuis le temps de trajet indiqué), transport_mode (\"train\" si trajets en train), road_type:\"\" (texte court lisible dans la langue de l'article si l'auteur decrit la route, sinon vide ; jamais un code anglais), method (\"heuristic\" sur goudron, \"piste\" sur gravier/sable/4x4, \"direct\" pour vol/ferry/bateau, \"corrige-audit\" si l'etape suivante dort au meme place_id : excursion sur place, distance reelle de la boucle, jamais 0) } (objet vide {} sur la dernière étape) }.",
+"L'itin contient : itin_id et id (= \"{cc}::creator::{slug-du-titre}\", slug TOUJOURS écrit en ANGLAIS, jamais en français, même si le titre est en français : minuscules, sans accent, tirets), language, created_at, source_url (site de l'auteur), article_url (URL de l'article si visible), title, subtitle, notes, country (code 2 lettres), cover_photo, estimated_days_base, pacing_rules (valeurs par défaut), practical_context{best_months,highlights}, days_plan[], segments, variants, regions:[], meta{themes:[],audience:[]}, seo{...vide...}, seo_keywords:[], creator{name,email,bio,website,photo,socials{}}, theme_colors, template (\"T3\" par défaut), source:\"creator\", partner_links{flight,car,van,extra1,extra2}, _pending{seo:true,pacing:true,segments:true,variants:true}.",
+"Chaque étape de days_plan : { day, slice:1, region_code:\"\", suggested_days (nb de jours/nuits indiqué), rating:0, night:{ place_id:\"{cc}::{slug-ville}\" (aux US, CA, AU, BR, MX, IN le slug se termine par le code de l'État en minuscules : US::charleston-sc, CA::victoria-bc, villes comme sites), coords:[lat,lon] réelles de la ville (en visite de ville : celles du lieu, une étape par lieu), map_keywords:[ville] }, stay_at:\"\" (place_id de l'étape où l'auteur dort ce soir-là si l'article le dit, sinon vide), stay_nights:null (nuits passées à cette étape si l'article le dit, sinon null), visits:[{ text (description de l'étape par l'auteur), place_id:\"\", visit_duration_min:null, name (nom de la ville/lieu), photo:\"\", tips:[] }], activities:[ les excursions/expériences citées ; si widget GetYourGuide, mets le nom + note le tour id et le partner id dans practical_info.tip ], hotels:[{ name (texte du lien), affiliate_url (le lien), price:\"\", image_url:\"\", text:\"\", kind }], restaurants:[{ name, meal:\"lunch\", affiliate_url, text:\"\" }], photos:[ URLs des images de la galerie de l'étape ], place_tips (liens 'que faire' au format [texte](url)), to_next_leg:{ distance_km:null, drive_min (depuis le temps de trajet indiqué), transport_mode (\"train\" si trajets en train), road_type:\"\" (texte court lisible dans la langue de l'article si l'auteur decrit la route, sinon vide ; jamais un code anglais), method (\"heuristic\" sur goudron, \"piste\" sur gravier/sable/4x4, \"direct\" pour tout trajet hors voiture (marche, train, ferry, bateau, vol), \"corrige-audit\" si l'etape suivante dort au meme place_id : excursion sur place, distance reelle de la boucle, jamais 0) } (objet vide {} sur la dernière étape) }.",
 "Champ kind sur chaque hôtel : \"hotel\" si c'est un lien de réservation direct (ex. booking.tpk.mx) ou s'il y a un prix/une photo ; sinon \"selection\" (renvoi vers une page « ma sélection » d'un blog). Une étape peut avoir les deux.",
 "estimated_days_base = arrondi de la somme des suggested_days. segments et variants couvrent 1..estimated_days_base.",
 "",
@@ -2081,7 +2083,7 @@ CLARITY_PROMPT_RULES,
 "c) Durées : pour chaque visit_duration_min ou activity_duration_min valant null, estime une durée réaliste en minutes.",
 "d) Pacing : recalcule estimated_days_base = arrondi de la somme des suggested_days. Laisse pacing_rules tel quel s'il est déjà rempli.",
 "e) SEO et meta : remplis seo.h1_title (= title), seo.intro_paragraph (3-4 phrases), seo.seo_hook (1 phrase), seo.featured_list (3-4 points forts), seo.places_taglines (une accroche courte par place_id des étapes), meta.themes, meta.audience, seo_keywords, practical_context.best_months et practical_context.highlights.",
-"f) Cohérence : segments et variants doivent couvrir de 1 à estimated_days_base. Sur chaque to_next_leg, mets \"method\" a \"heuristic\" si la route est goudronnee, \"piste\" si elle ne l'est pas (gravier, sable, 4x4), \"direct\" pour un vol, un ferry ou un bateau, \"corrige-audit\" si l'etape suivante dort au meme place_id (excursion sur place : garde la distance reelle de la boucle, jamais 0) ; n'ecris jamais \"creator\" ni \"osrm\". Le champ \"road_type\" est un texte court lisible dans la langue de l'itineraire, jamais un code anglais, les numeros de route inchanges. Ajoute sur l'itin le champ \"source\":\"creator\" et garde \"schema\":\"creator-v1\".",
+"f) Cohérence : segments et variants doivent couvrir de 1 à estimated_days_base. Sur chaque to_next_leg, mets \"method\" a \"heuristic\" si la route est goudronnee, \"piste\" si elle ne l'est pas (gravier, sable, 4x4), \"direct\" pour tout trajet hors voiture (marche, train, vol, ferry, bateau), \"corrige-audit\" si l'etape suivante dort au meme place_id (excursion sur place : garde la distance reelle de la boucle, jamais 0) ; n'ecris jamais \"creator\" ni \"osrm\". Le champ \"road_type\" est un texte court lisible dans la langue de l'itineraire, jamais un code anglais, les numeros de route inchanges. Ajoute sur l'itin le champ \"source\":\"creator\" et garde \"schema\":\"creator-v1\".",
 "g) Ne touche PAS aux hôtels/restos/liens de type \"ma sélection\" : ils restent tels quels, ce sont des liens partenaires assumés.",
 "j) place_id : aux États-Unis, au Canada, en Australie, au Brésil, au Mexique et en Inde, chaque slug se termine par le code de l'État ou de la province en minuscules (US::charleston-sc, US::bryce-canyon-ut, CA::victoria-bc), villes comme sites naturels, jamais de code en majuscules. Corrige les slugs qui ne l'ont pas et reporte le changement dans stay_at et seo.places_taglines.",
 "i) Nuits : pose stay_at et stay_nights sur CHAQUE entrée de days_plan. stay_at = le night.place_id de l'entrée où l'on dort ce soir-là ; stay_nights = les nuits que cette entrée porte (0 quand on dort ailleurs). La somme des stay_nights = estimated_days_base. Une entrée courte dort à la base suivante sur le parcours, jamais en arrière sauf vraie excursion depuis un hub ; une entrée d'une journée pleine dort sur place ; plusieurs entrées consécutives sur la même ville = autant de nuits que de journées, sauf la dernière qui peut partir le soir ; la dernière entrée du voyage est le jour du départ, stay_nights 0. En visite de ville, la dernière étape de chaque journée en ville porte la nuit. Si le créateur indique déjà ses nuits, respecte-les.",
@@ -4128,6 +4130,7 @@ ${itin.days_plan.filter(d => d.day >= seg.from_day && d.day <= seg.to_day).map(d
 **meta.themes** = ALWAYS IN FRENCH, EXACTLY 2 from:
 "Montagne", "Mer & Côtes", "Ville & Histoire", "Nature", "Culture", "Gastronomie & Vin", "Aventure & Outdoor", "Route & Exploration", "Insolite & Hors sentiers battus", "Faune & Vie sauvage", "Spiritualité & Religion", "Bien-être & Détente"
 ⚠️ Use ONLY these values verbatim. No invention, no translation.
+If the trip follows a film, a series, a video game, a book or an event (e.g. GTA 6, The Odyssey, Christmas markets), add "Spéciaux" as a 3rd value, written exactly like this. Keep it if it is already there.
 
 **meta.audience** = ALWAYS IN FRENCH. 2-4 from: "couples", "solo", "familles", "seniors", "culture", "nature", "histoire", "aventure", "gastronomie"
 
@@ -4159,7 +4162,7 @@ ${itin.days_plan.filter(d => d.day >= seg.from_day && d.day <= seg.to_day).map(d
 **EVERY AUTONOMOUS STOP = ITS OWN ENTRY**: any autonomous stop you keep, add or split out (city, village, OR named waterfall/cave/pass/lake/site that is a separate stop on the route) must be its OWN days_plan entry, with its own night.place_id and suggested_days (0.2-0.3 for a quick stop). In a road trip, nearby POIs may stay in the main place's visits/activities: a distinct name and coordinates alone are not a reason to split. In a city visit (rule VISITE DE VILLE), every place visited in the city is its own entry, in visiting order, so the map shows the walk. You are empowered to add and split stops: apply this rule to each.
 **rating** = always 0.
 **to_next_leg**: mandatory except last day. Same place_id on two consecutive nights = a local excursion: keep the real distance and duration of the loop, never 0, and set method to "corrige-audit".
-**transport_mode**: STRICTLY one of "car", "train", "flight", "ferry", "boat", "walk". NEVER "plane", "airplane", "auto", "voiture", "avion". road_type = short readable text in the itinerary language (max 60 chars) or empty. Never an English code (mountain_pass, gravel, scenic_road, seasonal), never the vehicle alone. method ∈ {heuristic, piste, direct, corrige-audit}: "piste" on unpaved roads, "direct" on flight/ferry/boat, "corrige-audit" on a same-place_id excursion, "heuristic" on tarmac.
+**transport_mode**: STRICTLY one of "car", "train", "flight", "ferry", "boat", "walk". NEVER "plane", "airplane", "auto", "voiture", "avion". road_type = short readable text in the itinerary language (max 60 chars) or empty. Never an English code (mountain_pass, gravel, scenic_road, seasonal), never the vehicle alone. method ∈ {heuristic, piste, direct, corrige-audit}: "piste" on unpaved roads, "direct" on every non-car leg (walk, train, ferry, boat, flight), "corrige-audit" on a same-place_id excursion, "heuristic" only on car legs on tarmac.
 **map_keywords**: JSON array of English-searchable place names on every day.
 **variants[0].label**: STRICTLY format "Var Nj" where N = estimated_days_base. NO additional text, NO "complète", NO "(Xj effectifs)", NO calendar/effective distinction. Other variants can have descriptive labels only if they cover different from_day/to_day.
 
@@ -4267,7 +4270,7 @@ If you can't pass all 5, the text is REJECTED.
 ✅ SEO LENGTHS: title ≤ 60 chars (count: [N]) / seo_hook 120-155 chars (count: [N]) / subtitle 80-120 chars (count: [N]). Any out of range → REWRITE before output.
 ✅ DURATION CONSISTENCY: write SUM = X.X, round(SUM+transport) = N, then verify N appears identically in: title, subtitle, estimated_days_base, h1_title, intro_paragraph, seo_hook, seo_keyword line, segments[last].to_day, variants[0].to_day & label "Var Nj". NOT in days_plan[last].day (step index, can be > N). ANY of the 9 emplacements mismatch → REWRITE.
 ✅ suggested_days = realistic decimals per stop
-✅ meta.themes = 2 values from French list (verbatim)
+✅ meta.themes = 2 values from French list (verbatim), + "Spéciaux" as 3rd value if film/series/game/book/event trip
 ✅ meta.audience = French values, 2-4
 ✅ climate = 2-3 sentences in "${lang}", months + °C, what to avoid, actionable (create if missing)
 ✅ BLOG STYLE: every text has hook + facts + practical. No encyclopedia openings. No "vous entrez/découvrez/voici". Opening patterns distributed (no single >30%, "Vous+verb" ~30% — transitions and practical tips only). At least 3 signature moves planted, each understood on its own.
@@ -4301,10 +4304,15 @@ if (document.getElementById('adminRTViewer')?.style.display !== 'none') {
   window.initAdminRTViewer?.();
 }
 </script>
+
 <!-- ort-page-tracking-v1 -->
 <script>
 (function(){try{
   if(window.__ortTrackStarted)return; window.__ortTrackStarted=true;
+  /* Rien n'est envoye depuis le site local (tests) ni depuis un appareil marque "ne pas me compter"
+     (ouvrir une page avec ?ort_no_stats=1 pour marquer l'appareil, ?ort_no_stats=0 pour annuler). */
+  var LH=location.hostname||"";if(location.protocol==="file:"||LH==="localhost"||LH==="[::1]"||/^127\./.test(LH)||/^192\.168\./.test(LH)||/^10\./.test(LH))return;
+  try{var NQ=new URLSearchParams(location.search).get("ort_no_stats");if(NQ==="1")localStorage.setItem("ort_no_stats","1");if(NQ==="0")localStorage.removeItem("ort_no_stats");if(localStorage.getItem("ort_no_stats")==="1")return;}catch(e){}
   var openTs=Date.now(),maxScroll=0,sent=false;
   function device(){try{var w=window.innerWidth||0;return (/Mobi|Android|iPhone|iPad|iPod/i.test(navigator.userAgent)||w<=900)?"mobile":"desktop";}catch(e){return "unknown";}}
   function campaign(){try{var p=new URLSearchParams(location.search);var c=p.get("utm_campaign")||p.get("utm_source")||p.get("src")||"";return c?String(c).slice(0,80):"(direct)";}catch(e){return "(direct)";}}

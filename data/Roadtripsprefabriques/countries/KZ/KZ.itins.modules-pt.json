@@ -13,8 +13,8 @@
       "dept_name": "Cazaquistão",
       "title": "Road Trip Cazaquistão: Mangystau, Mar Cáspio e Rota da Seda",
       "subtitle": "Das falésias brancas de Boszhira aos mausoléus de Turquestão, passando pelas mesquitas subterrâneas do planalto de Ustyurt e a reserva de Aksu-Zhabagly",
-      "notes": "Veículo 4x4 obrigatório em todo o Mangystau - as pistas frequentemente não estão indicadas no Google Maps, use 2GIS ou Guru Maps com mapas satélite offline. Noites em acampamento/bivouac para Boszhira e o planalto de Ustyurt. Água e combustível de reserva indispensáveis. Um guia local é muito fortemente recomendado para Mangystau.",
-      "climate": "Melhor período: abril-maio e setembro-outubro, temperaturas de 15 a 25°C, ideal para explorar o deserto. Evite junho-agosto (calor extremo 35-45°C, insuportável no deserto) e dezembro-fevereiro (geada, ventos fortes). Região muito árida, chuvas mínimas o ano todo.",
+      "notes": "Veículo 4x4 obrigatório em todo o Mangystau - as pistas frequentemente não estão indicadas no Google Maps, use 2GIS ou Guru Maps com mapas satélite offline. Noites em bivaque/acampamento para Boszhira e o planalto de Ustyurt. Água e combustível de reserva indispensáveis. Um guia local é vivamente recomendado para Mangystau.",
+      "climate": "Melhor período: abril-maio e setembro-outubro, temperaturas de 15 a 25°C, ideal para explorar o deserto. Evite junho-agosto (calor extremo 35-45°C, insuportável no deserto) e dezembro-fevereiro (geada, ventos fortes). Região muito árida, com pouca chuva durante todo o ano.",
       "specialties": [
         "Lagman (sopa de noodles puxados à mão)",
         "Samsa (folhados de carne cozidos em tandoor)",
@@ -41,7 +41,7 @@
           "slice": 1,
           "region_code": "aktau",
           "suggested_days": 0.5,
-          "rating": 5.4,
+          "rating": 6.7,
           "night": {
             "place_id": "KZ::aktau",
             "coords": [
@@ -56,37 +56,39 @@
           },
           "visits": [
             {
-              "text": "Chegada a Aktau, única cidade portuária do Cazaquistão no mar Cáspio. Nascida do deserto nos anos 1960 para extração de urânio, tem um traçado ortogonal soviético único - os bairros são numerados, não têm nomes. Caminhe pelo passeio marítimo: o Cáspio estende-se até perder de vista como um oceano, com pores do sol espetaculares sobre a água.",
+              "text": "Chegada a Aktau, cidade portuária do Cazaquistão no mar Cáspio. Esta cidade, surgida do deserto na década de 1960 para a extração de urânio, tem um traçado ortogonal soviético - os bairros são numerados, não têm nome. Passeie pela marginal: o Cáspio estende-se a perder de vista como um oceano, com pores do sol espetaculares sobre a água.",
               "place_id": "",
               "visit_duration_min": 60
             },
             {
-              "text": "Visite o farol de Aktau e o pequeno parque memorial nas proximidades. A cidade é o ponto de partida de todas as expedições rumo a Mangystau - aproveite este penúltimo contato com a civilização para abastecer mantimentos, água e combustível.",
+              "text": "Visite o farol de Aktau e o pequeno parque memorial nas proximidades. A cidade é o ponto de partida de todas as expedições rumo a Mangystau - aproveite este penúltimo contacto com a civilização para se abastecer de mantimentos, água e combustível.",
               "place_id": "",
               "visit_duration_min": 45
             }
           ],
           "activities": [
             {
-              "text": "Banho no mar Cáspio - a água é mais quente do que se imagina, e as praias de areia fina ao norte de Aktau são pouco frequentadas. Ao final da tarde, prove o peixe fresco do Cáspio num restaurante à beira-mar - esturjão ou lúcio-perca grelhado.",
+              "text": "Banho no mar Cáspio - a água é mais quente do que se imagina, e as praias de areia fina ao norte de Aktau são pouco frequentadas. À noite, prove o peixe fresco do Cáspio num restaurante à beira-mar - esturjão ou lúcio-perca grelhado.",
               "place_id": "",
               "activity_duration_min": 90
             }
           ],
           "to_next_leg": {
-            "distance_km": 150,
-            "drive_min": 180,
+            "distance_km": 1,
+            "drive_min": 3,
             "transport_mode": "car",
             "road_type": "pista 4x4",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "KZ::aktau",
+          "stay_nights": 1
         },
         {
           "day": 2,
           "slice": 1,
           "region_code": "mangystau",
           "suggested_days": 2,
-          "rating": 6.2,
+          "rating": 7.9,
           "night": {
             "place_id": "KZ::mangystau",
             "coords": [
@@ -111,14 +113,14 @@
               "visit_duration_min": 60
             },
             {
-              "text": "Continue até às argilas coloridas de Kokala - formações do Jurássico com tons violetas e ocres. O contraste com o calcário branco em redor é impressionante. Os paleontólogos encontraram aqui fósseis de ouriços-do-mar e belemnitídeos com dezenas de milhões de anos.",
+              "text": "Continue até às argilas coloridas de Kokala - formações do Jurássico com tons violetas e ocres. O contraste com o calcário branco em redor é impressionante. Os paleontólogos encontraram aqui fósseis de ouriços-do-mar e belemnites com dezenas de milhões de anos.",
               "place_id": "",
               "visit_duration_min": 45
             }
           ],
           "activities": [
             {
-              "text": "Acampamento no deserto - monte a tenda ao pôr do sol e aproveite o céu estrelado mais puro do Cazaquistão. A ausência total de poluição luminosa em Mangystau torna a Via Láctea visível a olho nu.",
+              "text": "Bivaque no deserto - monte o acampamento ao pôr do sol e aproveite o céu estrelado. Longe das cidades, a Via Láctea é visível a olho nu.",
               "place_id": "",
               "activity_duration_min": 60
             }
@@ -129,14 +131,16 @@
             "transport_mode": "car",
             "road_type": "pista 4x4",
             "method": "heuristic"
-          }
+          },
+          "stay_at": "KZ::mangystau",
+          "stay_nights": 1
         },
         {
           "day": 3,
           "slice": 1,
           "region_code": "mangystau",
           "suggested_days": 2,
-          "rating": 6.2,
+          "rating": 7.9,
           "night": {
             "place_id": "KZ::mangystau",
             "coords": [
@@ -173,14 +177,16 @@
             "transport_mode": "car",
             "road_type": "pista 4x4",
             "method": "heuristic"
-          }
+          },
+          "stay_at": "KZ::mangystau",
+          "stay_nights": 1
         },
         {
           "day": 4,
           "slice": 1,
           "region_code": "mangystau",
           "suggested_days": 2,
-          "rating": 6.2,
+          "rating": 7.9,
           "night": {
             "place_id": "KZ::mangystau",
             "coords": [
@@ -206,30 +212,33 @@
           ],
           "activities": [
             {
-              "text": "Explore o vale de Kyzylkup a pé - não há trilho, caminhe entre as colinas listradas. Um drone (se tiver um) revela toda a beleza dos padrões vistos do céu. Acampe no vale ao pôr do sol.",
+              "text": "Explore o vale de Kyzylkup a pé - não há trilho, caminhe entre as colinas listradas. Um drone (se tiver um) revela toda a beleza dos padrões vistos do céu. Bivaque no vale ao pôr do sol.",
               "place_id": "",
               "activity_duration_min": 60
             }
           ],
           "to_next_leg": {
-            "distance_km": 80,
-            "drive_min": 120,
+            "distance_km": 300,
+            "drive_min": 300,
             "transport_mode": "car",
-            "road_type": "pista 4x4",
-            "method": "heuristic"
-          }
+            "road_type": "A partir de Aktau, por Zhanaozen e depois pelas pistas de acesso em 4×4 até Boszhira.",
+            "method": "corrige-audit",
+            "justification": "Le repère de départ correspond à Aktau : l’itinéraire rejoint Zhanaozen par la route, puis emprunte les accès au plateau et les pistes en 4×4, pour environ 300 km et 5 heures de conduite selon le belvédère choisi."
+          },
+          "stay_at": "KZ::mangystau",
+          "stay_nights": 1
         },
         {
           "day": 5,
           "slice": 1,
           "region_code": "boszhira",
           "suggested_days": 1,
-          "rating": 5,
+          "rating": 9.3,
           "night": {
             "place_id": "KZ::boszhira",
             "coords": [
-              43.5333,
-              53.1833
+              43.41397,
+              54.07343
             ],
             "map_keywords": [
               "Boszhira Valley Mangystau",
@@ -239,42 +248,46 @@
           },
           "visits": [
             {
-              "text": "Chega ao local mais espetacular do Cazaquistão: Boszhira. Este desfiladeiro no fundo do planalto de Ustyurt era outrora o leito do oceano Tétis - as falésias de calcário branco atingem 250 m de altura. Os \"caninos\" de Boszhira - dois pilares rochosos isolados - são a imagem mais icónica de Mangystau, reproduzida na nota de 1.000 tenge. O local é imenso, e pode passar horas aqui sem cruzar mais do que algumas pessoas.",
+              "text": "Chega a Boszhira. Esta garganta no sopé do planalto de Ustyurt foi outrora o fundo do oceano Tétis - as falésias de calcário branco atingem 250 m de altura. As «presas» de Boszhira - dois pilares rochosos isolados - são a imagem mais icónica do Mangystau, reproduzida na nota de 1000 tengé. O local é imenso e pode passar horas ali sem se cruzar com mais do que algumas pessoas.",
               "place_id": "",
               "visit_duration_min": 120
             },
             {
-              "text": "Suba ao miradouro no rebordo do planalto - o panorama sobre todo o vale, com as suas formações brancas e estrias coloridas, parece mais outro planeta do que a Terra. As falésias mudam de tonalidade com a luz: bege em pleno dia, rosa ao nascer do sol, douradas ao entardecer. É o melhor local para fotografias do país.",
+              "text": "Suba ao miradouro na orla do planalto - o panorama sobre todo o vale, com as suas formações brancas e estrias coloridas, parece mais outro planeta do que a Terra. As falésias mudam de tom com a luz: bege em pleno dia, rosa ao nascer do sol, douradas ao pôr do sol.",
               "place_id": "",
               "visit_duration_min": 60
             }
           ],
           "activities": [
             {
-              "text": "Caminhada até aos Caninos de Boszhira desde o planalto - a descida é íngreme mas fazível em 1h30. Cuidado com a beira das falésias - o calcário é friável e fissuras percorrem a superfície. Acampe aos pés dos Caninos para o nascer do sol do dia seguinte.",
+              "text": "Caminhada até às Presas de Boszhira desde o planalto - a descida é íngreme mas fazível em 1h30. Cuidado com a beira das falésias - o calcário é friável e fissuras percorrem a superfície. Bivaque aos pés das Presas para o nascer do sol do dia seguinte.",
               "place_id": "",
               "activity_duration_min": 120
             }
           ],
           "to_next_leg": {
-            "distance_km": 40,
-            "drive_min": 60,
+            "distance_km": 45,
+            "drive_min": 120,
             "transport_mode": "car",
-            "road_type": "pista 4x4",
-            "method": "heuristic"
-          }
+            "road_type": "De 4×4 pelas pistas do planalto de Ustyurt até Oglandy, depois a pé até à mesquita subterrânea.",
+            "method": "corrige-audit",
+            "multimodal": true,
+            "justification": "Depuis le secteur de Boszhira, comptez environ 44 km et 90 minutes en 4×4 par les pistes et la route d’accès à Oglandy, puis 1,2 km et 30 minutes de descente à pied jusqu’à la mosquée souterraine de Beket Ata."
+          },
+          "stay_at": "KZ::boszhira",
+          "stay_nights": 1
         },
         {
           "day": 6,
           "slice": 1,
           "region_code": "mangystau",
-          "suggested_days": 2,
-          "rating": 6.2,
+          "suggested_days": 0.3,
+          "rating": 9.2,
           "night": {
-            "place_id": "KZ::mangystau",
+            "place_id": "KZ::beket-ata",
             "coords": [
-              43.6525,
-              51.1575
+              43.5971,
+              54.0702
             ],
             "map_keywords": [
               "Beket-Ata underground mosque Mangystau",
@@ -288,32 +301,34 @@
               "visit_duration_min": 60
             },
             {
-              "text": "Estrada até à mesquita subterrânea de Beket-Ata, a cerca de 40 km de Boszhira. Este local de peregrinação escavado na falésia no século XVIII honra um sábio sufi cazaque. A descida até à mesquita passa por uma escadaria talhada na rocha. O interior é austero mas a acústica é notável. É o local sagrado mais visitado de Mangystau - cruzará famílias cazaques vindas de todo o país.",
+              "text": "Estrada para a mesquita subterrânea de Beket-Ata. Este local de peregrinação escavado na falésia no século XVIII homenageia um sábio sufi cazaque. A descida até à mesquita faz-se por uma escadaria talhada na rocha. O interior é austero, mas a acústica é notável. É o local sagrado mais visitado do Mangystau - ali cruzar-se-á com famílias cazaques vindas de todo o país.",
               "place_id": "",
               "visit_duration_min": 75
             }
           ],
           "activities": [
             {
-              "text": "Ao fim do dia, explore os arredores de Beket-Ata a pé - os desfiladeiros circundantes abrigam necrópoles medievais e estelas funerárias de pedra esculpida (koitas). O silêncio do deserto de Ustyurt aqui é total - ouve-se literalmente o vento a passar entre as rochas.",
+              "text": "Ao fim do dia, explore os arredores de Beket-Ata a pé - os desfiladeiros circundantes abrigam necrópoles medievais e estelas funerárias de pedra esculpida (koïtas). O silêncio do deserto de Ustyurt aqui é total - ouve-se literalmente o vento a passar entre as rochas.",
               "place_id": "",
               "activity_duration_min": 60
             }
           ],
           "to_next_leg": {
-            "distance_km": 300,
-            "drive_min": 300,
+            "distance_km": 280,
+            "drive_min": 435,
             "transport_mode": "car",
-            "road_type": "pista 4x4",
-            "method": "heuristic"
-          }
+            "road_type": "",
+            "method": "osrm"
+          },
+          "stay_at": "KZ::beket-ata",
+          "stay_nights": 1
         },
         {
           "day": 7,
           "slice": 1,
           "region_code": "aktau",
           "suggested_days": 0.5,
-          "rating": 5.4,
+          "rating": 6.7,
           "night": {
             "place_id": "KZ::aktau",
             "coords": [
@@ -340,19 +355,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 1400,
-            "drive_min": 180,
-            "transport_mode": "car",
-            "road_type": "voo",
-            "method": "heuristic"
-          }
+            "distance_km": 1503,
+            "drive_min": 309,
+            "transport_mode": "flight",
+            "road_type": "avião",
+            "method": "vol-calcule"
+          },
+          "stay_at": "KZ::aktau",
+          "stay_nights": 1
         },
         {
           "day": 8,
           "slice": 1,
           "region_code": "shymkent",
           "suggested_days": 1,
-          "rating": 6.7,
+          "rating": 7.8,
           "night": {
             "place_id": "KZ::shymkent",
             "coords": [
@@ -390,14 +407,16 @@
             "transport_mode": "car",
             "road_type": "",
             "method": "heuristic"
-          }
+          },
+          "stay_at": "KZ::shymkent",
+          "stay_nights": 1
         },
         {
           "day": 9,
           "slice": 1,
           "region_code": "shymkent",
           "suggested_days": 1,
-          "rating": 6.7,
+          "rating": 7.8,
           "night": {
             "place_id": "KZ::shymkent",
             "coords": [
@@ -412,12 +431,12 @@
           },
           "visits": [
             {
-              "text": "Excursão de um dia a Turquestão (170 km, cerca de 1h30 de estrada em asfalto perfeito). O mausoléu de Khoja Ahmed Yasawi é o monumento mais importante do Cazaquistão - classificado pela UNESCO. Encomendado por Tamerlão em 1389 para substituir um mausoléu mais antigo do século XII, ficou inacabado com a morte do conquistador em 1405. A cúpula principal tem 18 m de diâmetro - uma das maiores da Ásia Central. No interior, um caldeirão de bronze de 2 toneladas (o tai-kazan) domina a sala principal.",
+              "text": "Excursão de um dia a Turquestão (cerca de 170 km desde Shymkent, 2 horas e 15 de estrada em asfalto perfeito). O mausoléu de Khoja Ahmed Yasawi é o monumento mais importante do Cazaquistão - classificado pela UNESCO. Encomendado por Tamerlão em 1389 para substituir um mausoléu mais antigo do século XII, ficou inacabado com a morte do conquistador em 1405. A cúpula principal tem 18 m de diâmetro - uma das maiores da Ásia Central. No interior, um caldeirão de bronze de 2 toneladas (o taï-kazan) domina a sala principal.",
               "place_id": "",
               "visit_duration_min": 90
             },
             {
-              "text": "Explore a mesquita subterrânea de Khoja Ahmed Yasawi, acessível com o mesmo bilhete. O complexo inclui também um pequeno museu dos banhos antigos. Todo o bairro em torno do mausoléu foi remodelado com o Parque Etno que reconstitui a arquitetura tradicional da Rota da Seda.",
+              "text": "Explore a mesquita subterrânea de Khoja Ahmed Yasawi, acessível com o mesmo bilhete. O complexo inclui também um pequeno museu dos banhos antigos. Todo o bairro em torno do mausoléu foi remodelado com o Ethno-Park, que reconstitui a arquitetura tradicional da Rota da Seda.",
               "place_id": "",
               "visit_duration_min": 60
             }
@@ -430,19 +449,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 270,
-            "drive_min": 180,
+            "distance_km": 101,
+            "drive_min": 93,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "KZ::shymkent",
+          "stay_nights": 1
         },
         {
           "day": 10,
           "slice": 1,
           "region_code": "aksu-zhabagly",
           "suggested_days": 1,
-          "rating": 4.7,
+          "rating": 8.3,
           "night": {
             "place_id": "KZ::aksu-zhabagly",
             "coords": [
@@ -456,25 +477,27 @@
           },
           "visits": [
             {
-              "text": "Estrada até à reserva natural de Aksu-Zhabagly, a mais antiga da Ásia Central - criada em 1926. O desfiladeiro de Aksu, com 500 m de profundidade, é um dos mais impressionantes do Tian Shan ocidental. As falésias calcárias abrigam colónias de grifos e quebra-ossos. Poderá também avistar cabras-montesas ou, com muita sorte, os rastos de um leopardo-das-neves.",
+              "text": "Estrada para a reserva natural de Aksu-Zhabagly, a mais antiga da Ásia Central - criada em 1926. O cânion de Aksu, com 500 m de profundidade, é um dos mais impressionantes do Tian Shan ocidental; conte com uma ida e volta no mesmo dia a partir de Zhabagly. As falésias calcárias abrigam colónias de grifos e quebra-ossos. Poderá também avistar íbex ou, com muita sorte, os rastos de um leopardo-das-neves.",
               "place_id": "",
               "visit_duration_min": 90
             }
           ],
           "activities": [
             {
-              "text": "Caminhada na reserva - vários trilhos sinalizados percorrem as pradarias alpinas cobertas de túlipas selvagens na primavera (a túlipa-de-greig, ancestral das nossas túlipas de jardim, é originária desta região). Um guia da reserva é obrigatório. Conte meio dia.",
+              "text": "Caminhada na reserva - vários trilhos sinalizados percorrem as pradarias alpinas cobertas de tulipas selvagens na primavera (a tulipa-de-greig, ancestral das nossas tulipas de jardim, é originária desta região). Um guia da reserva é obrigatório. Conte meio dia.",
               "place_id": "",
               "activity_duration_min": 240
             }
-          ]
+          ],
+          "stay_at": "KZ::aksu-zhabagly",
+          "stay_nights": 1
         },
         {
           "day": 11,
           "slice": 1,
           "region_code": "aksu-zhabagly",
           "suggested_days": 1,
-          "rating": 4.7,
+          "rating": 8.3,
           "night": {
             "place_id": "KZ::aksu-zhabagly",
             "coords": [
@@ -489,32 +512,34 @@
           },
           "visits": [
             {
-              "text": "Segundo dia na reserva para explorar os petróglifos do vale - gravuras rupestres da Idade do Bronze representando cabras-montesas, veados e cenas de caça. Menos conhecidos do que Tamgaly, estes petróglifos estão num cenário natural intacto sem qualquer infraestrutura turística.",
+              "text": "Segundo dia na reserva para explorar os petróglifos do vale - gravuras rupestres da Idade do Bronze representando íbex, veados e cenas de caça. Menos conhecidos do que Tamgaly, estes petróglifos estão num cenário natural intacto sem qualquer infraestrutura turística.",
               "place_id": "",
               "visit_duration_min": 75
             }
           ],
           "activities": [
             {
-              "text": "Caminhada até às pradarias de altitude onde pastores cazaques ainda instalam as suas iurtas no verão. Se visitar entre abril e junho, as pradarias cobrem-se de túlipas selvagens vermelhas e amarelas - é um dos raros lugares no mundo onde pode ver estas flores no seu habitat original. Várias espécies selvagens desta região, incluindo a túlipa-de-greig, contam-se entre os ancestrais das nossas túlipas de jardim.",
+              "text": "Caminhada até às pradarias de altitude onde pastores cazaques ainda instalam as suas iurtas no verão. Se visitar entre abril e junho, as pradarias cobrem-se de tulipas selvagens vermelhas e amarelas - é um dos raros lugares no mundo onde pode ver estas flores no seu habitat original. Várias espécies selvagens desta região, incluindo a tulipa-de-greig, contam-se entre os ancestrais das nossas tulipas de jardim.",
               "place_id": "",
               "activity_duration_min": 180
             }
           ],
           "to_next_leg": {
-            "distance_km": 270,
-            "drive_min": 180,
+            "distance_km": 101,
+            "drive_min": 92,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "KZ::aksu-zhabagly",
+          "stay_nights": 1
         },
         {
           "day": 12,
           "slice": 1,
           "region_code": "shymkent",
           "suggested_days": 1,
-          "rating": 6.7,
+          "rating": 7.8,
           "night": {
             "place_id": "KZ::shymkent",
             "coords": [
@@ -528,7 +553,7 @@
           },
           "visits": [
             {
-              "text": "Regresso a Shymkent (cerca de 3h de estrada). Se tiver tempo antes do voo, volte ao bazar central para compras de última hora - especiarias, mel, kurt e frutos secos transportam-se bem. Os feltros cazaques (shyrdak) também fazem excelentes lembranças mas verifique o espaço na bagagem.",
+              "text": "Regresso a Shymkent. Se tiver tempo antes do voo, volte ao bazar central para as compras de última hora - especiarias, mel, kurt e frutos secos transportam-se bem. Os feltros cazaques (shyrdak) também são excelentes lembranças, mas verifique o espaço na bagagem.",
               "place_id": "",
               "visit_duration_min": 60
             }
@@ -539,7 +564,9 @@
               "place_id": "",
               "activity_duration_min": 30
             }
-          ]
+          ],
+          "stay_at": "KZ::shymkent",
+          "stay_nights": 1
         }
       ],
       "segments": [
@@ -613,14 +640,16 @@
         ]
       },
       "seo": {
-        "h1_title": "Road Trip Cazaquistão: Mangystau, Mar Cáspio e Rota da Seda",
+        "h1_title": "Roteiro Cazaquistão em 12 dias: Mangystau e Turquestão",
         "intro_paragraph": "Este road trip atravessa as paisagens mais extraterrestres do Cazaquistão. Desde Aktau no mar Cáspio, parta em 4x4 através do planalto de Ustyurt - antigo leito do oceano Tétis - rumo às falésias brancas de Boszhira, às bolas de pedra de Torysh e às mesquitas subterrâneas sufis. A viagem prossegue a sul até Turquestão e o seu mausoléu UNESCO encomendado por Tamerlão, antes de terminar nas pradarias de túlipas selvagens de Aksu-Zhabagly.",
-        "seo_hook": "De Boszhira a Turquestão: falésias brancas do oceano antigo, esferas de pedra e mausoléu de Tamerlão na Rota da Seda.",
+        "seo_hook": "De Aktau a Shymkent, esta viagem cruza Mangystau de 4x4 e segue para Turquestão e Aksu-Zhabagly: 12 etapas e tempos de estrada.",
         "featured_list": [
-          "Boszhira: falésias calcárias de 250 m no fundo do antigo oceano Tétis",
-          "Torysh: concreções esféricas perfeitas dispersas pelo deserto",
-          "Turquestão: mausoléu UNESCO encomendado por Tamerlão em 1389",
-          "Aksu-Zhabagly: reserva mais antiga da Ásia Central, habitat original da túlipa selvagem"
+          "Boszhira: as presas de pedra aparecem na nota de 1.000 tenges",
+          "Torysh: um campo de bolas de pedra com vários metros de diâmetro",
+          "Beket-Ata: mesquita sufi escavada na falésia no século XVIII",
+          "Turquestão: mausoléu de Khoja Ahmed Yasawi, encomendado por Tamerlão em 1389",
+          "Karagié: o ponto mais baixo do Cazaquistão, a 132 m abaixo do nível do mar",
+          "Aksu-Zhabagly: a reserva mais antiga da Ásia Central, criada em 1926"
         ],
         "places_taglines": {
           "KZ::aktau": "Porto no Cáspio onde o deserto encontra as águas infinitas",
@@ -672,10 +701,10 @@
       "source_url": "https://visitalmaty.kz, https://central-asia.guide, https://whc.unesco.org/en/list/1145/, https://altynemel.kz, https://www.backpackadventures.org/kazakhstan-itinerary/, https://www.easternpaths.com/en/blog/burabay-kazakhstan",
       "dept_code": "KZ",
       "dept_name": "Cazaquistão",
-      "title": "Road Trip Cazaquistão: Almaty, Desfiladeiros e Lagos do Tian Shan",
+      "title": "Road Trip pelo Cazaquistão: Almaty, Desfiladeiros e Lagos do Tian Shan",
       "subtitle": "Dos picos nevados de Almaty aos petróglifos de Tamgaly, passando pelo desfiladeiro de Charyn, os lagos esmeralda de Kolsai e a arquitetura futurista de Astana",
-      "notes": "Itinerário que exige veículo 4x4 para Altyn-Emel e o lago Kaindy. Dinheiro indispensável fora de Almaty e Astana - poucos ATM em zona rural. Licença de entrada no parque nacional Altyn-Emel a comprar no escritório de Basshi.",
-      "climate": "Melhor período: maio-junho e setembro, temperaturas de 15 a 25°C durante o dia com noites frescas nas montanhas. Evitar julho-agosto (calor escaldante nas estepes, até 40°C) e dezembro-março (frio intenso -20 a -30°C, estradas intransitáveis). Grande amplitude térmica: leve roupas em camadas.",
+      "notes": "Itinerário que exige um veículo 4x4 para Altyn-Emel e o lago Kaindy. Dinheiro em numerário indispensável fora de Almaty e Astana - poucas caixas automáticas nas zonas rurais. Autorização de entrada no parque nacional Altyn-Emel a comprar no escritório de Basshi.",
+      "climate": "Melhor período: maio-junho e setembro, temperaturas de 15 a 25 °C durante o dia com noites frescas nas montanhas. Evite julho-agosto (calor escaldante nas estepes, até 40 °C) e dezembro-março (frio intenso, de -20 a -30 °C, estradas intransitáveis). Grande amplitude térmica: leve roupa para vestir em camadas.",
       "specialties": [
         "Beshbarmak (carne cozida sobre massas largas, prato nacional)",
         "Kurt (bolas de queijo seco da estepe)",
@@ -702,7 +731,7 @@
           "slice": 1,
           "region_code": "almaty",
           "suggested_days": 2,
-          "rating": 8.1,
+          "rating": 8.7,
           "night": {
             "place_id": "KZ::almaty",
             "coords": [
@@ -718,7 +747,7 @@
           },
           "visits": [
             {
-              "text": "Comece pela Catedral de Zenkov, no coração do Parque Panfilov. Esta igreja ortodoxa de 56 metros de altura foi construída entre 1904 e 1907 em madeira de abeto do Tian Shan - praticamente sem pregos, graças a um sistema de vigas com ganchos deslizantes. Quando o violento sismo de 1911 (conhecido como de Kebin) atingiu a região, permaneceu de pé enquanto numerosos edifícios desabaram. O arquiteto Zenkov, que havia supervisionado a construção e acrescentado modificações antissísmicas, escreveu que a torre do sino ondulava como o topo de uma árvore ao vento, dobrada mas intacta. Entre para ver a iconóstase dourada pintada por Khludov - não verá nada comparável em toda a Ásia Central.",
+              "text": "Comece pela Catedral de Zenkov, no coração do Parque Panfilov. Esta igreja ortodoxa de 56 metros de altura foi construída entre 1904 e 1907 em madeira de pícea do Tian Shan - praticamente sem pregos, graças a um sistema de vigas com ganchos rolantes. Quando o violento sismo de 1911 (conhecido como o sismo de Kebin) atingiu a região, permaneceu de pé enquanto numerosos edifícios desabaram. O arquiteto Zenkov, que havia supervisionado a construção e acrescentado modificações antissísmicas, escreveu que a torre sineira ondulava como a copa de uma árvore ao vento, dobrada mas intacta. Entre para ver a iconóstase dourada pintada por Khludov - não verá nada comparável na Ásia Central.",
               "place_id": "",
               "visit_duration_min": 45
             },
@@ -728,30 +757,32 @@
               "visit_duration_min": 45
             },
             {
-              "text": "Siga para o Museu Central de Estado do Cazaquistão, o melhor museu do país. No hall de entrada, uma réplica em tamanho real do Homem de Ouro recebe-o - este guerreiro Saka do século V-IV a.C. encontrado em 1969 perto de Issyk, coberto de placas de ouro, tornou-se um símbolo nacional. Não perca a Sala do Ouro com as suas joias citas de 2.500 anos. Reserve pelo menos 1h30.",
+              "text": "Siga para o Museu Central de Estado do Cazaquistão, o melhor museu do país. No átrio de entrada, uma réplica em tamanho real do Homem de Ouro recebe-o - este guerreiro saka dos séculos V-IV a.C. encontrado em 1969 perto de Issyk, coberto de placas de ouro, tornou-se um símbolo nacional. Não perca a Sala do Ouro com as suas joias citas de 2.500 anos. Reserve pelo menos 1h30.",
               "place_id": "",
               "visit_duration_min": 90
             }
           ],
           "activities": [
             {
-              "text": "Termine o dia no Green Bazaar - o mercado coberto em dois níveis respira autêntica atmosfera da Ásia Central. Prove frutas secas, kurt (bolas de queijo seco), mel de montanha e especiarias a granel. Mesmo que não compre nada, vale a pena pelo ambiente e pelas cores.",
+              "text": "Termine o dia no Green Bazaar - o mercado coberto em dois níveis tem uma autêntica atmosfera da Ásia Central. Prove frutos secos, kurt (bolas de queijo seco), mel de montanha e especiarias a granel. Mesmo que não compre nada, vale a pena pelo ambiente e pelas cores.",
               "place_id": "",
               "activity_duration_min": 60
             },
             {
-              "text": "Passeie pela rua pedonal Jibek Joly (o Arbat de Almaty) - esplanadas de cafés e lojas de artesanato sucedem-se. Ao fim do dia, os locais encontram-se aqui para conviver.",
+              "text": "Passeie pela rua pedonal Jibek Joly (o Arbat de Almaty) - esplanadas de cafés e lojas de artesanato sucedem-se. À noite, os habitantes encontram-se aqui para passear.",
               "place_id": "",
               "activity_duration_min": 45
             }
-          ]
+          ],
+          "stay_at": "KZ::almaty",
+          "stay_nights": 2
         },
         {
           "day": 2,
           "slice": 1,
           "region_code": "almaty",
           "suggested_days": 2,
-          "rating": 8.1,
+          "rating": 8.7,
           "night": {
             "place_id": "KZ::almaty",
             "coords": [
@@ -767,12 +798,12 @@
           },
           "visits": [
             {
-              "text": "Rumo a Medeu, 15 km a sudeste do centro. Este rinque de patinagem ao ar livre é o mais alto do mundo - 1.691 metros de altitude. O local de patinagem existe desde 1951, mas o estádio atual data de 1972. Mais de 120 recordes mundiais de patinagem de velocidade foram batidos aqui graças à qualidade excecional do gelo em altitude. Mesmo fora da época de patinagem, o local vale a deslocação pelo panorama sobre os picos nevados do Zailiysky Alatau.",
+              "text": "Siga para Medeu, a 15 km a sudeste do centro. Esta pista de patinagem ao ar livre encontra-se a 1 691 metros de altitude. Patina-se aqui desde 1951, mas o estádio atual data de 1972. Aqui foram batidos mais de 120 recordes mundiais de patinagem de velocidade graças à qualidade excecional do gelo em altitude. Mesmo fora da época de patinagem, o local merece uma visita pelo panorama dos cumes nevados do Zailiysky Alatau.",
               "place_id": "",
               "visit_duration_min": 60
             },
             {
-              "text": "De Medeu, apanhe o teleférico para a estância de Shymbulak, entre 2.200 e 2.500 m de altitude. A telecabine oferece uma vista mergulhante sobre o vale. No topo, mesmo no verão, pode caminhar pelas cristas e observar os picos de mais de 4.000 m que rodeiam Almaty. O contraste entre a cidade moderna lá em baixo e os glaciares acima é impressionante.",
+              "text": "De Medeu, apanhe o teleférico para a estância de Shymbulak, entre 2.200 e 2.500 m de altitude. A telecabine oferece uma vista de cima sobre o vale. No topo, mesmo no verão, pode caminhar pelas cristas e observar os picos de mais de 4.000 m que rodeiam Almaty. O contraste entre a cidade moderna lá em baixo e os glaciares acima é impressionante.",
               "place_id": "",
               "visit_duration_min": 75
             },
@@ -784,18 +815,20 @@
           ],
           "activities": [
             {
-              "text": "Ofereça a si mesmo uma sessão nos banhos Arasan, um dos últimos grandes banhos públicos soviéticos ainda em atividade. O edifício circular oferece secções russa, finlandesa e oriental. Reserve cerca de 2h para desfrutar do hammam, da sauna e da piscina fria - um ritual local a não perder.",
+              "text": "Mime-se com uma sessão nos banhos Arasan, um dos últimos grandes banhos públicos soviéticos ainda em atividade. O edifício circular oferece secções russa, finlandesa e oriental. Reserve cerca de 2h para desfrutar do hammam, da sauna e da piscina fria - um ritual local a não perder.",
               "place_id": "",
               "activity_duration_min": 120
             }
-          ]
+          ],
+          "stay_at": "KZ::almaty",
+          "stay_nights": 1
         },
         {
           "day": 3,
           "slice": 1,
           "region_code": "almaty",
           "suggested_days": 2,
-          "rating": 8.1,
+          "rating": 8.7,
           "night": {
             "place_id": "KZ::almaty",
             "coords": [
@@ -809,32 +842,34 @@
           },
           "visits": [
             {
-              "text": "Hoje, rumo ao Big Almaty Lake - um lago glaciar a 2.511 m de altitude, a apenas 15 km a sul do centro. O lago tem 1,6 km de comprimento e muda de cor conforme as estações: turquesa vivo em julho-agosto quando o degelo glaciar está no máximo, verde profundo no outono, cinza pálido na primavera. A caminhada desde o ponto de controlo faz cerca de 7 km ida (300 m de desnível) - conte com 2h30 na subida. Atenção: banhos proibidos, é a reserva de água potável de Almaty. Leve água e snacks, não há nada pelo caminho.",
+              "text": "Hoje, rumo ao Big Almaty Lake - um lago glaciar a 2.511 m de altitude, a apenas 15 km a sul do centro. O lago tem 1,6 km de comprimento e muda de cor conforme as estações: turquesa vivo em julho-agosto quando o degelo glaciar está no máximo, verde profundo no outono, cinzento pálido na primavera. A caminhada desde o ponto de controlo tem cerca de 7 km só de ida (300 m de desnível) - conte com 2h30 para a subida. Atenção: é proibido tomar banho, pois o lago é a reserva de água potável de Almaty. Leve água e algo para comer, não há nada pelo caminho.",
               "place_id": "",
               "visit_duration_min": 90
             }
           ],
           "activities": [
             {
-              "text": "Caminhada de ida e volta ao Big Almaty Lake pelo trilho do oleoduto ou pela estrada em caracóis. Parta cedo - antes das 8h - para evitar o calor e desfrutar do reflexo perfeito dos picos na água calma da manhã. Os picos Sovetov (4.317 m), Ozyorny (4.110 m) e Tourist (3.954 m) enquadram o lago. Preveja uma camada quente mesmo no verão - faz 10 a 15°C a menos que na cidade.",
+              "text": "Caminhada de ida e volta ao Big Almaty Lake pelo trilho da conduta ou pela estrada em ziguezague. Parta cedo - antes das 8h - para evitar o calor e desfrutar do reflexo perfeito dos picos na água calma da manhã. Os picos Sovetov (4.317 m), Ozyorny (4.110 m) e Tourist (3.954 m) enquadram o lago. Leve uma peça de roupa quente mesmo no verão - a temperatura é 10 a 15 °C inferior à da cidade.",
               "place_id": "",
               "activity_duration_min": 240
             }
           ],
           "to_next_leg": {
-            "distance_km": 255,
-            "drive_min": 240,
+            "distance_km": 250,
+            "drive_min": 186,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "KZ::almaty",
+          "stay_nights": 1
         },
         {
           "day": 4,
           "slice": 1,
           "region_code": "altyn-emel",
           "suggested_days": 1,
-          "rating": 4.3,
+          "rating": 7.7,
           "night": {
             "place_id": "KZ::altyn-emel",
             "coords": [
@@ -849,7 +884,7 @@
           },
           "visits": [
             {
-              "text": "Estrada para o parque nacional Altyn-Emel - inscrito no património mundial da UNESCO em 2023 no âmbito dos \"Desertos frios de inverno de Turan\". Com mais de 535.000 hectares, é um dos maiores parques do Cazaquistão. Pare primeiro no escritório do parque em Basshi para comprar a sua licença e recolher as chaves dos percursos. Direção aos túmulos funerários de Besshatyr: esta necrópole Saka do século VI-IV a.C. conta 31 kurgans, dos quais o maior tem 104 m de diâmetro e 17 m de altura. À volta, círculos de menires lembram Stonehenge - a sua função permanece um mistério.",
+              "text": "Siga para o parque nacional Altyn-Emel, inscrito no Património Mundial da UNESCO em 2023 como parte dos «Desertos frios de inverno de Turan». Com mais de 535 000 hectares, é um dos maiores parques do Cazaquistão. Siga para os túmulos sob montículos de Besshatyr: esta necrópole saka dos séculos VI-IV a.C. tem 31 kurgans, o maior dos quais mede 104 m de diâmetro e 17 m de altura. Em redor, círculos de menires lembram Stonehenge; a sua função permanece um mistério.",
               "place_id": "",
               "visit_duration_min": 60
             },
@@ -867,12 +902,14 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 160,
-            "drive_min": 180,
+            "distance_km": 106,
+            "drive_min": 165,
             "transport_mode": "car",
-            "road_type": "gravel",
-            "method": "heuristic"
-          }
+            "road_type": "pista de cascalho",
+            "method": "osrm"
+          },
+          "stay_at": "KZ::altyn-emel",
+          "stay_nights": 1
         },
         {
           "day": 5,
@@ -899,30 +936,32 @@
               "visit_duration_min": 120
             },
             {
-              "text": "Estrada para o desfiladeiro de Charyn - 150 km de comprimento, até 300 m de profundidade, escavado pelo rio Charyn há 12 milhões de anos. Chegue ao fim do dia para o pôr do sol: as paredes de arenito vermelho ganham tons escarlates e alaranjados absolutamente espetaculares. Instale-se na borda do desfiladeiro para a noite - os alojamentos são básicos mas o silêncio da estepe ao crepúsculo vale todo o ouro do mundo.",
+              "text": "Siga para o desfiladeiro de Charyn - 150 km de comprimento, até 300 m de profundidade, escavado pelo rio Charyn ao longo dos últimos 12 milhões de anos. Chegue ao fim do dia para o pôr do sol: as paredes de arenito vermelho ganham tons escarlates e alaranjados absolutamente espetaculares. Instale-se à beira do desfiladeiro para passar a noite - os alojamentos são básicos mas o silêncio da estepe ao crepúsculo vale todo o ouro do mundo.",
               "place_id": "",
               "visit_duration_min": 60
             }
           ],
           "activities": [
             {
-              "text": "Se o tempo permitir, desça ao Vale dos Castelos no fim da tarde - as colunas de arenito vermelho esculpidas pelo vento e pela água assemelham-se a torres medievais. A descida faz 2 km, conte com 1h ida com as paragens para fotos. A luz rasante da noite sublima as formações.",
+              "text": "Se o tempo permitir, desça ao Vale dos Castelos no fim da tarde - as colunas de arenito vermelho esculpidas pelo vento e pela água assemelham-se a torres medievais. A descida tem 2 km, conte com 1h só de ida, incluindo as paragens para fotografias. A luz rasante do fim do dia realça a beleza das formações.",
               "place_id": "",
               "activity_duration_min": 75
             }
-          ]
+          ],
+          "stay_at": "KZ::charyn-canyon",
+          "stay_nights": 1
         },
         {
           "day": 6,
           "slice": 1,
           "region_code": "kolsai",
-          "suggested_days": 1,
-          "rating": 6.2,
+          "suggested_days": 0.5,
+          "rating": 8.8,
           "night": {
-            "place_id": "KZ::kolsai",
+            "place_id": "KZ::charyn-canyon",
             "coords": [
-              42.9667,
-              78.3333
+              43.35,
+              79.0847
             ],
             "map_keywords": [
               "Charyn Canyon Valley of Castles Kazakhstan",
@@ -932,25 +971,34 @@
           },
           "visits": [
             {
-              "text": "Levante-se cedo para descer ao Vale dos Castelos antes da chegada das excursões organizadas (por volta das 10h-11h no verão). O trilho de 3,5 km serpenteia entre pilares de arenito vermelho de 100 m de altura, esculpidos em formas de torres e torreões. Lá no fundo, o rio Charyn corre entre freixos sogdianos - uma espécie relíquia da era terciária, vestígio de uma floresta que outrora cobria as encostas do Tian Shan. Se procurar fósseis na rocha, poderá encontrar conchas com 12 milhões de anos.",
+              "text": "Levante-se cedo para descer ao Vale dos Castelos antes da chegada das excursões organizadas (por volta das 10h–11h no verão). O trilho de 3,5 km serpenteia entre pilares de arenito vermelho de 100 m de altura, esculpidos em formas de torres e torres de menagem. Lá no fundo, o rio Charyn corre entre freixos sogdianos - uma espécie relíquia da era terciária, vestígio de uma floresta que outrora cobria os contrafortes do Tian Shan. Se procurar fósseis na rocha, poderá encontrar conchas com 12 milhões de anos.",
               "place_id": "",
               "visit_duration_min": 120
             }
           ],
           "activities": [
             {
-              "text": "Estrada para a aldeia de Saty e os lagos Kolsai (cerca de 2h-2h30 de viagem desde Charyn). Instale-se numa casa de hóspedes familiar - os jantares caseiros com produtos locais são um dos prazeres da estadia. Saty é uma aldeia de montanha autêntica, sem um único restaurante turístico.",
+              "text": "Siga para a aldeia de Saty e os lagos Kolsai (cerca de 2h–2h30 de viagem desde Charyn). Instale-se numa casa de hóspedes familiar - os jantares caseiros com produtos locais são um dos prazeres da estadia. Saty é uma aldeia de montanha autêntica, sem um único restaurante turístico.",
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "to_next_leg": {
+            "distance_km": 107,
+            "drive_min": 234,
+            "transport_mode": "car",
+            "road_type": "",
+            "method": "osrm"
+          },
+          "stay_at": "KZ::kolsai",
+          "stay_nights": 0
         },
         {
           "day": 7,
           "slice": 1,
           "region_code": "kolsai",
           "suggested_days": 1,
-          "rating": 6.2,
+          "rating": 7.2,
           "night": {
             "place_id": "KZ::kolsai",
             "coords": [
@@ -965,25 +1013,34 @@
           },
           "visits": [
             {
-              "text": "Os lagos Kolsai são três lagos alpinos escalonados a 1.870 m, 2.250 m e 2.650 m de altitude nas montanhas do Tian Shan. O primeiro lago, o mais acessível, fica a 9 km de Saty por estrada asfaltada. As suas águas turquesa refletem os abetos e os picos nevados - é uma das mais belas imagens do Cazaquistão. Reserve tempo para sentar-se à beira, o silêncio é total.",
+              "text": "Os lagos Kolsai são três lagos alpinos situados a 1 870 m, 2 250 m e 2 650 m de altitude nas montanhas do Tian Shan. O primeiro lago, o mais acessível, alcança-se a partir de Saty por uma estrada asfaltada; conte com uma viagem de ida e volta desde a aldeia. As suas águas turquesa refletem os abetos e os cumes nevados: é uma das imagens mais bonitas do Cazaquistão. Reserve tempo para se sentar à beira do lago; o silêncio é total.",
               "place_id": "",
               "visit_duration_min": 60
             }
           ],
           "activities": [
             {
-              "text": "Caminhada do lago Kolsai 1 ao lago Kolsai 2 - o trilho sobe através de florestas de abetos e prados alpinos ao longo de cerca de 6 km e 400 m de desnível. Conte com 5 a 7 horas ida e volta. O segundo lago, mais selvagem e menos frequentado, recompensa largamente o esforço. Se estiver em forma, continue até ao terceiro lago - mas preveja o dia inteiro.",
+              "text": "Caminhada do lago Kolsai 1 ao lago Kolsai 2 - o trilho sobe através de florestas de abetos e prados alpinos ao longo de cerca de 6 km e 400 m de desnível. Conte com 5 a 7 horas para a ida e volta. O segundo lago, mais selvagem e menos frequentado, recompensa largamente o esforço. Se estiver em forma, continue até ao terceiro lago - mas reserve o dia inteiro.",
               "place_id": "",
               "activity_duration_min": 300
             }
-          ]
+          ],
+          "to_next_leg": {
+            "distance_km": 298,
+            "drive_min": 327,
+            "transport_mode": "car",
+            "road_type": "",
+            "method": "osrm"
+          },
+          "stay_at": "KZ::kolsai",
+          "stay_nights": 2
         },
         {
           "day": 8,
           "slice": 1,
           "region_code": "almaty",
           "suggested_days": 2,
-          "rating": 8.1,
+          "rating": 8.7,
           "night": {
             "place_id": "KZ::almaty",
             "coords": [
@@ -997,7 +1054,7 @@
           },
           "visits": [
             {
-              "text": "Rumo ao lago Kaindy - a \"floresta submersa\". Este lago de 400 m de comprimento formou-se em 1911 após um sismo que provocou um deslizamento de terras, criando uma barragem natural a 2.000 m de altitude. Os troncos de abetos do Tian Shan ainda sobressaem da água esmeralda como mastros fantasma. É a imagem mais fotografada do Cazaquistão. Atenção: a pista de acesso (12 km desde Saty) exige um 4x4 - há uma travessia de rio. Caso contrário, alugue um veículo com motorista em Saty.",
+              "text": "Rumo ao lago Kaindy - a «floresta submersa». Este lago de 400 m de comprimento formou-se em 1911 após um sismo que provocou um deslizamento de terras, criando uma barragem natural a 2.000 m de altitude. Os troncos de píceas do Tian Shan ainda sobressaem da água esmeralda como mastros fantasma. É a imagem mais fotografada do Cazaquistão. Atenção: a pista de acesso (12 km desde Saty) exige um 4x4 - há uma travessia de rio. Em alternativa, alugue um veículo com motorista em Saty.",
               "place_id": "",
               "visit_duration_min": 90
             }
@@ -1008,14 +1065,16 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "KZ::almaty",
+          "stay_nights": 1
         },
         {
           "day": 9,
           "slice": 1,
           "region_code": "almaty",
           "suggested_days": 2,
-          "rating": 8.1,
+          "rating": 8.7,
           "night": {
             "place_id": "KZ::almaty",
             "coords": [
@@ -1036,25 +1095,27 @@
           ],
           "activities": [
             {
-              "text": "Explore os 48 conjuntos de petróglifos distribuídos pelos diferentes desfiladeiros laterais. O desfiladeiro central concentra as gravuras mais densas e o que os arqueólogos pensam serem altares sacrificiais. Túmulos funerários da Idade do Bronze e da Idade do Ferro salpicam também o sítio. Um guarda no local pode orientá-lo - o trilho assinalado com setas faz o circuito em cerca de 1h30. Preveja água e chapéu, não há qualquer sombra.",
+              "text": "Explore os 48 conjuntos de petróglifos distribuídos pelos diferentes desfiladeiros laterais. O desfiladeiro central concentra as gravuras mais densas e o que os arqueólogos pensam serem altares sacrificiais. Túmulos sob montículos da Idade do Bronze e da Idade do Ferro encontram-se também espalhados pelo sítio. Um guarda no local pode orientá-lo - o trilho assinalado com setas permite completar o circuito em cerca de 1h30. Leve água e um chapéu, não há qualquer sombra.",
               "place_id": "",
               "activity_duration_min": 90
             }
           ],
           "to_next_leg": {
-            "distance_km": 1200,
-            "drive_min": 90,
-            "transport_mode": "car",
-            "road_type": "flight",
-            "method": "heuristic"
-          }
+            "distance_km": 973,
+            "drive_min": 263,
+            "transport_mode": "flight",
+            "road_type": "avião",
+            "method": "vol-calcule"
+          },
+          "stay_at": "KZ::almaty",
+          "stay_nights": 1
         },
         {
           "day": 10,
           "slice": 1,
           "region_code": "astana",
           "suggested_days": 2,
-          "rating": 7.3,
+          "rating": 7.8,
           "night": {
             "place_id": "KZ::astana",
             "coords": [
@@ -1075,25 +1136,27 @@
               "visit_duration_min": 60
             },
             {
-              "text": "Desça o boulevard Nurzhol - o eixo monumental da nova Astana. Cada edifício rivaliza em formas futuristas. Visite o Museu Nacional do Cazaquistão, o maior do país: a exposição cobre a história desde a Idade do Bronze até à independência, com uma secção comovente sobre a Grande Fome estalinista. A Sala do Ouro apresenta joias nómadas espetaculares.",
+              "text": "Desça a avenida Nurzhol - o eixo monumental da nova Astana. Os edifícios rivalizam entre si pelas suas formas futuristas. Visite o Museu Nacional do Cazaquistão, o maior do país: a exposição cobre a história desde a Idade do Bronze até à independência, com uma secção comovente sobre a Grande Fome estalinista. A Sala do Ouro apresenta joias nómadas espetaculares.",
               "place_id": "",
               "visit_duration_min": 90
             }
           ],
           "activities": [
             {
-              "text": "Passeio pelo boulevard Nurzhol à noite - as fontes e os edifícios iluminados transformam a avenida num espetáculo luminoso. Prove um beshbarmak (carne cozida sobre massas largas) num restaurante cazaque - é o prato nacional, e Astana é o melhor lugar para o descobrir.",
+              "text": "Passeio pela avenida Nurzhol à noite - as fontes e os edifícios iluminados transformam a avenida num espetáculo luminoso. Prove um beshbarmak (carne cozida sobre massa larga) num restaurante cazaque - é o prato nacional, e Astana é o melhor lugar para o descobrir.",
               "place_id": "",
               "activity_duration_min": 75
             }
-          ]
+          ],
+          "stay_at": "KZ::astana",
+          "stay_nights": 1
         },
         {
           "day": 11,
           "slice": 1,
           "region_code": "astana",
           "suggested_days": 2,
-          "rating": 7.3,
+          "rating": 7.8,
           "night": {
             "place_id": "KZ::astana",
             "coords": [
@@ -1109,12 +1172,12 @@
           },
           "visits": [
             {
-              "text": "A mesquita Hazrat Sultan é a maior do Cazaquistão e da Ásia Central - pode acolher até 10.000 fiéis. Inaugurada em 2012, a sua cúpula principal culmina a 51 m de altura por 28 m de diâmetro, e os seus quatro minaretes atingem 77 m. O estilo clássico islâmico é realçado com ornamentos tradicionais cazaques. O interior é luminoso e apaziguador - vá de manhã para a luz.",
+              "text": "A mesquita Hazrat Sultan pode acolher até 10 000 fiéis. Inaugurada em 2012, a sua cúpula principal atinge 51 m de altura e mede 28 m de diâmetro, enquanto os quatro minaretes chegam aos 77 m. O estilo islâmico clássico é realçado por ornamentos tradicionais cazaques. O interior é luminoso e tranquilo; visite-a de manhã para apreciar a luz.",
               "place_id": "",
               "visit_duration_min": 60
             },
             {
-              "text": "O Palácio da Paz e da Reconciliação - uma pirâmide de vidro e aço de 62 m de altura concebida por Norman Foster, inaugurada em 2006. Abriga uma ópera de 1.500 lugares, salas de conferências e um jardim de inverno. Suba ao topo para a vista e os vitrais circulares.",
+              "text": "O Palácio da Paz e da Reconciliação - uma pirâmide de vidro e aço de 62 m de altura concebida por Norman Foster, inaugurada em 2006. Abriga uma sala de ópera de 1.500 lugares, salas de conferências e um jardim de inverno. Suba ao topo para a vista e os vitrais circulares.",
               "place_id": "",
               "visit_duration_min": 60
             },
@@ -1132,19 +1195,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 230,
-            "drive_min": 180,
+            "distance_km": 215,
+            "drive_min": 146,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "KZ::astana",
+          "stay_nights": 1
         },
         {
           "day": 12,
           "slice": 1,
           "region_code": "karaganda",
           "suggested_days": 1,
-          "rating": 5.3,
+          "rating": 5.7,
           "night": {
             "place_id": "KZ::karaganda",
             "coords": [
@@ -1159,7 +1224,7 @@
           },
           "visits": [
             {
-              "text": "Estrada para Karaganda (cerca de 3h desde Astana), depois continue 36 km a sudoeste até à aldeia de Dolinka. O museu KarLag ocupa o antigo edifício administrativo - uma fachada neoclássica estalinista enganadoramente elegante. Entre 1931 e 1959, até um milhão de prisioneiros passou por esta rede de campos de trabalho que cobria 17.600 km² - o equivalente à superfície de Portugal, segundo os guias locais. A exposição em dois pisos mostra celas reconstituídas, fotografias de identificação de detidos e documentos desclassificados. Reserve pelo menos 2h - é o melhor museu gulag do Cazaquistão.",
+              "text": "Siga para Karaganda (cerca de 3h desde Astana), depois continue 36 km a sudoeste até à aldeia de Dolinka. O museu KarLag ocupa o antigo edifício administrativo - uma fachada neoclássica estalinista enganadoramente elegante. Entre 1931 e 1959, até um milhão de prisioneiros passou por esta rede de campos de trabalho que cobria 17.600 km² - o equivalente à superfície da França, segundo os guias locais. A exposição em dois pisos mostra celas reconstituídas, fotografias de identificação de detidos e documentos desclassificados. Reserve pelo menos 2h - é o melhor museu sobre o gulag do Cazaquistão.",
               "place_id": "",
               "visit_duration_min": 120
             },
@@ -1177,12 +1242,14 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 500,
-            "drive_min": 360,
+            "distance_km": 456,
+            "drive_min": 294,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "KZ::karaganda",
+          "stay_nights": 1
         },
         {
           "day": 13,
@@ -1205,12 +1272,12 @@
           },
           "visits": [
             {
-              "text": "Longa estrada para Burabay (cerca de 5-6h via Astana, ou diretamente desde Karaganda). Mas a chegada recompensa-o: após centenas de quilómetros de estepe queimada, uma muralha de pinheiros surge de repente. Os cazaques chamam Burabay \"a pérola do Cazaquistão\" ou a \"Suíça cazaque\". O parque nacional de 129.935 hectares abriga 14 lagos, florestas de pinheiros e bétulas, e formações rochosas graníticas surgidas há 5 milhões de anos.",
+              "text": "Longa viagem por estrada até Burabay (cerca de 5–6h via Astana, ou diretamente desde Karaganda). Mas a chegada recompensa-o: após centenas de quilómetros de estepe queimada, uma muralha de pinheiros surge de repente. Os cazaques chamam a Burabay «a pérola do Cazaquistão» ou a «Suíça cazaque». O parque nacional de 129.935 hectares abriga 14 lagos, florestas de pinheiros e bétulas, e formações rochosas graníticas surgidas há 5 milhões de anos.",
               "place_id": "",
               "visit_duration_min": 45
             },
             {
-              "text": "Faça a volta do lago Borovoye - o maior do parque. No seu meio, o rochedo Zhumbaktas (\"pedra misteriosa\") sobressai da água como uma ilha. Conforme o ângulo, assemelha-se ao rosto de uma jovem rapariga, de uma mulher, depois de uma senhora idosa. Os locais alugam caiaques para se aproximarem. A sul, o monte Okzhetpes (\"que a flecha não pode alcançar\") domina o lago - o seu nome vem de uma lenda de princesa e pretendentes.",
+              "text": "Dê a volta ao lago Borovoye. No seu centro, o rochedo Zhumbaktas («pedra misteriosa») emerge da água como uma ilha. Conforme o ângulo, parece o rosto de uma rapariga, de uma mulher e depois de uma senhora idosa. Os habitantes alugam caiaques para se aproximar. A sul, o monte Okzhetpes («que a flecha não pode alcançar») domina o lago; o seu nome vem de uma lenda sobre uma princesa e os seus pretendentes.",
               "place_id": "",
               "visit_duration_min": 75
             }
@@ -1228,19 +1295,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 250,
-            "drive_min": 180,
+            "distance_km": 242,
+            "drive_min": 162,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "KZ::burabay",
+          "stay_nights": 1
         },
         {
           "day": 14,
           "slice": 1,
           "region_code": "astana",
           "suggested_days": 2,
-          "rating": 7.3,
+          "rating": 7.8,
           "night": {
             "place_id": "KZ::astana",
             "coords": [
@@ -1266,7 +1335,9 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "KZ::astana",
+          "stay_nights": 1
         }
       ],
       "segments": [
@@ -1341,14 +1412,16 @@
         ]
       },
       "seo": {
-        "h1_title": "Road Trip Cazaquistão: Almaty, Desfiladeiros e Lagos do Tian Shan",
+        "h1_title": "Roteiro Cazaquistão em 15 dias: Almaty, Charyn e Astana",
         "intro_paragraph": "Desde Almaty, cidade de montanha encostada aos picos do Tian Shan, este road trip leva-o através dos desfiladeiros vermelhos de Charyn, dos lagos turquesa de Kolsai, das dunas cantantes de Altyn-Emel e dos petróglifos milenares de Tamgaly. A viagem prossegue com a arquitetura futurista de Astana, o memorial do gulag de Karaganda e as florestas de pinheiros de Burabay - uma travessia completa das paisagens e da história do Cazaquistão.",
-        "seo_hook": "Desfiladeiros de arenito vermelho, lagos alpinos turquesa, petróglifos da Idade do Bronze e capital futurista surgida da estepe: Cazaquistão único.",
+        "seo_hook": "De Almaty a Astana, a viagem passa por Charyn, pelos lagos Kolsai e por Burabay, com um voo interno, etapas diárias e tempos de estrada.",
         "featured_list": [
-          "Almaty: catedral de madeira de 56 m construída sem pregos em 1907",
-          "Charyn: desfiladeiro de 150 km escavado no arenito vermelho há 12 milhões de anos",
-          "Kolsai: três lagos alpinos escalonados entre 1.870 e 2.650 m no Tian Shan",
-          "Astana: capital futurista com a torre Bayterek de 97 m e a mesquita de 10.000 lugares"
+          "Almaty: a catedral Zenkov, com 56 m, foi erguida em abeto quase sem pregos",
+          "Altyn-Emel: a Duna Cantante, de 150 m, zumbe quando a areia desliza",
+          "Charyn: o Vale dos Castelos alinha colunas de arenito vermelho de 100 m",
+          "Kaindy: troncos de abeto afogados pelo sismo de 1911 ainda emergem do lago",
+          "Tamgaly: cerca de 5.000 gravuras rupestres, as mais antigas com 3.500 anos",
+          "Astana: o Palácio da Paz é uma pirâmide de vidro de 62 m de Norman Foster"
         ],
         "places_taglines": {
           "KZ::almaty": "Antiga capital encostada aos picos nevados do Tian Shan a 900 m",

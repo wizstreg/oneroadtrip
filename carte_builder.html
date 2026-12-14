@@ -960,6 +960,10 @@ header {
   padding:13px 30px;font-weight:700;font-size:15px;cursor:pointer;width:100%;
 }
 .ort-notice-box button:hover{background:#0d3461;}
+.ort-help-fab{width:40px;height:40px;border-radius:50%;border:2px solid #fff;background:#113f7a;color:#fff;font-size:20px;font-weight:700;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.3);padding:0;line-height:1;}
+.ort-help-fab:hover{background:#0d3461;}
+.ort-notice-legend{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 16px;margin:0 0 18px;padding:12px;border-radius:12px;background:#f7f3ea;font-size:14px;font-weight:600;}
+.ort-notice-legend span{display:inline-flex;align-items:center;gap:6px;}
 .ort-start-select{display:block;border-radius:999px;width:100%;margin:0 0 16px;padding:12px 14px;font-size:15px;border:2px solid #113f7a;color:#113f7a;background:#fff;}
 .validate-btn:disabled { opacity: 0.6; cursor: not-allowed; }
 
@@ -2620,10 +2624,10 @@ body.fullscreen-mode .place-preview {
   </div>
   <!-- Résumé du voyage (en haut) -->
   <div id="tripStats" class="trip-stats" hidden>
-    <span class="trip-stat"><b id="tripStatSteps">0</b> étapes</span>
-    <span class="trip-stat"><b id="tripStatDays">0</b> jours</span>
+    <span class="trip-stat"><b id="tripStatSteps">0</b> <span id="tripStatStepsLbl">étapes</span></span>
+    <span class="trip-stat"><b id="tripStatDays">0</b> <span id="tripStatDaysLbl">jours</span></span>
     <span class="trip-stat"><b id="tripStatKm">0</b> km</span>
-    <span class="trip-stat"><b id="tripStatDrive">0h</b> de route</span>
+    <span class="trip-stat"><b id="tripStatDrive">0h</b> <span id="tripStatDriveLbl">de route</span></span>
   </div>
   <div class="step-howto" id="stepHowto">Ajoutez vos étapes une à une : servez-vous de la recherche, ou cliquez directement sur la carte, que l'endroit soit référencé ou non. Si vous dormez plusieurs nuits au même endroit, resélectionnez-le après vos visites autour : le tracé suivra vos allers-retours.</div>
   <!-- Liste des étapes (+ bouton ajouter en fin de liste) -->
@@ -3025,6 +3029,61 @@ function applyTranslations() {
   if (fsb) fsb.textContent = '\u2336 ' + (document.body.classList.contains('fullscreen-mode') ? TXT.exitFullscreen : TXT.fullscreen);
   document.getElementById('visitsLabel').textContent = TXT.visitsLabel;
   document.getElementById('activitiesLabel').textContent = TXT.activitiesLabel;
+  // Compteurs affiches avant le premier calcul (etaient en dur en francais)
+  if (map) {
+    try { updateStats(); } catch (_) {}
+  } else {
+    ['statsBox', 'fsStatsBox'].forEach(function (id) {
+      var el = document.getElementById(id);
+      if (el) el.textContent = '0 ' + TXT.placesVisible;
+    });
+  }
+  var lct = document.getElementById('loadingCounterText');
+  if (lct) lct.textContent = TXT.loadingPlaces;
+  var mic = document.getElementById('mobileItinCount');
+  if (mic && selectedPlaces.length === 0) mic.textContent = '0 ' + TXT.stepMany;
+  var lblSteps = document.getElementById('tripStatStepsLbl');
+  if (lblSteps) lblSteps.textContent = TXT.stepMany;
+  var lblDays = document.getElementById('tripStatDaysLbl');
+  if (lblDays) lblDays.textContent = TXT.days;
+  var lblDrive = document.getElementById('tripStatDriveLbl');
+  if (lblDrive) lblDrive.textContent = TXT.drivingTime;
+  // Autres textes restes en dur en francais dans la page
+  var setT = function (id, v) { var el = document.getElementById(id); if (el && v) el.textContent = v; };
+  setT('resetBtnMobile', TXT.resetShort);
+  setT('validateBtnMobile', TXT.validate);
+  setT('selValidateBtn', TXT.validate);
+  setT('selPanelTitle', TXT.myItinerary);
+  setT('selEmptyMsg', TXT.emptyItinerary);
+  setT('howtoTitle', TXT.howtoTitle);
+  setT('howtoText', TXT.stepHowto);
+  setT('revisitTitle', TXT.revisitTitle);
+  var fsTitle = document.querySelector('.fs-title');
+  if (fsTitle) fsTitle.textContent = TXT.builderTitle;
+  var exitFs = document.querySelector('.exit-fullscreen-btn');
+  if (exitFs) exitFs.textContent = '\u2715 ' + TXT.exitFullscreen;
+  var hb = document.getElementById('howtoBtn');
+  if (hb) hb.title = TXT.howtoTitle;
+  var sClose = document.getElementById('stepSearchClose');
+  if (sClose) sClose.title = TXT.close;
+  var hdrT = document.getElementById('hdrToggle');
+  if (hdrT) hdrT.title = TXT.toggleMenu;
+  ['countrySelect', 'fsCountrySelect'].forEach(function (id) {
+    var s = document.getElementById(id);
+    if (s && s.options[0] && s.options[0].value === '') s.options[0].textContent = TXT.allCountries;
+  });
+  // Textes caches (fiche du lieu, fenetre d'envoi) : traduits des le chargement
+  setT('addPlaceBtn', TXT.addPlace);
+  setT('addPlaceBtnMobile', TXT.addPlace);
+  setT('previewDuration', TXT.duration + ': -');
+  try {
+    var DT = DEST_T[currentLang] || DEST_T.en;
+    setT('labelDest', DT.label);
+    setT('destDetailTitle', DT.detailTitle);
+    setT('destDetailSub', DT.detailSub);
+    setT('destCarnetTitle', DT.carnetTitle);
+    setT('destCarnetSub', DT.carnetSub);
+  } catch (_) {}
   const howto = document.getElementById('stepHowto');
   if (howto) howto.textContent = TXT.stepHowto || howto.textContent;
   const stepInput = document.getElementById('stepSearchInput');
@@ -3100,6 +3159,18 @@ function initMap() {
 
   // Fond vectoriel si WebGL est disponible, sinon tuiles OpenStreetMap.
   ortAddBaseMap(map);
+
+  // Bouton « ? » : rouvre la fenêtre d'accueil (texte + légende des lieux)
+  const helpCtl = L.control({ position: 'bottomleft' });
+  helpCtl.onAdd = function () {
+    const btn = L.DomUtil.create('button', 'ort-help-fab');
+    btn.type = 'button';
+    btn.textContent = '?';
+    L.DomEvent.disableClickPropagation(btn);
+    L.DomEvent.on(btn, 'click', showLegendBox);
+    return btn;
+  };
+  helpCtl.addTo(map);
 
   // Le décalage des tracés qui se chevauchent est calculé en pixels :
   // on le recalcule après chaque zoom pour garder un écart constant à l'écran.
@@ -3395,9 +3466,20 @@ async function loadAllPlaces() {
   }
 }
 
+// Nom du pays dans la langue de la page (repli : nom fourni, puis code)
+function countryLabel(o) {
+  const cc = String(o.cc || o.code || o).toUpperCase();
+  if (o.names?.[currentLang]) return o.names[currentLang];
+  try {
+    const n = new Intl.DisplayNames([currentLang], { type: 'region' }).of(cc);
+    if (n && n.toUpperCase() !== cc) return n;
+  } catch (e) {}
+  return o.name || cc;
+}
+
 function sortedCountriesForLanguage(countryList) {
   const collator = new Intl.Collator(currentLang, { sensitivity: 'base' });
-  const name = o => String(o.names?.[currentLang] || o.name || o.cc || o.code || o);
+  const name = o => String(countryLabel(o));
   return [...countryList].sort((a, b) => collator.compare(name(a), name(b)));
 }
 
@@ -3409,7 +3491,7 @@ function populateCountrySelect(countryList) {
   
   sortedCountriesForLanguage(countryList).forEach(countryObj => {
     const cc = String(countryObj.cc || countryObj.code || countryObj).toUpperCase();
-    const name = countryObj.names?.[currentLang] || countryObj.name || cc;
+    const name = countryLabel(countryObj);
     const option = document.createElement('option');
     option.value = cc;
     option.textContent = `${getFlagEmoji(cc)} ${name}`;
@@ -3449,6 +3531,47 @@ function focusCountry(cc) {
   }
 }
 
+// Légende des lieux pour les fenêtres d'accueil et d'aide
+function buildNoticeLegend() {
+  const TXL = T[currentLang] || T.en || {};
+  const leg = document.createElement('div');
+  leg.className = 'ort-notice-legend';
+  const star = '<svg class="legend-star" width="16" height="16" viewBox="0 0 24 24" fill="#1565C0" stroke="#fff" stroke-width="2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>';
+  [[star, TXL.mustSee || 'Incontournable'],
+   ['<span class="legend-dot recommended"></span>', TXL.recommended || 'Recommandé'],
+   ['<span class="legend-dot discover"></span>', TXL.discover || 'À découvrir'],
+   ['<span class="legend-dot standard"></span>', TXL.standard || 'Standard']
+  ].forEach(([ico, txt]) => {
+    const it = document.createElement('span');
+    it.innerHTML = ico;
+    it.appendChild(document.createTextNode(txt));
+    leg.appendChild(it);
+  });
+  return leg;
+}
+
+// Fenêtre d'aide rouverte par le bouton « ? » de la carte
+function showLegendBox() {
+  if (document.querySelector('.ort-notice')) return;
+  const M = saveMsg();
+  const box = document.createElement('div');
+  box.className = 'ort-notice';
+  const inner = document.createElement('div');
+  inner.className = 'ort-notice-box';
+  const ico = document.createElement('div');
+  ico.className = 'ort-notice-ico';
+  ico.textContent = '🧭';
+  const p = document.createElement('p');
+  p.textContent = M.intro;
+  const b = document.createElement('button');
+  b.textContent = M.gotIt;
+  b.onclick = () => box.remove();
+  box.addEventListener('click', (e) => { if (e.target === box) box.remove(); });
+  inner.appendChild(ico); inner.appendChild(p); inner.appendChild(buildNoticeLegend()); inner.appendChild(b);
+  box.appendChild(inner);
+  document.body.appendChild(box);
+}
+
 // Écran d'accueil : choix du pays de départ (une seule fenêtre, avec le texte d'intro).
 // Renvoie le code pays choisi.
 function askStartCountry(countryList) {
@@ -3467,11 +3590,12 @@ function askStartCountry(countryList) {
     p.textContent = M.intro;
     const label = document.createElement('p');
     label.textContent = M.pickCountry || 'Par quel pays voulez-vous commencer ?';
+    const leg = buildNoticeLegend();
     const sel = document.createElement('select');
     sel.className = 'ort-start-select';
     sortedCountriesForLanguage(countryList).forEach(o => {
       const cc = String(o.cc || o.code || o).toUpperCase();
-      const name = o.names?.[currentLang] || o.name || cc;
+      const name = countryLabel(o);
       const opt = document.createElement('option');
       opt.value = cc; opt.textContent = `${getFlagEmoji(cc)} ${name}`;
       if (cc === last) opt.selected = true;
@@ -3482,7 +3606,7 @@ function askStartCountry(countryList) {
     const done = () => { box.remove(); try { sessionStorage.setItem('ORT_BUILDER_NOTICE','1'); } catch(e){} resolve(sel.value); };
     b.onclick = done;
     sel.addEventListener('keydown', (e) => { if (e.key === 'Enter') done(); });
-    inner.appendChild(ico); inner.appendChild(p); inner.appendChild(label); inner.appendChild(sel); inner.appendChild(b);
+    inner.appendChild(ico); inner.appendChild(p); inner.appendChild(leg); inner.appendChild(label); inner.appendChild(sel); inner.appendChild(b);
     box.appendChild(inner);
     document.body.appendChild(box);
     setTimeout(() => sel.focus(), 50);
@@ -3733,11 +3857,12 @@ function updateLoadingCounter() {
   const txt = document.getElementById('loadingCounterText');
   if (!txt) return;
   const loaded = renderedCount.toLocaleString(ortDateLocale());
+  const TXT = T[currentLang] || T.en;
   if (allCountriesLoaded) {
     const total = (renderedCount + renderQueue.length).toLocaleString(ortDateLocale());
-    txt.textContent = `Chargement des lieux… ${loaded} / ${total}`;
+    txt.textContent = `${TXT.loadingPlaces} ${loaded} / ${total}`;
   } else {
-    txt.textContent = `Chargement des lieux… ${loaded}`;
+    txt.textContent = `${TXT.loadingPlaces} ${loaded}`;
   }
 }
 
@@ -3934,7 +4059,7 @@ function updateStats() {
   });
 
   const TXT = T[currentLang] || T.en;
-  document.getElementById('statsBox').textContent = `${visibleCount} ${TXT.placesVisible}`;
+  document.getElementById('statsBox').textContent = `${Number(visibleCount).toLocaleString(ortDateLocale())} ${TXT.placesVisible}`;
   updateFsStats();
 }
 
@@ -4766,7 +4891,8 @@ const SAVE_MSG = {
     "fail": "No se pudo guardar. Inténtelo de nuevo.",
     "intro": "Va a crear un viaje a medida. Inicie sesión y guárdelo para recuperarlo y modificarlo después.",
     "resume": "Sus cambios solo se conservarán si ha iniciado sesión y guarda el viaje.",
-    "gotIt": "Entendido"
+    "gotIt": "Entendido",
+    "pickCountry": "¿Por qué país quiere empezar?"
   },
   "pt": {
     "empty": "Adicione pelo menos uma etapa antes de guardar.",
@@ -4777,7 +4903,8 @@ const SAVE_MSG = {
     "fail": "Não foi possível guardar. Tente novamente.",
     "intro": "Vai criar uma viagem à medida. Inicie sessão e guarde-a para a recuperar e modificar depois.",
     "resume": "As suas alterações só serão conservadas se tiver sessão iniciada e guardar a viagem.",
-    "gotIt": "Percebi"
+    "gotIt": "Percebi",
+    "pickCountry": "Por que país quer começar?"
   },
   "it": {
     "empty": "Aggiungi almeno una tappa prima di salvare.",
@@ -4788,7 +4915,8 @@ const SAVE_MSG = {
     "fail": "Salvataggio non riuscito. Riprova.",
     "intro": "Stai per comporre un viaggio su misura. Accedi e salvalo per ritrovarlo e modificarlo in seguito.",
     "resume": "Le tue modifiche saranno conservate solo se hai effettuato l'accesso e salvi il viaggio.",
-    "gotIt": "Ho capito"
+    "gotIt": "Ho capito",
+    "pickCountry": "Da quale paese vuoi iniziare?"
   },
   "ar": {
     "empty": "أضف محطة واحدة على الأقل قبل الحفظ.",
@@ -4799,7 +4927,8 @@ const SAVE_MSG = {
     "fail": "فشل الحفظ. أعد المحاولة.",
     "intro": "أنت على وشك إنشاء رحلة مخصّصة. سجّل الدخول واحفظها لتعود إليها وتعدّلها لاحقًا.",
     "resume": "لن تُحفظ تعديلاتك إلا إذا سجّلت الدخول وحفظت الرحلة.",
-    "gotIt": "فهمت"
+    "gotIt": "فهمت",
+    "pickCountry": "من أي بلد تريد أن تبدأ؟"
   },
   "nl": {
     "empty": "Voeg minstens één stop toe voordat je opslaat.",
@@ -4810,7 +4939,8 @@ const SAVE_MSG = {
     "fail": "Opslaan is mislukt. Probeer het opnieuw.",
     "intro": "Je gaat een reis op maat samenstellen. Log in en sla hem op om hem later terug te vinden en aan te passen.",
     "resume": "Je wijzigingen worden alleen bewaard als je ingelogd bent en de reis opslaat.",
-    "gotIt": "Begrepen"
+    "gotIt": "Begrepen",
+    "pickCountry": "Met welk land wil je beginnen?"
   },
   "de": {
     "empty": "Füge mindestens eine Etappe hinzu, bevor du speicherst.",
@@ -4821,7 +4951,8 @@ const SAVE_MSG = {
     "fail": "Speichern fehlgeschlagen. Bitte versuche es erneut.",
     "intro": "Du stellst gleich eine maßgeschneiderte Reise zusammen. Melde dich an und speichere sie, um sie später wiederzufinden und zu bearbeiten.",
     "resume": "Deine Änderungen bleiben nur erhalten, wenn du angemeldet bist und die Reise speicherst.",
-    "gotIt": "Verstanden"
+    "gotIt": "Verstanden",
+    "pickCountry": "Mit welchem Land möchtest du beginnen?"
   }
 };
 function saveMsg(){ return SAVE_MSG[currentLang] || SAVE_MSG.en; }
@@ -4857,7 +4988,7 @@ async function saveBuilderTrip(){
   const nights = arrondiJours(steps.reduce((n, st) => n + (st.nights || 1), 0));
   const trip = {
     id: resumingTripId || ('custom::' + Date.now()),
-    title: (selectedPlaces[0] && selectedPlaces[0].name ? selectedPlaces[0].name : 'Mon voyage') + ' — ' + steps.length + ' étapes',
+    title: (selectedPlaces[0] && selectedPlaces[0].name ? selectedPlaces[0].name : (T[currentLang] || T.en).myTrip) + ' — ' + steps.length + ' ' + (steps.length > 1 ? (T[currentLang] || T.en).stepMany : (T[currentLang] || T.en).stepOne),
     country: (selectedPlaces[0] && selectedPlaces[0].cc) || '',
     cc: (selectedPlaces[0] && selectedPlaces[0].cc) || '',
     language: currentLang,
@@ -4929,7 +5060,7 @@ function resumeSavedTrip(){
   const applyTrip = (trip) => {
     if (!trip || !Array.isArray(trip.steps) || trip.steps.length === 0) {
       console.warn('[BUILDER] Voyage introuvable ou sans etape : ' + tripId);
-      alert("Ce voyage n'a pas pu être rechargé. Vérifiez que vous êtes bien connecté au même compte.");
+      alert((T[currentLang] || T.en).tripReloadFail);
       return;
     }
     selectedPlaces = trip.steps.map(st => ({
@@ -5142,7 +5273,7 @@ function snapDuration(val) {
 function durationLabel(val) {
   const TXT = T[currentLang] || T.en;
   const unit = val > 1 ? (TXT.days || 'jours') : (TXT.day || 'jour');
-  const num = Number.isInteger(val) ? val : val.toString().replace('.', ',');
+  const num = Number(val).toLocaleString(ortDateLocale());
   return `${num} ${unit}`;
 }
 
@@ -5159,7 +5290,7 @@ function updateItineraryList() {
 
   if (mobileCount) {
     const count = selectedPlaces.length;
-    mobileCount.textContent = count === 0 ? TXT.emptyItinerary : `${count} étape${count > 1 ? 's' : ''}`;
+    mobileCount.textContent = count === 0 ? TXT.emptyItinerary : `${count} ${count > 1 ? TXT.stepMany : TXT.stepOne}`;
   }
 
   if (selectedPlaces.length === 0) {
@@ -5193,7 +5324,7 @@ function updateItineraryList() {
     // Poignée : glisser pour réordonner (recalcul auto des tronçons)
     const drag = document.createElement('span');
     drag.className = 'step-drag';
-    drag.title = 'Glisser pour déplacer';
+    drag.title = (T[currentLang] || T.en).dragToMove;
     drag.textContent = '⠿';
     drag.draggable = true;
     drag.addEventListener('dragstart', (e) => {
@@ -5661,11 +5792,17 @@ function updateTripStats() {
     const leg = legCache.get(key);
     if (leg) { km += leg.km; min += leg.min; }
   }
-  const daysLabel = Number.isInteger(days) ? days : days.toFixed(1).replace('.', ',');
+  const TXT = T[currentLang] || T.en;
+  // Virgule ou point selon la langue (1,5 en francais, 1.5 en anglais)
+  const daysLabel = Number(days.toFixed(1)).toLocaleString(ortDateLocale());
   document.getElementById('tripStatSteps').textContent = nSteps;
   document.getElementById('tripStatDays').textContent = daysLabel;
   document.getElementById('tripStatKm').textContent = km;
   document.getElementById('tripStatDrive').textContent = formatDrive(min);
+  // Libelles traduits (etaient en dur en francais)
+  document.getElementById('tripStatStepsLbl').textContent = nSteps > 1 ? TXT.stepMany : TXT.stepOne;
+  document.getElementById('tripStatDaysLbl').textContent = days > 1 ? TXT.days : TXT.day;
+  document.getElementById('tripStatDriveLbl').textContent = TXT.drivingTime;
 }
 
 
@@ -6077,7 +6214,7 @@ function submitItinerary() {
     
   } catch (e) {
     console.error('❌ Erreur de stockage:', e);
-    alert('Erreur de stockage local. Veuillez réessayer.');
+    alert((T[currentLang] || T.en).storageError);
   }
 }
 
@@ -6128,7 +6265,7 @@ async function submitToCarnet(ctx) {
   try {
     if (!window.ORT_STATE || typeof window.ORT_STATE.saveTrip !== 'function') {
       console.error('❌ ORT_STATE indisponible');
-      alert('Erreur, réessayez.');
+      alert((T[currentLang] || T.en).errorRetry);
       return;
     }
     submitToCarnet.pending = true;
@@ -6142,7 +6279,7 @@ async function submitToCarnet(ctx) {
     const res = await window.ORT_STATE.saveTrip(Object.assign({}, existing || {}, trip));
     if (!res || !res.success || !res.tripId) {
       console.error('❌ Sauvegarde carnet échouée:', res);
-      alert('Erreur, réessayez.');
+      alert((T[currentLang] || T.en).errorRetry);
       return;
     }
     console.log('✅ Carnet sauvegardé, tripId final:', res.tripId, '(', res.storage, ')');
@@ -6155,7 +6292,7 @@ async function submitToCarnet(ctx) {
     window.location.href = `/${langSlug}/custom.html?${params.toString()}`;
   } catch (e) {
     console.error('❌ Erreur envoi carnet:', e);
-    alert('Erreur, réessayez.');
+    alert((T[currentLang] || T.en).errorRetry);
   } finally {
     submitToCarnet.pending = false;
     const confirmBtn = document.getElementById('configConfirm');
@@ -6656,10 +6793,15 @@ function saveVisitEditor(){
   try { showPlacePreview(vePlace); } catch(e){ console.warn('showPlacePreview', e); }
 }
 </script>
+
 <!-- ort-page-tracking-v1 -->
 <script>
 (function(){try{
   if(window.__ortTrackStarted)return; window.__ortTrackStarted=true;
+  /* Rien n'est envoye depuis le site local (tests) ni depuis un appareil marque "ne pas me compter"
+     (ouvrir une page avec ?ort_no_stats=1 pour marquer l'appareil, ?ort_no_stats=0 pour annuler). */
+  var LH=location.hostname||"";if(location.protocol==="file:"||LH==="localhost"||LH==="[::1]"||/^127\./.test(LH)||/^192\.168\./.test(LH)||/^10\./.test(LH))return;
+  try{var NQ=new URLSearchParams(location.search).get("ort_no_stats");if(NQ==="1")localStorage.setItem("ort_no_stats","1");if(NQ==="0")localStorage.removeItem("ort_no_stats");if(localStorage.getItem("ort_no_stats")==="1")return;}catch(e){}
   var openTs=Date.now(),maxScroll=0,sent=false;
   function device(){try{var w=window.innerWidth||0;return (/Mobi|Android|iPhone|iPad|iPod/i.test(navigator.userAgent)||w<=900)?"mobile":"desktop";}catch(e){return "unknown";}}
   function campaign(){try{var p=new URLSearchParams(location.search);var c=p.get("utm_campaign")||p.get("utm_source")||p.get("src")||"";return c?String(c).slice(0,80):"(direct)";}catch(e){return "(direct)";}}

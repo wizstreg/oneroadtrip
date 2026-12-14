@@ -42,7 +42,7 @@
           "slice": 1,
           "region_code": "DK-84",
           "suggested_days": 3,
-          "rating": 9.8,
+          "rating": 10,
           "night": {
             "place_id": "DK::copenhagen",
             "coords": [
@@ -69,7 +69,7 @@
               "visit_duration_min": 90
             },
             {
-              "text": "Christiansborg, il palazzo del parlamento sull'isola di Slotsholmen, è bruciato due volte: nel 1794 durante un ballo di corte quando le candele incendiarono le scenografie, poi nel 1884 durante lavori di ristrutturazione. L'edificio attuale, in granito grigio, fu completato nel 1928. Salite in cima alla torre (106 metri) per una vista a 360° sulla città – è l'unico punto da cui si scorgono insieme il porto, i tetti di rame e i quartieri moderni.",
+              "text": "Christiansborg, il palazzo del parlamento sull'isola di Slotsholmen, è bruciato due volte - nel 1794 durante un ballo di corte, quando alcune candele incendiarono le decorazioni, poi nel 1884 durante lavori di ristrutturazione. L'edificio attuale, in granito grigio, è stato completato nel 1928. Salite fino in cima alla torre (106 metri) per una vista a 360° sulla città, sul porto, sui tetti di rame e sui quartieri moderni.",
               "place_id": "",
               "visit_duration_min": 75
             }
@@ -85,18 +85,20 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "duration": "~1h",
-                "booking": "Partenza dal molo di Nyhavn, diverse compagnie disponibili"
+                "durata": "~1h",
+                "prenotazione": "Partenza dal molo di Nyhavn, diverse compagnie disponibili"
               }
             }
-          ]
+          ],
+          "stay_at": "DK::copenhagen",
+          "stay_nights": 2
         },
         {
           "day": 2,
           "slice": 1,
           "region_code": "DK-84",
           "suggested_days": 3,
-          "rating": 9.8,
+          "rating": 10,
           "night": {
             "place_id": "DK::copenhagen",
             "coords": [
@@ -123,7 +125,7 @@
               "visit_duration_min": 45
             },
             {
-              "text": "Freetown Christiania, quartiere autonomo fondato nel 1971 da squatter in un'ex caserma militare. Circa 900 persone vi vivono secondo le proprie regole. La strada principale, Pusher Street, è l'unica zona del quartiere dove è vietato fotografare. Gli edifici colorati, le botteghe artigiane e gli spazi comunitari ne fanno un luogo a parte.",
+              "text": "Freetown Christiania, quartiere autonomo fondato nel 1971 da occupanti abusivi in un'ex caserma militare. Vi vivono circa 900 persone secondo regole proprie. Gli edifici colorati, i laboratori artigiani e gli spazi comunitari ne fanno un luogo a parte.",
               "place_id": "",
               "visit_duration_min": 60
             }
@@ -134,14 +136,24 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "to_next_leg": {
+            "distance_km": 47,
+            "drive_min": 45,
+            "transport_mode": "car",
+            "road_type": "E47 lungo l Øresund",
+            "method": "corrige-audit",
+            "justification": "Trajet absent : Copenhague-Helsingør par la E47, ou la Strandvejen plus lente, 47 km en trois quarts d heure."
+          },
+          "stay_at": "DK::copenhagen",
+          "stay_nights": 2
         },
         {
           "day": 3,
           "slice": 1,
           "region_code": "DK-84",
           "suggested_days": 0.5,
-          "rating": 8.7,
+          "rating": 8.3,
           "night": {
             "place_id": "DK::helsingor",
             "coords": [
@@ -157,7 +169,7 @@
           },
           "visits": [
             {
-              "text": "Il castello di Frederiksborg a Hillerød, costruito tra il 1602 e il 1620 da Cristiano IV, è il più grande castello rinascimentale della Scandinavia – posato su tre isolotti al centro di un lago. Il re fece demolire la residenza del padre per costruire al suo posto questo palazzo a torri e guglie in mattoni rossi. Un incendio nel 1859 distrusse gran parte degli interni, ma il birraio J. C. Jacobsen (fondatore di Carlsberg) finanziò il restauro. Dal 1878 il castello ospita il Museo di Storia Nazionale della Danimarca: 500 anni di storia attraverso ritratti reali, arazzi e mobili d'epoca. La cappella del 1617 sopravvisse alle fiamme e rimane il luogo di incoronazione dei re danesi.",
+              "text": "Il castello di Frederiksborg a Hillerød (circa 25 km da Helsingør, 30 minuti di strada), costruito tra il 1602 e il 1620 da Cristiano IV, è il più grande castello rinascimentale della Scandinavia - adagiato su tre isolotti in mezzo a un lago. Il re fece demolire il maniero del padre per costruire al suo posto questo palazzo in mattoni rossi con torri e guglie. Un incendio nel 1859 distrusse gran parte degli interni, ma il birraio J. C. Jacobsen (fondatore della Carlsberg) finanziò il restauro. Dal 1878 il castello ospita il Museo di Storia Nazionale della Danimarca: 500 anni di storia attraverso ritratti reali, arazzi e arredi d'epoca. La cappella del 1617 sopravvisse al fuoco e resta il luogo di consacrazione dei re danesi.",
               "place_id": "",
               "visit_duration_min": 90
             },
@@ -174,25 +186,27 @@
           ],
           "activities": [
             {
-              "text": "Passeggiata sui bastioni di Kronborg con vista sullo stretto dell'Øresund e sulla costa svedese. In estate, compagnie internazionali tra cui la Royal Shakespeare Company rappresentano Amleto all'aperto davanti al castello.",
+              "text": "Passeggiata sui bastioni di Kronborg con vista sullo stretto di Øresund e sulla costa svedese. Ad agosto, il festival Shakespeare di HamletScenen presenta spettacoli all'aperto davanti al castello, messi in scena da compagnie danesi e internazionali.",
               "place_id": "",
               "activity_duration_min": 30
             }
           ],
           "to_next_leg": {
-            "distance_km": 65,
-            "drive_min": 50,
+            "distance_km": 72,
+            "drive_min": 60,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::copenhagen",
+          "stay_nights": 0
         },
         {
           "day": 4,
           "slice": 1,
           "region_code": "DK-85",
           "suggested_days": 0.5,
-          "rating": 8,
+          "rating": 7.8,
           "night": {
             "place_id": "DK::roskilde",
             "coords": [
@@ -208,7 +222,7 @@
           },
           "visits": [
             {
-              "text": "La cattedrale di Roskilde, iscritta al patrimonio mondiale dell'UNESCO dal 1995. La sua costruzione in mattoni iniziò verso il 1170, facendone la prima cattedrale gotica in mattoni della Scandinavia – una sfida tecnica considerevole per l'epoca. Con le sue volte a 25 metri d'altezza, servì da modello a numerose chiese attorno al Mar Baltico. Quaranta re e regine di Danimarca vi sono sepolti, tra cui Margherita I, la regina che unificò i tre regni scandinavi nel XIV secolo. La tomba della regina Margherita II (deceduta nel 2025) è già allestita.",
+              "text": "La cattedrale di Roskilde, patrimonio mondiale dell'UNESCO dal 1995. La sua costruzione in mattoni iniziò intorno al 1170, facendone la prima cattedrale gotica in mattoni della Scandinavia - una notevole sfida tecnica per l'epoca. Con le sue volte a 25 metri di altezza, servì da modello a numerose chiese intorno al Mar Baltico. Vi sono sepolti quaranta re e regine di Danimarca, tra cui Margherita I, la regina che unificò i tre regni scandinavi nel XIV secolo.",
               "place_id": "",
               "visit_duration_min": 75
             },
@@ -224,8 +238,8 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "duration": "~50 min",
-                "booking": "Sul posto dalle 10h, posti limitati, disponibile maggio-settembre"
+                "durata": "~50 min",
+                "prenotazione": "Sul posto dalle 10h, posti limitati, disponibile maggio-settembre"
               }
             },
             {
@@ -235,19 +249,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 35,
-            "drive_min": 35,
+            "distance_km": 36,
+            "drive_min": 38,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::copenhagen",
+          "stay_nights": 0
         },
         {
           "day": 5,
           "slice": 1,
           "region_code": "DK-84",
           "suggested_days": 3,
-          "rating": 9.8,
+          "rating": 10,
           "night": {
             "place_id": "DK::copenhagen",
             "coords": [
@@ -268,7 +284,7 @@
               "visit_duration_min": 90
             },
             {
-              "text": "La Torre Rotonda (Rundetårn), costruita da Cristiano IV tra il 1637 e il 1642. Con i suoi 34,8 metri d'altezza, è il più antico osservatorio astronomico ancora funzionante in Europa. Vi si sale per una rampa a spirale di 209 metri – niente scale – progettata per permettere a un cavallo di trascinare un carro fino in cima. Pietro il Grande di Russia vi salì a cavallo nel 1716.",
+              "text": "La Torre Rotonda (Rundetårn), costruita da Cristiano IV tra il 1637 e il 1642. Con i suoi 34,8 metri d'altezza, è il più antico osservatorio astronomico ancora in piedi in Europa. Vi si sale per una rampa a spirale di 209 metri – niente scale – progettata per permettere a un cavallo di trascinare un carro fino in cima. Pietro il Grande di Russia vi salì a cavallo nel 1716.",
               "place_id": "",
               "visit_duration_min": 45
             }
@@ -279,14 +295,23 @@
               "place_id": "",
               "activity_duration_min": 120
             }
-          ]
+          ],
+          "to_next_leg": {
+            "distance_km": 162,
+            "drive_min": 118,
+            "transport_mode": "car",
+            "road_type": "",
+            "method": "osrm"
+          },
+          "stay_at": "DK::copenhagen",
+          "stay_nights": 1
         },
         {
           "day": 6,
           "slice": 1,
           "region_code": "DK-83",
           "suggested_days": 1,
-          "rating": 7,
+          "rating": 7.3,
           "night": {
             "place_id": "DK::odense",
             "coords": [
@@ -307,7 +332,7 @@
               "visit_duration_min": 90
             },
             {
-              "text": "La cattedrale di San Canuto di Odense (Sankt Knuds Kirke), costruita tra il XIII e il XV secolo in stile gotico tardo. Nella cripta riposano i resti del re Canuto IV, canonizzato nel 1101 dopo essere stato assassinato nella chiesa di Sant'Albano di Odense nel 1086 da contadini rivoltati contro le sue tasse. La pala d'altare in legno dorato del 1521 è considerata uno degli esempi più belli di scultura gotica tarda della Scandinavia.",
+              "text": "La cattedrale di San Canuto di Odense (Sankt Knuds Kirke), costruita tra il XIII e il XV secolo in stile gotico tardo. Nella cripta riposano i resti del re Canuto IV, canonizzato nel 1101 dopo essere stato assassinato nella chiesa di Sant'Albano di Odense nel 1086 da contadini insorti contro le sue tasse. La pala d'altare in legno dorato del 1521 è considerata uno degli esempi più belli di scultura gotica tarda della Scandinavia.",
               "place_id": "",
               "visit_duration_min": 45
             },
@@ -325,24 +350,26 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 95,
-            "drive_min": 75,
+            "distance_km": 105,
+            "drive_min": 85,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::odense",
+          "stay_nights": 1
         },
         {
           "day": 7,
           "slice": 1,
           "region_code": "DK-83",
-          "suggested_days": 3,
-          "rating": 9.8,
+          "suggested_days": 1,
+          "rating": 9.2,
           "night": {
-            "place_id": "DK::copenhagen",
+            "place_id": "DK::billund",
             "coords": [
-              55.6761,
-              12.5683
+              55.7247,
+              9.1196
             ],
             "map_keywords": [
               "LEGO House Billund",
@@ -363,11 +390,13 @@
               "place_id": "",
               "activity_duration_min": 360,
               "practical_info": {
-                "duration": "Giornata intera",
-                "booking": "Prenotazione online consigliata in estate"
+                "durata": "Giornata intera",
+                "prenotazione": "Prenotazione online consigliata in estate"
               }
             }
-          ]
+          ],
+          "stay_at": "DK::billund",
+          "stay_nights": 1
         }
       ],
       "segments": [
@@ -419,21 +448,23 @@
         "audience": []
       },
       "seo": {
-        "h1_title": "Danimarca Essenziale: Copenaghen, Kronborg e Roskilde",
+        "h1_title": "Danimarca con bambini in 7 giorni: Copenaghen e LEGOLAND",
         "intro_paragraph": "Due giorni a Copenaghen per Nyhavn, Rosenborg e Tivoli, poi il castello di Amleto a Helsingør, il giardino barocco di Frederiksborg e le cinque navi vichinghe di Roskilde. Un itinerario compatto che concentra il meglio della Danimarca in cinque giorni – con un'estensione Andersen e LEGO per le famiglie.",
-        "seo_hook": "Castelli reali, navi vichinghe e giardini barocchi: un itinerario compatto che concentra il meglio della Danimarca in 5 giorni.",
+        "seo_hook": "Questo itinerario in 7 giorni collega Copenaghen a Billund: Kronborg, le navi vichinghe di Roskilde, Odense di Andersen e LEGO House, tappa per tappa.",
         "featured_list": [
-          "Copenaghen: Nyhavn e i gioielli della corona",
-          "Helsingør: il castello di Amleto patrimonio UNESCO",
-          "Hillerød: giardini barocchi e museo nazionale",
-          "Roskilde: navi vichinghe e cattedrale reale"
+          "Copenaghen: i giardini di Tivoli hanno ispirato Disneyland a Walt Disney",
+          "Helsingør: a Kronborg i re riscuotevano il pedaggio dell'Øresund",
+          "Hillerød: Frederiksborg è il più grande castello rinascimentale nordico",
+          "Roskilde: cinque navi vichinghe affondate verso il 1070 per chiudere il fiordo",
+          "Odense: il museo Andersen firmato Kengo Kuma ha aperto nel 2021",
+          "Billund: la LEGO House espone una fontana di 25 milioni di mattoncini"
         ],
         "places_taglines": {
-          "DK::copenhagen": "Capitale reale vivace tra canali colorati e palazzi rinascimentali",
-          "DK::helsingor": "Città portuale che custodisce il castello di Amleto patrimonio UNESCO",
-          "DK::roskilde": "Antica capitale vichinga dove riposano quaranta re di Danimarca",
-          "DK::odense": "Città natale di Hans Christian Andersen e delle sue celebri fiabe",
-          "DK::billund": "Dove nacque il mattoncino LEGO e il suo parco divertimenti originale"
+          "DK::copenhagen": "La Torre Rotonda si sale per una rampa a spirale, senza scale.",
+          "DK::helsingor": "Ad agosto il festival Shakespeare va in scena davanti al castello.",
+          "DK::roskilde": "Quaranta re e regine di Danimarca riposano nella cattedrale.",
+          "DK::odense": "La cripta di San Canuto conserva i resti di re Canuto IV.",
+          "DK::billund": "LEGOLAND ha aperto nel 1968 accanto alla fabbrica LEGO."
         }
       },
       "seo_keywords": [
@@ -501,7 +532,7 @@
           "slice": 1,
           "region_code": "DK-84",
           "suggested_days": 3,
-          "rating": 9.8,
+          "rating": 10,
           "night": {
             "place_id": "DK::copenhagen",
             "coords": [
@@ -541,19 +572,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 90,
-            "drive_min": 70,
+            "distance_km": 119,
+            "drive_min": 95,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::copenhagen",
+          "stay_nights": 1
         },
         {
           "day": 2,
           "slice": 1,
           "region_code": "DK-85",
           "suggested_days": 0.3,
-          "rating": 4.7,
+          "rating": 7.3,
           "night": {
             "place_id": "DK::stege",
             "coords": [
@@ -569,7 +602,7 @@
           },
           "visits": [
             {
-              "text": "Møns Klint, iscritte al patrimonio mondiale dell'UNESCO nel 2025. Queste falesie di gesso bianco si innalzano a 128 metri sopra il Mar Baltico per 6 chilometri di costa - le più alte della Danimarca e le più spettacolari del Nord Europa dopo le falesie di Étretat. Il gesso è interamente composto da minuscole conchiglie di alghe unicellulari morte 70 milioni di anni fa, durante il Cretaceo. Il mare continua a erodere le falesie, liberando fossili di ricci di mare, belemniti e gigli marini tra i ciottoli della spiaggia. Si scende attraverso 497 gradini fino alla spiaggia dove si possono cercare fossili da soli. I falchi pellegrini, assenti dalla Danimarca per 30 anni, nidificano di nuovo nelle pareti.",
+              "text": "Møns Klint, iscritte nel Patrimonio mondiale dell'UNESCO nel 2025, a circa 20 km da Stege, 20 minuti di strada. Queste scogliere di creta bianca si innalzano per 128 metri sopra il Mar Baltico lungo 6 chilometri di costa - le più alte della Danimarca. La creta è interamente composta da minuscoli gusci di alghe unicellulari morte 70 milioni di anni fa, durante il Cretaceo. Il mare continuava allora a erodere le scogliere, liberando fossili di ricci di mare, belemniti e gigli di mare tra i ciottoli della spiaggia. Si scende per 497 gradini fino alla spiaggia, dove si possono cercare fossili da sé. I falchi pellegrini, assenti dalla Danimarca per 30 anni, vi nidificano di nuovo nelle pareti.",
               "place_id": "",
               "visit_duration_min": 120
             },
@@ -590,26 +623,28 @@
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "distance": "~6 km",
-                "difficulty": "Moderato (dislivello 128m)",
-                "note": "Non avvicinarsi ai bordi non protetti"
+                "distanza": "~6 km",
+                "difficoltà": "Moderato (dislivello 128m)",
+                "nota": "Non avvicinarsi ai bordi non protetti"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 155,
-            "drive_min": 115,
+            "distance_km": 156,
+            "drive_min": 138,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::stege",
+          "stay_nights": 1
         },
         {
           "day": 3,
           "slice": 1,
           "region_code": "DK-83",
           "suggested_days": 1,
-          "rating": 7,
+          "rating": 7.3,
           "night": {
             "place_id": "DK::odense",
             "coords": [
@@ -648,19 +683,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 35,
-            "drive_min": 110,
-            "transport_mode": "car",
-            "road_type": "ferry",
-            "method": "heuristic"
-          }
+            "distance_km": 75,
+            "drive_min": 235,
+            "transport_mode": "ferry",
+            "road_type": "traghetto",
+            "method": "qualifie-ia"
+          },
+          "stay_at": "DK::odense",
+          "stay_nights": 1
         },
         {
           "day": 4,
           "slice": 1,
           "region_code": "DK-83",
           "suggested_days": 0.3,
-          "rating": 6,
+          "rating": 7.2,
           "night": {
             "place_id": "DK::aeroskobing",
             "coords": [
@@ -697,26 +734,28 @@
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
-                "distance": "~40 km ad anello",
-                "difficulty": "Facile",
-                "booking": "Noleggio biciclette al porto di Ærøskøbing"
+                "distanza": "~40 km ad anello",
+                "difficoltà": "Facile",
+                "prenotazione": "Noleggio biciclette al porto di Ærøskøbing"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 130,
-            "drive_min": 175,
-            "transport_mode": "car",
-            "road_type": "ferry",
-            "method": "heuristic"
-          }
+            "distance_km": 150,
+            "drive_min": 300,
+            "transport_mode": "ferry",
+            "road_type": "traghetto",
+            "method": "qualifie-ia"
+          },
+          "stay_at": "DK::aeroskobing",
+          "stay_nights": 1
         },
         {
           "day": 5,
           "slice": 1,
           "region_code": "DK-83",
           "suggested_days": 0.5,
-          "rating": 7,
+          "rating": 6.9,
           "night": {
             "place_id": "DK::ribe",
             "coords": [
@@ -748,30 +787,32 @@
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "duration": "2-3h",
-                "note": "Aperto da aprile a ottobre"
+                "durata": "2-3h",
+                "nota": "Aperto da aprile a ottobre"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 60,
-            "drive_min": 50,
+            "distance_km": 21,
+            "drive_min": 36,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::ribe",
+          "stay_nights": 2
         },
         {
           "day": 6,
           "slice": 1,
           "region_code": "DK-83",
           "suggested_days": 0.5,
-          "rating": 7,
+          "rating": 7.6,
           "night": {
-            "place_id": "DK::ribe",
+            "place_id": "DK::mando",
             "coords": [
-              55.3317,
-              8.7621
+              55.2812,
+              8.5553
             ],
             "map_keywords": [
               "Mandø Island Denmark",
@@ -793,9 +834,9 @@
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
-                "duration": "~3h andata e ritorno",
-                "booking": "Prenotazione obbligatoria - orari sincronizzati con le maree, variabili ogni giorno",
-                "note": "Verificare gli orari del giorno sul sito del trattore-bus prima di partire"
+                "durata": "~3h andata e ritorno",
+                "prenotazione": "Prenotazione obbligatoria - orari sincronizzati con le maree, variabili ogni giorno",
+                "nota": "Verificare gli orari del giorno sul sito del trattore-bus prima di partire"
               }
             },
             {
@@ -803,24 +844,26 @@
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "best_period": "Agosto-ottobre per le grandi concentrazioni di uccelli"
+                "periodo migliore": "Agosto-ottobre per le grandi concentrazioni di uccelli"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 250,
-            "drive_min": 175,
+            "distance_km": 244,
+            "drive_min": 234,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::ribe",
+          "stay_nights": 0
         },
         {
           "day": 7,
           "slice": 1,
           "region_code": "DK-81",
           "suggested_days": 0.3,
-          "rating": 3.6,
+          "rating": 7.5,
           "night": {
             "place_id": "DK::thisted",
             "coords": [
@@ -836,7 +879,7 @@
           },
           "visits": [
             {
-              "text": "La fortezza di Hanstholm, la più grande fortificazione della Seconda Guerra Mondiale nell'Europa settentrionale. Fin dalla notte del 9 aprile 1940, i tedeschi posarono mine nello Skagerrak. La batteria principale comprendeva quattro cannoni da 38 cm (110 tonnellate ciascuno, identici a quelli della Bismarck) con una gittata di 55 km, per chiudere l'accesso al Mar Baltico. Il complesso arrivò a contare fino a 450 bunker. Il Bunkermuseum, installato in un bunker gigante di 2.500 m², ha restaurato gli alloggi dei 90 soldati che vi vivevano. In estate, un treno munizioni su binari stretti circola tra i bunker.",
+              "text": "Oggi scoprite la fortezza di Hanstholm e le dune del parco nazionale di Thy. La sera dormite a Thisted, lì vicino. La fortezza di Hanstholm, la più grande fortificazione della Seconda Guerra Mondiale nell'Europa settentrionale. Fin dalla notte del 9 aprile 1940, i tedeschi posarono mine nello Skagerrak. La batteria principale comprendeva quattro cannoni da 38 cm (110 tonnellate ciascuno, identici a quelli della Bismarck) con una gittata di 55 km, per chiudere l'accesso al Mar Baltico. Il complesso arrivò a contare fino a 450 bunker. Il Bunkermuseum, installato in un bunker gigante di 2.500 m², ha restaurato gli alloggi dei 90 soldati che vi vivevano. In estate, un treno munizioni su binari stretti circola tra i bunker.",
               "place_id": "",
               "visit_duration_min": 120
             },
@@ -848,29 +891,31 @@
           ],
           "activities": [
             {
-              "text": "Escursione nelle dune costiere del parco nazionale di Thy - sentieri segnalati lungo il Mare del Nord, con viste sui frangenti atlantici. Fauna: lontre marine, volpi, cervi, uccelli migratori.",
+              "text": "Escursione tra le dune costiere del parco nazionale di Thy - sentieri segnalati lungo il Mare del Nord, con vista sui cavalloni atlantici. Fauna: volpi, cervi, uccelli migratori.",
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "distance": "Variabile secondo il sentiero scelto (3-10 km)",
-                "difficulty": "Facile a moderato"
+                "distanza": "Variabile secondo il sentiero scelto (3-10 km)",
+                "difficoltà": "Facile a moderato"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 70,
-            "drive_min": 55,
+            "distance_km": 92,
+            "drive_min": 90,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::thisted",
+          "stay_nights": 1
         },
         {
           "day": 8,
           "slice": 1,
           "region_code": "DK-81",
           "suggested_days": 1,
-          "rating": 5.8,
+          "rating": 6.2,
           "night": {
             "place_id": "DK::aalborg",
             "coords": [
@@ -904,12 +949,14 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 45,
-            "drive_min": 135,
-            "transport_mode": "car",
-            "road_type": "ferry",
-            "method": "heuristic"
-          }
+            "distance_km": 98,
+            "drive_min": 257,
+            "transport_mode": "ferry",
+            "road_type": "traghetto",
+            "method": "qualifie-ia"
+          },
+          "stay_at": "DK::aalborg",
+          "stay_nights": 1
         },
         {
           "day": 9,
@@ -948,24 +995,26 @@
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
-                "note": "Traghetto Frederikshavn-Vesterø: 90 min, diverse traversate al giorno, prenotazione consigliata in estate per le auto"
+                "nota": "Traghetto Frederikshavn-Vesterø: 90 min, diverse traversate al giorno, prenotazione consigliata in estate per le auto"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 80,
-            "drive_min": 155,
-            "transport_mode": "car",
-            "road_type": "ferry",
-            "method": "heuristic"
-          }
+            "distance_km": 150,
+            "drive_min": 285,
+            "transport_mode": "ferry",
+            "road_type": "traghetto",
+            "method": "qualifie-ia"
+          },
+          "stay_at": "DK::laeso",
+          "stay_nights": 1
         },
         {
           "day": 10,
           "slice": 1,
           "region_code": "DK-81",
           "suggested_days": 0.3,
-          "rating": 3.6,
+          "rating": 6.3,
           "night": {
             "place_id": "DK::mariager",
             "coords": [
@@ -987,41 +1036,43 @@
               "visit_duration_min": 60
             },
             {
-              "text": "L'Hohøj, il più grande tumulo dell'età del Bronzo in Scandinavia, a 2 km a sud-est di Mariager, su una collina a 110 metri d'altitudine. Il tumulo misura circa 60 metri di diametro e 9 metri d'altezza. Dalla sua sommità, la vista si estende fino al fiordo di Mariager.",
+              "text": "L'Hohøj, il più grande tumulo dell'età del Bronzo della Danimarca, a 2 km a sud-est di Mariager, su una collina a 110 metri di altitudine. Il rilievo misura circa 60 metri di diametro e 9 metri di altezza. Dalla sua sommità la vista arriva fino al fiordo di Mariager.",
               "place_id": "",
               "visit_duration_min": 45
             },
             {
-              "text": "Il fiordo di Mariager, il più lungo dello Jutland con i suoi 35 km di lunghezza, che si addentra nelle terre dal mare di Kattegat. Il battello a vapore a pale Svanen (il Cigno) propone crociere quotidiane sul fiordo in estate.",
+              "text": "Il fiordo di Mariager, il più lungo dello Jutland con i suoi 35 km, che si insinua nell'entroterra dal Kattegat. Il battello turistico Svanen (il Cigno) propone crociere giornaliere sul fiordo in estate.",
               "place_id": "",
               "visit_duration_min": 45
             }
           ],
           "activities": [
             {
-              "text": "Crociera sul fiordo di Mariager a bordo del battello a vapore storico Svanen, costruito nel 1908 - uno dei rari battelli a pale ancora in servizio in Danimarca.",
+              "text": "Crociera sul fiordo di Mariager a bordo del battello turistico Svanen, che fa scalo a Mariager, Bramslev Bakker e Hobro.",
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "duration": "~2h",
-                "note": "Partenza dal porto di Mariager, disponibile in estate"
+                "durata": "~2h",
+                "nota": "Partenza dal porto di Mariager, disponibile in estate"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 90,
-            "drive_min": 70,
+            "distance_km": 99,
+            "drive_min": 74,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::mariager",
+          "stay_nights": 1
         },
         {
           "day": 11,
           "slice": 1,
           "region_code": "DK-82",
           "suggested_days": 0.5,
-          "rating": 4.6,
+          "rating": 5.6,
           "night": {
             "place_id": "DK::silkeborg",
             "coords": [
@@ -1042,7 +1093,7 @@
               "visit_duration_min": 90
             },
             {
-              "text": "I laghi di Silkeborg - il distretto lacustre dello Jutland centrale, dove 40 laghi sono collegati da fiumi in un paesaggio di foreste di faggi e colline di 100 metri. È la regione più selvaggia e meno popolata della Danimarca, chiamata a volte 'le Alpi dello Jutland' - un'esagerazione locale, ma il contrasto con il resto del paese pianeggiante è reale.",
+              "text": "I laghi di Silkeborg - il distretto lacustre dello Jutland centrale, dove 40 laghi sono collegati da fiumi in un paesaggio di faggete e colline di 100 metri. Viene talvolta chiamato «le Alpi dello Jutland» - un'esagerazione locale, ma il contrasto con il resto del paese pianeggiante è reale.",
               "place_id": "",
               "visit_duration_min": 45
             }
@@ -1053,34 +1104,36 @@
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "duration": "2h",
-                "note": "Partenza dal porto di Silkeborg in estate"
+                "durata": "2h",
+                "nota": "Partenza dal porto di Silkeborg in estate"
               }
             },
             {
-              "text": "Escursione o bicicletta nelle foreste e colline di Himmelbjerget ('la montagna del cielo') a 15 km da Silkeborg - punto culminante della regione a 147 metri, con torre di vedetta dell'Ottocento e vista sui laghi.",
+              "text": "Escursione a piedi o in bicicletta tra i boschi e le colline di Himmelbjerget («la montagna del cielo») a 15 km da Silkeborg - vetta a 147 metri, con torre di avvistamento del XIX secolo e vista sui laghi.",
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "distance": "~5 km andata e ritorno dall'imbarcadero",
-                "difficulty": "Facile"
+                "distanza": "~5 km andata e ritorno dall'imbarcadero",
+                "difficoltà": "Facile"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 50,
-            "drive_min": 45,
+            "distance_km": 60,
+            "drive_min": 59,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::silkeborg",
+          "stay_nights": 1
         },
         {
           "day": 12,
           "slice": 1,
           "region_code": "DK-82",
           "suggested_days": 0.5,
-          "rating": 6.4,
+          "rating": 7,
           "night": {
             "place_id": "DK::vejle",
             "coords": [
@@ -1114,19 +1167,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 255,
-            "drive_min": 170,
+            "distance_km": 235,
+            "drive_min": 160,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::vejle",
+          "stay_nights": 1
         },
         {
           "day": 13,
           "slice": 1,
           "region_code": "DK-84",
           "suggested_days": 3,
-          "rating": 9.8,
+          "rating": 10,
           "night": {
             "place_id": "DK::copenhagen",
             "coords": [
@@ -1152,7 +1207,9 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "DK::copenhagen",
+          "stay_nights": 1
         }
       ],
       "segments": [
@@ -1221,27 +1278,29 @@
         "audience": []
       },
       "seo": {
-        "h1_title": "Danimarca Fuori dai Sentieri: Møn, Ærø, Thy, Læsø e Silkeborg",
+        "h1_title": "Danimarca insolita in 13 giorni: Møn, Ærø, Læsø e Mandø",
         "intro_paragraph": "Le falesie di gesso bianco di Møn classificate UNESCO, il villaggio settecentesco intatto di Ærøskøbing, la traversata in trattore-bus verso l'isola di Mandø prima dell'alta marea, i 450 bunker tra le dune di Thy, le case dai tetti d'alghe di Læsø, la città delle rose di Mariager, l'uomo di Tollund morto nel 380 a.C. il cui volto è ancora intatto. Questa Danimarca, gli stranieri quasi non la conoscono.",
-        "seo_hook": "Falesie di gesso UNESCO, tetti d'alghe tricentenari, mummia di 2.400 anni con impronte intatte: la Danimarca fuori dai sentieri svela i suoi tesori.",
+        "seo_hook": "Un on the road di 13 giorni parte da Copenaghen verso Møn, Ærø, Mandø e Læsø: cosa vedere oltre la capitale, tappa per tappa e i tempi di guida.",
         "featured_list": [
-          "Møns Klint: falesie di gesso a 128 metri classificate UNESCO",
-          "Ærøskøbing: il villaggio settecentesco meglio conservato della Danimarca",
-          "Læsø: le uniche case dai tetti di zostera al mondo",
-          "L'uomo di Tollund: la mummia di torbiera meglio conservata al mondo"
+          "Møns Klint: le falesie di gesso si alzano a 128 metri sul Baltico",
+          "Ærøskøbing: ricostruita dopo l'incendio del 1629 e mai più cambiata",
+          "Mandø: il trattore-bus percorre una strada che scompare con la marea",
+          "Læsø: il sale si produce di nuovo con metodi medievali",
+          "Hanstholm: la più grande fortificazione tedesca dell'Europa del Nord",
+          "Silkeborg: l'uomo di Tollund è stato estratto dalla torbiera nel 1950"
         ],
         "places_taglines": {
-          "DK::copenhagen": "Dove i palazzi rinascimentali incontrano i quartieri vivaci di Nørrebro",
-          "DK::stege": "Porta d'ingresso alle falesie di gesso di Møn iscritte al patrimonio mondiale",
-          "DK::odense": "Città natale di Hans Christian Andersen e culla delle sue fiabe",
-          "DK::aeroskobing": "Il borgo settecentesco meglio conservato della Danimarca sulla sua isola senza ponte",
-          "DK::ribe": "La più antica città scandinava con la sua cattedrale romanica del XII secolo",
-          "DK::thisted": "Accesso al parco nazionale di Thy e ai bunker atlantici di Hanstholm",
-          "DK::aalborg": "Città del Limfjord custode del più grande cimitero vichingo di Scandinavia",
-          "DK::laeso": "Isola del Kattegat con case dai tetti d'alghe marine unici al mondo",
-          "DK::mariager": "La città delle rose con le sue viuzze medievali sul più lungo fiordo dello Jutland",
-          "DK::silkeborg": "Capitale dei laghi dello Jutland che custodisce l'uomo di Tollund morto nel 380 a.C.",
-          "DK::vejle": "Città del fiordo boscoso che accoglie il Fjordenhus di Olafur Eliasson nell'acqua"
+          "DK::copenhagen": "Reffen raduna una cinquantina di cucine del mondo in container.",
+          "DK::stege": "Stege conserva la sua porta medievale e le case a graticcio.",
+          "DK::odense": "Andersen nacque nel 1805 in questa piccola casa gialla.",
+          "DK::aeroskobing": "Flaske-Peter costruì qui oltre 1.700 navi in bottiglia.",
+          "DK::ribe": "Fondata verso il 710, Ribe è la più antica città scandinava.",
+          "DK::thisted": "Il primo parco nazionale danese protegge queste dune mobili.",
+          "DK::aalborg": "Lindholm Høje raccoglie 682 tombe vichinghe a nord della città.",
+          "DK::laeso": "Le case di Østerby hanno tetti di alghe unici al mondo.",
+          "DK::mariager": "L'Hohøj è il più grande tumulo dell'età del Bronzo danese.",
+          "DK::silkeborg": "L'Himmelbjerget raggiunge i 147 metri e domina i laghi.",
+          "DK::vejle": "Il Fjordenhus di Olafur Eliasson si erge nelle acque del fiordo."
         }
       },
       "seo_keywords": [
@@ -1312,7 +1371,7 @@
           "slice": 1,
           "region_code": "DK-84",
           "suggested_days": 3,
-          "rating": 9.8,
+          "rating": 10,
           "night": {
             "place_id": "DK::copenhagen",
             "coords": [
@@ -1350,8 +1409,8 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "duration": "~1h",
-                "booking": "Diverse compagnie dalla banchina di Nyhavn"
+                "durata": "~1h",
+                "prenotazione": "Diverse compagnie dalla banchina di Nyhavn"
               }
             }
           ],
@@ -1361,14 +1420,16 @@
             "transport_mode": "car",
             "road_type": "",
             "method": "heuristic"
-          }
+          },
+          "stay_at": "DK::copenhagen",
+          "stay_nights": 2
         },
         {
           "day": 2,
           "slice": 1,
           "region_code": "DK-84",
           "suggested_days": 3,
-          "rating": 9.8,
+          "rating": 10,
           "night": {
             "place_id": "DK::copenhagen",
             "coords": [
@@ -1402,18 +1463,28 @@
           ],
           "activities": [
             {
-              "text": "Passeggiata nei quartieri di Nørrebro e Vesterbro - i veri quartieri di vita dei copenaghensi, con caffè indipendenti, mercati di strada e boutique di designer locali.",
+              "text": "Passeggiata nei quartieri di Nørrebro e Vesterbro - i veri quartieri di vita dei copenaghesi, con caffè indipendenti, mercati di strada e boutique di designer locali.",
               "place_id": "",
               "activity_duration_min": 90
             }
-          ]
+          ],
+          "to_next_leg": {
+            "distance_km": 47,
+            "drive_min": 45,
+            "transport_mode": "car",
+            "road_type": "E47 lungo l Øresund",
+            "method": "corrige-audit",
+            "justification": "Trajet absent : Copenhague-Helsingør par la E47, ou la Strandvejen plus lente, 47 km en trois quarts d heure."
+          },
+          "stay_at": "DK::copenhagen",
+          "stay_nights": 1
         },
         {
           "day": 3,
           "slice": 1,
           "region_code": "DK-84",
           "suggested_days": 0.5,
-          "rating": 8.7,
+          "rating": 8.3,
           "night": {
             "place_id": "DK::helsingor",
             "coords": [
@@ -1429,17 +1500,17 @@
           },
           "visits": [
             {
-              "text": "Il castello di Frederiksborg a Hillerød, costruito tra il 1602 e il 1620 da Cristiano IV - il più grande castello rinascimentale della Scandinavia, posato su tre isolette nel mezzo di un lago. Un incendio nel 1859 distrusse gli interni, ma il birraio J. C. Jacobsen (fondatore di Carlsberg) finanziò il restauro. Dal 1878 ospita il Museo di Storia Nazionale: 500 anni di ritratti reali, arazzi e mobili. La cappella del 1617 sopravvisse al fuoco e rimane il luogo dell'incoronazione dei re danesi.",
+              "text": "Il castello di Frederiksborg a Hillerød, a circa 26 km da Helsingør e 25 minuti d'auto, fu costruito tra il 1602 e il 1620 da Cristiano IV. È il più grande castello rinascimentale della Scandinavia, situato su tre isolotti in mezzo a un lago. Un incendio distrusse gli interni nel 1859, ma il birraio J. C. Jacobsen, fondatore della Carlsberg, finanziò il restauro. Dal 1878 ospita il Museo di Storia Nazionale: 500 anni di ritratti reali, arazzi e mobili. La cappella del 1617 sopravvisse all'incendio e rimane il luogo d'incoronazione dei re danesi.",
               "place_id": "",
               "visit_duration_min": 90
             },
             {
-              "text": "Il giardino barocco di Frederiksborg, creato negli anni 1720 e restaurato fedelmente nel 1996, scende su quattro terrazze verso il lago con una cascata centrale. Le siepi potate formano i monogrammi di quattro sovrani in bosso. Un'illusione ottica: i viali si restringono scendendo per far sembrare il giardino più grande di quanto sia.",
+              "text": "Il giardino barocco di Frederiksborg, a circa 26 km da Helsingør e 25 minuti d'auto, fu creato negli anni 1720 e restaurato fedelmente nel 1996. Scende verso il lago in quattro terrazze con una cascata centrale. Le siepi di carpino potate formano in bosso i monogrammi di quattro sovrani. Un'illusione ottica: i viali si restringono scendendo per far sembrare il giardino più grande di quanto sia.",
               "place_id": "",
               "visit_duration_min": 45
             },
             {
-              "text": "Il castello di Kronborg a Helsingør, patrimonio mondiale dell'UNESCO dal 2000. Nel punto più stretto dell'Øresund - 4 km tra Danimarca e Svezia - i re danesi riscuotevano dal 1420 il 'Sundtoll', tassa imposta a tutte le navi che entravano nel Mar Baltico. Federico II lo trasformò in castello rinascimentale tra il 1574 e il 1585. Un incendio nel 1629 distrusse tutto tranne la cappella; Cristiano IV lo ricostruì. Nel 1658 gli svedesi occuparono e saccheggiarono il castello. Shakespeare probabilmente non visitò mai Kronborg, ma i racconti delle feste stravaganti che vi si tenevano - la grande sala di 62 metri, la più lunga del Nord Europa - attraversarono l'Europa e ispirarono Amleto. Nelle casematte, una statua rappresenta Holger il Danese, leggendario cavaliere destinato a risvegliarsi se la Danimarca è minacciata.",
+              "text": "Il castello di Kronborg a Helsingør è stato dichiarato Patrimonio mondiale dell'UNESCO nel 2000. Nel punto più stretto dell'Øresund, a 4 km tra Danimarca e Svezia, dal 1420 i re danesi riscuotevano il « dazio del Sund », una tassa imposta a tutte le navi dirette nel Mar Baltico. Federico II lo trasformò in castello rinascimentale tra il 1574 e il 1585. Nel 1629 un incendio distrusse tutto tranne la cappella; Cristiano IV lo ricostruì. Nel 1658 gli svedesi occuparono e saccheggiarono il castello. Probabilmente Shakespeare non visitò mai Kronborg, ma i racconti delle feste stravaganti che vi si tenevano, nella grande sala per banchetti rinascimentale lunga 62 metri, attraversarono l'Europa e ispirarono Amleto. Nelle casematte, una statua raffigura Holger il Danese, il leggendario cavaliere che dovrebbe risvegliarsi se la Danimarca fosse minacciata.",
               "place_id": "",
               "visit_duration_min": 90
             }
@@ -1452,19 +1523,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 65,
-            "drive_min": 50,
+            "distance_km": 72,
+            "drive_min": 60,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::copenhagen",
+          "stay_nights": 0
         },
         {
           "day": 4,
           "slice": 1,
           "region_code": "DK-85",
           "suggested_days": 0.5,
-          "rating": 8,
+          "rating": 7.8,
           "night": {
             "place_id": "DK::roskilde",
             "coords": [
@@ -1496,25 +1569,27 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "duration": "~50 min",
-                "booking": "Sul posto dalle 10, maggio-settembre"
+                "durata": "~50 min",
+                "prenotazione": "Sul posto dalle 10, maggio-settembre"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 170,
-            "drive_min": 130,
+            "distance_km": 128,
+            "drive_min": 104,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::roskilde",
+          "stay_nights": 1
         },
         {
           "day": 5,
           "slice": 1,
           "region_code": "DK-83",
           "suggested_days": 1,
-          "rating": 7,
+          "rating": 7.3,
           "night": {
             "place_id": "DK::odense",
             "coords": [
@@ -1553,19 +1628,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 184,
-            "drive_min": 135,
+            "distance_km": 147,
+            "drive_min": 106,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::odense",
+          "stay_nights": 1
         },
         {
           "day": 6,
           "slice": 1,
           "region_code": "DK-82",
           "suggested_days": 1.5,
-          "rating": 7.2,
+          "rating": 7.7,
           "night": {
             "place_id": "DK::aarhus",
             "coords": [
@@ -1598,14 +1675,16 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "DK::aarhus",
+          "stay_nights": 1
         },
         {
           "day": 7,
           "slice": 1,
           "region_code": "DK-82",
           "suggested_days": 1.5,
-          "rating": 7.2,
+          "rating": 7.7,
           "night": {
             "place_id": "DK::aarhus",
             "coords": [
@@ -1645,19 +1724,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 100,
-            "drive_min": 75,
+            "distance_km": 119,
+            "drive_min": 81,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::aarhus",
+          "stay_nights": 1
         },
         {
           "day": 8,
           "slice": 1,
           "region_code": "DK-81",
           "suggested_days": 1,
-          "rating": 5.8,
+          "rating": 6.2,
           "night": {
             "place_id": "DK::aalborg",
             "coords": [
@@ -1674,12 +1755,12 @@
           },
           "visits": [
             {
-              "text": "Lindholm Høje, appena a nord di Aalborg - il più grande cimitero vichingo della Scandinavia, con 682 tombe scavate tra il 400 e il 1000 d.C. Le pietre disposte a forma di scafo di nave segnano le sepolture maschili; le forme più tonde indicano quelle femminili. Le sabbie mobili hanno ricoperto il sito nell'XI secolo preservandolo intatto fino agli scavi del 1952-1958. Il museo adiacente espone due villaggi vichinghi sovrapposti - uno dell'VIII secolo, l'altro dell'XI - e scheletri scoperti sul posto. Monete d'argento arabe testimoniano la rete commerciale che collegava Aalborg al mondo.",
+              "text": "Lindholm Høje, poco a nord di Aalborg, comprende 682 tombe dell'età del ferro germanica e dell'epoca vichinga, realizzate tra il 400 e il 1000 d.C. Le pietre disposte a forma di scafo segnano le sepolture maschili, mentre le forme più arrotondate indicano quelle femminili. La sabbia trasportata dal vento ricoprì il sito nell'XI secolo e lo preservò intatto fino agli scavi del 1952-1958. Il museo adiacente presenta due villaggi vichinghi sovrapposti, uno dell'VIII secolo e l'altro dell'XI, oltre ai reperti rinvenuti sul posto. Monete arabe d'argento testimoniano la rete commerciale che collegava Aalborg al resto del mondo.",
               "place_id": "",
               "visit_duration_min": 90
             },
             {
-              "text": "Il castello di Aalborghus, fortezza rinascimentale costruita tra il 1539 e il 1555 sotto Cristiano III, sulle rive del Limfjord. Una delle poche fortezze medievali ancora in piedi in Danimarca, con i suoi fossati e le sue prigioni sotterranee visitabili con visite guidate.",
+              "text": "Il castello di Aalborghus, fortezza rinascimentale costruita tra il 1539 e il 1555 sotto Cristiano III, sorge sulle rive del Limfjord. Il cortile e i bastioni sono accessibili tutto l'anno; le casematte e le prigioni sotterranee aprono al pubblico in estate.",
               "place_id": "",
               "visit_duration_min": 45
             },
@@ -1697,19 +1778,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 49,
-            "drive_min": 59,
+            "distance_km": 108,
+            "drive_min": 86,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::aalborg",
+          "stay_nights": 1
         },
         {
           "day": 9,
           "slice": 1,
           "region_code": "DK-81",
           "suggested_days": 0.5,
-          "rating": 6.3,
+          "rating": 7.6,
           "night": {
             "place_id": "DK::skagen",
             "coords": [
@@ -1747,25 +1830,27 @@
               "place_id": "",
               "activity_duration_min": 30,
               "practical_info": {
-                "duration": "~30 min andata e ritorno",
-                "booking": "Partenza dal parcheggio di Grenen"
+                "durata": "~30 min andata e ritorno",
+                "prenotazione": "Partenza dal parcheggio di Grenen"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 110,
-            "drive_min": 90,
+            "distance_km": 184,
+            "drive_min": 159,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::skagen",
+          "stay_nights": 1
         },
         {
           "day": 10,
           "slice": 1,
           "region_code": "DK-81",
           "suggested_days": 0.3,
-          "rating": 4.5,
+          "rating": 7.3,
           "night": {
             "place_id": "DK::hanstholm",
             "coords": [
@@ -1793,29 +1878,31 @@
           ],
           "activities": [
             {
-              "text": "Escursione nelle dune del parco nazionale di Thy lungo la costa del Mare del Nord - sentieri segnalati, fauna costiera (lontre marine, caprioli, uccelli migratori).",
+              "text": "Escursione tra le dune del parco nazionale di Thy lungo la costa del Mare del Nord: sentieri segnalati, fauna costiera, caprioli e uccelli migratori.",
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "distance": "Variabile secondo il sentiero scelto",
-                "difficulty": "Facile a moderato"
+                "distanza": "Variabile secondo il sentiero scelto",
+                "difficoltà": "Facile a moderato"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 189,
-            "drive_min": 150,
+            "distance_km": 245,
+            "drive_min": 220,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::hanstholm",
+          "stay_nights": 1
         },
         {
           "day": 11,
           "slice": 1,
           "region_code": "DK-83",
           "suggested_days": 0.5,
-          "rating": 7,
+          "rating": 6.9,
           "night": {
             "place_id": "DK::ribe",
             "coords": [
@@ -1832,7 +1919,7 @@
           },
           "visits": [
             {
-              "text": "Ribe, la città più antica della Scandinavia, fondata verso il 710 come mercato di commercio tra Frisoni e Scandinavi. La cattedrale, la cui costruzione in tufo di Colonia (la pietra mancava localmente) iniziò nel 1110, è il monumento romanico meglio conservato della Danimarca - l'unico a cinque navate. La torre dei Borghesi (Borgertårnet), del XIV secolo, servì da torre di vedetta per la città e, nel 1644, vi issarono cannoni per sparare sulle navi svedesi. Salite i 248 gradini per vedere le paludi del Mare dei Wadden all'orizzonte. La sala da pranzo del re Christoffer I, sepolto qui nel 1259, contiene il più antico sarcofago reale del Nord Europa.",
+              "text": "Ribe, la città più antica della Scandinavia, fu fondata intorno al 710 come mercato commerciale tra Frisoni e Scandinavi. La cattedrale, la cui costruzione in tufo di Colonia, poiché la pietra scarseggiava nella zona, iniziò nel 1110, è il monumento romanico meglio conservato della Danimarca e l'unico a cinque navate. La Torre dei Borghesi, Borgertårnet, del XIV secolo, servì come torre di guardia della città e nel 1644 vi furono issati cannoni per sparare contro le navi svedesi. Salite i 248 gradini per vedere all'orizzonte le paludi del Mare dei Wadden. Il sarcofago del re Cristoforo I, sepolto qui nel 1259, reca la più antica lapide reale dell'Europa settentrionale.",
               "place_id": "",
               "visit_duration_min": 90
             },
@@ -1853,24 +1940,26 @@
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "best_period": "Agosto-ottobre per i voli di piovanelli e avocette"
+                "periodo migliore": "Agosto-ottobre per i voli di piovanelli e avocette"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 75,
-            "drive_min": 55,
+            "distance_km": 83,
+            "drive_min": 70,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::ribe",
+          "stay_nights": 1
         },
         {
           "day": 12,
           "slice": 1,
           "region_code": "DK-83",
           "suggested_days": 0.5,
-          "rating": 6.4,
+          "rating": 7,
           "night": {
             "place_id": "DK::vejle",
             "coords": [
@@ -1891,7 +1980,7 @@
               "visit_duration_min": 45
             },
             {
-              "text": "La chiesa di Vejle (Skt. Nicolai Kirke), costruita nel XIII secolo. In un sarcofago di vetro conservato nella chiesa, si può vedere la mummia della 'donna di Haraldskær', una regina vichinga scoperta in una torbiera nel 1835, morta verso il 490 d.C. - uno dei corpi di torbiera meglio conservati della Danimarca.",
+              "text": "La chiesa di San Nicola a Vejle, Skt. Nicolai Kirke, fu costruita nel XIII secolo. Conserva la bara donata dal re Federico VI per la donna di Haraldskær, scoperta in una torbiera nel 1835 e inizialmente ritenuta una regina vichinga. Il corpo, datato intorno al 490 a.C., non è più esposto nella chiesa dal 2012: oggi si trova al Kulturmuseet di Vejle, nell'ex filanda Spinderihallerne.",
               "place_id": "",
               "visit_duration_min": 45
             }
@@ -1904,19 +1993,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 230,
-            "drive_min": 155,
+            "distance_km": 235,
+            "drive_min": 160,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::vejle",
+          "stay_nights": 1
         },
         {
           "day": 13,
           "slice": 1,
           "region_code": "DK-84",
           "suggested_days": 3,
-          "rating": 9.8,
+          "rating": 10,
           "night": {
             "place_id": "DK::copenhagen",
             "coords": [
@@ -1938,11 +2029,13 @@
           ],
           "activities": [
             {
-              "text": "Esplorazione libera dei quartieri di Vesterbro o Nørrebro - i veri quartieri di vita dei copenaghensi, con caffè, mercati e negozi locali.",
+              "text": "Esplorazione libera dei quartieri di Vesterbro o Nørrebro - i veri quartieri di vita dei copenaghesi, con caffè, mercati e negozi locali.",
               "place_id": "",
               "activity_duration_min": 120
             }
-          ]
+          ],
+          "stay_at": "DK::copenhagen",
+          "stay_nights": 1
         }
       ],
       "segments": [
@@ -2011,26 +2104,28 @@
         "audience": []
       },
       "seo": {
-        "h1_title": "Road Trip in Danimarca: da Copenaghen a Skagen",
+        "h1_title": "Itinerario Danimarca 13 giorni: Copenaghen, Aarhus, Skagen",
         "intro_paragraph": "Copenaghen e i suoi canali, i castelli di Frederiksborg e Kronborg, le navi vichinghe di Roskilde, Odense e Andersen, Aarhus e il suo arcobaleno sui tetti, il cimitero vichingo di Lindholm Høje, Skagen e i suoi pittori impressionisti, i bunker della Seconda Guerra Mondiale nelle dune di Thy, Ribe e i suoi vicoli medievali, Vejle e la sua architettura nel fiordo.",
-        "seo_hook": "Due mari che si scontrano, 700 tombe vichinghe, il castello di Amleto, un arcobaleno sui tetti: la Danimarca sorprende a ogni tappa.",
+        "seo_hook": "L'itinerario attraversa in 13 giorni Copenaghen, Roskilde, Odense, Aarhus e Skagen, con le tappe giorno per giorno e cosa vedere oltre a Copenaghen.",
         "featured_list": [
-          "Copenaghen: gioielli della corona e canali storici",
-          "Kronborg: il castello di Amleto patrimonio UNESCO",
-          "Skagen: pittori impressionisti e confluenza dei due mari",
-          "Hanstholm: la più grande fortezza atlantica del Nord Europa"
+          "Kronborg: il castello di Amleto è patrimonio UNESCO dal 2000",
+          "Roskilde: cinque navi vichinghe furono affondate verso il 1070 nel fiordo",
+          "Aarhus: l'arcobaleno panoramico di Eliasson sul tetto del museo ARoS",
+          "Lindholm Høje: 682 tombe dell'età del ferro e dell'epoca vichinga",
+          "Grenen: il mare del Nord e il Baltico si incontrano sulla punta nord",
+          "Hanstholm: 450 bunker nascosti tra le dune del parco nazionale di Thy"
         ],
         "places_taglines": {
-          "DK::copenhagen": "Dove i palazzi rinascimentali si specchiano nei canali del Seicento",
-          "DK::helsingor": "Porto dello Stretto dove il castello di Amleto veglia sulla Svezia",
-          "DK::roskilde": "Antica capitale vichinga dove quaranta sovrani riposano sotto le volte gotiche",
-          "DK::odense": "Città delle fiabe che ha regalato al mondo Andersen e i suoi sogni",
-          "DK::aarhus": "Dove un arcobaleno circolare trasforma la città in caleidoscopio",
-          "DK::aalborg": "Città del Limfjord che custodisce 682 navi di pietra vichinghe",
-          "DK::skagen": "All'estremo nord dove due mari si scontrano e la luce diventa blu",
-          "DK::hanstholm": "Promontorio atlantico dove 450 bunker dormono tra le dune",
-          "DK::ribe": "La più antica città scandinava con la sua cattedrale romanica",
-          "DK::vejle": "Dove l'architettura di Eliasson galleggia nelle acque del fiordo"
+          "DK::copenhagen": "Prigionieri svedesi scavarono il canale di Nyhavn nel 1671.",
+          "DK::helsingor": "Qui i re danesi riscuotevano il pedaggio dell'Øresund dal 1420.",
+          "DK::roskilde": "Quaranta re e regine riposano nella cattedrale di Roskilde.",
+          "DK::odense": "Andersen nacque qui nel 1805, nella casetta gialla.",
+          "DK::aarhus": "Den Gamle By ricostruisce una città mercantile del 1864, 1927 e 1974.",
+          "DK::aalborg": "La casa Jens Bang risale al 1624 e affaccia sulle vie acciottolate.",
+          "DK::skagen": "I pittori di Skagen si riunivano al Brøndums Hotel.",
+          "DK::hanstholm": "I tedeschi minarono lo Skagerrak nell'aprile del 1940.",
+          "DK::ribe": "Ribe nacque verso il 710 come mercato dei Frisoni.",
+          "DK::vejle": "Il Fjordenhus di Eliasson sorge in parte nelle acque del fiordo."
         }
       },
       "seo_keywords": [
@@ -2055,7 +2150,7 @@
           "Castelli di Frederiksborg (barocco) e Kronborg (Amleto/UNESCO) in un giorno",
           "Cinque navi vichinghe dell'XI secolo al museo di Roskilde",
           "Arcobaleno panoramico di Eliasson sui tetti di ARoS ad Aarhus",
-          "682 tombe vichinghe a Lindholm Høje, il più grande cimitero vichingo della Scandinavia",
+          "682 tombe dell'età del ferro e dell'epoca vichinga a Lindholm Høje",
           "Due mari che si incontrano a Grenen, punta nord della Danimarca",
           "Fortezza di Hanstholm - 450 bunker nelle dune del parco nazionale di Thy",
           "Fjordenhus di Eliasson, una delle sue rare costruzioni architettoniche"
@@ -2100,7 +2195,7 @@
           "slice": 1,
           "region_code": "DK-84",
           "suggested_days": 3,
-          "rating": 9.8,
+          "rating": 10,
           "night": {
             "place_id": "DK::copenhagen",
             "coords": [
@@ -2115,7 +2210,7 @@
           },
           "visits": [
             {
-              "text": "Rosenborg Slot nacque come residenza estiva nel 1606 — Christian IV la preferiva talmente a qualsiasi altra dimora che vi morì nel 1648. Questo palazzo rinascimentale olandese in mattoni rossi custodisce dal 1838 i gioielli della corona danese, conservati nel sotterraneo. Nella sala dei cavalieri, tre leoni d'argento a grandezza naturale sorvegliano i troni d'incoronazione intarsiati con zanne di narvalo. Evitate le code: prenotate il vostro ingresso online, soprattutto a luglio.",
+              "text": "Rosenborg Slot nacque come residenza estiva nel 1606 — Cristiano IV la preferiva talmente a qualsiasi altra dimora che vi morì nel 1648. Questo palazzo rinascimentale olandese in mattoni rossi custodisce dal 1838 i gioielli della corona danese, conservati nel sotterraneo. Nella sala dei cavalieri, tre leoni d'argento a grandezza naturale sorvegliano i troni d'incoronazione intarsiati con zanne di narvalo. Evitate le code: prenotate il vostro ingresso online, soprattutto a luglio.",
               "place_id": "",
               "visit_duration_min": 90
             },
@@ -2130,7 +2225,7 @@
               "visit_duration_min": 60
             },
             {
-              "text": "Salite sulla Rundetårn per dominare i tetti di Copenaghen. Questa torre rotonda costruita nel 1642 da Christian IV è l'osservatorio più antico d'Europa ancora in funzione. Non vi si sale tramite scale ma per una rampa a spirale di 209 metri, abbastanza larga perché uno zar russo la percorse a cavallo secondo la tradizione. La cima offre vista sulla città vecchia e i campanili; il biglietto è modesto.",
+              "text": "Salite sulla Rundetårn per dominare i tetti di Copenaghen. Questa torre rotonda costruita nel 1642 da Cristiano IV è l'osservatorio più antico d'Europa ancora in funzione. Non vi si sale tramite scale ma per una rampa a spirale di 209 metri, abbastanza larga perché uno zar russo la percorse a cavallo secondo la tradizione. La cima offre vista sulla città vecchia e i campanili; il biglietto è modesto.",
               "place_id": "",
               "visit_duration_min": 40
             }
@@ -2141,15 +2236,15 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Salite a bordo a Nyhavn o vicino a Christiansborg; biglietti online meno cari"
+                "consiglio": "Salite a bordo a Nyhavn o vicino a Christiansborg; biglietti online meno cari"
               }
             },
             {
-              "text": "I copenaghenesi lo sanno: i giardini del Re (Kongens Have) attorno a Rosenborg sono il posto dove fare picnic quando fa bel tempo. Gratuiti, aperti tutto l'anno, bordati da roseti e faggi. È anche l'unico posto della capitale dove vedere le guardie reali fare la loro congiunzione a mezzogiorno.",
+              "text": "Gli abitanti di Copenaghen lo sanno: i giardini del Re (Kongens Have) intorno a Rosenborg sono il posto dove fare un picnic quando il tempo è bello. Gratuiti, aperti tutto l'anno, fiancheggiati da roseti e faggi.",
               "place_id": "",
               "activity_duration_min": 45,
               "practical_info": {
-                "tip": "Aperti dall'alba al tramonto, gratuiti"
+                "consiglio": "Aperti dall'alba al tramonto, gratuiti"
               }
             },
             {
@@ -2157,24 +2252,26 @@
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "tip": "Nørrebrogade concentra i migliori indirizzi; evitate venerdì sera se detestare la folla"
+                "consiglio": "Nørrebrogade concentra i migliori indirizzi; evitate venerdì sera se detestare la folla"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 32,
-            "drive_min": 40,
+            "distance_km": 35,
+            "drive_min": 37,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::copenhagen",
+          "stay_nights": 1
         },
         {
           "day": 2,
           "slice": 1,
           "region_code": "DK-84",
           "suggested_days": 0.5,
-          "rating": 8,
+          "rating": 7.8,
           "night": {
             "place_id": "DK::roskilde",
             "coords": [
@@ -2188,7 +2285,7 @@
           },
           "visits": [
             {
-              "text": "Quasi quaranta monarchi riposano sotto le volte gotiche del Roskilde Domkirke — in nessun altro luogo al mondo tanti membri di una stessa famiglia reale sono stati sepolti nello stesso posto. Questa cattedrale in mattoni rossi, classificata UNESCO, fu costruita nel XII secolo e non smise mai di essere ampliata fino al XIX. Le cappelle reali, ciascuna in uno stile diverso, raccontano i quattro secoli di gloria danese. Adulti: circa 70 DKK.",
+              "text": "Quasi quaranta monarchi riposano sotto le volte gotiche della Roskilde Domkirke. Questa cattedrale in mattoni rossi, classificata UNESCO, fu costruita nel XII secolo e continuò a essere ampliata fino al XIX. Le cappelle reali, ciascuna in uno stile diverso, raccontano i quattro secoli di gloria danese. Adulto: circa 70 DKK.",
               "place_id": "",
               "visit_duration_min": 60
             },
@@ -2204,17 +2301,19 @@
               "place_id": "",
               "activity_duration_min": 45,
               "practical_info": {
-                "tip": "Disponibile da maggio a fine settembre, circa 12 €; prenotazione consigliata"
+                "consiglio": "Disponibile da maggio a fine settembre, circa 12 €; prenotazione consigliata"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 82,
-            "drive_min": 75,
+            "distance_km": 67,
+            "drive_min": 60,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::trelleborg",
+          "stay_nights": 0
         },
         {
           "day": 3,
@@ -2251,17 +2350,19 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "I bastioni sono ad accesso libero tutto l'anno; il museo e il villaggio hanno ingresso a pagamento"
+                "consiglio": "I bastioni sono ad accesso libero tutto l'anno; il museo e il villaggio hanno ingresso a pagamento"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 105,
-            "drive_min": 95,
+            "distance_km": 113,
+            "drive_min": 117,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::trelleborg",
+          "stay_nights": 2
         },
         {
           "day": 4,
@@ -2303,7 +2404,7 @@
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "tip": "Caccia ai fossili gratuita; GeoCenter propone anche uscite guidate"
+                "consiglio": "Caccia ai fossili gratuita; GeoCenter propone anche uscite guidate"
               }
             },
             {
@@ -2311,24 +2412,26 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Primo Dark Sky Park di Scandinavia (2017); migliori condizioni da settembre a marzo"
+                "consiglio": "Primo Dark Sky Park di Scandinavia (2017); migliori condizioni da settembre a marzo"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 185,
-            "drive_min": 165,
+            "distance_km": 178,
+            "drive_min": 161,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::mons-klint",
+          "stay_nights": 1
         },
         {
           "day": 5,
           "slice": 1,
           "region_code": "DK-83",
           "suggested_days": 1,
-          "rating": 7,
+          "rating": 7.3,
           "night": {
             "place_id": "DK::odense",
             "coords": [
@@ -2369,7 +2472,7 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Incluso nel biglietto del museo; funziona bene anche senza bambini"
+                "consiglio": "Incluso nel biglietto del museo; funziona bene anche senza bambini"
               }
             },
             {
@@ -2377,7 +2480,7 @@
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "tip": "Storms Pakhus, Filosoffernes Alle 3; aperto tutti i giorni, atmosfera massima giovedì-venerdì sera"
+                "consiglio": "Storms Pakhus, Filosoffernes Alle 3; aperto tutti i giorni, atmosfera massima giovedì-venerdì sera"
               }
             },
             {
@@ -2385,17 +2488,19 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Programma dei concerti su odense-domkirke.dk"
+                "consiglio": "Programma dei concerti su odense-domkirke.dk"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 35,
-            "drive_min": 40,
+            "distance_km": 32,
+            "drive_min": 28,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::odense",
+          "stay_nights": 1
         },
         {
           "day": 6,
@@ -2432,24 +2537,26 @@
               "place_id": "",
               "activity_duration_min": 45,
               "practical_info": {
-                "tip": "Incluso nel biglietto; evitate i giorni di pioggia per la passerella"
+                "consiglio": "Incluso nel biglietto; evitate i giorni di pioggia per la passerella"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 60,
-            "drive_min": 55,
+            "distance_km": 21,
+            "drive_min": 24,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::odense",
+          "stay_nights": 0
         },
         {
           "day": 7,
           "slice": 1,
           "region_code": "DK-83",
           "suggested_days": 0.3,
-          "rating": 4.2,
+          "rating": 5.7,
           "night": {
             "place_id": "DK::faaborg",
             "coords": [
@@ -2479,24 +2586,26 @@
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
-                "tip": "Traghetto da Faaborg Havn; verificate gli orari su aeroe.dk; biciclette a noleggio sull'isola"
+                "consiglio": "Traghetto da Faaborg Havn; verificate gli orari su aeroe.dk; biciclette a noleggio sull'isola"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 120,
-            "drive_min": 105,
+            "distance_km": 155,
+            "drive_min": 127,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::ribe",
+          "stay_nights": 0
         },
         {
           "day": 8,
           "slice": 1,
           "region_code": "DK-83",
           "suggested_days": 0.5,
-          "rating": 7,
+          "rating": 6.9,
           "night": {
             "place_id": "DK::ribe",
             "coords": [
@@ -2515,7 +2624,7 @@
               "visit_duration_min": 60
             },
             {
-              "text": "Il Ribe Vikingecenter a 3 km dal centro è più vivo di un museo — artigiani, guerrieri e mercanti in costume ricreano la vita quotidiana dell'era vichinga (710-980 d.C.). Forgia, tiro con l'arco, banchetti ricostruiti in stagione. Aperto da metà aprile a metà ottobre. Molto più immersivo delle collezioni in vetrina.",
+              "text": "Il Ribe Vikingecenter, a 3 km dal centro, è più vivo di un museo - artigiani, guerrieri e mercanti in costume ricreano la vita quotidiana dell'era vichinga (710-980 d.C.). Forgia, tiro con l'arco, banchetti ricostruiti in stagione. Aperto da fine aprile a metà ottobre. Molto più immersivo delle collezioni in vetrina.",
               "place_id": "",
               "visit_duration_min": 90
             },
@@ -2531,25 +2640,27 @@
               "place_id": "",
               "activity_duration_min": 45,
               "practical_info": {
-                "tip": "Ingresso torre a pagamento; cattedrale libera; giro notturno del guardiano ogni sera d'estate, partenza alle 22"
+                "consiglio": "Ingresso torre a pagamento; cattedrale libera; giro notturno del guardiano ogni sera d'estate, partenza alle 22"
               }
             },
             {
-              "text": "A luglio, il mercato vichingo trasforma la città per un'intera settimana. Diverse centinaia di partecipanti ricostruiti invadono il Vikingecenter e il centro città. Fuori da luglio, i fine settimana da maggio a settembre bastano per vedere animazioni in costume al Vikingecenter.",
+              "text": "A fine aprile e inizio maggio, il mercato vichingo trasforma la città per un'intera settimana. Diverse centinaia di rievocatori invadono il Vikingecenter e il centro città. Al di fuori del mercato, i giorni infrasettimanali da maggio a settembre bastano per vedere animazioni in costume al Vikingecenter.",
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "tip": "Mercato vichingo annuale a luglio; verificate le date esatte su ribevikingecenter.dk"
+                "consiglio": "Mercato vichingo annuale a luglio; verificate le date esatte su ribevikingecenter.dk"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 12,
+            "distance_km": 13,
             "drive_min": 20,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::ribe",
+          "stay_nights": 2
         },
         {
           "day": 9,
@@ -2586,24 +2697,26 @@
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "tip": "Prenotate le escursioni su vadehavscentret.dk; orari calcolati sulle maree"
+                "consiglio": "Prenotate le escursioni su vadehavscentret.dk; orari calcolati sulle maree"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 130,
-            "drive_min": 110,
+            "distance_km": 107,
+            "drive_min": 113,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::ribe",
+          "stay_nights": 0
         },
         {
           "day": 10,
           "slice": 1,
           "region_code": "DK-83",
           "suggested_days": 0.3,
-          "rating": 4.7,
+          "rating": 5.7,
           "night": {
             "place_id": "DK::hvide-sande",
             "coords": [
@@ -2633,17 +2746,19 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Aperto tutto l'anno; piccolo diritto d'ingresso per la salita; parcheggio gratuito nelle vicinanze"
+                "consiglio": "Aperto tutto l'anno; piccolo diritto d'ingresso per la salita; parcheggio gratuito nelle vicinanze"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 95,
-            "drive_min": 85,
+            "distance_km": 250,
+            "drive_min": 225,
             "transport_mode": "car",
-            "road_type": "scenic_road",
-            "method": "heuristic"
-          }
+            "road_type": "strada panoramica",
+            "method": "osrm"
+          },
+          "stay_at": "DK::hvide-sande",
+          "stay_nights": 1
         },
         {
           "day": 11,
@@ -2680,24 +2795,26 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Accesso libero tutto l'anno, salita gratuita; parcheggio a Rubjergvej, 15 min a piedi nella sabbia"
+                "consiglio": "Accesso libero tutto l'anno, salita gratuita; parcheggio a Rubjergvej, 15 min a piedi nella sabbia"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 25,
-            "drive_min": 30,
+            "distance_km": 13,
+            "drive_min": 14,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::lokken",
+          "stay_nights": 0
         },
         {
           "day": 12,
           "slice": 1,
           "region_code": "DK-81",
           "suggested_days": 0.3,
-          "rating": 4.9,
+          "rating": 5.4,
           "night": {
             "place_id": "DK::lokken",
             "coords": [
@@ -2727,24 +2844,26 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Iscrizione SMS per l'arrivo delle barche sul sito di Løkken; acquisto diretto dalla barca"
+                "consiglio": "Iscrizione SMS per l'arrivo delle barche sul sito di Løkken; acquisto diretto dalla barca"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 90,
-            "drive_min": 80,
+            "distance_km": 79,
+            "drive_min": 78,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::lokken",
+          "stay_nights": 1
         },
         {
           "day": 13,
           "slice": 1,
           "region_code": "DK-81",
           "suggested_days": 0.5,
-          "rating": 6.3,
+          "rating": 7.6,
           "night": {
             "place_id": "DK::skagen",
             "coords": [
@@ -2779,7 +2898,7 @@
               "place_id": "",
               "activity_duration_min": 30,
               "practical_info": {
-                "tip": "Sandormen funziona da Pasqua alla settimana 43; solo contanti; prima partenza 10h"
+                "consiglio": "Sandormen funziona da Pasqua alla settimana 43; solo contanti; prima partenza 10h"
               }
             },
             {
@@ -2787,24 +2906,26 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Gallerie aperte di sera in luglio-agosto; luce massima verso le 21 d'estate"
+                "consiglio": "Gallerie aperte di sera in luglio-agosto; luce massima verso le 21 d'estate"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 110,
-            "drive_min": 95,
+            "distance_km": 107,
+            "drive_min": 84,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::skagen",
+          "stay_nights": 1
         },
         {
           "day": 14,
           "slice": 1,
           "region_code": "DK-81",
           "suggested_days": 1,
-          "rating": 5.8,
+          "rating": 6.2,
           "night": {
             "place_id": "DK::aalborg",
             "coords": [
@@ -2840,7 +2961,7 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Concerti al Musikkens Hus più volte a settimana; programma su musikkenshus.dk"
+                "consiglio": "Concerti al Musikkens Hus più volte a settimana; programma su musikkenshus.dk"
               }
             },
             {
@@ -2848,24 +2969,26 @@
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "tip": "Aperto da martedì a domenica; serate animate giovedì-venerdì"
+                "consiglio": "Aperto da martedì a domenica; serate animate giovedì-venerdì"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 30,
-            "drive_min": 30,
+            "distance_km": 59,
+            "drive_min": 43,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::aalborg",
+          "stay_nights": 1
         },
         {
           "day": 15,
           "slice": 1,
           "region_code": "DK-81",
           "suggested_days": 0.3,
-          "rating": 5.9,
+          "rating": 8.4,
           "night": {
             "place_id": "DK::fyrkat",
             "coords": [
@@ -2895,24 +3018,26 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Sentiero gratuito, praticabile tutto l'anno; Viking Farmstead aperto solo in stagione"
+                "consiglio": "Sentiero gratuito, praticabile tutto l'anno; Viking Farmstead aperto solo in stagione"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 95,
-            "drive_min": 80,
+            "distance_km": 67,
+            "drive_min": 52,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::aarhus",
+          "stay_nights": 0
         },
         {
           "day": 16,
           "slice": 1,
           "region_code": "DK-82",
           "suggested_days": 1.5,
-          "rating": 7.2,
+          "rating": 7.7,
           "night": {
             "place_id": "DK::aarhus",
             "coords": [
@@ -2953,7 +3078,7 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Noleggio biciclette elettriche su Aarhus Ø; pista ciclabile continua dal centro città"
+                "consiglio": "Noleggio biciclette elettriche su Aarhus Ø; pista ciclabile continua dal centro città"
               }
             },
             {
@@ -2961,7 +3086,7 @@
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "tip": "Mercato vichingo annuale a Moesgaard, generalmente in luglio; programma su moesgaardmuseum.dk"
+                "consiglio": "Mercato vichingo annuale a Moesgaard, generalmente in luglio; programma su moesgaardmuseum.dk"
               }
             },
             {
@@ -2969,17 +3094,19 @@
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "tip": "Il Quartiere Latino trabocca fino a Graven e Mejlgade; i migliori indirizzi sono tenuti da locali"
+                "consiglio": "Il Quartiere Latino trabocca fino a Graven e Mejlgade; i migliori indirizzi sono tenuti da locali"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 12,
-            "drive_min": 20,
+            "distance_km": 13,
+            "drive_min": 25,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::aarhus",
+          "stay_nights": 2
         },
         {
           "day": 17,
@@ -3012,28 +3139,30 @@
           ],
           "activities": [
             {
-              "text": "Salite sul tetto erboso di Moesgaard per vedere la baia di Aarhus dalle colline di Skåde. La pendenza è abbastanza ripida perché la discesa sia essa stessa un'attrazione. D'inverno dopo una nevicata, i danesi vengono slittino sotto il braccio — comportamento ufficialmente autorizzato dal museo.",
+              "text": "Salite sul tetto erboso di Moesgaard per vedere la baia di Aarhus dalle colline di Skåde. La pendenza è abbastanza ripida perché la discesa sia essa stessa un'attrazione. D'inverno dopo una nevicata, i danesi vengono con lo slittino sotto il braccio — comportamento ufficialmente autorizzato dal museo.",
               "place_id": "",
               "activity_duration_min": 30,
               "practical_info": {
-                "tip": "Accesso al tetto incluso nel biglietto; vista sulla baia di Aarhus con bel tempo"
+                "consiglio": "Accesso al tetto incluso nel biglietto; vista sulla baia di Aarhus con bel tempo"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 45,
-            "drive_min": 45,
+            "distance_km": 56,
+            "drive_min": 53,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::aarhus",
+          "stay_nights": 0
         },
         {
           "day": 18,
           "slice": 1,
           "region_code": "DK-82",
           "suggested_days": 0.5,
-          "rating": 4.6,
+          "rating": 5.6,
           "night": {
             "place_id": "DK::silkeborg",
             "coords": [
@@ -3052,7 +3181,7 @@
               "visit_duration_min": 60
             },
             {
-              "text": "Museum Silkeborg ospita anche la Donna di Elling, ritrovata nella stessa palude dell'uomo di Tollund. I due corpi sono contemporanei. Il museo ripercorre le età della pietra, del bronzo, del ferro e l'era vichinga attraverso collezioni regionali. Anche la cartiera storica di Silkeborg — prima di una lunga serie in Danimarca — è presentata.",
+              "text": "Il Museum Silkeborg ospita anche la Elling Woman, ritrovata nella stessa torbiera dell'uomo di Tollund. I due corpi sono coevi. Il museo ripercorre le età della pietra, del bronzo, del ferro e l'era vichinga attraverso collezioni regionali. È presentata anche la storica cartiera di Silkeborg.",
               "place_id": "",
               "visit_duration_min": 45
             }
@@ -3063,17 +3192,19 @@
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "tip": "Noleggio canoe a partire da 150 DKK circa per 2h; non serve esperienza precedente"
+                "consiglio": "Noleggio canoe a partire da 150 DKK circa per 2h; non serve esperienza precedente"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 60,
-            "drive_min": 55,
+            "distance_km": 59,
+            "drive_min": 57,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::silkeborg",
+          "stay_nights": 1
         },
         {
           "day": 19,
@@ -3110,24 +3241,26 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Centro d'interpretazione gratuito; pietre accessibili all'aperto tutto l'anno; mercato vichingo in luglio"
+                "consiglio": "Centro d'interpretazione gratuito; pietre accessibili all'aperto tutto l'anno; mercato vichingo in luglio"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 285,
-            "drive_min": 215,
+            "distance_km": 288,
+            "drive_min": 204,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "DK::jelling",
+          "stay_nights": 1
         },
         {
           "day": 20,
           "slice": 1,
           "region_code": "DK-84",
           "suggested_days": 0.5,
-          "rating": 8.7,
+          "rating": 8.3,
           "night": {
             "place_id": "DK::helsingor",
             "coords": [
@@ -3157,10 +3290,12 @@
               "place_id": "",
               "activity_duration_min": 30,
               "practical_info": {
-                "tip": "Biglietto d'ingresso: 135 DKK adulti; incluso nella Copenhagen Card; stazione a 5 min a piedi"
+                "consiglio": "Biglietto d'ingresso: 135 DKK adulti; incluso nella Copenhagen Card; stazione a 5 min a piedi"
               }
             }
-          ]
+          ],
+          "stay_at": "DK::helsingor",
+          "stay_nights": 0
         }
       ],
       "segments": [
@@ -3249,36 +3384,37 @@
         ]
       },
       "seo": {
-        "h1_title": "Gran tour della Danimarca: Selandia, Fionia e Jutland in 14 g",
+        "h1_title": "Itinerario Danimarca 15 giorni: Selandia, Fionia e Jutland",
         "intro_paragraph": "Questo itinerario di 15 giorni attraversa la Danimarca da nord a sud, da Copenaghen alle dune di Rubjerg Knude, passando per le falesie di gesso di Møns Klint, i castelli di Fionia e le fortezze vichinghe dello Jutland. Venti tappe, tre grandi isole, un solo filo conduttore: la storia di un paese che ha inventato tutto tra il IX e il XX secolo.",
-        "seo_hook": "Møns Klint, Jelling UNESCO, ARoS e Grenen: 15 giorni per collegare Copenaghen, Fionia e lo Jutland attraverso i più bei siti della Danimarca.",
+        "seo_hook": "Questo tour in auto attraversa la Danimarca in 15 giorni e 20 tappe: Møns Klint, Egeskov, Ribe, Grenen a Skagen e le pietre di Jelling.",
         "featured_list": [
-          "Møns Klint: falesie di gesso a 128 m, Dark Sky Park dal 2017, fossili gratuiti sulla spiaggia",
-          "Jelling: le pietre runiche di Harald Bluetooth, atto di nascita della Danimarca (UNESCO 1994)",
-          "Grenen a Skagen: due mari visibili da uno stesso punto, bagno vietato per le correnti",
-          "ARoS Aarhus: passerella arcobaleno di 150 m di Olafur Eliasson su un museo fondato nel 1859"
+          "Møns Klint: 497 gradini scendono alla spiaggia dei fossili",
+          "Jelling: due pietre runiche del X secolo, UNESCO dal 1994",
+          "Grenen: lingua di sabbia di 4 km dove Skagerrak incontra Kattegat",
+          "Aarhus: Your Rainbow Panorama misura 150 m di circonferenza sull'ARoS",
+          "Rubjerg Knude: il faro è stato spostato di 70 metri su rotaie nel 2019"
         ],
         "places_taglines": {
-          "DK::copenhague": "Dove torri rinascimentali sorgono accanto a canali che odorano di sale e pane fresco.",
-          "DK::roskilde": "Quaranta re sotto le volte gotiche e cinque drakkar sul fondo del fiordo.",
-          "DK::trelleborg": "Un cerchio perfetto tracciato da Harald nel 980, custode di segreti geometrici vichinghi.",
-          "DK::mons-klint": "Scogliere bianche che sfidano il Baltico da 70 milioni di anni, sotto cieli senza luci.",
-          "DK::odense": "Dove le fiabe prendono forma in un museo che affonda nella terra come un segreto.",
-          "DK::egeskov": "Un castello su pilotis di quercia che emerge dalle acque dal 1554, custode di Bugatti.",
-          "DK::faaborg": "Luce di pittori fioniani catturata nelle tele, campanile pendente che sfida i secoli.",
-          "DK::ribe": "Strade che profumano di IX secolo, guardiano notturno che veglia da 700 anni.",
-          "DK::vadehavscentret": "Dove il mare si ritira e lascia camminare sui fondali tra milioni di ali migratrici.",
-          "DK::hvide-sande": "Un faro costruito sulla memoria di 24 marinai, sospeso fra mare e fiordo.",
-          "DK::rubjerg-knude": "Il faro che viaggia verso la morte annunciata, trascinato dalla sabbia che avanza.",
-          "DK::lokken": "Cinquecento cabine bianche allineate come sentinelle sul confine fra terra e mare del Nord.",
-          "DK::skagen": "Dove due mari si scontrano sotto i piedi e la luce nordica acceca i pittori.",
-          "DK::aalborg": "Dalle tombe vichinghe ai quai firmati Utzon, una città che rinacque dalle ceneri industriali.",
-          "DK::fyrkat": "Cerchio d'erba che comanda il fiordo, sedici case fantasma segnate nella pietra bianca.",
-          "DK::aarhus": "Un arcobaleno di vetro che riscrive il cielo sopra una città di studenti e faggi secolari.",
-          "DK::moesgaard": "Un museo che emerge dalla collina come un tumulo preistorico, pista da slittino d'inverno.",
-          "DK::silkeborg": "Dove un uomo morto nel 400 a.C. vi guarda negli occhi con espressione viva.",
-          "DK::jelling": "Due pietre che partorirono una nazione, un Cristo inciso che abita ogni passaporto danese.",
-          "DK::helsingor": "Dove Amleto contempla l'Øresund e Holger dorme nelle casematte in attesa del risveglio."
+          "DK::aalborg": "L'Utzon Center è l'ultimo edificio progettato da Jørn Utzon.",
+          "DK::aarhus": "La cattedrale Domkirken misura 93 metri, la più lunga della Danimarca.",
+          "DK::copenhagen": "Christian IV amava Rosenborg tanto da morirvi nel 1648.",
+          "DK::egeskov": "Egeskov Slot poggia su pali di quercia fin dal 1554.",
+          "DK::faaborg": "Il campanile pendente di Faaborg suona dal XV secolo.",
+          "DK::fyrkat": "Il sentiero Fyrkatstien copre 2,6 km da Hobro alle mura.",
+          "DK::helsingor": "Le casematte di Kronborg custodiscono la statua di Holger Danske.",
+          "DK::hvide-sande": "Da Lyngvig Fyr si vedono insieme il mare e il fiordo.",
+          "DK::jelling": "Kongernes Jelling racconta la storia dei monumenti vicini.",
+          "DK::lokken": "Circa 500 cabine bianche si allineano sulla sabbia di Løkken.",
+          "DK::moesgaard": "La scala dell'evoluzione scende da Lucy al Medioevo danese.",
+          "DK::mons-klint": "Møn e Nyord hanno ottenuto nel 2017 il primo Dark Sky scandinavo.",
+          "DK::odense": "Due terzi del museo H.C. Andersens Hus affondano sotto terra.",
+          "DK::ribe": "Il Ribe Vikingecenter fa rivivere la città vichinga con artigiani e guerrieri.",
+          "DK::roskilde": "Quasi quaranta monarchi riposano sotto le volte del Roskilde Domkirke.",
+          "DK::rubjerg-knude": "Il faro fu costruito nel 1900 a 200 metri dal ciglio.",
+          "DK::silkeborg": "Il Museum Silkeborg conserva l'uomo di Tollund e la donna di Elling.",
+          "DK::skagen": "I pittori di Skagen catturarono questa luce tra 1880 e 1900.",
+          "DK::trelleborg": "Harald Bluetooth eresse questa fortezza circolare verso il 980.",
+          "DK::vadehavscentret": "Il Vadehavscentret di Dorte Mandrup è stato inaugurato nel 2017."
         }
       },
       "seo_keywords": [

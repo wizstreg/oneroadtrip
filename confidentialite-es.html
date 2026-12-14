@@ -154,19 +154,64 @@
             <h2>9. Cookies</h2>
             <p>El Sitio utiliza cookies y tecnologías similares. Para saber más sobre las cookies utilizadas y gestionar sus preferencias, consulte nuestra <a href="cookies-es.html">Política de Cookies</a>. Ninguna cookie no esencial se instala sin su consentimiento previo.</p>
 
-            <h2>10. Modificaciones</h2>
+            <h2>10. Búsqueda de itinerarios desde ChatGPT</h2>
+            <p>OneRoadTrip ofrece en ChatGPT una herramienta para buscar los itinerarios publicados (dirección técnica: https://www.oneroadtrip.com/mcp). Funciona sin cuenta de OneRoadTrip y solo en modo lectura.</p>
+            <ul>
+                <li><strong>Datos utilizados:</strong> únicamente el destino solicitado (país, región o ciudad), el número de días deseado y el idioma, tal como los transmite ChatGPT. No pedimos su nombre, su dirección de correo electrónico, su identificador de cuenta ni su historial de conversaciones. ChatGPT puede añadir otra información técnica a la solicitud: la herramienta no la utiliza ni la conserva.</li>
+                <li><strong>Finalidad y base jurídica:</strong> buscar entre los itinerarios publicados en el Sitio y devolver hasta cinco resultados (título, duración, etapas, enlaces). Base jurídica: interés legítimo (responder a su solicitud).</li>
+                <li><strong>Conservación:</strong> OneRoadTrip no registra el contenido de estas búsquedas. Los registros técnicos de nuestro proveedor de alojamiento Netlify siguen las reglas de las secciones 3 y 4.</li>
+                <li><strong>Acceso:</strong> la herramienta no tiene acceso a ninguna cuenta, borrador ni viaje privado. Solo devuelve itinerarios públicos.</li>
+                <li><strong>ChatGPT:</strong> sus conversaciones con ChatGPT son tratadas por OpenAI según sus propias normas: <a href="https://openai.com/policies/" target="_blank" rel="noopener">políticas de OpenAI</a>. Para dejar de usar la herramienta, desconecte el plugin OneRoadTrip en los ajustes de ChatGPT.</li>
+            </ul>
+            <p>Se aplican los derechos descritos en la sección 6. Contacto: contact@oneroadtrip.com.</p>
+
+            <h2>11. Modificaciones</h2>
             <p>Podemos modificar esta política en cualquier momento. En caso de cambios sustanciales, podremos informarle por email (si procede) o mediante una notificación visible en el Sitio. La fecha de última actualización se indica a continuación.</p>
 
-            <p class="update-date">Última actualización: Diciembre 2025</p>
+            <p class="update-date">Última actualización: Noviembre 2026</p>
         </div>
     </div>
     <footer>
         <p>© 2025 OneRoadTrip – <a href="https://www.oneroadtrip.com">www.oneroadtrip.com</a> | <a href="cgu-es.html">Términos</a> | <a href="cookies-es.html">Cookies</a></p>
     </footer>
+
+
+
+<!-- ort-credits-photos-v1 -->
+<style>#ort-credits{max-width:1100px;margin:24px auto;padding:12px 16px;font:12px/1.5 system-ui,sans-serif;color:#666}#ort-credits h2{font-size:13px;margin:0 0 6px;color:#444}#ort-credits ul{margin:0;padding:0;list-style:none}#ort-credits a{color:#666}.ort-ia-wrap{position:relative}.ort-ia-badge{position:absolute;left:8px;bottom:8px;z-index:5;background:rgba(0,0,0,.65);color:#fff;font:600 11px/1.2 system-ui,sans-serif;padding:3px 7px;border-radius:4px;pointer-events:none}</style>
+<section id="ort-credits" data-lang="es" hidden><h2>Créditos de las fotos</h2><ul></ul></section>
+<script>
+(function(){try{
+  var T={"titre":"Créditos de las fotos","modif":"recortada y convertida","source":"fuente","par":"por","ia":"No hay ninguna foto bonita libre de derechos para este lugar. Hemos utilizado una IA para ofrecerle una imagen lo más fiel posible a lo que descubrirá. No es una fotografía.","badge":"Imagen IA"},box=document.getElementById("ort-credits");if(!box)return;var ul=box.querySelector("ul");
+  var RE=/photos\.oneroadtrip\.com(?:\/|%2F)([A-Za-z0-9_-]+)(?:\/|%2F)([A-Za-z0-9._~-]+?\.(?:webp|jpe?g|png))/i;
+  var faits={},pays={};
+  [].forEach.call(ul.querySelectorAll("li[data-u]"),function(li){faits[li.getAttribute("data-u")]=1;});
+  function e(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+  var IA={};[].forEach.call(ul.querySelectorAll("li[data-ia]"),function(li){IA[li.getAttribute("data-u")]=1;});
+  function badge(el){try{if(el.getAttribute("data-ia-done"))return;el.setAttribute("data-ia-done","1");var p=el.parentNode;if(!p)return;if(getComputedStyle(p).position==="static")p.classList.add("ort-ia-wrap");var b=document.createElement("span");b.className="ort-ia-badge";b.textContent=T.badge;p.appendChild(b);}catch(x){}}
+  function ajoute(u,c){if(faits[u]||!c)return;faits[u]=1;var li=document.createElement("li");li.setAttribute("data-u",u);
+    if(c.ia){IA[u]=1;li.setAttribute("data-ia","1");li.textContent=u.split("/").pop()+" : "+T.ia;ul.appendChild(li);box.hidden=false;return;}
+    var lic=c.licence_url?'<a href="'+e(c.licence_url)+'" rel="license noopener" target="_blank">'+e(c.licence)+'</a>':e(c.licence);
+    var src=c.page?' · <a href="'+e(c.page)+'" rel="noopener" target="_blank">'+T.source+'</a>':"";
+    li.innerHTML=e(u.split("/").pop())+" : "+T.par+" "+e(c.auteur||"?")+", "+lic+src+" · "+T.modif;ul.appendChild(li);box.hidden=false;}
+  function charge(cc,cb){if(pays[cc]){pays[cc].then(cb);return;}pays[cc]=fetch("/credits-photos/"+cc+".json").then(function(r){return r.ok?r.json():{};}).catch(function(){return {};});pays[cc].then(cb);}
+  function voit(s,el){if(!s)return;var m=RE.exec(s);if(!m)return;var u="https://photos.oneroadtrip.com/"+m[1]+"/"+m[2];
+    if(IA[u]){if(el&&el.tagName==="IMG")badge(el);return;}
+    if(faits[u])return;charge(m[1],function(d){ajoute(u,d[m[2]]);if(IA[u]&&el&&el.tagName==="IMG")badge(el);});}
+  function scan(n){try{(n.querySelectorAll?[n].concat([].slice.call(n.querySelectorAll("img,[style]"))):[]).forEach(function(el){if(el.getAttribute){voit(el.getAttribute("src"),el);voit(el.getAttribute("style"),el);}});}catch(x){}}
+  scan(document.body);
+  if(window.MutationObserver)new MutationObserver(function(ms){ms.forEach(function(m){if(m.type==="attributes")scan(m.target);else [].forEach.call(m.addedNodes,scan);});}).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:["src","style"]});
+}catch(e){}})();
+</script>
+<!-- /ort-credits-photos-v1 -->
 <!-- ort-page-tracking-v1 -->
 <script>
 (function(){try{
   if(window.__ortTrackStarted)return; window.__ortTrackStarted=true;
+  /* Rien n'est envoye depuis le site local (tests) ni depuis un appareil marque "ne pas me compter"
+     (ouvrir une page avec ?ort_no_stats=1 pour marquer l'appareil, ?ort_no_stats=0 pour annuler). */
+  var LH=location.hostname||"";if(location.protocol==="file:"||LH==="localhost"||LH==="[::1]"||/^127\./.test(LH)||/^192\.168\./.test(LH)||/^10\./.test(LH))return;
+  try{var NQ=new URLSearchParams(location.search).get("ort_no_stats");if(NQ==="1")localStorage.setItem("ort_no_stats","1");if(NQ==="0")localStorage.removeItem("ort_no_stats");if(localStorage.getItem("ort_no_stats")==="1")return;}catch(e){}
   var openTs=Date.now(),maxScroll=0,sent=false;
   function device(){try{var w=window.innerWidth||0;return (/Mobi|Android|iPhone|iPad|iPod/i.test(navigator.userAgent)||w<=900)?"mobile":"desktop";}catch(e){return "unknown";}}
   function campaign(){try{var p=new URLSearchParams(location.search);var c=p.get("utm_campaign")||p.get("utm_source")||p.get("src")||"";return c?String(c).slice(0,80):"(direct)";}catch(e){return "(direct)";}}

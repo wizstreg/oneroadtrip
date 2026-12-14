@@ -12,9 +12,9 @@
       "dept_code": "CO",
       "dept_name": "Colombie",
       "title": "Circuit Colombie : des Andes aux Caraïbes",
-      "subtitle": "De Bogotá à Carthagène en 14 jours, entre sommets andins, plantations de café, villages colorés et plages caribéennes.",
+      "subtitle": "Ce circuit relie Bogotá à Carthagène en 14 jours, entre sommets andins, plantations de café, villages colorés et plages caribéennes.",
       "notes": "",
-      "climate": "Meilleure période : décembre-mars, saison sèche sur la côte caraïbe (28-32°C) et moins de pluies dans les Andes (12-20°C à Bogota). Évitez octobre-novembre, pluies abondantes partout. Prévoyez vêtements chauds pour Bogota et légers pour Cartagena : écart de 15°C entre montagne et côte.",
+      "climate": "Meilleure période : décembre-mars, saison sèche sur la côte caraïbe (28-32°C) et moins de pluies dans les Andes (12-20°C à Bogota). Évitez octobre et novembre, car les pluies sont alors abondantes partout. Prévoyez vêtements chauds pour Bogota et légers pour Cartagena : écart de 15°C entre montagne et côte.",
       "specialties": [],
       "estimated_days_base": 14,
       "pacing_rules": {
@@ -36,7 +36,7 @@
           "slice": 1,
           "region_code": "CO-DC",
           "suggested_days": 3,
-          "rating": 7.8,
+          "rating": 7.9,
           "night": {
             "place_id": "CO::bogota",
             "coords": [
@@ -74,18 +74,20 @@
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "duration": "~1h30",
+                "durée": "~1h30",
                 "distance": "2 km"
               }
             }
-          ]
+          ],
+          "stay_at": "CO::bogota",
+          "stay_nights": 1
         },
         {
           "day": 2,
           "slice": 1,
           "region_code": "CO-DC",
           "suggested_days": 3,
-          "rating": 7.8,
+          "rating": 7.9,
           "night": {
             "place_id": "CO::bogota",
             "coords": [
@@ -119,19 +121,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 310,
-            "drive_min": 105,
-            "transport_mode": "car",
-            "road_type": "flight",
-            "method": "heuristic"
-          }
+            "distance_km": 166,
+            "drive_min": 194,
+            "transport_mode": "flight",
+            "road_type": "avion",
+            "method": "vol-calcule"
+          },
+          "stay_at": "CO::bogota",
+          "stay_nights": 1
         },
         {
           "day": 3,
           "slice": 1,
           "region_code": "CO-QUI",
           "suggested_days": 0.5,
-          "rating": 6.9,
+          "rating": 7,
           "night": {
             "place_id": "CO::salento",
             "coords": [
@@ -164,18 +168,20 @@
           ],
           "activities": [
             {
-              "text": "En fin d'après-midi, jouez une partie de tejo sur la place du village : ce jeu colombien consiste à lancer des disques métalliques vers une mèche de poudre enfouie dans l'argile. Au contact du disque, la mèche explose avec un bruit sec - un sport national populaire qui se pratique entre amis autour d'une bière.",
+              "text": "En fin d'après-midi, jouez une partie de tejo : ce jeu colombien consiste à lancer des disques métalliques vers une mèche de poudre enfouie dans l'argile. Au contact du disque, la mèche explose avec un bruit sec - un sport national populaire qui se pratique entre amis autour d'une bière.",
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "CO::salento",
+          "stay_nights": 1
         },
         {
           "day": 4,
           "slice": 1,
           "region_code": "CO-QUI",
           "suggested_days": 0.5,
-          "rating": 6.9,
+          "rating": 7,
           "night": {
             "place_id": "CO::salento",
             "coords": [
@@ -208,19 +214,21 @@
               "activity_duration_min": 300,
               "practical_info": {
                 "distance": "12 km",
-                "duration": "~5h",
-                "difficulty": "Modérée",
+                "durée": "~5h",
+                "difficulté": "Modérée",
                 "dénivelé": "~500 m"
               }
             }
-          ]
+          ],
+          "stay_at": "CO::salento",
+          "stay_nights": 1
         },
         {
           "day": 5,
           "slice": 1,
           "region_code": "CO-QUI",
           "suggested_days": 0.5,
-          "rating": 6.9,
+          "rating": 7,
           "night": {
             "place_id": "CO::salento",
             "coords": [
@@ -234,36 +242,38 @@
           },
           "visits": [
             {
-              "text": "Les fincas caféières autour de Salento ouvrent leurs portes aux visiteurs. La visite d'une plantation permet de suivre toutes les étapes de production du café colombien : cueillette des cerises mûres à la main, dépulpage, fermentation, séchage au soleil sur les « paseras », puis torréfaction. Le Quindío, avec Caldas et Risaralda, forme le « Triangle du café », région qui produit une grande partie du café arabica colombien cultivé entre 1 200 et 1 800 mètres d'altitude.",
+              "text": "Les fincas caféières autour de Salento ouvrent leurs portes aux visiteurs. La visite d'une plantation permet de suivre toutes les étapes de production du café colombien : cueillette des cerises mûres à la main, dépulpage, fermentation, séchage au soleil sur des claies appelées « paseras », puis torréfaction. Le Quindío, avec Caldas et Risaralda, forme le « Triangle du café », région qui produit une grande partie du café arabica colombien cultivé entre 1 200 et 1 800 mètres d'altitude.",
               "place_id": "",
               "visit_duration_min": 90
             }
           ],
           "activities": [
             {
-              "text": "Participez à une dégustation de café dans une finca. Les producteurs locaux expliquent les différences entre les variétés (Castillo, Caturra, Colombia) et les méthodes de préparation. Vous repartez avec la capacité de distinguer les arômes d'un café lavé d'un café honey.",
+              "text": "Participez à une dégustation de café dans une finca. Les producteurs locaux expliquent les différences entre les variétés (Castillo, Caturra, Colombia) et les méthodes de préparation. Vous repartez capable de distinguer les arômes d'un café lavé, dont le mucilage est retiré avant le séchage, de ceux d'un café honey, séché avec une partie de son mucilage.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "duration": "~2h",
-                "booking": "Réservation recommandée"
+                "durée": "~2h",
+                "réservation": "Il est recommandé de réserver"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 290,
-            "drive_min": 360,
+            "distance_km": 279,
+            "drive_min": 289,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "CO::salento",
+          "stay_nights": 1
         },
         {
           "day": 6,
           "slice": 1,
           "region_code": "CO-ANT",
           "suggested_days": 2,
-          "rating": 5.2,
+          "rating": 8.7,
           "night": {
             "place_id": "CO::medellin",
             "coords": [
@@ -289,17 +299,19 @@
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "duration": "~2h30 avec guide"
+                "durée": "~2h30 avec guide"
               }
             }
-          ]
+          ],
+          "stay_at": "CO::medellin",
+          "stay_nights": 1
         },
         {
           "day": 7,
           "slice": 1,
           "region_code": "CO-ANT",
           "suggested_days": 2,
-          "rating": 5.2,
+          "rating": 8.7,
           "night": {
             "place_id": "CO::medellin",
             "coords": [
@@ -332,25 +344,27 @@
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
-                "duration": "~3h aller-retour",
+                "durée": "~3h aller-retour",
                 "transport": "Métro + Métrocâble ligne L"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 80,
-            "drive_min": 120,
+            "distance_km": 71,
+            "drive_min": 110,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "CO::medellin",
+          "stay_nights": 1
         },
         {
           "day": 8,
           "slice": 1,
           "region_code": "CO-ANT",
           "suggested_days": 1,
-          "rating": 7.1,
+          "rating": 7.4,
           "night": {
             "place_id": "CO::guatape",
             "coords": [
@@ -382,14 +396,16 @@
               "place_id": "",
               "activity_duration_min": 45
             }
-          ]
+          ],
+          "stay_at": "CO::guatape",
+          "stay_nights": 1
         },
         {
           "day": 9,
           "slice": 1,
           "region_code": "CO-ANT",
           "suggested_days": 1,
-          "rating": 7.1,
+          "rating": 7.4,
           "night": {
             "place_id": "CO::guatape",
             "coords": [
@@ -416,8 +432,8 @@
               "activity_duration_min": 90,
               "practical_info": {
                 "marches": "740",
-                "duration": "~1h30 aller-retour",
-                "difficulty": "Facile à modérée"
+                "durée": "~1h30 aller-retour",
+                "difficulté": "Facile à modérée"
               }
             },
             {
@@ -425,24 +441,26 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "duration": "~1h"
+                "durée": "~1h"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 500,
-            "drive_min": 360,
-            "transport_mode": "car",
-            "road_type": "flight",
-            "method": "heuristic"
-          }
+            "distance_km": 395,
+            "drive_min": 214,
+            "transport_mode": "flight",
+            "road_type": "avion",
+            "method": "vol-calcule"
+          },
+          "stay_at": "CO::guatape",
+          "stay_nights": 1
         },
         {
           "day": 10,
           "slice": 1,
           "region_code": "CO-SUC",
           "suggested_days": 0.5,
-          "rating": 4.2,
+          "rating": 6.9,
           "night": {
             "place_id": "CO::rincon-del-mar",
             "coords": [
@@ -473,18 +491,20 @@
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "duration": "~1h30",
-                "booking": "Demander à l'hébergement"
+                "durée": "~1h30",
+                "réservation": "Renseignez-vous auprès de votre hébergement"
               }
             }
-          ]
+          ],
+          "stay_at": "CO::rincon-del-mar",
+          "stay_nights": 1
         },
         {
           "day": 11,
           "slice": 1,
           "region_code": "CO-SUC",
           "suggested_days": 0.5,
-          "rating": 4.2,
+          "rating": 6.9,
           "night": {
             "place_id": "CO::rincon-del-mar",
             "coords": [
@@ -506,29 +526,31 @@
           ],
           "activities": [
             {
-              "text": "Prenez une lancha tôt le matin (40 minutes de traversée) pour une journée sur les îles San Bernardo. L'archipel fait partie du Parc Naturel National des Coraux du Rosaire et de San Bernardo, protégé depuis 1977. Arrêt snorkeling sur le récif corallien entre Isla Mucura et Isla Tintipán - cette dernière, la plus grande de l'archipel, est entourée de mangroves et reste largement sauvage. Déjeuner de poisson grillé sur la plage de Mucura.",
+              "text": "Prenez une lancha tôt le matin (40 minutes de traversée) pour une journée sur les îles San Bernardo. L'archipel fait partie du Parc Naturel National des Coraux du Rosaire et de San Bernardo, protégé depuis 1977. Vous ferez un arrêt pour pratiquer le snorkeling sur le récif corallien entre Isla Mucura et Isla Tintipán ; cette dernière, la plus grande de l'archipel, est entourée de mangroves et reste largement sauvage. Vous déjeunerez de poisson grillé sur la plage de Mucura.",
               "place_id": "",
               "activity_duration_min": 360,
               "practical_info": {
-                "duration": "journée entière",
+                "durée": "journée entière",
                 "transport": "Lancha depuis Rincón del Mar (~40 min)"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 150,
-            "drive_min": 150,
+            "distance_km": 124,
+            "drive_min": 143,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "CO::rincon-del-mar",
+          "stay_nights": 1
         },
         {
           "day": 12,
           "slice": 1,
           "region_code": "CO-BOL",
           "suggested_days": 1.5,
-          "rating": 9.9,
+          "rating": 9.6,
           "night": {
             "place_id": "CO::cartagena",
             "coords": [
@@ -567,14 +589,16 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "CO::cartagena",
+          "stay_nights": 1
         },
         {
           "day": 13,
           "slice": 1,
           "region_code": "CO-BOL",
           "suggested_days": 1.5,
-          "rating": 9.9,
+          "rating": 9.6,
           "night": {
             "place_id": "CO::cartagena",
             "coords": [
@@ -590,7 +614,7 @@
           },
           "visits": [
             {
-              "text": "Le Castillo San Felipe de Barajas, perché sur la colline de San Lázaro à 40 mètres au-dessus de la ville, est la plus grande forteresse construite par les Espagnols dans toutes leurs colonies. Un premier poste fortifié existait sur cette colline dès les années 1530 ; le château actuel fut commandé en 1630 et achevé en 1657, puis considérablement étendu en 1762 jusqu'à couvrir toute la colline. Ses murs en zigzag, épais à la base et étroits au sommet, protègent un réseau labyrinthique de tunnels souterrains conçus pour piéger l'ennemi : couloirs étroits, angles morts, échos amplifiant le moindre bruit de pas. En 1741, l'amiral anglais Edward Vernon attaqua avec 186 navires et 27 000 hommes. Le commandant espagnol Blas de Lezo, qui avait déjà perdu un oeil, une jambe et un bras au combat, le repoussa avec seulement 3 600 soldats. La forteresse ne fut jamais prise.",
+              "text": "Le Castillo San Felipe de Barajas, perché sur la colline de San Lázaro à 40 mètres au-dessus de la ville, est la plus grande forteresse construite par les Espagnols dans toutes leurs colonies. Un premier poste fortifié existait sur cette colline dès les années 1530 ; le château actuel fut commandé en 1630 et achevé en 1657, puis considérablement étendu en 1762 jusqu'à couvrir toute la colline. Ses murs en zigzag, épais à la base et étroits au sommet, protègent un réseau labyrinthique de tunnels souterrains conçus pour piéger l'ennemi : couloirs étroits, angles morts, échos amplifiant le moindre bruit de pas. En 1741, l'amiral anglais Edward Vernon attaqua avec 186 navires et 27 000 hommes. Le commandant espagnol Blas de Lezo, qui avait déjà perdu un oeil, une jambe et un bras au combat, le repoussa avec seulement 3 600 soldats.",
               "place_id": "",
               "visit_duration_min": 120
             },
@@ -611,14 +635,16 @@
               "place_id": "",
               "activity_duration_min": 90
             }
-          ]
+          ],
+          "stay_at": "CO::cartagena",
+          "stay_nights": 1
         },
         {
           "day": 14,
           "slice": 1,
           "region_code": "CO-BOL",
           "suggested_days": 1.5,
-          "rating": 9.9,
+          "rating": 9.6,
           "night": {
             "place_id": "CO::cartagena",
             "coords": [
@@ -640,15 +666,17 @@
           ],
           "activities": [
             {
-              "text": "Embarquez pour une journée de snorkeling sur les récifs des Islas del Rosario. Les lanchas partent tôt le matin depuis l'embarcadère de La Bodeguita, dans le quartier de Manga. Possibilité de combiner avec un arrêt à Playa Blanca sur l'île de Barú - une bande de sable blanc face à des eaux translucides. Dernière journée sur la côte Caraïbe avant le vol de retour depuis l'aéroport Rafael Núñez de Carthagène.",
+              "text": "Embarquez pour une journée de snorkeling sur les récifs des Islas del Rosario. Les lanchas partent tôt le matin depuis l'embarcadère de La Bodeguita. Vous pouvez combiner cette sortie avec un arrêt à Playa Blanca, sur l'île de Barú : une bande de sable blanc face à des eaux translucides. Cette dernière journée sur la côte Caraïbe précède le vol de retour depuis l'aéroport Rafael Núñez de Carthagène.",
               "place_id": "",
               "activity_duration_min": 360,
               "practical_info": {
-                "duration": "journée entière",
+                "durée": "journée entière",
                 "transport": "Lancha depuis Carthagène (~1h)"
               }
             }
-          ]
+          ],
+          "stay_at": "CO::cartagena",
+          "stay_nights": 1
         }
       ],
       "segments": [
@@ -722,23 +750,24 @@
         "audience": []
       },
       "seo": {
-        "h1_title": "Circuit Colombie : des Andes aux Caraïbes",
-        "intro_paragraph": "De Bogotá au sommet des Andes, à travers les plantations de café de Salento, les collines colorées de Medellín et Guatapé, jusqu'aux plages de Rincón del Mar et aux remparts de Carthagène des Indes. Un circuit de 14 jours qui traverse la Colombie du sud au nord.",
-        "seo_hook": "De Bogotá à Carthagène en 14 jours, entre sommets andins, plantations de café, villages colorés et plages caribéennes.",
+        "h1_title": "Itinéraire Colombie 2 semaines : Bogotá, Salento, Guatapé",
+        "intro_paragraph": "Ce circuit mène de Bogotá au sommet des Andes, à travers les plantations de café de Salento et les collines colorées de Medellín et Guatapé, jusqu'aux plages de Rincón del Mar et aux remparts de Carthagène des Indes. Un circuit de 14 jours qui traverse la Colombie du sud au nord.",
+        "seo_hook": "Ce road trip de 14 jours relie Bogotá à Carthagène par Salento, Medellín et Guatapé : les étapes jour par jour et les vols intérieurs à prévoir.",
         "featured_list": [
-          "Bogotá : Museo del Oro et Monserrate",
-          "Salento : palmiers géants de la Vallée de Cocora",
-          "Medellín : Comuna 13 et Plaza Botero",
-          "Guatapé : monolithe et lac d'émeraude",
-          "Carthagène : forteresse coloniale des Caraïbes"
+          "Bogotá : le Museo del Oro conserve 34 000 objets en or préhispanique",
+          "Salento : les palmiers à cire de la Vallée de Cocora dépassent 60 mètres",
+          "Medellín : des escalators en plein air desservent la Comuna 13",
+          "Guatapé : 740 marches grimpent au sommet de la Piedra del Peñol",
+          "Rincón del Mar : le plancton bioluminescent s'allume quand on agite l'eau",
+          "Carthagène : les murailles de la vieille ville courent sur 11 km"
         ],
         "places_taglines": {
-          "CO::bogota": "Capitale andine à 2 600 m, entre musées précolombiens et street art",
-          "CO::salento": "Village colonial du Quindío, porte d'entrée des palmiers géants de Cocora",
-          "CO::medellin": "Ville de l'éternel printemps, transformée par l'art et l'innovation",
-          "CO::guatape": "Village aux façades sculptées au pied d'un monolithe de 220 mètres",
-          "CO::rincon-del-mar": "Village de pêcheurs face aux îles coralliennes de San Bernardo",
-          "CO::cartagena": "Cité fortifiée des Caraïbes, port colonial classé par l'UNESCO"
+          "CO::bogota": "Un funiculaire de 1929 monte au Cerro de Monserrate, à 3 152 m.",
+          "CO::salento": "Les jeeps Willys attendent les voyageurs sur la Plaza de Bolívar.",
+          "CO::medellin": "La Plaza Botero expose 23 sculptures en bronze offertes par l'artiste.",
+          "CO::guatape": "Les zócalos peints racontent les métiers ou les histoires des familles.",
+          "CO::rincon-del-mar": "Santa Cruz del Islote réunit 500 habitants sur un seul hectare.",
+          "CO::cartagena": "Le Castillo San Felipe fut la plus grande forteresse coloniale espagnole."
         }
       },
       "seo_keywords": [],
@@ -767,9 +796,9 @@
       "dept_code": "CO",
       "dept_name": "Colombie",
       "title": "Road Trip Colombie : des Andes au Sable",
-      "subtitle": "12 jours de Bogotá à Santa Marta - descente des Andes du centre au sud, entre palmiers géants, statues et tombes précolombiennes, désert rouge et basilique suspendue, puis vol vers la côte Caraïbe pour finir les pieds dans l'eau.",
+      "subtitle": "Ce voyage de 12 jours relie Bogotá à Santa Marta en descendant les Andes du centre au sud, entre palmiers géants, statues et tombes précolombiennes, désert rouge et basilique suspendue. Un vol vous mène ensuite vers la côte Caraïbe pour finir les pieds dans l'eau.",
       "notes": "",
-      "climate": "Meilleure période : décembre-mars (saison sèche), températures de 12 à 28°C dans les Andes, jusqu'à 38°C dans le désert de Tatacoa, 25-32°C sur la côte caraïbe. Évitez avril-mai et octobre-novembre (pluies intenses, routes de montagne boueuses entre Popayan et Las Lajas). Juillet-août : alternative correcte mais pluies ponctuelles.",
+      "climate": "Meilleure période : décembre-mars (saison sèche), températures de 12 à 28°C dans les Andes, jusqu'à 38°C dans le désert de Tatacoa, 25-32°C sur la côte caraïbe. Évitez avril-mai et octobre-novembre (pluies intenses, routes de montagne boueuses entre Popayan et Las Lajas). Juillet-août reste une alternative correcte, même si des pluies ponctuelles peuvent survenir.",
       "specialties": [],
       "estimated_days_base": 12,
       "pacing_rules": {
@@ -791,7 +820,7 @@
           "slice": 1,
           "region_code": "CO-DC",
           "suggested_days": 3,
-          "rating": 7.8,
+          "rating": 7.9,
           "night": {
             "place_id": "CO::bogota",
             "coords": [
@@ -812,7 +841,7 @@
               "visit_duration_min": 75
             },
             {
-              "text": "Sur la Plaza de Bolívar, la Catedral Primada néoclassique occupe le site de la première messe. Autour : le Capitolio Nacional, le Palacio de Justicia, le Palacio Liévano et la Casa de Nariño. La statue de Bolívar trône au centre depuis 1810.",
+              "text": "Sur la Plaza de Bolívar, la Catedral Primada néoclassique occupe le site de la première messe. Autour de la place se trouvent le Capitolio Nacional, le Palacio de Justicia, le Palacio Liévano et la Casa de Nariño. La statue de Bolívar trône au centre depuis 1810.",
               "place_id": "",
               "visit_duration_min": 60
             },
@@ -828,18 +857,20 @@
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "duration": "~1h30",
+                "durée": "~1h30",
                 "distance": "2 km"
               }
             }
-          ]
+          ],
+          "stay_at": "CO::bogota",
+          "stay_nights": 2
         },
         {
           "day": 2,
           "slice": 1,
           "region_code": "CO-DC",
           "suggested_days": 3,
-          "rating": 7.8,
+          "rating": 7.9,
           "night": {
             "place_id": "CO::bogota",
             "coords": [
@@ -873,19 +904,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 310,
-            "drive_min": 105,
-            "transport_mode": "car",
-            "road_type": "flight",
-            "method": "heuristic"
-          }
+            "distance_km": 166,
+            "drive_min": 194,
+            "transport_mode": "flight",
+            "road_type": "avion",
+            "method": "vol-calcule"
+          },
+          "stay_at": "CO::bogota",
+          "stay_nights": 1
         },
         {
           "day": 3,
           "slice": 1,
           "region_code": "CO-QUI",
           "suggested_days": 0.5,
-          "rating": 6.9,
+          "rating": 7,
           "night": {
             "place_id": "CO::salento",
             "coords": [
@@ -917,14 +950,16 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "CO::salento",
+          "stay_nights": 1
         },
         {
           "day": 4,
           "slice": 1,
           "region_code": "CO-QUI",
           "suggested_days": 0.5,
-          "rating": 6.9,
+          "rating": 7,
           "night": {
             "place_id": "CO::salento",
             "coords": [
@@ -957,8 +992,8 @@
               "activity_duration_min": 300,
               "practical_info": {
                 "distance": "12 km",
-                "duration": "~5h",
-                "difficulty": "Modérée",
+                "durée": "~5h",
+                "difficulté": "Modérée",
                 "dénivelé": "~500 m"
               }
             },
@@ -967,18 +1002,20 @@
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "duration": "~2h",
-                "booking": "Réservation recommandée"
+                "durée": "~2h",
+                "réservation": "Réservation recommandée"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 350,
-            "drive_min": 360,
+            "distance_km": 261,
+            "drive_min": 276,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "CO::salento",
+          "stay_nights": 1
         },
         {
           "day": 5,
@@ -1017,25 +1054,27 @@
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "duration": "~1h30",
-                "booking": "Se présenter vers 19h"
+                "durée": "~1h30",
+                "réservation": "Se présenter vers 19h"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 300,
-            "drive_min": 300,
+            "distance_km": 266,
+            "drive_min": 235,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "CO::tatacoa-desert",
+          "stay_nights": 1
         },
         {
           "day": 6,
           "slice": 1,
           "region_code": "CO-HUI",
           "suggested_days": 1,
-          "rating": 8.1,
+          "rating": 8.3,
           "night": {
             "place_id": "CO::san-agustin",
             "coords": [
@@ -1050,25 +1089,27 @@
           },
           "visits": [
             {
-              "text": "Route Villavieja → Neiva → San Agustín (5h via la vallée du Magdalena). Arrivée dans ce village de 30 000 habitants à 1 730 mètres d'altitude, près de la source du Río Magdalena - le plus long fleuve de Colombie (1 528 km). Installation et repos.",
+              "text": "Route Villavieja → Neiva → San Agustín (5h via la vallée du Magdalena). Vous arrivez dans ce village de 30 000 habitants, à 1 730 mètres d'altitude, près de la source du Río Magdalena, le plus long fleuve de Colombie (1 528 km). Installez-vous et reposez-vous.",
               "place_id": "",
               "visit_duration_min": 45
             }
           ],
           "activities": [
             {
-              "text": "Découverte des traditions locales et soirée dansante avec aguardiente au village.",
+              "text": "Découvrez les traditions locales et participez à une soirée dansante au village avec de l'aguardiente.",
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "CO::san-agustin",
+          "stay_nights": 1
         },
         {
           "day": 7,
           "slice": 1,
           "region_code": "CO-HUI",
           "suggested_days": 1,
-          "rating": 8.1,
+          "rating": 8.3,
           "night": {
             "place_id": "CO::san-agustin",
             "coords": [
@@ -1095,12 +1136,12 @@
               "visit_duration_min": 45
             },
             {
-              "text": "La Fuente de Lavapatas, sculptée à même le lit d'un ruisseau, représente des figures humaines, serpents et lézards. L'eau coule encore à travers les canaux taillés il y a plus de mille ans. Découverte en 1937 par José Pérez de Barradas.",
+              "text": "La Fuente de Lavapatas, sculptée à même le lit d'un ruisseau, représente des figures humaines, serpents et lézards. L'eau coule encore à travers les canaux taillés il y a plus de mille ans. Elle a été découverte en 1937 par José Pérez de Barradas.",
               "place_id": "",
               "visit_duration_min": 60
             },
             {
-              "text": "Depuis l'Alto de Lavapatas (1 800 m), la vue s'ouvre sur la vallée du Magdalena. Plusieurs sépultures monumentales à flanc de colline, gardées par des statues aux expressions sévères.",
+              "text": "Depuis l'Alto de Lavapatas (1 800 m), la vue s'ouvre sur la vallée du Magdalena. Plusieurs sépultures monumentales se trouvent à flanc de colline, gardées par des statues aux expressions sévères.",
               "place_id": "",
               "visit_duration_min": 45
             }
@@ -1111,18 +1152,20 @@
               "place_id": "",
               "activity_duration_min": 300,
               "practical_info": {
-                "duration": "~4-5h",
+                "durée": "~4-5h",
                 "distance": "3 km de sentiers"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 180,
-            "drive_min": 300,
+            "distance_km": 198,
+            "drive_min": 194,
             "transport_mode": "car",
-            "road_type": "mountain_pass",
-            "method": "heuristic"
-          }
+            "road_type": "col de montagne",
+            "method": "osrm"
+          },
+          "stay_at": "CO::san-agustin",
+          "stay_nights": 1
         },
         {
           "day": 8,
@@ -1168,25 +1211,27 @@
               "activity_duration_min": 120,
               "practical_info": {
                 "distance": "3,6 km",
-                "duration": "~2h aller-retour",
-                "difficulty": "Modérée (montée raide)"
+                "durée": "~2h aller-retour",
+                "difficulté": "Modérée (montée raide)"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 130,
-            "drive_min": 180,
+            "distance_km": 128,
+            "drive_min": 163,
             "transport_mode": "car",
-            "road_type": "mountain_pass",
-            "method": "heuristic"
-          }
+            "road_type": "col de montagne",
+            "method": "osrm"
+          },
+          "stay_at": "CO::tierradentro",
+          "stay_nights": 1
         },
         {
           "day": 9,
           "slice": 1,
           "region_code": "CO-CAU",
           "suggested_days": 1,
-          "rating": 4.7,
+          "rating": 6.8,
           "night": {
             "place_id": "CO::popayan",
             "coords": [
@@ -1208,7 +1253,7 @@
               "visit_duration_min": 60
             },
             {
-              "text": "Le Parque Caldas porte le nom du savant Francisco José de Caldas, natif de Popayán. Autour : la Catedral Basílica de Nuestra Señora de la Asunción, l'église San Francisco (façade baroque) et la Torre del Reloj surnommée « le nez de Popayán », qui marque le temps depuis le XVIIIe siècle.",
+              "text": "Le Parque Caldas porte le nom du savant Francisco José de Caldas, natif de Popayán. Autour de la place se trouvent la Catedral Basílica de Nuestra Señora de la Asunción, l'église San Francisco (façade baroque) et la Torre del Reloj, surnommée « le nez de Popayán », qui marque le temps depuis le XVIIIe siècle.",
               "place_id": "",
               "visit_duration_min": 90
             },
@@ -1220,25 +1265,27 @@
           ],
           "activities": [
             {
-              "text": "Goûtez aux spécialités de Popayán, seule ville d'Amérique latine « Ville créative de gastronomie » UNESCO : empanadas de pipián (maïs, pomme de terre, sauce d'arachide), carantanta (galette de maïs frite) et aplanchados (pâtisseries croustillantes, patrimoine gastronomique immatériel).",
+              "text": "Goûtez aux spécialités de Popayán, « Ville créative de gastronomie » UNESCO : empanadas de pipián (maïs, pomme de terre, sauce d'arachide), carantanta (galette de maïs frite) et aplanchados (pâtisseries croustillantes, patrimoine gastronomique immatériel).",
               "place_id": "",
               "activity_duration_min": 60
             }
           ],
           "to_next_leg": {
-            "distance_km": 290,
-            "drive_min": 360,
+            "distance_km": 344,
+            "drive_min": 419,
             "transport_mode": "car",
-            "road_type": "mountain_pass",
-            "method": "heuristic"
-          }
+            "road_type": "col de montagne",
+            "method": "osrm"
+          },
+          "stay_at": "CO::popayan",
+          "stay_nights": 1
         },
         {
           "day": 10,
           "slice": 1,
           "region_code": "CO-NAR",
           "suggested_days": 0.3,
-          "rating": 6.8,
+          "rating": 8.7,
           "night": {
             "place_id": "CO::las-lajas",
             "coords": [
@@ -1253,7 +1300,7 @@
           },
           "visits": [
             {
-              "text": "Route Popayán → Ipiales (6h, cols du Nudo de los Pastos). Le Sanctuaire de Las Lajas, à 7 km d'Ipiales dans le canyon de la Guáitara (2 600 m d'altitude), est une basilique néogothique en pierre grise et blanche qui s'élève à 100 mètres au-dessus du fond du canyon, reliée à l'autre versant par un pont de 50 mètres. Construction : 1916-1949 (33 ans), architecte Lucindo Espinosa. Basilique mineure depuis 1954.",
+              "text": "Route Popayán → Ipiales (6h, cols du Nudo de los Pastos). Le Sanctuaire de Las Lajas, à 7 km d'Ipiales dans le canyon de la Guáitara (2 600 m d'altitude), est une basilique néogothique en pierre grise et blanche qui s'élève à 100 mètres au-dessus du fond du canyon, reliée à l'autre versant par un pont de 50 mètres. Sa construction a duré 33 ans, de 1916 à 1949, et son architecte était Lucindo Espinosa. Elle est basilique mineure depuis 1954.",
               "place_id": "",
               "visit_duration_min": 90
             },
@@ -1271,19 +1318,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 900,
-            "drive_min": 180,
-            "transport_mode": "car",
-            "road_type": "flight",
-            "method": "heuristic"
-          }
+            "distance_km": 1245,
+            "drive_min": 287,
+            "transport_mode": "flight",
+            "road_type": "avion",
+            "method": "vol-calcule"
+          },
+          "stay_at": "CO::las-lajas",
+          "stay_nights": 1
         },
         {
           "day": 11,
           "slice": 1,
           "region_code": "CO-MAG",
           "suggested_days": 0.5,
-          "rating": 5.4,
+          "rating": 6.2,
           "night": {
             "place_id": "CO::palomino",
             "coords": [
@@ -1298,7 +1347,7 @@
           },
           "visits": [
             {
-              "text": "Vol Pasto → Santa Marta (avec escale, comptez une demi-journée), puis route vers Palomino (2h). Ce village de 3 900 habitants se trouve entre la mer des Caraïbes et la Sierra Nevada de Santa Marta - chaîne côtière la plus haute du monde, culminant à 5 775 m au Pico Cristóbal Colón à 42 km du rivage. Depuis le pont sur la rivière, par temps clair à l'aube, on aperçoit les sommets enneigés derrière la forêt tropicale.",
+              "text": "Vol Pasto → Santa Marta (avec escale, comptez une demi-journée), puis route vers Palomino (2h). Ce village de 3 900 habitants se trouve entre la mer des Caraïbes et la Sierra Nevada de Santa Marta - chaîne côtière la plus haute du monde, culminant à 5 775 m au Pico Cristóbal Colón à 42 km du rivage. Depuis le pont qui traverse le río Palomino, par temps clair à l'aube, vous apercevez les sommets enneigés derrière la forêt tropicale.",
               "place_id": "",
               "visit_duration_min": 60
             },
@@ -1310,22 +1359,24 @@
           ],
           "activities": [
             {
-              "text": "Descendez la rivière Palomino en tubing : 20 min de moto-taxi, 30 min de marche dans la forêt, puis deux heures sur une chambre à air de camion portée par le courant calme à travers la jungle jusqu'à la plage. Rivière tranquille, pas de rapide - sac étanche et crème solaire indispensables.",
+              "text": "Descendez la rivière Palomino en tubing : 20 min de moto-taxi, 30 min de marche dans la forêt, puis deux heures sur une chambre à air de camion portée par le courant calme à travers la jungle jusqu'à la plage. La rivière est tranquille, sans rapide ; prévoyez un sac étanche et de la crème solaire, indispensables pour cette descente.",
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
-                "duration": "~2h30 (descente seule)",
-                "difficulty": "Facile, savoir nager"
+                "durée": "~2h30 (descente seule)",
+                "difficulté": "Facile, savoir nager"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 50,
-            "drive_min": 120,
+            "distance_km": 89,
+            "drive_min": 84,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "CO::palomino",
+          "stay_nights": 1
         },
         {
           "day": 12,
@@ -1348,27 +1399,29 @@
           },
           "visits": [
             {
-              "text": "Minca, 600 habitants à 580 mètres d'altitude sur les contreforts de la Sierra Nevada, à 20 km de Santa Marta. Capitale écologique de la Colombie : forêts de nuages, plantations de café et cacao, plus de 400 espèces d'oiseaux dont 22 endémiques.",
+              "text": "Minca compte 600 habitants et se trouve à 580 mètres d'altitude sur les contreforts de la Sierra Nevada, à 20 km de Santa Marta. Cette capitale écologique de la Colombie possède des forêts de nuages, des plantations de café et de cacao, et plus de 400 espèces d'oiseaux dont 22 endémiques.",
               "place_id": "",
               "visit_duration_min": 45
             },
             {
-              "text": "Les cascades de Marinka (3,6 km du village, 1h de marche) : deux chutes en pleine jungle. La première alimente un bassin naturel profond. La seconde forme une douche naturelle. Sentier à travers une forêt de fougères arborescentes.",
+              "text": "Les cascades de Marinka se composent de deux chutes en pleine jungle, à 3,6 km du village, soit 1 h de marche. La première alimente un bassin naturel profond. La seconde forme une douche naturelle. Un sentier traverse une forêt de fougères arborescentes.",
               "place_id": "",
               "visit_duration_min": 90
             }
           ],
           "activities": [
             {
-              "text": "Visitez une finca de café sur les hauteurs. Le guide explique la culture à l'ombre (« agua y sombra »), depuis le plant jusqu'à la tasse. Certaines fincas proposent un atelier cacao. Dernier jour avant le vol retour depuis l'aéroport de Santa Marta (1h de route depuis Minca).",
+              "text": "Visitez une finca de café sur les hauteurs. Le guide explique la culture à l'ombre (« agua y sombra »), depuis le plant jusqu'à la tasse. Certaines fincas proposent un atelier cacao. C'est le dernier jour avant le vol retour, au départ de l'aéroport de Santa Marta (1h de route depuis Minca).",
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "duration": "~1h30",
-                "booking": "Se renseigner au village"
+                "durée": "~1h30",
+                "réservation": "Se renseigner au village"
               }
             }
-          ]
+          ],
+          "stay_at": "CO::minca",
+          "stay_nights": 0
         }
       ],
       "segments": [
@@ -1441,28 +1494,27 @@
         "audience": []
       },
       "seo": {
-        "h1_title": "Road Trip Colombie : des Andes au Sable",
-        "intro_paragraph": "De Bogotá à Santa Marta en 12 jours : descente des Andes par les palmiers géants de Cocora, le désert rouge de la Tatacoa, les statues de San Agustín, les tombes peintes de Tierradentro, la ville blanche de Popayán et la basilique suspendue de Las Lajas - puis vol vers la côte Caraïbe pour finir entre jungle et plage à Palomino et Minca.",
-        "seo_hook": "12 jours de Bogotá à Santa Marta : palmiers géants, statues précolombiennes, désert rouge et basilique suspendue, avant la jungle caribéenne.",
+        "h1_title": "Itinéraire Colombie 12 jours : Tatacoa, San Agustín, Minca",
+        "intro_paragraph": "Ce voyage relie Bogotá à Santa Marta en 12 jours, en descendant les Andes par les palmiers géants de Cocora, le désert rouge de la Tatacoa, les statues de San Agustín, les tombes peintes de Tierradentro, la ville blanche de Popayán et la basilique suspendue de Las Lajas. Un vol vous mène ensuite vers la côte Caraïbe pour finir entre jungle et plage à Palomino et Minca.",
+        "seo_hook": "Ce road trip descend les Andes de Bogotá à Santa Marta en 12 jours, étape par étape : Cocora, Tatacoa, San Agustín, Las Lajas, Palomino.",
         "featured_list": [
-          "Bogotá : Museo del Oro et Monserrate à 3 152 m",
-          "Vallée de Cocora : les plus grands palmiers du monde",
-          "Tatacoa : désert rouge et observation des étoiles",
-          "San Agustín : 500 statues précolombiennes UNESCO",
-          "Tierradentro : tombes souterraines peintes UNESCO",
-          "Las Lajas : basilique suspendue dans un canyon",
-          "Palomino : tubing dans la jungle caribéenne"
+          "Vallée de Cocora : les palmiers à cire dépassent 60 mètres",
+          "Tatacoa : les canyons du Cuzco creusent des ravins de 20 mètres",
+          "San Agustín : plus de 500 statues funéraires d'un peuple inconnu",
+          "Tierradentro : 162 hypogées creusés dans le tuf volcanique",
+          "Las Lajas : la basilique s'élève à 100 mètres au-dessus du canyon",
+          "Palomino : deux heures de tubing sur la rivière jusqu'à la plage"
         ],
         "places_taglines": {
-          "CO::bogota": "Capitale andine à 2 600 m, entre musées précolombiens et street art",
-          "CO::salento": "Village colonial du Quindío, porte d'entrée des palmiers géants de Cocora",
-          "CO::tatacoa-desert": "Forêt sèche aux canyons rouges et gris, haut lieu d'astronomie",
-          "CO::san-agustin": "Plus grand ensemble de sculptures mégalithiques d'Amérique du Sud",
-          "CO::tierradentro": "162 tombes souterraines peintes, site UNESCO presque secret",
-          "CO::popayan": "Ville blanche coloniale aux 17 présidents et à la gastronomie UNESCO",
-          "CO::las-lajas": "Basilique néogothique de 1949 suspendue à 100 m dans un canyon andin",
-          "CO::palomino": "Plage caribéenne au pied de la plus haute montagne côtière du monde",
-          "CO::minca": "Village écologique à 580 m dans la forêt de nuages de la Sierra Nevada"
+          "CO::bogota": "Le Museo del Oro conserve 34 000 objets en or préhispaniques.",
+          "CO::salento": "Fondé en 1842, le village aligne des maisons en bahareque.",
+          "CO::tatacoa-desert": "Les observatoires y pointent leurs télescopes vers la Voie lactée.",
+          "CO::san-agustin": "L'eau coule encore dans les canaux de la Fuente de Lavapatas.",
+          "CO::tierradentro": "Le peuple Nasa, descendant des bâtisseurs, vit toujours ici.",
+          "CO::popayan": "La ville blanche a donné 17 présidents à la Colombie.",
+          "CO::las-lajas": "En 1754, Rosa, sourde-muette, aurait retrouvé la parole ici.",
+          "CO::palomino": "L'eau froide de la Sierra Nevada rencontre ici la mer chaude.",
+          "CO::minca": "Ce village de 600 habitants compte plus de 400 espèces d'oiseaux."
         }
       },
       "seo_keywords": [],
@@ -1479,7 +1531,7 @@
           "Les palmiers à cire de 60 m dans la Vallée de Cocora",
           "L'observation des étoiles dans le désert de la Tatacoa",
           "Les 500 statues précolombiennes de San Agustín (UNESCO)",
-          "Les 162 hypogées peints de Tierradentro (UNESCO)",
+          "Les 162 hypogées peints de Tierradentro sont des tombeaux souterrains (UNESCO)",
           "La basilique de Las Lajas suspendue dans un canyon",
           "Le tubing sur la rivière Palomino à travers la jungle"
         ]

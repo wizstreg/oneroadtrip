@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
 <!-- ort-pwa-injected-v1 -->
 <link rel="manifest" href="/manifest.json">
@@ -25,6 +25,29 @@
 
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- ort-home-lang : une page d'accueil par langue.
+     index.html = anglais et adresse par defaut. index-fr.html, index-de.html... = les autres langues,
+     fabriquees a partir de index.html par accueils-par-langue.js (ne pas les modifier a la main).
+     Ici : une adresse en ?lang=xx est renvoyee vers la page d'accueil de cette langue. -->
+<script>
+(function(){
+  try{
+    var LANGS=['fr','en','es','it','pt','ar','nl','de'];
+    var ici=document.documentElement.getAttribute('data-home-lang')||'';
+    var q=new URLSearchParams(location.search);
+    var p=String(q.get('lang')||'').slice(0,2).toLowerCase();
+    if(LANGS.indexOf(p)<0) return;
+    if(p===(ici||'en')) return;                  /* deja sur la bonne page */
+    if(!ici && navigator.onLine===false) return; /* hors ligne : index.html sait s'afficher dans toutes les langues */
+    q.delete('lang');
+    var cible;
+    if(p==='en'){ q.set('lang','en'); cible='index.html'; } else { cible='index-'+p+'.html'; }
+    var reste=q.toString();
+    location.replace(cible+(reste?'?'+reste:'')+location.hash);
+  }catch(e){}
+})();
+</script>
+<!-- /ort-home-lang -->
 <!-- Leaflet (utilisé pour le sélecteur de zone optionnel) -->
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" defer></script>
@@ -36,10 +59,18 @@
 <link rel="apple-touch-icon" sizes="180x180" href="https://www.oneroadtrip.com/apple-touch-icon.png">
 <link rel="shortcut icon" href="https://www.oneroadtrip.com/favicon.ico">
 <link rel="dns-prefetch" href="https://www.googletagmanager.com">
-<title id="pageTitle">OneRoadTrip | 1148+ road trips prêts à l'emploi à personnaliser</title>
-<meta name="description" id="metaDesc" content="Planifiez votre road trip sur mesure : choisissez votre point de départ, votre durée et la zone à explorer. OneRoadTrip génère votre itinéraire parmi 1148+ parcours et 8782+ lieux testés.">
+<title id="pageTitle">Free Road Trip Planner with 1156+ Verified Itineraries | OneRoadTrip</title>
+<meta name="description" id="metaDesc" content="Free road trip planner and itinerary builder: plot your route from one city to another or place by place, or start from 1156+ ready-made routes and 8991+ tested places.">
 <link rel="canonical" id="canonicalLink" href="https://www.oneroadtrip.com/index.html">
 <meta name="robots" content="index, follow">
+<link rel="alternate" hreflang="fr" href="https://www.oneroadtrip.com/index-fr.html">
+<link rel="alternate" hreflang="en" href="https://www.oneroadtrip.com/index.html">
+<link rel="alternate" hreflang="es" href="https://www.oneroadtrip.com/index-es.html">
+<link rel="alternate" hreflang="it" href="https://www.oneroadtrip.com/index-it.html">
+<link rel="alternate" hreflang="pt" href="https://www.oneroadtrip.com/index-pt.html">
+<link rel="alternate" hreflang="ar" href="https://www.oneroadtrip.com/index-ar.html">
+<link rel="alternate" hreflang="nl" href="https://www.oneroadtrip.com/index-nl.html">
+<link rel="alternate" hreflang="de" href="https://www.oneroadtrip.com/index-de.html">
 <link rel="alternate" hreflang="x-default" href="https://www.oneroadtrip.com/index.html">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -226,7 +257,7 @@ h1,h2,h3{line-height:1.2;text-wrap:balance}
 .adv summary::-webkit-details-marker{display:none}
 
 /* ============================================================
-   Chips de filtre (Bestseller, Testé ORT, Créateurs)
+   Chips de filtre (Bestseller, Testé ORT, Créateurs, Spéciaux)
    ============================================================ */
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chip{
@@ -457,6 +488,19 @@ main{padding-block:40px 64px}
 .hero-entry .et span{font-size:12px;color:rgba(255,255,255,.72)}
 .hero-entry .go{margin-left:auto;opacity:.6}
 .hero-entry .go .ico{width:16px;height:16px}
+/* Bandeau defilant des medias (a droite du titre) */
+.heroB-side{display:flex;flex-direction:column;align-items:flex-end;gap:16px;flex:none}
+.press-strip{display:block;width:440px;max-width:100%;color:#fff;text-decoration:none}
+.press-strip .press-lbl{display:block;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:rgba(255,255,255,.7);margin-bottom:7px;text-align:right}
+.press-view{display:block;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.press-track{display:flex;gap:10px;width:max-content;animation:pressRoll 32s linear infinite}
+.press-strip:hover .press-track,.press-strip:focus-visible .press-track{animation-play-state:paused}
+.press-item{flex:none;display:flex;align-items:center;height:36px;padding:0 12px;background:#fff;border-radius:8px;color:#113f7a;font-weight:700;font-size:13px;white-space:nowrap}
+.press-item img{height:24px;width:auto;display:block}
+.press-item.press-fill{padding:0;overflow:hidden}.press-item.press-fill img{height:36px}
+@keyframes pressRoll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.press-track{animation:none}.press-view{overflow-x:auto}}
+@media(max-width:920px){.heroB-side{align-items:flex-start;max-width:none;width:100%}.press-strip{width:100%}.press-strip .press-lbl{text-align:left}}
 .heroB .module{align-self:stretch}
 @media(max-width:920px){
   .heroB .wrap{padding-block:28px}
@@ -533,25 +577,31 @@ main{padding-block:40px 64px}
   <div class="wrap">
     <div class="heroB-top">
       <div class="heroB-copy">
-        <h1 id="heroTitle">5 façons de créer ou trouver votre prochain itinéraire</h1>
-        <p class="lede" id="heroSub"></p>
+        <h1 id="heroTitle">Road trip planner: build or find your itinerary</h1>
+        <p class="lede" id="heroSub">Explore 1,156 verified itineraries in 105 countries. Pick a route and adapt its stops to your pace, or create your own road trip for free, no account needed.</p>
       </div>
-      <div class="heroB-stats">
-        <div class="s"><b id="heroCount">1 148</b><span id="statTripsLabel">road trips</span></div>
-        <div class="s"><b id="statCountries">105</b><span id="statCountriesLabel">pays</span></div>
-        <div class="s"><b id="statPlaces">8 782</b><span id="statPlacesLabel">lieux</span></div>
-        <div class="s"><b id="statVisits">35 753</b><span id="statVisitsLabel">visites</span></div>
-        <div class="s"><b id="statActivities">20 670</b><span id="statActivitiesLabel">activités</span></div>
+      <div class="heroB-side">
+        <a class="press-strip" id="pressStrip" href="/media-en.html" dir="ltr">
+          <span class="press-lbl" id="pressLbl">As featured in</span>
+          <span class="press-view"><span class="press-track"><span class="press-item press-fill"><img src="/assets/news/bandeau/quotidien-du-tourisme.webp" alt="Le Quotidien du Tourisme" height="36" decoding="async"></span><span class="press-item"><img src="/assets/news/bandeau/la-razon.webp" alt="La Razón" height="24" decoding="async"></span><span class="press-item"><img src="/assets/news/bandeau/notebookcheck.webp" alt="Notebookcheck" height="24" decoding="async"></span><span class="press-item"><img src="/assets/news/bandeau/european-purpose.webp" alt="European Purpose" height="24" decoding="async"></span><span class="press-item"><img src="/assets/news/bandeau/infostourisme.webp" alt="InfosTourisme" height="24" decoding="async"></span><span class="press-item"><img src="/assets/news/bandeau/le-petit-journal.webp" alt="Le Petit Journal" height="24" decoding="async"></span><span class="press-item press-fill"><img src="/assets/news/bandeau/boredom-at-work.webp" alt="Boredom at Work" height="36" decoding="async"></span><span class="press-item press-fill" aria-hidden="true"><img src="/assets/news/bandeau/quotidien-du-tourisme.webp" alt="" height="36" decoding="async"></span><span class="press-item" aria-hidden="true"><img src="/assets/news/bandeau/la-razon.webp" alt="" height="24" decoding="async"></span><span class="press-item" aria-hidden="true"><img src="/assets/news/bandeau/notebookcheck.webp" alt="" height="24" decoding="async"></span><span class="press-item" aria-hidden="true"><img src="/assets/news/bandeau/european-purpose.webp" alt="" height="24" decoding="async"></span><span class="press-item" aria-hidden="true"><img src="/assets/news/bandeau/infostourisme.webp" alt="" height="24" decoding="async"></span><span class="press-item" aria-hidden="true"><img src="/assets/news/bandeau/le-petit-journal.webp" alt="" height="24" decoding="async"></span><span class="press-item press-fill" aria-hidden="true"><img src="/assets/news/bandeau/boredom-at-work.webp" alt="" height="36" decoding="async"></span></span></span>
+        </a>
+        <div class="heroB-stats">
+        <div class="s"><b id="heroCount">1 156</b><span id="statTripsLabel">road trips</span></div>
+        <div class="s"><b id="statCountries">105</b><span id="statCountriesLabel">countries</span></div>
+        <div class="s"><b id="statPlaces">8 991</b><span id="statPlacesLabel">places</span></div>
+        <div class="s"><b id="statVisits">36 111</b><span id="statVisitsLabel">visits</span></div>
+        <div class="s"><b id="statActivities">20 815</b><span id="statActivitiesLabel">activities</span></div>
+        </div>
       </div>
     </div>
 
     <div class="module">
       <div class="module-tabs" role="tablist">
-        <button class="module-tab" type="button" data-tab="search" aria-selected="true"><span class="tt"><span data-icon="search"></span><span data-tab-lbl="search">Par critères</span></span><span class="ts" data-tab-sub="search"></span></button>
-        <button class="module-tab" type="button" data-tab="generate" aria-selected="false"><span class="tt"><span data-icon="route"></span><span data-tab-lbl="generate">Entre deux points</span></span><span class="ts" data-tab-sub="generate"></span></button>
-        <button class="module-tab" type="button" data-tab="places" aria-selected="false"><span class="tt"><span data-icon="pin"></span><span data-tab-lbl="places">À partir des lieux</span></span><span class="ts" data-tab-sub="places"></span></button>
-        <button class="module-tab" type="button" data-tab="globe" aria-selected="false"><span class="tt"><span data-icon="globe"></span><span data-tab-lbl="globe">Planisphère</span></span><span class="ts" data-tab-sub="globe"></span></button>
-        <button class="module-tab" type="button" data-tab="lilia" aria-selected="false"><span class="tt"><span data-icon="star"></span><span data-tab-lbl="lilia">Demander à Lilia</span><span class="tbadge">IA</span></span><span class="ts" data-tab-sub="lilia"></span></button>
+        <button class="module-tab" type="button" data-tab="search" aria-selected="true"><span class="tt"><span data-icon="search"></span><span data-tab-lbl="search">By criteria</span></span><span class="ts" data-tab-sub="search">Country, theme, duration, distance</span></button>
+        <button class="module-tab" type="button" data-tab="generate" aria-selected="false"><span class="tt"><span data-icon="route"></span><span data-tab-lbl="generate">Between two points</span></span><span class="ts" data-tab-sub="generate">We build the A → B route</span></button>
+        <button class="module-tab" type="button" data-tab="places" aria-selected="false"><span class="tt"><span data-icon="pin"></span><span data-tab-lbl="places">From the places</span></span><span class="ts" data-tab-sub="places">Your must-sees first</span></button>
+        <button class="module-tab" type="button" data-tab="globe" aria-selected="false"><span class="tt"><span data-icon="globe"></span><span data-tab-lbl="globe">World map</span></span><span class="ts" data-tab-sub="globe">Explore the world on a map</span></button>
+        <button class="module-tab" type="button" data-tab="lilia" aria-selected="false"><span class="tt"><span data-icon="star"></span><span data-tab-lbl="lilia">Ask Lilia</span><span class="tbadge">IA</span></span><span class="ts" data-tab-sub="lilia">Describe your trip in one sentence</span></button>
       </div>
       <div class="module-body">
 
@@ -572,6 +622,7 @@ main{padding-block:40px 64px}
             <button class="chip" type="button" data-qtheme="best-seller" aria-pressed="false"><span data-icon="star"></span><span data-qt-lbl="best-seller">Bestseller</span></button>
             <button class="chip" type="button" data-qtheme="tested-ort" aria-pressed="false"><span data-icon="check"></span><span data-qt-lbl="tested-ort">Testé ORT</span></button>
             <button class="chip" type="button" data-qtheme="creators" aria-pressed="false"><span data-icon="film"></span><span data-qt-lbl="creators">Créateurs</span></button>
+            <button class="chip" type="button" data-qtheme="speciaux" aria-pressed="false"><span data-icon="ticket"></span><span data-qt-lbl="speciaux">Spéciaux</span></button>
           </div>
         </div>
 
@@ -919,7 +970,21 @@ var THEMES_LIST = [];
    DETECT LANG from ?lang= param (default: fr)
    ======================================================== */
 var currentLang = 'en';
+/* Petits textes de la page restes en dur en francais */
+var IX_TXT = {
+  weather: {fr:"Météo", en:"Weather", es:"Tiempo", it:"Meteo", pt:"Meteorologia", ar:"الطقس", nl:"Weer", de:"Wetter"},
+  pickStartCity: {fr:"Veuillez sélectionner une ville de départ dans la liste de suggestions.", en:"Please choose a starting city from the list of suggestions.", es:"Seleccione una ciudad de salida en la lista de sugerencias.", it:"Seleziona una città di partenza dall’elenco dei suggerimenti.", pt:"Selecione uma cidade de partida na lista de sugestões.", ar:"يرجى اختيار مدينة الانطلاق من قائمة الاقتراحات.", nl:"Kies een vertrekstad uit de lijst met suggesties.", de:"Bitte wähle eine Startstadt aus der Vorschlagsliste."},
+  loadError: {fr:"Erreur de chargement :", en:"Loading error:", es:"Error de carga:", it:"Errore di caricamento:", pt:"Erro de carregamento:", ar:"خطأ في التحميل:", nl:"Fout bij het laden:", de:"Fehler beim Laden:"},
+  retry: {fr:"Réessayer", en:"Try again", es:"Reintentar", it:"Riprova", pt:"Tentar novamente", ar:"إعادة المحاولة", nl:"Opnieuw proberen", de:"Erneut versuchen"},
+  unitToggle: {fr:"Kilomètres ou miles", en:"Kilometres or miles", es:"Kilómetros o millas", it:"Chilometri o miglia", pt:"Quilómetros ou milhas", ar:"كيلومترات أو أميال", nl:"Kilometers of mijlen", de:"Kilometer oder Meilen"}
+};
+function tIx(k){ var e = IX_TXT[k] || {}; return e[currentLang] || e.en || k; }
 (function(){
+  // 0. Page d'accueil d'une langue precise (index-fr.html, index-de.html...) :
+  //    la langue est celle du fichier, rien ne la change.
+  var fixe = document.documentElement.getAttribute('data-home-lang');
+  if(fixe && LANG_FOLDERS[fixe]) { currentLang = fixe; return; }
+
   // 1. Paramètre URL ?lang=xx (priorité absolue)
   var params = new URLSearchParams(location.search);
   var p = params.get('lang');
@@ -960,7 +1025,8 @@ window.ICON = {
   pin:'<svg class="ico" viewBox="0 0 24 24"><path d="M12 21s7-6.3 7-11a7 7 0 1 0-14 0c0 4.7 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>',
   compass:'<svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg>',
   clock:'<svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
-  flag:'<svg class="ico" viewBox="0 0 24 24"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></svg>'
+  flag:'<svg class="ico" viewBox="0 0 24 24"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></svg>',
+  ticket:'<svg class="ico" viewBox="0 0 24 24"><path d="M3.5 8A1.5 1.5 0 0 1 5 6.5h14A1.5 1.5 0 0 1 20.5 8v2.5a1.5 1.5 0 0 0 0 3V16a1.5 1.5 0 0 1-1.5 1.5H5A1.5 1.5 0 0 1 3.5 16v-2.5a1.5 1.5 0 0 0 0-3z"/><path d="M14.5 7v1.5M14.5 11.25v1.5M14.5 15.5V17"/></svg>'
 };
 /* ========================================================
    TRADUCTIONS ADDITIONNELLES (refonte) — fusionnées à LANG_META
@@ -1032,6 +1098,11 @@ if(currentLang === 'ar') document.documentElement.dir = 'rtl';
 /* Langue : c'est /js/ort-header.js qui affiche le selecteur. */
 
 document.getElementById('heroSub').textContent = T2.lede;
+(function(){
+  var PRESS = {fr:'Ils parlent de nous',en:'As featured in',es:'Hablan de nosotros',it:'Parlano di noi',pt:'Falam de nós',ar:'تحدثوا عنا',nl:'Zij schrijven over ons',de:'Sie berichten über uns'};
+  var lbl = document.getElementById('pressLbl'); if(lbl) lbl.textContent = PRESS[currentLang] || PRESS.en;
+  var a = document.getElementById('pressStrip'); if(a) a.href = '/media-' + (currentLang === 'ar' ? 'en' : currentLang) + '.html';
+})();
 (function(){
   var ARGS = ORT_I18N_INDEX.ARGS;
   var el = document.getElementById('heroArgs');
@@ -1110,7 +1181,10 @@ injectIcons();
 
   /* Titre, accroche et libelles des 5 entrees */
   var h1 = document.getElementById('heroTitle'); if(h1) h1.textContent = L5.h1;
-  var sub = document.getElementById('heroSub'); if(sub) sub.textContent = L5.lede;
+  window.ORT_LEDE_TPL = L5.lede;
+  var _hc = parseInt((document.getElementById('heroCount')||{}).textContent.replace(/[^0-9]/g,''),10);
+  var _sc = parseInt((document.getElementById('statCountries')||{}).textContent.replace(/[^0-9]/g,''),10);
+  renderLede(_hc, _sc);
   var keys = ['search','generate','places','globe','lilia'];
   for(var k=0;k<keys.length;k++){
     var key = keys[k];
@@ -1252,8 +1326,9 @@ document.getElementById('cSend').addEventListener('click', function(e){
 
 
 /* Canonical */
-/* Adresse de reference figee sur l accueil : une seule page pour toutes les langues */
-document.getElementById('canonicalLink').href = 'https://www.oneroadtrip.com/index.html';
+/* Adresse de reference : elle est ecrite en dur dans l en-tete de chaque fichier
+   (index.html pour l anglais, index-fr.html, index-de.html... pour les autres langues).
+   Rien ne la modifie ici : les robots lisent ainsi la meme adresse avant et apres le chargement. */
 
 /* ========================================================
    ROUTE BUILDER
@@ -1303,7 +1378,7 @@ document.getElementById('canonicalLink').href = 'https://www.oneroadtrip.com/ind
     var fs=startCity||{name:sv},fe=isLoop?fs:(endCity||{name:ev});
     // Sécurité : si on n'a pas de coords pour le départ, on bloque
     if (!fs.lat || !fs.lon) {
-      alert('Veuillez sélectionner une ville de départ dans la liste de suggestions.');
+      alert(tIx('pickStartCity'));
       s.focus();
       return;
     }
@@ -1742,7 +1817,7 @@ function buildCard(item){
     html += '<span class="card-lang-badge" title="' + (T2.fallbackTitle || '') + '">' + String(item.fallbackLang).toUpperCase() + '</span>';
   }
   html += '<span class="card-flag">' + getFlagImg(item.cc) + '</span>';
-  html += '<span class="card-meteo is-loading" data-cc="' + (item.cc||'') + '" data-slug="' + (item.slug||'') + '" aria-label="Météo">\u26C5</span>';
+  html += '<span class="card-meteo is-loading" data-cc="' + (item.cc||'') + '" data-slug="' + (item.slug||'') + '" aria-label="' + tIx('weather') + '">\u26C5</span>';
   html += '</div>';
   html += '<div class="card-body">';
   html += '<h3 class="card-title">' + item.title + '</h3>';
@@ -1994,6 +2069,8 @@ function syncUnitToggle(){
   bm.classList.toggle('active', USE_MILES);
   bk.setAttribute('aria-pressed', !USE_MILES);
   bm.setAttribute('aria-pressed', USE_MILES);
+  var utg = document.getElementById('unitToggle');
+  if (utg) utg.setAttribute('aria-label', tIx('unitToggle'));
 }
 function setUnit(unit){
   USE_MILES = (unit === 'mi');
@@ -2053,7 +2130,7 @@ document.getElementById('utKm').addEventListener('click', function(){ setUnit('k
 document.getElementById('utMi').addEventListener('click', function(){ setUnit('mi'); });
 syncUnitToggle();
 
-/* Traduction des labels des 3 chips selon la langue */
+/* Traduction des labels des 4 chips selon la langue */
 function updateQuickThemeLabels(){
   if (typeof THEMES_LIST === 'undefined') return;
   document.querySelectorAll('[data-qt-lbl]').forEach(function(el){
@@ -2068,6 +2145,15 @@ function updateQuickThemeLabels(){
 /* ========================================================
    STATS DU HERO (compteur d'itinéraires dans le H1 + 4 stats)
    ======================================================== */
+/* Accroche : les nombres d'itineraires et de pays suivent les compteurs */
+function renderLede(n, c){
+  var sub = document.getElementById('heroSub');
+  var tpl = window.ORT_LEDE_TPL;
+  if(!sub || !tpl || !(n > 0) || !(c > 0)) return;
+  var loc = currentLang === 'ar' ? 'ar-u-nu-latn' : currentLang;
+  var f = function(v){ try { return Number(v).toLocaleString(loc); } catch(e){ return String(v); } };
+  sub.textContent = tpl.replace('{n}', f(n)).replace('{c}', f(c));
+}
 function updateStats(){
   var nodes = [
     document.getElementById('heroCount'),
@@ -2079,7 +2165,7 @@ function updateStats(){
   fetch('/data/stats.index.json')
     .then(function(r){if(!r.ok) throw new Error('HTTP ' + r.status);return r.json()})
     .then(function(s){
-      animateCounters(nodes, [
+      var vals = [
         s.itineraries,
         s.countries,
         s.places,
@@ -2090,12 +2176,14 @@ function updateStats(){
         if(Number.isSafeInteger(n) && n > 0) return n;
         if(i === 0 && allData.length) return allData.length;
         return parseInt(nodes[i].textContent.replace(/[^0-9]/g, ''), 10);
-      }), 1400);
+      });
+      animateCounters(nodes, vals, 1400);
+      renderLede(vals[0], vals[1]);
     })
     .catch(function(){
       var countries = {};
       for(var i=0;i<allData.length;i++) countries[normalizeCC(allData[i].cc)] = 1;
-      if(allData.length) animateCounters([nodes[0], nodes[1]], [allData.length, Object.keys(countries).length], 1400);
+      if(allData.length){ animateCounters([nodes[0], nodes[1]], [allData.length, Object.keys(countries).length], 1400); renderLede(allData.length, Object.keys(countries).length); }
     });
 }
 
@@ -2109,7 +2197,7 @@ document.getElementById('durationFilter').addEventListener('change', applyFilter
 document.getElementById('distanceFilter').addEventListener('change', applyFilters);
 document.getElementById('sortSelect').addEventListener('change', function(){render()});
 
-/* Chips rapides (Bestseller / Testé ORT / Créateurs) */
+/* Chips rapides (Bestseller / Testé ORT / Créateurs / Spéciaux) */
 function syncQuickChips(){
   var cur = document.getElementById('themeFilter').value;
   document.querySelectorAll('.chip[data-qtheme]').forEach(function(q){
@@ -2512,7 +2600,7 @@ Promise.all([
     }
   })
   .catch(function(err){
-    document.getElementById('mainContent').innerHTML = '<div class="loading"><p style="color:var(--accent);font-weight:600">Erreur de chargement: ' + err.message + '</p><p style="margin-top:10px"><a href="javascript:location.reload()" style="color:var(--navy);text-decoration:underline">R\u00e9essayer</a></p></div>';
+    document.getElementById('mainContent').innerHTML = '<div class="loading"><p style="color:var(--accent);font-weight:600">' + tIx('loadError') + ' ' + err.message + '</p><p style="margin-top:10px"><a href="javascript:location.reload()" style="color:var(--navy);text-decoration:underline">' + tIx('retry') + '</a></p></div>';
   });
 
 </script>
@@ -2647,6 +2735,7 @@ gtag('config', 'GT-WF83FMCX');
     document.getElementById('rbZoneHelp').textContent = isTouch() ? tZ('helpTouch') : tZ('helpMouse');
     resetBtn.textContent = tZ('reset');
     skipBtn.textContent = tZ('skip');
+    if (closeBtn) closeBtn.title = tZ('skip');
     validateBtn.textContent = tZ('validate');
     if (zoneEditLink) zoneEditLink.textContent = tZ('edit');
   }
@@ -2961,8 +3050,6 @@ gtag('config', 'GT-WF83FMCX');
   }
 })();
 </script>
-<!-- Vérification AvantLink (à supprimer une fois la propriété du site validée) -->
-<script type="text/javascript" src="https://classic.avantlink.com/affiliate_app_confirm.php?mode=js&authResponse=53efd08e41ed932e295bb0b9b1402c7608957321"></script>
 
 <!-- ===== POPUP CSE DIOT SIACI ===== -->
 <div id="cseDiotSiaciOverlay" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:9999;align-items:center;justify-content:center;padding:20px;">
@@ -3007,10 +3094,44 @@ gtag('config', 'GT-WF83FMCX');
 <!-- Bloc d aide supprime : contenu obsolete. -->
 
 
+
+
+
+<!-- ort-credits-photos-v1 -->
+<style>#ort-credits{max-width:1100px;margin:24px auto;padding:12px 16px;font:12px/1.5 system-ui,sans-serif;color:#666}#ort-credits h2{font-size:13px;margin:0 0 6px;color:#444}#ort-credits ul{margin:0;padding:0;list-style:none}#ort-credits a{color:#666}.ort-ia-wrap{position:relative}.ort-ia-badge{position:absolute;left:8px;bottom:8px;z-index:5;background:rgba(0,0,0,.65);color:#fff;font:600 11px/1.2 system-ui,sans-serif;padding:3px 7px;border-radius:4px;pointer-events:none}</style>
+<section id="ort-credits" data-lang="en" hidden><h2>Photo credits</h2><ul></ul></section>
+<script>
+(function(){try{
+  var T={"titre":"Photo credits","modif":"cropped and converted","source":"source","par":"by","ia":"No good free-licence photo is available for this place. We used AI to create an image as faithful as possible to what you will discover. It is not a photograph.","badge":"AI image"},box=document.getElementById("ort-credits");if(!box)return;var ul=box.querySelector("ul");
+  var RE=/photos\.oneroadtrip\.com(?:\/|%2F)([A-Za-z0-9_-]+)(?:\/|%2F)([A-Za-z0-9._~-]+?\.(?:webp|jpe?g|png))/i;
+  var faits={},pays={};
+  [].forEach.call(ul.querySelectorAll("li[data-u]"),function(li){faits[li.getAttribute("data-u")]=1;});
+  function e(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+  var IA={};[].forEach.call(ul.querySelectorAll("li[data-ia]"),function(li){IA[li.getAttribute("data-u")]=1;});
+  function badge(el){try{if(el.getAttribute("data-ia-done"))return;el.setAttribute("data-ia-done","1");var p=el.parentNode;if(!p)return;if(getComputedStyle(p).position==="static")p.classList.add("ort-ia-wrap");var b=document.createElement("span");b.className="ort-ia-badge";b.textContent=T.badge;p.appendChild(b);}catch(x){}}
+  function ajoute(u,c){if(faits[u]||!c)return;faits[u]=1;var li=document.createElement("li");li.setAttribute("data-u",u);
+    if(c.ia){IA[u]=1;li.setAttribute("data-ia","1");li.textContent=u.split("/").pop()+" : "+T.ia;ul.appendChild(li);box.hidden=false;return;}
+    var lic=c.licence_url?'<a href="'+e(c.licence_url)+'" rel="license noopener" target="_blank">'+e(c.licence)+'</a>':e(c.licence);
+    var src=c.page?' · <a href="'+e(c.page)+'" rel="noopener" target="_blank">'+T.source+'</a>':"";
+    li.innerHTML=e(u.split("/").pop())+" : "+T.par+" "+e(c.auteur||"?")+", "+lic+src+" · "+T.modif;ul.appendChild(li);box.hidden=false;}
+  function charge(cc,cb){if(pays[cc]){pays[cc].then(cb);return;}pays[cc]=fetch("/credits-photos/"+cc+".json").then(function(r){return r.ok?r.json():{};}).catch(function(){return {};});pays[cc].then(cb);}
+  function voit(s,el){if(!s)return;var m=RE.exec(s);if(!m)return;var u="https://photos.oneroadtrip.com/"+m[1]+"/"+m[2];
+    if(IA[u]){if(el&&el.tagName==="IMG")badge(el);return;}
+    if(faits[u])return;charge(m[1],function(d){ajoute(u,d[m[2]]);if(IA[u]&&el&&el.tagName==="IMG")badge(el);});}
+  function scan(n){try{(n.querySelectorAll?[n].concat([].slice.call(n.querySelectorAll("img,[style]"))):[]).forEach(function(el){if(el.getAttribute){voit(el.getAttribute("src"),el);voit(el.getAttribute("style"),el);}});}catch(x){}}
+  scan(document.body);
+  if(window.MutationObserver)new MutationObserver(function(ms){ms.forEach(function(m){if(m.type==="attributes")scan(m.target);else [].forEach.call(m.addedNodes,scan);});}).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:["src","style"]});
+}catch(e){}})();
+</script>
+<!-- /ort-credits-photos-v1 -->
 <!-- ort-page-tracking-v1 -->
 <script>
 (function(){try{
   if(window.__ortTrackStarted)return; window.__ortTrackStarted=true;
+  /* Rien n'est envoye depuis le site local (tests) ni depuis un appareil marque "ne pas me compter"
+     (ouvrir une page avec ?ort_no_stats=1 pour marquer l'appareil, ?ort_no_stats=0 pour annuler). */
+  var LH=location.hostname||"";if(location.protocol==="file:"||LH==="localhost"||LH==="[::1]"||/^127\./.test(LH)||/^192\.168\./.test(LH)||/^10\./.test(LH))return;
+  try{var NQ=new URLSearchParams(location.search).get("ort_no_stats");if(NQ==="1")localStorage.setItem("ort_no_stats","1");if(NQ==="0")localStorage.removeItem("ort_no_stats");if(localStorage.getItem("ort_no_stats")==="1")return;}catch(e){}
   var openTs=Date.now(),maxScroll=0,sent=false;
   function device(){try{var w=window.innerWidth||0;return (/Mobi|Android|iPhone|iPad|iPod/i.test(navigator.userAgent)||w<=900)?"mobile":"desktop";}catch(e){return "unknown";}}
   function campaign(){try{var p=new URLSearchParams(location.search);var c=p.get("utm_campaign")||p.get("utm_source")||p.get("src")||"";return c?String(c).slice(0,80):"(direct)";}catch(e){return "(direct)";}}

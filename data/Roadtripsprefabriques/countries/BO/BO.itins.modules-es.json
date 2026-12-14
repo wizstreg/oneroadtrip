@@ -14,7 +14,7 @@
       "title": "Ruta por Bolivia: Lago Titicaca, Andes y Desierto de Sal",
       "subtitle": "Desde la isla sagrada de los incas hasta las lagunas rojas del Sur Lípez, pasando por La Paz suspendida entre las nubes",
       "notes": "Itinerario de 14 días. La Paz: 3 días a la ida (D4-D6), 2 días al regreso (D11-D12). Circuito 4x4 Salar + Sur Lípez: 3 días incluidos en D8-D10 (Colchani, Laguna Colorada, regreso Uyuni). Aclimatación progresiva: Copacabana 3812m → La Paz 3600m → Uyuni 3653m → Sur Lípez 4000-4850m.",
-      "climate": "Mejor época: mayo-octubre (estación seca), temperaturas diurnas de 10 a 18°C, noches heladas (-5 a -15°C). Evite diciembre-marzo: lluvias intensas vuelven intransitables los caminos a Uyuni y Laguna Colorada. Altitud 3600-4000m: prevea aclimatación y ropa de abrigo para las noches.",
+      "climate": "Mejor época: mayo-octubre (estación seca), temperaturas diurnas de 10 a 18°C, noches heladas (-5 a -15°C). Evita diciembre-marzo: lluvias intensas vuelven intransitables los caminos a Uyuni y Laguna Colorada. Altitud 3600-4000m: prevé aclimatación y ropa de abrigo para las noches.",
       "specialties": [
         "Trucha del lago Titicaca a la plancha",
         "Silpancho paceño (filete empanizado con arroz y huevo frito)",
@@ -42,7 +42,7 @@
           "slice": 1,
           "region_code": "BO-LP",
           "suggested_days": 1,
-          "rating": 7.1,
+          "rating": 7.6,
           "night": {
             "place_id": "BO::copacabana",
             "coords": [
@@ -64,7 +64,7 @@
               "visit_duration_min": 45
             },
             {
-              "text": "Acércate al atrio de la basílica para presenciar la bendición de vehículos. Las familias bolivianas decoran sus autos con flores y serpentinas y los hacen rociar con agua bendita para recibir la protección de la Virgen: un ritual diario único en el mundo.",
+              "text": "Acércate al atrio de la basílica para presenciar la bendición de los coches. Las familias bolivianas decoran sus vehículos y hacen que los rocíen con agua bendita para obtener la protección de la Virgen.",
               "place_id": "",
               "visit_duration_min": 20
             },
@@ -79,47 +79,49 @@
               "visit_duration_min": 30
             },
             {
-              "text": "El mercado de Copacabana ocupa la esquina de las calles Pando y Jáuregui. Las cholitas aymaras, con sus polleras de volantes y sombreros de hongo, venden productos frescos, coca y artesanía local. Una parada imprescindible antes de dirigirte a los embarcaderos.",
+              "text": "El mercado de Copacabana ocupa la esquina de las calles Pando y Jáuregui. Las cholitas aymaras, con sus polleras de volantes y sombreros de hongo, venden productos frescos, coca y artesanía local. Esta parada es imprescindible antes de dirigirte a los embarcaderos.",
               "place_id": "",
               "visit_duration_min": 30
             }
           ],
           "activities": [
             {
-              "text": "Salida en kayak o bote a pedales por el lago Titicaca desde el puerto. El agua, de un azul intenso a esta altitud, ofrece una perspectiva única sobre la bahía y las montañas.",
+              "text": "Puedes hacer una salida en kayak o bote a pedales por el lago Titicaca desde el puerto. El agua, de un azul intenso a esta altitud, ofrece una perspectiva única sobre la bahía y las montañas.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "duration": "1h-2h",
-                "tip": "Prefiere la mañana, el viento se levanta por la tarde"
+                "duración": "1h-2h",
+                "consejo": "Prefiere la mañana, el viento se levanta por la tarde"
               }
             },
             {
-              "text": "Caminata por la península de Yampupata: sal en taxi hasta Sampaya (20 min), luego camina por las crestas que dominan el lago durante 2 a 3 horas hasta el pueblo de Yampupata, desde donde parten lanchas hacia la Isla del Sol.",
+              "text": "Esta caminata recorre la península de Yampupata: sal en taxi hasta Sampaya (20 min), luego camina por las crestas que dominan el lago durante 2 a 3 horas hasta el pueblo de Yampupata, desde donde parten lanchas hacia la Isla del Sol.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "distance": "10 km",
-                "duration": "~3h",
-                "difficulty": "Moderado"
+                "distancia": "10 km",
+                "duración": "~3h",
+                "dificultad": "Moderado"
               }
             },
             {
-              "text": "Degustación de truchas del lago en los pequeños restaurantes a orillas del agua. Trucha al ajo, a la mantequilla o en ceviche: los pescados salen del agua esa misma mañana. Los ispis, pequeños pescados fritos que venden en los muelles de Tiquina durante el trayecto, también valen la pena.",
+              "text": "Degusta las truchas del lago en los pequeños restaurantes a orillas del agua, al ajo, a la mantequilla o en ceviche. Los pescados salen del agua esa misma mañana. Los ispis, pequeños pescados fritos que venden en los muelles de Tiquina durante el trayecto, también valen la pena.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Los restaurantes del puerto tienen la vista más bonita al atardecer"
+                "consejo": "Los restaurantes del puerto tienen la vista más bonita al atardecer"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 22.5,
-            "drive_min": 90,
-            "transport_mode": "car",
-            "road_type": "Travesía en lancha por el lago Titicaca",
-            "method": "heuristic"
-          }
+            "distance_km": 22,
+            "drive_min": 210,
+            "transport_mode": "boat",
+            "road_type": "barco",
+            "method": "qualifie-ia"
+          },
+          "stay_at": "BO::copacabana",
+          "stay_nights": 1
         },
         {
           "day": 2,
@@ -162,33 +164,35 @@
           ],
           "activities": [
             {
-              "text": "Travesía norte-sur a pie: toma la lancha de la mañana hacia Challapampa en el norte, luego camina hasta Yumani al sur por 10 a 12 km de crestas. La ruta bordea las ruinas y ofrece panorámicas de 360° sobre el lago y las cumbres andinas nevadas. Cuenta de 3 a 5 horas según tu ritmo.",
+              "text": "Esta caminata va de norte a sur: toma la lancha de la mañana hacia Challapampa en el norte, luego camina hasta Yumani al sur por 10 a 12 km de crestas. La ruta bordea las ruinas y ofrece panorámicas de 360° sobre el lago y las cumbres andinas nevadas. Cuenta de 3 a 5 horas según tu ritmo.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "distance": "10-12 km",
-                "duration": "3-5h",
-                "difficulty": "Moderado",
-                "tip": "Toma la lancha de las 8h30 desde Copacabana para tener tiempo suficiente"
+                "distancia": "10-12 km",
+                "duración": "3-5h",
+                "dificultad": "Moderado",
+                "consejo": "Toma la lancha de las 8h30 desde Copacabana para tener tiempo suficiente"
               }
             },
             {
-              "text": "Atardecer desde las alturas de Yumani. A 3 800 m, la luz rasante transforma el lago en cobre y los picos de los Andes en siluetas violáceas. Llega al menos 30 minutos antes.",
+              "text": "Observa el atardecer desde las alturas de Yumani. A 3 800 m, la luz rasante transforma el lago en cobre y los picos de los Andes en siluetas violáceas. Llega al menos 30 minutos antes.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "best_time": "17h30-18h30 según la temporada"
+                "mejor momento": "17h30-18h30 según la temporada"
               }
             },
             {
-              "text": "Noche en la isla en un alojamiento sencillo de Yumani o Challapampa. A 3 800 m, el cielo nocturno es de un negro de tinta. Las estrellas del hemisferio sur, sin contaminación lumínica, son impresionantes.",
+              "text": "Pasa la noche en la isla en un alojamiento sencillo de Yumani o Challapampa. A 3 800 m, el cielo nocturno es de un negro de tinta. Las estrellas del hemisferio sur, sin contaminación lumínica, son impresionantes.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Reserva con antelación en temporada alta (julio-agosto)"
+                "consejo": "Reserva con antelación en temporada alta (julio-agosto)"
               }
             }
-          ]
+          ],
+          "stay_at": "BO::isla-del-sol",
+          "stay_nights": 1
         },
         {
           "day": 3,
@@ -214,49 +218,46 @@
           },
           "visits": [
             {
-              "text": "El palacio de Pilkokaina se aferra al extremo sur de la isla. Construido por el inca Tupac Yupanqui, solo queda un piso de este palacio que tenía dos niveles, pero las puertas trapezoidales y los nichos murales característicos de la arquitectura inca permanecen intactos. Las terrazas descienden hacia el lago.",
+              "text": "El palacio de Pilkokaina se aferra al extremo sur de la isla. Construido por el inca Túpac Yupanqui, solo queda un piso de este palacio que tenía dos niveles, pero las puertas trapezoidales y los nichos murales característicos de la arquitectura inca permanecen intactos. Las terrazas descienden hacia el lago.",
               "place_id": "",
               "visit_duration_min": 40
-            },
-            {
-              "text": "La isla alberga un centenar de ruinas dispersas entre terrazas agrícolas incas, pastizales y senderos perfumados de eucalipto. El silencio es absoluto: sin coches, sin motores, solo el viento y el murmullo de las olas.",
-              "place_id": "",
-              "visit_duration_min": 30
             }
           ],
           "activities": [
             {
-              "text": "Baño en la playa de Challapampa, una de las pocas playas de arena del lago Titicaca. El agua está fría pero cristalina.",
+              "text": "Báñate en la playa de Challapampa, una de las pocas playas de arena del lago Titicaca. El agua está fría pero cristalina.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Agua a unos 12°C - lleva una toalla seca"
+                "consejo": "Agua a unos 12°C - lleva una toalla seca"
               }
             },
             {
-              "text": "Regreso en lancha a Copacabana a finales de la mañana, luego trayecto en bus hasta La Paz (3h30). La ruta atraviesa el istmo de Tiquina donde bus y pasajeros cruzan por separado el estrecho en barcazas de fondo plano.",
+              "text": "Regresa en lancha a Copacabana a finales de la mañana y luego continúa en bus hasta La Paz (3h30). La ruta atraviesa el istmo de Tiquina donde bus y pasajeros cruzan por separado el estrecho en barcazas de fondo plano.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Prueba los ispis fritos que venden en los muelles de Tiquina durante la travesía",
-                "duration": "~4h en total (lancha + bus)"
+                "consejo": "Prueba los ispis fritos que venden en los muelles de Tiquina durante la travesía",
+                "duración": "~4h en total (lancha + bus)"
               }
             }
           ],
           "to_next_leg": {
             "distance_km": 160,
-            "drive_min": 300,
-            "transport_mode": "car",
-            "road_type": "Carretera asfaltada + travesía en balsa en Tiquina",
-            "method": "heuristic"
-          }
+            "drive_min": 420,
+            "transport_mode": "boat",
+            "road_type": "barco",
+            "method": "qualifie-ia"
+          },
+          "stay_at": "BO::isla-del-sol",
+          "stay_nights": 1
         },
         {
           "day": 4,
           "slice": 1,
           "region_code": "BO-LP",
           "suggested_days": 2.5,
-          "rating": 8.7,
+          "rating": 8.8,
           "night": {
             "place_id": "BO::la-paz",
             "coords": [
@@ -276,7 +277,7 @@
           },
           "visits": [
             {
-              "text": "El Mirador Killi Killi, encaramado en el cerro Santa Bárbara, ofrece el panorama más completo sobre La Paz. Abajo, los tejados rojos se apilan en el cañón hasta El Alto, en la meseta. A lo lejos, las cumbres nevadas de la Cordillera Real cierran el horizonte.",
+              "text": "El Mirador Killi Killi, situado en la colina Santa Bárbara, ofrece una panorámica de La Paz. Abajo, los tejados rojos se amontonan en el cañón hasta El Alto, en la meseta. A lo lejos, los picos nevados de la Cordillera Real cierran el horizonte.",
               "place_id": "",
               "visit_duration_min": 30
             },
@@ -293,21 +294,23 @@
           ],
           "activities": [
             {
-              "text": "Sube al sistema de teleférico Mi Teleférico nada más llegar: la línea roja conecta la terminal de buses con el centro en 20 minutos, ofreciendo una primera vista aérea impresionante sobre el cañón de La Paz y los barrios coloridos que se amontonan en él.",
+              "text": "Sube a la red Mi Teleférico nada más llegar: desde la estación central cercana a la terminal de autobuses, la línea roja asciende hacia El Alto y ofrece una primera vista aérea impresionante sobre el cañón de La Paz y los barrios de colores que se amontonan en él.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Ticket vendido a bordo - paga en bolivianos"
+                "consejo": "Ticket vendido a bordo - paga en bolivianos"
               }
             }
-          ]
+          ],
+          "stay_at": "BO::la-paz",
+          "stay_nights": 1
         },
         {
           "day": 5,
           "slice": 1,
           "region_code": "BO-LP",
           "suggested_days": 2.5,
-          "rating": 8.7,
+          "rating": 8.8,
           "night": {
             "place_id": "BO::la-paz",
             "coords": [
@@ -339,27 +342,29 @@
           ],
           "activities": [
             {
-              "text": "La Feria 16 de Julio en El Alto, cada jueves y domingo, es uno de los mercados al aire libre más grandes de América del Sur. Cientos de miles de vendedores invaden varios kilómetros de calles: electrónica de contrabando, repuestos de autos, textiles, víveres, hierbas medicinales. Una experiencia sensorial y un poco caótica: mantén tus pertenencias cerca.",
+              "text": "La Feria 16 de Julio en El Alto, cada jueves y domingo, es uno de los mercados al aire libre más grandes de América del Sur. Cientos de miles de vendedores invaden varios kilómetros de calles: electrónica de contrabando, repuestos de autos, textiles, víveres, hierbas medicinales. Es una experiencia sensorial y un poco caótica: mantén tus pertenencias cerca.",
               "place_id": "",
               "activity_duration_min": 90
             },
             {
-              "text": "Espectáculo de Cholitas Wrestling en El Alto, cada domingo por la tarde. Estas mujeres con polleras de volantes y trenzas largas se enfrentan en un ring de lucha libre en una puesta en escena muy colorida. Más allá del espectáculo, es un mensaje poderoso de emancipación de la mujer boliviana.",
+              "text": "Un espectáculo de Cholitas Wrestling tiene lugar en El Alto cada domingo por la tarde. Estas mujeres con polleras de volantes y trenzas largas se enfrentan en un ring de lucha libre en una puesta en escena muy colorida. Más allá del espectáculo, es un mensaje poderoso de emancipación de la mujer boliviana.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "best_time": "Domingo hacia las 16h",
-                "tip": "Domingo: combina la Feria 16 de Julio por la mañana (accesible en teleférico) y Cholitas Wrestling por la tarde en el mismo lugar en El Alto"
+                "mejor momento": "Domingo hacia las 16h",
+                "consejo": "Domingo: combina la Feria 16 de Julio por la mañana (accesible en teleférico) y Cholitas Wrestling por la tarde en el mismo lugar en El Alto"
               }
             }
-          ]
+          ],
+          "stay_at": "BO::la-paz",
+          "stay_nights": 1
         },
         {
           "day": 6,
           "slice": 1,
           "region_code": "BO-LP",
           "suggested_days": 2.5,
-          "rating": 8.7,
+          "rating": 8.8,
           "night": {
             "place_id": "BO::la-paz",
             "coords": [
@@ -386,40 +391,42 @@
           ],
           "activities": [
             {
-              "text": "Descenso en bicicleta por la Ruta de los Yungas, apodada 'Camino de la Muerte'. 64 km de desnivel desde 4 700 m hasta las estribaciones de la Amazonía, entre acantilados vertiginosos, cascadas y bosque nuboso. Una experiencia reservada para amantes de la adrenalina.",
+              "text": "Desciende en bicicleta los 64 km de la Ruta de los Yungas, apodada «Camino de la Muerte», desde una altitud de 4 700 m hasta las estribaciones de la Amazonía, entre acantilados vertiginosos, cascadas y bosque nuboso. Esta experiencia está reservada para amantes de la adrenalina.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "distance": "64 km",
-                "duration": "Día completo",
-                "difficulty": "Accesible pero intenso",
-                "booking": "Reserva obligatoria con una agencia"
+                "distancia": "64 km",
+                "duración": "Día completo",
+                "dificultad": "Accesible pero intenso",
+                "reserva": "Reserva obligatoria con una agencia"
               }
             },
             {
-              "text": "Caminata en el Valle de las Ánimas, a 30 minutos del centro. Este cañón fantasmagórico alberga formaciones rocosas en forma de obeliscos y lugares de culto precolombinos. Según las creencias locales, aquí residen los espíritus protectores Achachilas.",
+              "text": "Camina por el Valle de las Ánimas, a 30 minutos del centro. Este cañón fantasmagórico alberga formaciones rocosas en forma de obeliscos y lugares de culto precolombinos. Según las creencias locales, aquí residen los espíritus protectores Achachilas.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "duration": "3-4h",
-                "difficulty": "Fácil a moderado"
+                "duración": "3-4h",
+                "dificultad": "Fácil a moderado"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 470,
-            "drive_min": 55,
-            "transport_mode": "car",
-            "road_type": "",
-            "method": "heuristic"
-          }
+            "distance_km": 465,
+            "drive_min": 240,
+            "transport_mode": "flight",
+            "road_type": "avión",
+            "method": "qualifie-ia"
+          },
+          "stay_at": "BO::la-paz",
+          "stay_nights": 1
         },
         {
           "day": 7,
           "slice": 1,
           "region_code": "BO-PZ",
           "suggested_days": 1,
-          "rating": 7.2,
+          "rating": 7.9,
           "night": {
             "place_id": "BO::uyuni",
             "coords": [
@@ -446,59 +453,61 @@
               "visit_duration_min": 30
             },
             {
-              "text": "El Salar de Uyuni se extiende por 10 582 km², el desierto de sal más grande del mundo, a 3 663 m de altitud. Su costra blanca, formada hace unos 10 000 años cuando se secó un mar interior, esconde bajo sus polígonos de halita el 40 % de las reservas mundiales de litio.",
+              "text": "El Salar de Uyuni se extiende por 10 582 km², el desierto de sal más grande del mundo, a 3 663 m de altitud. Su costra blanca se formó hace unos 10 000 años cuando se secó un mar interior. Bajo sus polígonos de halita, un mineral compuesto de sal, esconde el 40 % de las reservas mundiales de litio.",
               "place_id": "",
               "visit_duration_min": 90
             },
             {
-              "text": "Al final del día, reunión de salida con el guía y el equipo 4x4: briefing del itinerario, verificación del material (saco de dormir abrigado obligatorio), distribución en los vehículos. El circuito de 3 días arranca oficialmente a la mañana siguiente a las 10h30 desde el centro de Uyuni.",
+              "text": "Al final del día, te reúnes con el guía y el equipo 4x4 para una reunión de salida: presentación del itinerario, verificación del material y distribución en los vehículos. Es obligatorio llevar un saco de dormir abrigado. El circuito de 3 días arranca oficialmente a la mañana siguiente a las 10h30 desde el centro de Uyuni.",
               "place_id": "",
               "visit_duration_min": 30
             }
           ],
           "activities": [
             {
-              "text": "Circuito en 4x4 de 3 días por el salar y el Sur Lípez. Día 1: cementerio de trenes, Colchani, Incahuasi, noche en hotel de sal. Día 2: Laguna Colorada y sus flamencos rosados, Árbol de Piedra, géiseres Sol de Mañana, aguas termales de Polques. Día 3: Laguna Verde y desierto de Dalí, regreso a Uyuni.",
+              "text": "Este circuito de 3 días en 4x4 por el salar y Sur Lípez incluye, el día 1, el cementerio de trenes, Colchani, Incahuasi y una noche en un hotel de sal, y el día 2, la Laguna Colorada y sus flamencos rosados y el Árbol de Piedra. El día 3 descubres los géiseres Sol de Mañana, las aguas termales de Polques, el desierto de Dalí y la Laguna Verde antes de regresar a Uyuni.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "duration": "3 días",
-                "booking": "Reserva obligatoria en Uyuni o con antelación",
-                "tip": "Temporada seca (mayo-noviembre) para la costra firme; temporada de lluvias (ene-mar) para el efecto espejo"
+                "duración": "3 días",
+                "reserva": "Reserva obligatoria en Uyuni o con antelación",
+                "consejo": "Temporada seca (mayo-noviembre) para la costra firme; temporada de lluvias (ene-mar) para el efecto espejo"
               }
             },
             {
-              "text": "Fotos de perspectiva en el salar. La superficie perfectamente plana engaña al ojo: juega con objetos en miniatura al fondo para crear ilusiones ópticas. Los mejores ángulos se encuentran al final de la tarde cuando la luz rasante tiñe el blanco de rosa.",
+              "text": "Puedes tomar fotos de perspectiva en el salar. La superficie perfectamente plana engaña al ojo: juega con objetos en miniatura al fondo para crear ilusiones ópticas. Los mejores ángulos se encuentran al final de la tarde cuando la luz rasante tiñe el blanco de rosa.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Lleva gafas de sol polarizadas - el reflejo sobre la sal es intenso"
+                "consejo": "Lleva gafas de sol polarizadas - el reflejo sobre la sal es intenso"
               }
             },
             {
-              "text": "Observación del cielo estrellado desde el salar en noche oscura. A 3 663 m de altitud, sin contaminación lumínica, la Vía Láctea es visible a simple vista. Las noches de luna nueva entre mayo y septiembre ofrecen las mejores condiciones.",
+              "text": "Observa el cielo estrellado desde el salar en una noche oscura. A 3 663 m de altitud, sin contaminación lumínica, la Vía Láctea es visible a simple vista. Las noches de luna nueva entre mayo y septiembre ofrecen las mejores condiciones.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "best_time": "Luna nueva, mayo-septiembre",
-                "tip": "Abrígate bien: las noches pueden bajar de -10°C"
+                "mejor momento": "Luna nueva, mayo-septiembre",
+                "consejo": "Abrígate bien: las noches pueden bajar de -10°C"
               }
             }
           ],
           "to_next_leg": {
             "distance_km": 22,
-            "drive_min": 30,
+            "drive_min": 21,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "BO::uyuni",
+          "stay_nights": 1
         },
         {
           "day": 8,
           "slice": 1,
           "region_code": "BO-PZ",
           "suggested_days": 0.2,
-          "rating": 3.6,
+          "rating": 8.6,
           "night": {
             "place_id": "BO::colchani",
             "coords": [
@@ -517,7 +526,7 @@
           },
           "visits": [
             {
-              "text": "Colchani, 600 habitantes, vive enteramente al ritmo de la sal. La cooperativa local extrae y procesa unas 25 000 toneladas al año, exportadas a Bolivia y Brasil. En la pequeña refinería artesanal, los trabajadores muestran las etapas de transformación: triturado, yodado, envasado. La visita dura 10 a 15 minutos pero ofrece una lectura completa del salar como recurso económico.",
+              "text": "Colchani, 600 habitantes, vive enteramente al ritmo de la sal. La cooperativa local extrae y procesa unas 25 000 toneladas de sal al año, que se venden en Bolivia y se exportan a Brasil. En la pequeña refinería artesanal, los trabajadores muestran las etapas de transformación: triturado, yodado, envasado. La visita dura 10 a 15 minutos pero ofrece una lectura completa del salar como recurso económico.",
               "place_id": "",
               "visit_duration_min": 20
             },
@@ -544,45 +553,47 @@
           ],
           "activities": [
             {
-              "text": "Juegos de perspectiva en el salar: la superficie extraordinariamente plana —menos de 50 cm de desnivel en 120 km— crea ilusiones ópticas perfectas. Botellas gigantes, compañeros de viaje diminutos, escenas en trampantojo... El guía 4x4 conoce las mejores poses.",
+              "text": "En el salar, la superficie extraordinariamente plana, con menos de 50 cm de desnivel en 120 km, permite juegos de perspectiva y crea ilusiones ópticas perfectas. Puedes crear imágenes de botellas gigantes, compañeros de viaje diminutos o escenas en trampantojo; el guía 4x4 conoce las mejores poses.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Lleva accesorios (botellas, figuritas) y un trípode para los mejores efectos"
+                "consejo": "Lleva accesorios (botellas, figuritas) y un trípode para los mejores efectos"
               }
             },
             {
-              "text": "Atardecer en el salar. La luz rasante transforma el blanco en oro y rosa. En temporada de lluvias (diciembre-marzo), una fina capa de agua crea el efecto espejo: el cielo se refleja idénticamente sobre varios cientos de kilómetros.",
+              "text": "Observa el atardecer en el salar. La luz rasante transforma el blanco en oro y rosa. En temporada de lluvias (diciembre-marzo), una fina capa de agua crea el efecto espejo: el cielo se refleja idénticamente sobre varios cientos de kilómetros.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "best_time": "17h30-18h30",
-                "tip": "Temporada de lluvias para el efecto espejo, temporada seca para caminar sobre la sal"
+                "mejor momento": "17h30-18h30",
+                "consejo": "Temporada de lluvias para el efecto espejo, temporada seca para caminar sobre la sal"
               }
             },
             {
-              "text": "Noche en un hotel de sal en los alrededores del salar. Las paredes gruesas mantienen una temperatura estable a pesar del frío nocturno que puede bajar de cero entre abril y octubre.",
+              "text": "Pasas la noche en un hotel de sal en los alrededores del salar. Las paredes gruesas mantienen una temperatura estable a pesar del frío nocturno que puede bajar de cero entre abril y octubre.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Carga tus dispositivos por la noche - no hay electricidad de día en la mayoría de los alojamientos"
+                "consejo": "Carga tus dispositivos por la noche - no hay electricidad de día en la mayoría de los alojamientos"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 240,
-            "drive_min": 300,
+            "distance_km": 302,
+            "drive_min": 351,
             "transport_mode": "car",
             "road_type": "Pista 4x4",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "BO::colchani",
+          "stay_nights": 1
         },
         {
           "day": 9,
           "slice": 1,
           "region_code": "BO-PZ",
           "suggested_days": 0.5,
-          "rating": 7.3,
+          "rating": 8.9,
           "night": {
             "place_id": "BO::laguna-colorada",
             "coords": [
@@ -606,62 +617,64 @@
               "visit_duration_min": 90
             },
             {
-              "text": "Tres especies de flamencos cohabitan en la laguna: el Flamenco Andino (110 cm, patas amarillas), el Flamenco Chileno (105 cm, patas gris-azul con rodillas rojas) y el Flamenco de James (90 cm, el más común, pico amarillo con punta negra). Nacen blancos, su plumaje se tiñe de rosa gracias a los pigmentos de la Dunaliella salina que filtran. La laguna está clasificada como sitio Ramsar desde 1990.",
+              "text": "Tres especies de flamencos cohabitan en la laguna: el Flamenco Andino (110 cm, patas amarillas), el Flamenco Chileno (105 cm, patas gris-azul con rodillas rojas) y el Flamenco de James (90 cm, el más común, pico amarillo con punta negra). Nacen blancos, su plumaje se tiñe de rosa gracias a los pigmentos de la Dunaliella salina que filtran. La laguna está clasificada como sitio Ramsar desde 1990, es decir, como humedal de importancia internacional en virtud de la Convención de Ramsar.",
               "place_id": "",
               "visit_duration_min": 60
             },
             {
-              "text": "En el desierto de Siloli, el Árbol de Piedra (Árbol de Piedra) es una formación volcánica esculpida por los vientos cargados de arena durante milenios. Esta roca con forma de árbol de 7 metros de altura, cuya base es más estrecha que la cima, es uno de los símbolos del Sur Lípez.",
+              "text": "En el desierto de Siloli, el Árbol de Piedra es una formación volcánica esculpida por los vientos cargados de arena durante milenios. Esta roca con forma de árbol de 7 metros de altura, cuya base es más estrecha que la cima, es uno de los símbolos del Sur Lípez.",
               "place_id": "",
               "visit_duration_min": 30
             },
             {
-              "text": "La Laguna Hedionda —\"laguna apestosa\" en español, debido a las emanaciones sulfurosas— es una primera parada ornitológica antes de la Colorada. Sus aguas tranquilas reflejan los volcanes circundantes y albergan una población permanente de flamencos. La Laguna Cañapa, más al norte, también ofrece reflejos andinos impresionantes.",
+              "text": "La Laguna Hedionda —«laguna apestosa» en español, debido a las emanaciones sulfurosas— es una primera parada ornitológica antes de la Colorada. Sus aguas tranquilas reflejan los volcanes circundantes y albergan una población permanente de flamencos. La Laguna Cañapa, más al norte, también ofrece reflejos andinos impresionantes.",
               "place_id": "",
               "visit_duration_min": 30
             }
           ],
           "activities": [
             {
-              "text": "Observación ornitológica al amanecer en las orillas de la Laguna Colorada. Los flamencos se agitan desde las primeras luces, chapoteando y filtrando el barro. La luz rasante de la mañana acentúa el contraste entre el rojo del lago, el blanco del bórax y el rosa de las aves.",
+              "text": "Observa las aves en las orillas de la Laguna Colorada. Los flamencos vadean y filtran el barro. El rojo del lago, el blanco del bórax y el rosa de las aves forman un contraste sorprendente.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "best_time": "7h-9h para la luz y la actividad de los flamencos",
-                "tip": "Binoculares muy recomendados"
+                "mejor momento": "7h-9h para la luz y la actividad de los flamencos",
+                "consejo": "Binoculares muy recomendados"
               }
             },
             {
-              "text": "Paradas fotográficas en las lagunas intermedias del circuito: Laguna Cañapa (turquesa), Laguna Hedionda (reflejos perfectos), Laguna Honda. Cada espejo de agua tiene su color propio según su composición mineral.",
+              "text": "El circuito incluye paradas fotográficas en las lagunas intermedias: Laguna Cañapa, de color turquesa, Laguna Hedionda, con reflejos perfectos, y Laguna Honda. Cada espejo de agua tiene su color propio según su composición mineral.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Protege la cámara del viento y del polvo de arena"
+                "consejo": "Protege la cámara del viento y del polvo de arena"
               }
             },
             {
-              "text": "Noche en refugio en San Juan o cerca de la Laguna Colorada. A más de 4 000 m, las temperaturas nocturnas bajan regularmente de -10°C entre mayo y octubre. El cielo nocturno, sin ninguna contaminación lumínica, tiene una densidad de estrellas raramente igualada.",
+              "text": "Pasas la noche en un refugio cerca de la Laguna Colorada. A más de 4 000 m, las temperaturas nocturnas bajan a menudo de -10°C entre mayo y octubre. El cielo nocturno, sin contaminación lumínica, tiene una densidad de estrellas pocas veces igualada.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Saco de dormir -15°C indispensable. El mal de altura puede golpear fuerte - evita el alcohol"
+                "consejo": "Saco de dormir -15°C indispensable. El mal de altura puede golpear fuerte - evita el alcohol"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 130,
-            "drive_min": 180,
+            "distance_km": 280,
+            "drive_min": 331,
             "transport_mode": "car",
-            "road_type": "Pista 4x4 alta altitud",
-            "method": "heuristic"
-          }
+            "road_type": "Pista 4x4 de gran altitud",
+            "method": "osrm"
+          },
+          "stay_at": "BO::laguna-colorada",
+          "stay_nights": 1
         },
         {
           "day": 10,
           "slice": 1,
           "region_code": "BO-PZ",
           "suggested_days": 1,
-          "rating": 7.2,
+          "rating": 7.9,
           "night": {
             "place_id": "BO::uyuni",
             "coords": [
@@ -693,45 +706,47 @@
               "visit_duration_min": 30
             },
             {
-              "text": "La Laguna Verde cierra el circuito. A 4 400 m, sus aguas verde eléctrico —teñidas por concentraciones de cobre, arsénico y azufre— cambian de color según la velocidad del viento que remueve los sedimentos. El volcán Licancabur se refleja en sus aguas por la mañana temprano.",
+              "text": "La Laguna Verde cierra el circuito. A 4 400 m, sus aguas de un verde eléctrico - teñidas por concentraciones de cobre, arsénico y azufre - cambian de color según la fuerza del viento que remueve los sedimentos. El volcán Licancabur se refleja en sus aguas.",
               "place_id": "",
               "visit_duration_min": 45
             }
           ],
           "activities": [
             {
-              "text": "Baño matinal en las aguas termales de Polques al amanecer, después de los géiseres. El agua a 30°C calienta los cuerpos tras una noche gélida. Los flamencos de la Laguna Chalviri se activan a pocas decenas de metros.",
+              "text": "Date un baño matinal en las aguas termales de Polques al amanecer, después de los géiseres. El agua a 30°C calienta los cuerpos tras una noche gélida. Los flamencos de la Laguna Chalviri se activan a pocas decenas de metros.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "best_time": "7h-8h después de los géiseres",
-                "tip": "Traje de baño fácilmente accesible en la mochila - el clima no deja tiempo para buscar"
+                "mejor momento": "7h-8h después de los géiseres",
+                "consejo": "Traje de baño fácilmente accesible en la mochila - el clima no deja tiempo para buscar"
               }
             },
             {
-              "text": "Regreso hacia Uyuni en 4x4 por la tarde, por una pista diferente bordeando las estribaciones de los Andes. El trayecto ofrece vistas de los volcanes de la cordillera Occidental y rebaños de vicuñas.",
+              "text": "Regresa hacia Uyuni en 4x4 por la tarde, por una pista diferente que bordea las estribaciones de los Andes. El trayecto ofrece vistas de los volcanes de la cordillera Occidental y rebaños de vicuñas.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "duration": "~4-5h de pista",
-                "tip": "Última noche posible en Uyuni antes de retomar el itinerario principal"
+                "duración": "~4-5h de pista",
+                "consejo": "Última noche posible en Uyuni antes de retomar el itinerario principal"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 350,
-            "drive_min": 55,
-            "transport_mode": "car",
-            "road_type": "",
-            "method": "heuristic"
-          }
+            "distance_km": 465,
+            "drive_min": 240,
+            "transport_mode": "flight",
+            "road_type": "avión",
+            "method": "qualifie-ia"
+          },
+          "stay_at": "BO::uyuni",
+          "stay_nights": 1
         },
         {
           "day": 11,
           "slice": 1,
           "region_code": "BO-LP",
           "suggested_days": 2.5,
-          "rating": 8.7,
+          "rating": 8.8,
           "night": {
             "place_id": "BO::la-paz",
             "coords": [
@@ -751,7 +766,7 @@
           },
           "visits": [
             {
-              "text": "El Museo de la Coca (Museo de la Coca), en Linares 906, recorre la historia milenaria de la hoja sagrada: su papel ritual entre los Tiwanaku, su uso medicinal aymara y el debate político sobre la diferencia entre coca y cocaína. Una perspectiva indispensable para entender la cultura andina antes de dejar Bolivia.",
+              "text": "El Museo de la Coca, en Linares 906, recorre la historia milenaria de la hoja sagrada: su papel ritual entre los Tiwanaku, su uso medicinal aymara y el debate político sobre la diferencia entre coca y cocaína. Es una perspectiva indispensable para entender la cultura andina antes de dejar Bolivia.",
               "place_id": "",
               "visit_duration_min": 45
             },
@@ -768,30 +783,32 @@
           ],
           "activities": [
             {
-              "text": "Mercado artesanal de la calle Sagárnaga: textiles de lana de alpaca, sombreros de hongo de cholita, charangos y zampoñas. Aprovecha para las últimas compras: los precios son mejores que en el aeropuerto.",
+              "text": "En el mercado artesanal de la calle Sagárnaga encontrarás textiles de lana de alpaca, sombreros de hongo de cholita, charangos, pequeñas guitarras andinas, y zampoñas, flautas de Pan andinas. Aprovecha para las últimas compras: los precios son mejores que en el aeropuerto.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Por la mañana para las mejores opciones, los puestos cierran hacia las 14h"
+                "consejo": "Por la mañana para las mejores opciones, los puestos cierran hacia las 14h"
               }
             },
             {
-              "text": "Velada de música tradicional andina en las peñas del barrio San Francisco: charango, siku, wankara y voces andinas en una sala de techo bajo. Las peñas arrancan hacia las 21h.",
+              "text": "Pasa una velada de música tradicional andina en las peñas, locales de música del barrio San Francisco. En una sala de techo bajo escucharás voces andinas, el charango, un pequeño instrumento de cuerda andino, el siku, una flauta de Pan andina, y la wankara, un tambor andino. Las peñas arrancan hacia las 21h.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "best_time": "A partir de las 21h",
-                "tip": "Consumición obligatoria - prefiere la chicha o el singani"
+                "mejor momento": "A partir de las 21h",
+                "consejo": "Consumición obligatoria - prefiere la chicha o el singani"
               }
             }
-          ]
+          ],
+          "stay_at": "BO::la-paz",
+          "stay_nights": 1
         },
         {
           "day": 12,
           "slice": 1,
           "region_code": "BO-LP",
           "suggested_days": 2.5,
-          "rating": 8.7,
+          "rating": 8.8,
           "night": {
             "place_id": "BO::la-paz",
             "coords": [
@@ -811,7 +828,7 @@
           },
           "visits": [
             {
-              "text": "Paseo por el barrio de Chualluma: sus fachadas cubiertas de frescos gigantes rivalizan con la Comuna 13 de Medellín. Baja desde la estación Cementerio del teleférico y sube a pie por las callejuelas empinadas para una última inmersión en la vida de barrio paceña.",
+              "text": "Este paseo por el barrio de Chualluma te descubre fachadas cubiertas de frescos gigantes que rivalizan con las de la Comuna 13 de Medellín. Baja desde la estación Cementerio del teleférico y sube a pie por las callejuelas empinadas para una última inmersión en la vida de barrio paceña.",
               "place_id": "",
               "visit_duration_min": 90
             },
@@ -823,21 +840,16 @@
           ],
           "activities": [
             {
-              "text": "Última subida en teleférico Mi Teleférico, línea roja, para una vista de despedida sobre La Paz desde El Alto (4 100 m). El contraste entre la ciudad amontonada en el cañón y la inmensidad de la meseta resume el vértigo de Bolivia.",
+              "text": "Haz una última subida en la línea roja del teleférico Mi Teleférico para disfrutar de una vista de despedida sobre La Paz desde El Alto (4 100 m). El contraste entre la ciudad amontonada en el cañón y la inmensidad de la meseta resume el vértigo de Bolivia.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Línea roja dirección El Alto - vista espectacular al final de la tarde"
+                "consejo": "Línea roja dirección El Alto - vista espectacular al final de la tarde"
               }
             }
           ],
-          "to_next_leg": {
-            "distance_km": 15,
-            "drive_min": 30,
-            "transport_mode": "car",
-            "road_type": "",
-            "method": "heuristic"
-          }
+          "stay_at": "BO::la-paz",
+          "stay_nights": 1
         }
       ],
       "segments": [
@@ -903,23 +915,24 @@
         "audience": []
       },
       "seo": {
-        "h1_title": "Ruta por Bolivia: Lago Titicaca, Andes y Desierto de Sal",
+        "h1_title": "Qué ver en Bolivia en 12 días: Titicaca, La Paz y Uyuni",
         "intro_paragraph": "Visita Copacabana y la Isla del Sol en el lago Titicaca, descubre La Paz encaramada en las nubes a 3 600 m, atraviesa el salar de Uyuni y admira los flamencos rosados de la Laguna Colorada a 4 278 m. El altiplano boliviano es una tierra sagrada.",
-        "seo_hook": "Del Titicaca a las lagunas rojas, atraviesa el altiplano boliviano: salares infinitos, cumbres andinas, pura espiritualidad.",
+        "seo_hook": "Esta ruta de 12 días une Copacabana, la Isla del Sol, La Paz y el salar de Uyuni: etapas día a día, 4x4 por el Sud Lipez y noche en un hotel de sal.",
         "featured_list": [
-          "Copacabana: orilla del lago y basílica de peregrinación",
-          "Isla del Sol: ruinas incas en el corazón del lago sagrado",
-          "La Paz: la capital más alta del mundo suspendida en un cañón",
-          "Salar de Uyuni: el desierto de sal más grande del planeta",
-          "Laguna Colorada: lago rojo sangre poblado de flamencos a 4 278 m"
+          "Isla del Sol: la Escalera del Inca suma 206 peldaños tallados en la roca",
+          "Salar de Uyuni: el mayor desierto de sal del mundo, 10 582 km²",
+          "Laguna Colorada: tres especies de flamencos se alimentan en sus aguas rojas",
+          "La Paz: el Mercado de las Brujas llena la calle Linares de remedios andinos",
+          "Colchani: el museo de la sal está construido íntegramente con ladrillos de sal",
+          "Camino de la Muerte: 64 km de bajada en bici desde 4 700 m hacia los Yungas"
         ],
         "places_taglines": {
-          "BO::copacabana": "Donde el lago más alto del mundo besa las orillas de la fe andina",
-          "BO::isla-del-sol": "La cuna del imperio inca emerge entre las aguas sagradas del Titicaca",
-          "BO::la-paz": "Una ciudad que desafía la gravedad y respira entre las nubes a 3 600 metros",
-          "BO::uyuni": "La puerta de entrada al infinito blanco del salar más grande del planeta",
-          "BO::colchani": "Donde la sal se convierte en arte y sustento a orillas del desierto blanco",
-          "BO::laguna-colorada": "Un espejo rojo sangre donde los flamencos bailan a 4 278 metros de altura"
+          "BO::copacabana": "Las familias hacen bendecir sus coches frente a la basílica.",
+          "BO::isla-del-sol": "El laberinto de Chinkana habría formado a los sacerdotes incas.",
+          "BO::la-paz": "Las cholitas luchan en un ring de El Alto cada domingo.",
+          "BO::uyuni": "Locomotoras y vagones se oxidan en el cementerio de trenes.",
+          "BO::colchani": "La cooperativa de Colchani trata unas 25 000 toneladas de sal al año.",
+          "BO::laguna-colorada": "Esta laguna de 60 km² solo tiene 35 cm de profundidad."
         }
       },
       "seo_keywords": [
@@ -962,9 +975,9 @@
       "dept_code": "BO",
       "dept_name": "Bolivia",
       "title": "Road Trip Bolivia: Salar de Uyuni y Ruta de los Andes",
-      "subtitle": "Del lago Titicaca sagrado a La Paz vertiginosa, de la selva amazónica a las minas de Potosí y el desierto de sal de Uyuni",
-      "notes": "Itinerario de 14 días. 10 etapas en days_plan. Los 4 días adicionales corresponden a circuitos de varios días: Rurrenabaque (D6) prever 2-3 días pampas del Yacuma o selva Madidi; Uyuni (D10) prever 2-3 días circuito 4x4 Salar + Sud Lipez. Aclimatación progresiva recomendada: Copacabana 3812m → La Paz 3600m → Potosí 4070m → Uyuni 3653m.",
-      "climate": "Mejor época: mayo-octubre (estación seca), con 10 a 20°C en el Altiplano y cielos despejados para Uyuni. Evite noviembre-abril: lluvias vuelven impracticables las rutas del salar y frío nocturno extremo en altura (hasta -15°C). Rurrenabaque permanece cálido y húmedo todo el año (25-30°C).",
+      "subtitle": "El viaje lleva del lago Titicaca sagrado a La Paz vertiginosa, y de la selva amazónica a las minas de Potosí y el desierto de sal de Uyuni",
+      "notes": "Itinerario de 14 días. El itinerario comprende 10 etapas. Los 4 días adicionales corresponden a circuitos de varios días: Rurrenabaque (D6) prever 2-3 días pampas del Yacuma o selva Madidi; Uyuni (D10) prever 2-3 días circuito 4x4 Salar + Sud Lípez. Recomendamos una aclimatación progresiva a la altitud: Copacabana (3812 m), después La Paz (3600 m), Potosí (4070 m) y, por último, Uyuni (3653 m).",
+      "climate": "Mejor época: mayo-octubre (estación seca), con 10 a 20°C en el Altiplano y cielos despejados para Uyuni. Evita noviembre-abril: lluvias vuelven impracticables las rutas del salar y frío nocturno extremo en altura (hasta -15°C). Rurrenabaque permanece cálido y húmedo todo el año (25-30°C).",
       "specialties": [
         "Salteñas (empanadas jugosas de carne o pollo)",
         "Silpancho cochabambino (carne empanada con arroz y huevo)",
@@ -992,7 +1005,7 @@
           "slice": 1,
           "region_code": "LAKE",
           "suggested_days": 1,
-          "rating": 7.1,
+          "rating": 7.6,
           "night": {
             "place_id": "BO::copacabana",
             "coords": [
@@ -1009,17 +1022,17 @@
           },
           "visits": [
             {
-              "text": "La Basílica de Nuestra Señora de Copacabana se alza resplandeciente sobre la Plaza 2 de Febrero. Construida en 1601 en estilo manierista, alberga la Virgen Morena de Copacabana, patrona de Bolivia, introducida en 1583 en un altar ricamente decorado con oro y plata.",
+              "text": "La Basílica de Nuestra Señora de Copacabana se alza resplandeciente sobre la Plaza 2 de Febrero. Construida en 1601 en estilo manierista, alberga la Virgen Morena de Copacabana, patrona de Bolivia, introducida en 1583 en un altar ricamente decorado.",
               "place_id": "",
               "visit_duration_min": 45
             },
             {
-              "text": "Dirígete al atrio de la basílica para presenciar la bendición de los coches. Las familias bolivianas adornan sus vehículos con flores y serpentinas para que el sacerdote los rocíe con agua bendita bajo la protección de la Virgen: un ritual diario único en el mundo.",
+              "text": "Dirígete al atrio de la basílica para presenciar la bendición de los coches. Las familias bolivianas hacen decorar sus vehículos y rociarlos con agua bendita para atraer la protección de la Virgen: un ritual diario único en el mundo.",
               "place_id": "",
               "visit_duration_min": 20
             },
             {
-              "text": "Sube al Cerro El Calvario: 120 metros de desnivel jalonados de cruces y altares votivos. En la cumbre, a 3.960 m de altitud, la bahía de Copacabana y la inmensidad del lago Titicaca se despliegan ante ti, con las cumbres nevadas de la Cordillera Real como telón de fondo.",
+              "text": "Sube al Cerro El Calvario: la subida tiene 120 metros de desnivel y está jalonada de cruces y altares votivos. En la cumbre, a 3.960 m de altitud, la bahía de Copacabana y la inmensidad del lago Titicaca se despliegan ante ti, con las cumbres nevadas de la Cordillera Real como telón de fondo.",
               "place_id": "",
               "visit_duration_min": 60
             },
@@ -1029,19 +1042,19 @@
               "visit_duration_min": 30
             },
             {
-              "text": "El mercado de Copacabana ocupa la esquina de las calles Pando y Jáuregui. Las cholitas aymaras, con sus polleras de volantes y sombreros de hongo, venden productos frescos, coca y artesanía local. Una parada imprescindible antes de dirigirte a los embarcaderos.",
+              "text": "El mercado de Copacabana ocupa la esquina de las calles Pando y Jáuregui. Las cholitas aymaras, con sus polleras de volantes y sombreros de hongo, venden productos frescos, coca y artesanía local. Es una parada imprescindible antes de dirigirte a los embarcaderos.",
               "place_id": "",
               "visit_duration_min": 30
             }
           ],
           "activities": [
             {
-              "text": "Salida en kayak o bote a pedales por el lago Titicaca desde el puerto. El agua, de un azul intenso a esta altitud, ofrece una perspectiva única sobre la bahía y las montañas.",
+              "text": "Puedes hacer una salida en kayak o bote a pedales por el lago Titicaca desde el puerto. El agua, de un azul intenso a esta altitud, ofrece una perspectiva única sobre la bahía y las montañas.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "duration": "1h-2h",
-                "tip": "Prefiere la mañana, por la tarde se levanta viento"
+                "duración": "1h-2h",
+                "consejo": "Prefiere la mañana, por la tarde se levanta viento"
               }
             },
             {
@@ -1049,27 +1062,29 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "distance": "10 km",
-                "duration": "~3h",
-                "difficulty": "Moderado"
+                "distancia": "10 km",
+                "duración": "~3h",
+                "dificultad": "Moderado"
               }
             },
             {
-              "text": "Degustación de truchas del lago en los pequeños restaurantes a orillas del agua. Trucha al ajillo, a la mantequilla o en ceviche: los pescados salen del agua esa misma mañana. Los ispis, pequeños peces fritos vendidos en los muelles de Tiquina durante el trayecto, también valen la pena.",
+              "text": "Podrás degustar truchas del lago en los pequeños restaurantes a orillas del agua. Trucha al ajillo, a la mantequilla o en ceviche: los pescados salen del agua esa misma mañana. Los ispis, pequeños peces fritos vendidos en los muelles de Tiquina durante el trayecto, también valen la pena.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Los restaurantes del puerto tienen las mejores vistas al atardecer"
+                "consejo": "Los restaurantes del puerto tienen las mejores vistas al atardecer"
               }
             }
           ],
           "to_next_leg": {
             "distance_km": 22,
-            "drive_min": 90,
-            "transport_mode": "car",
-            "road_type": "Travesía lago Titicaca",
-            "method": "heuristic"
-          }
+            "drive_min": 210,
+            "transport_mode": "boat",
+            "road_type": "barco",
+            "method": "qualifie-ia"
+          },
+          "stay_at": "BO::copacabana",
+          "stay_nights": 1
         },
         {
           "day": 2,
@@ -1105,12 +1120,12 @@
               "visit_duration_min": 30
             },
             {
-              "text": "El palacio de Pilkokaina se aferra a la punta sur de la isla. Construido por el Inca Tupac Yupanqui, solo queda un piso de este palacio de dos niveles, pero las puertas trapezoidales y los nichos murales característicos de la arquitectura inca están intactos. Las terrazas se precipitan hacia el lago.",
+              "text": "El palacio de Pilkokaina se aferra a la punta sur de la isla. Construido por el Inca Túpac Yupanqui, solo queda un piso de este palacio de dos niveles, pero las puertas trapezoidales y los nichos murales característicos de la arquitectura inca están intactos. Las terrazas se precipitan hacia el lago.",
               "place_id": "",
               "visit_duration_min": 40
             },
             {
-              "text": "La isla cuenta con un centenar de ruinas dispersas entre terrazas agrícolas incas, pastizales y senderos perfumados de eucalipto. El silencio es total: ni coches, ni motores, solo el viento y el chapoteo de las olas.",
+              "text": "La isla cuenta con un centenar de ruinas dispersas entre terrazas agrícolas incas, pastizales y senderos perfumados de eucalipto. El silencio es total: no hay coches ni motores, solo el viento y el chapoteo de las olas.",
               "place_id": "",
               "visit_duration_min": 30
             }
@@ -1121,10 +1136,10 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "distance": "10-12 km",
-                "duration": "3-5h",
-                "difficulty": "Moderado",
-                "tip": "Toma el barco de las 8:30 desde Copacabana para tener tiempo suficiente"
+                "distancia": "10-12 km",
+                "duración": "3-5h",
+                "dificultad": "Moderado",
+                "consejo": "Toma el barco de las 8:30 desde Copacabana para tener tiempo suficiente"
               }
             },
             {
@@ -1132,7 +1147,7 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "best_time": "17h30-18h30 según la temporada"
+                "mejor momento": "17h30-18h30 según la temporada"
               }
             },
             {
@@ -1140,24 +1155,26 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Reserva con antelación en temporada alta (julio-agosto)"
+                "consejo": "Reserva con antelación en temporada alta (julio-agosto)"
               }
             }
           ],
           "to_next_leg": {
             "distance_km": 155,
-            "drive_min": 300,
-            "transport_mode": "car",
-            "road_type": "Barco luego carretera asfaltada + transbordador Tiquina",
-            "method": "heuristic"
-          }
+            "drive_min": 420,
+            "transport_mode": "boat",
+            "road_type": "barco",
+            "method": "qualifie-ia"
+          },
+          "stay_at": "BO::isla-del-sol",
+          "stay_nights": 1
         },
         {
           "day": 3,
           "slice": 1,
           "region_code": "LPZ",
           "suggested_days": 2.5,
-          "rating": 8.7,
+          "rating": 8.8,
           "night": {
             "place_id": "BO::la-paz",
             "coords": [
@@ -1203,7 +1220,7 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Prefiere la línea roja al atardecer para luces espectaculares"
+                "consejo": "Prefiere la línea roja al atardecer para luces espectaculares"
               }
             },
             {
@@ -1211,18 +1228,20 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "duration": "~2h",
-                "tip": "Por la mañana para la mejor luz y menos gente"
+                "duración": "~2h",
+                "consejo": "Por la mañana para la mejor luz y menos gente"
               }
             }
-          ]
+          ],
+          "stay_at": "BO::la-paz",
+          "stay_nights": 2
         },
         {
           "day": 4,
           "slice": 1,
           "region_code": "LPZ",
           "suggested_days": 2.5,
-          "rating": 8.7,
+          "rating": 8.8,
           "night": {
             "place_id": "BO::la-paz",
             "coords": [
@@ -1242,44 +1261,44 @@
           },
           "visits": [
             {
-              "text": "La Calle Jaén es la calle colonial mejor conservada de La Paz. Sus casas con fachadas ocres y azules albergan varios pequeños museos: el Museo del Litoral, el Museo de Metales Preciosos y el Museo de la Coca. Un paréntesis de calma en medio del torbellino urbano.",
+              "text": "La calle Jaén es la calle colonial mejor conservada de La Paz. Sus casas de fachadas ocres y azules albergan varios museos pequeños: el Museo del Litoral y el Museo de Metales Preciosos. Un paréntesis de calma en medio del torbellino urbano.",
               "place_id": "",
               "visit_duration_min": 45
             },
             {
-              "text": "El Valle de la Luna se encuentra a 10 km del centro. La erosión ha esculpido en la arcilla y la arenisca formaciones en agujas, cañones en miniatura y pináculos que recuerdan una superficie lunar. Los senderos señalizados permiten un recorrido de 45 minutos en medio de estos paisajes de ensueño.",
+              "text": "El Valle de la Luna se encuentra a unos 10 km del centro, aproximadamente a 40 minutos por carretera. La erosión ha esculpido en la arcilla y la arenisca formaciones en forma de agujas, cañones en miniatura y pináculos que recuerdan una superficie lunar. Los senderos señalizados permiten realizar un recorrido de 45 minutos por estos paisajes de ensueño.",
               "place_id": "",
               "visit_duration_min": 60
             }
           ],
           "activities": [
             {
-              "text": "Descenso en bicicleta por la Ruta de los Yungas, apodada 'Carretera de la Muerte'. 64 km de desnivel desde 4.700 m hasta las estribaciones de la Amazonía, entre acantilados vertiginosos, cascadas y bosque nuboso. Una experiencia reservada para amantes de la adrenalina.",
+              "text": "Desciendes en bicicleta los 64 km de la Ruta de los Yungas, apodada «Carretera de la Muerte», desde una altitud de 4.700 m hasta las estribaciones de la Amazonía, entre acantilados vertiginosos, cascadas y bosque nuboso. Esta experiencia está reservada para amantes de la adrenalina.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "distance": "64 km",
-                "duration": "Día completo",
-                "difficulty": "Accesible pero intenso",
-                "booking": "Reserva obligatoria a través de una agencia"
+                "distancia": "64 km",
+                "duración": "Día completo",
+                "dificultad": "Accesible pero intenso",
+                "reserva": "Reserva obligatoria a través de una agencia"
               }
             },
             {
-              "text": "Espectáculo de Cholitas Wrestling en El Alto, cada domingo por la tarde. Estas mujeres con pollera de volantes y trenzas largas se enfrentan en un ring de lucha libre en una puesta en escena llena de color. Más allá del espectáculo, es un poderoso mensaje de emancipación de la mujer boliviana.",
+              "text": "El espectáculo de Cholitas Wrestling se celebra en El Alto cada domingo por la tarde. Estas mujeres con pollera de volantes y trenzas largas se enfrentan en un ring de lucha libre en una puesta en escena llena de color. Más allá del espectáculo, es un poderoso mensaje de emancipación de la mujer boliviana.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "best_time": "Domingo hacia las 16h",
-                "tip": "Accesible en teleférico desde el centro"
+                "mejor momento": "Domingo hacia las 16h",
+                "consejo": "Accesible en teleférico desde el centro"
               }
             },
             {
-              "text": "La Feria 16 de Julio en El Alto, cada jueves y domingo, es uno de los mercados al aire libre más grandes de América del Sur: electrónica, textiles, hierbas medicinales, piezas de automóviles durante varios kilómetros de calles. Combínala con las Cholitas el domingo.",
+              "text": "La Feria 16 de Julio en El Alto, cada jueves y domingo, es uno de los mercados al aire libre más grandes de América del Sur: se encuentran productos de electrónica, textiles, hierbas medicinales y piezas de automóviles a lo largo de varios kilómetros de calles. Combínala con las Cholitas el domingo.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "best_time": "Jueves o domingo por la mañana",
-                "tip": "En El Alto, accesible en teleférico línea roja"
+                "mejor momento": "Jueves o domingo por la mañana",
+                "consejo": "En El Alto, accesible en teleférico línea roja"
               }
             },
             {
@@ -1287,18 +1306,20 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "duration": "3-4h",
-                "difficulty": "Fácil a moderado"
+                "duración": "3-4h",
+                "dificultad": "Fácil a moderado"
               }
             }
-          ]
+          ],
+          "stay_at": "BO::la-paz",
+          "stay_nights": 1
         },
         {
           "day": 5,
           "slice": 1,
           "region_code": "LPZ",
           "suggested_days": 2.5,
-          "rating": 8.7,
+          "rating": 8.8,
           "night": {
             "place_id": "BO::la-paz",
             "coords": [
@@ -1330,29 +1351,31 @@
           ],
           "activities": [
             {
-              "text": "Traslado La Paz → Rurrenabaque: vuelo TAM (~45 min) o bus nocturno por la ruta de los Yungas (~18h). El vuelo es altamente recomendado: la pista de aterrizaje de Rurrenabaque, enmarcada por la selva y el río Beni, es famosa por ser una de las más espectaculares del mundo.",
+              "text": "Para llegar a Rurrenabaque desde La Paz, toma un vuelo directo de EcoJet (unos 40 min) o un autobús nocturno por la carretera de los Yungas (unas 18 h). Se recomienda encarecidamente el vuelo: la pista de aterrizaje de Rurrenabaque, enmarcada por la selva y el río Beni, ofrece una llegada espectacular.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Reserva el vuelo con antelación en temporada alta (julio-agosto)",
-                "duration": "45 min en avión / 18h en bus"
+                "consejo": "Reserva el vuelo con antelación en temporada alta (julio-agosto)",
+                "duración": "45 min en avión / 18h en bus"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 420,
-            "drive_min": 50,
-            "transport_mode": "car",
-            "road_type": "",
-            "method": "heuristic"
-          }
+            "distance_km": 240,
+            "drive_min": 220,
+            "transport_mode": "flight",
+            "road_type": "avión",
+            "method": "qualifie-ia"
+          },
+          "stay_at": "BO::la-paz",
+          "stay_nights": 1
         },
         {
           "day": 6,
           "slice": 1,
           "region_code": "AMZ",
           "suggested_days": 0.5,
-          "rating": 5,
+          "rating": 8.8,
           "night": {
             "place_id": "BO::rurrenabaque",
             "coords": [
@@ -1381,31 +1404,31 @@
           ],
           "activities": [
             {
-              "text": "Excursión de 3 días al Parque Madidi. Navegación por los ríos Beni y Tuichi hasta el ecolodge comunitario. En el programa: caminatas por los senderos temáticos (plantas medicinales, árboles gigantes), observación de monos araña, pecaríes y guacamayos, y construcción de una balsa de balsa sobre el río Tuichi. Las noches en la selva resuenan con monos aulladores.",
+              "text": "Esta excursión de 3 días se desarrolla en el Parque Madidi. Navegas por los ríos Beni y Tuichi hasta el ecolodge comunitario. El programa incluye caminatas por los senderos temáticos (plantas medicinales, árboles gigantes), observación de monos araña, pecaríes y guacamayos, y construcción de una balsa con madera de balsa sobre el río Tuichi. Las noches en la selva resuenan con monos aulladores.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "duration": "3 días mínimo",
-                "booking": "Reserva obligatoria a través de una agencia en Rurrenabaque",
-                "tip": "Lleva repelente potente y linterna frontal"
+                "duración": "3 días mínimo",
+                "reserva": "Reserva obligatoria a través de una agencia en Rurrenabaque",
+                "consejo": "Lleva repelente potente y linterna frontal"
               }
             },
             {
-              "text": "Excursión de 3 días a las Pampas del Yacuma. Navegación en piragua por el río Yacuma y sus afluentes para observar la fauna a plena luz del día: caimanes tomando el sol en las orillas, delfines rosados emergiendo del agua, capibaras al borde del camino, anacondas buscadas a pie en los humedales. La diferencia con la selva: aquí, la vegetación herbácea permite ver lejos.",
+              "text": "Esta excursión de 3 días se desarrolla en las Pampas del Yacuma. Navegas en piragua por el río Yacuma y sus afluentes para observar la fauna a plena luz del día: los caimanes descansan en las orillas, los delfines rosados emergen del agua, los capibaras están al borde del camino y las anacondas se buscan a pie en los humedales. La diferencia con la selva: aquí, la vegetación herbácea permite ver lejos.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "duration": "3 días",
-                "booking": "Reserva obligatoria",
-                "tip": "Combina selva + pampas en 4-5 días para ver ambos ecosistemas"
+                "duración": "3 días",
+                "reserva": "Reserva obligatoria",
+                "consejo": "Combina selva + pampas en 4-5 días para ver ambos ecosistemas"
               }
             },
             {
-              "text": "Pesca de pirañas en las lagunas de la Pampa del Yacuma. Los guías locales proporcionan los sedales y explican las técnicas. Estos peces carnívoros, a pesar de su reputación, solo constituyen un peligro real en caso de herida abierta en el agua.",
+              "text": "Puedes pescar pirañas en las lagunas de la Pampa del Yacuma. Los guías locales proporcionan los sedales y explican las técnicas. Estos peces carnívoros, a pesar de su reputación, solo constituyen un peligro real en caso de herida abierta en el agua.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Actividad incluida en la mayoría de los circuitos de pampas"
+                "consejo": "Actividad incluida en la mayoría de los circuitos de pampas"
               }
             },
             {
@@ -1413,24 +1436,26 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "best_time": "5h30-6h30"
+                "mejor momento": "5h30-6h30"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 420,
-            "drive_min": 50,
-            "transport_mode": "car",
-            "road_type": "",
-            "method": "heuristic"
-          }
+            "distance_km": 480,
+            "drive_min": 265,
+            "transport_mode": "flight",
+            "road_type": "avión",
+            "method": "qualifie-ia"
+          },
+          "stay_at": "BO::rurrenabaque",
+          "stay_nights": 1
         },
         {
           "day": 7,
           "slice": 1,
           "region_code": "COC",
           "suggested_days": 1.5,
-          "rating": 7.2,
+          "rating": 7.6,
           "night": {
             "place_id": "BO::cochabamba",
             "coords": [
@@ -1449,12 +1474,12 @@
           },
           "visits": [
             {
-              "text": "El Cristo de la Concordia reina sobre la colina San Pedro a 265 m sobre la ciudad. Con 39,68 m de altura total (estatua + base), supera al Cristo de Río de Janeiro y es el más grande de América del Sur. La subida en teleférico desde la Avenida Heroínas ofrece un panorama progresivo sobre todo el valle fértil de Cochabamba y la cordillera del Tunari. Los domingos se puede acceder al interior de la estatua.",
+              "text": "El Cristo de la Concordia se alza en la colina de San Pedro, 265 m por encima de la ciudad. Con una altura total de 39,68 m (estatua y pedestal), supera al Cristo de Río de Janeiro. El ascenso en teleférico desde la Avenida Heroínas ofrece una panorámica progresiva de todo el fértil valle de Cochabamba y de la cordillera del Tunari. Los domingos se puede acceder al interior de la estatua.",
               "place_id": "",
               "visit_duration_min": 60
             },
             {
-              "text": "El Palacio Portales es la obra maestra del arquitecto francés Eugène Bliault, construido entre 1915 y 1927 para el barón del estaño Simón Patiño, uno de los hombres más ricos del mundo en su época. Mármol importado de Europa, maderas preciosas, jardines a la francesa: una demostración de la opulencia minera boliviana. Patiño nunca lo habitó. En 1964, el palacio acogió al general de Gaulle en visita oficial.",
+              "text": "El Palacio Portales es la obra maestra del arquitecto francés Eugène Bliault, construido entre 1915 y 1927 para el barón del estaño Simón Patiño, uno de los hombres más ricos del mundo en su época. El mármol importado de Europa, las maderas preciosas y los jardines a la francesa demuestran la opulencia minera boliviana. Patiño nunca lo habitó. En 1964, el palacio acogió al general de Gaulle en visita oficial.",
               "place_id": "",
               "visit_duration_min": 60
             },
@@ -1480,7 +1505,7 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Los mercados municipales sirven las mejores salteñas del país por la mañana"
+                "consejo": "Los mercados municipales sirven las mejores salteñas del país por la mañana"
               }
             },
             {
@@ -1488,34 +1513,36 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "best_time": "Mañana para evitar las nubes",
-                "tip": "Teleférico abierto 10h-17h de mar. a dom."
+                "mejor momento": "Mañana para evitar las nubes",
+                "consejo": "Teleférico abierto 10h-17h de mar. a dom."
               }
             },
             {
-              "text": "Chicha en Tiquipaya: a 15 km de Cochabamba, este pueblo es el centro de la producción de chicha, cerveza de maíz fermentada sagrada desde los incas. Las chicherías exhiben una bandera blanca o roja para señalar su apertura.",
+              "text": "Chicha en Tiquipaya: a unos 10 km de Cochabamba, 10 minutos por carretera, este pueblo es el corazón de la producción de chicha, una cerveza de maíz fermentada sagrada desde la época de los incas. Las chicherías exhiben una bandera blanca o roja para indicar que están abiertas.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "duration": "~3h ida y vuelta",
-                "tip": "Accesible en micro desde la terminal"
+                "duración": "~3h ida y vuelta",
+                "consejo": "Accesible en micro desde la terminal"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 340,
-            "drive_min": 480,
+            "distance_km": 328,
+            "drive_min": 315,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "BO::cochabamba",
+          "stay_nights": 1
         },
         {
           "day": 8,
           "slice": 1,
           "region_code": "SUC",
           "suggested_days": 1.5,
-          "rating": 8.9,
+          "rating": 9,
           "night": {
             "place_id": "BO::sucre",
             "coords": [
@@ -1559,19 +1586,19 @@
               "visit_duration_min": 45
             },
             {
-              "text": "El Parque Cretácico Cal Orck'o, a 5 km del centro, expone 5.000 huellas de dinosaurios sobre una pared calcárea vertical de 80 metros de altura. Es el yacimiento de huellas de dinosaurios más grande del mundo, con 294 especies identificadas.",
+              "text": "El Parque Cretácico Cal Orck'o, a 5 km del centro, muestra 5.000 huellas de dinosaurios en una pared vertical de piedra caliza de 80 metros de altura.",
               "place_id": "",
               "visit_duration_min": 60
             }
           ],
           "activities": [
             {
-              "text": "Mercado artesanal de Tarabuco, a 64 km de Sucre, cada domingo por la mañana. Las comunidades Yampara venden allí sus textiles con motivos guerreros únicos, sus instrumentos musicales y sus platos tradicionales. Llega temprano para cruzarte con los campesinos en traje tradicional que bajan de los pueblos.",
+              "text": "El mercado artesanal de Tarabuco, a unos 60 km de Sucre y 1 hora por carretera, se celebra todos los domingos por la mañana. Las comunidades yampara venden allí sus textiles con singulares motivos guerreros, sus instrumentos musicales y sus platos tradicionales. Llega temprano para encontrarte con los campesinos vestidos con trajes tradicionales que bajan de sus aldeas.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "best_time": "Domingo, 8h-12h",
-                "tip": "Contar con 1h30 de trayecto desde Sucre"
+                "mejor momento": "Domingo, 8h-12h",
+                "consejo": "Contar con 1h30 de trayecto desde Sucre"
               }
             },
             {
@@ -1579,9 +1606,9 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "duration": "Día completo",
-                "difficulty": "Moderado",
-                "booking": "Aconsejado con un guía local"
+                "duración": "Día completo",
+                "dificultad": "Moderado",
+                "reserva": "Aconsejado con un guía local"
               }
             },
             {
@@ -1589,33 +1616,35 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Compra en cantidad: los chocolates de Sucre viajan bien y son regalos perfectos"
+                "consejo": "Compra en cantidad: los chocolates de Sucre viajan bien y son regalos perfectos"
               }
             },
             {
-              "text": "Por la mañana en el Mercado Central de Sucre: zumos de frutas frescas recién exprimidos, chorizos chuquisaqueños a la parrilla y salteñas calientes. Llega antes de las 9h: las salteñas se agotan antes de las 10h.",
+              "text": "Por la mañana, en el Mercado Central de Sucre, encontrarás zumos de frutas frescas recién exprimidos, chorizos chuquisaqueños a la parrilla y salteñas calientes. Llega antes de las 9h: las salteñas se agotan antes de las 10h.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "best_time": "7h-9h",
-                "tip": "Toma las salteñas de pie en el mostrador, como los sucrenses"
+                "mejor momento": "7h-9h",
+                "consejo": "Toma las salteñas de pie en el mostrador, como los sucrenses"
               }
             }
           ],
           "to_next_leg": {
             "distance_km": 155,
-            "drive_min": 240,
+            "drive_min": 149,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "BO::sucre",
+          "stay_nights": 1
         },
         {
           "day": 9,
           "slice": 1,
           "region_code": "POT",
           "suggested_days": 1,
-          "rating": 7.9,
+          "rating": 8.3,
           "night": {
             "place_id": "BO::potosi",
             "coords": [
@@ -1634,12 +1663,12 @@
           },
           "visits": [
             {
-              "text": "Llegada a Potosí (4.070 m) desde Sucre (2.790 m): subida de 1.280 m en ~3h de bus. Tómate las dos primeras horas para aclimatarte en el hotel antes de cualquier actividad. Mate de coca, hidratación, nada de alcohol ni esfuerzo físico intenso antes de la tarde.",
+              "text": "El trayecto en autobús de Sucre (2.790 m) a Potosí (4.070 m) dura unas 3 h e incluye una subida de 1.280 m. Tómate las dos primeras horas para aclimatarte en el hotel antes de cualquier actividad. Bebe mate de coca, hidrátate y evita el alcohol y los esfuerzos físicos intensos antes de la tarde.",
               "place_id": "",
               "visit_duration_min": 30
             },
             {
-              "text": "La Casa Nacional de la Moneda fue construida en 1572 para acuñar las monedas de plata con destino al Imperio español. Sus máquinas coloniales de madera, sus pesados molinos y sus galerías de arte sacro barroco forman uno de los museos más ricos de América del Sur. Entre 1545 y 1810, las minas de Potosí produjeron unas 150.000 toneladas de plata. La visita guiada dura 2 horas. ⚠️ La visita en galería es físicamente exigente: temperaturas de 45°C en algunos túneles, polvo de sílice, pasajes a cuatro patas. Reservada para personas en buena forma física y sin problemas respiratorios. Los viajeros que prefieran evitar la mina encontrarán en la Casa de la Moneda una alternativa cultural de primer nivel.",
+              "text": "La Casa Nacional de la Moneda fue construida en 1572 para acuñar las monedas de plata con destino al Imperio español. Sus máquinas coloniales de madera, sus pesados molinos y sus galerías de arte sacro barroco forman uno de los museos más ricos de América del Sur. Entre 1545 y 1810, las minas de Potosí produjeron unas 150.000 toneladas de plata. La visita guiada dura 2 horas. ⚠️ La visita en galería es físicamente exigente: temperaturas de 45°C en algunos túneles, polvo de sílice, pasajes a cuatro patas. Esta visita en galería está reservada a personas en buena forma física y sin problemas respiratorios. Los viajeros que prefieran evitar la mina encontrarán en la Casa de la Moneda una alternativa cultural de primer nivel.",
               "place_id": "",
               "visit_duration_min": 120
             },
@@ -1665,44 +1694,46 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "duration": "~3h",
-                "booking": "Obligatoria a través de una agencia local",
-                "tip": "Lleva ropa que no te importe ensuciar: el polvo de mineral está omnipresente"
+                "duración": "~3h",
+                "reserva": "Obligatoria a través de una agencia local",
+                "consejo": "Lleva ropa que no te importe ensuciar: el polvo de mineral está omnipresente"
               }
             },
             {
-              "text": "Paseo por el centro histórico declarado Patrimonio de la Humanidad por la UNESCO. Las calles empedradas, las casas coloniales con balcones de madera tallada y las 36 iglesias barrocas testimonian el fasto de la ciudad en el siglo XVI, cuando Potosí contaba con 160.000 habitantes, tanto como París o Londres en esa época.",
+              "text": "Pasea por el centro histórico catalogado por la UNESCO. Las calles empedradas, las casas coloniales con balcones de madera tallada y las 36 iglesias barrocas testimonian el fasto de la ciudad en el siglo XVI, cuando Potosí contaba con 160.000 habitantes, tanto como París o Londres en esa época.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "duration": "2-3h",
-                "tip": "Contrata un guía local para las anécdotas históricas ocultas"
+                "duración": "2-3h",
+                "consejo": "Contrata un guía local para las anécdotas históricas ocultas"
               }
             },
             {
-              "text": "Baño termal en el Ojo del Inca, fuente termal natural a pocos kilómetros del centro. Una pausa bienvenida después de los esfuerzos físicos a 4.000 m de altitud.",
+              "text": "La excursión te lleva al Ojo del Inca, una fuente termal natural situada a unos 25 km de Potosí, a 30 minutos por carretera. Observa la laguna termal desde sus alrededores, pero no entres en el agua: está prohibido bañarse.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "duration": "1-2h",
-                "tip": "Ideal al final del día para recuperarse"
+                "duración": "1-2h",
+                "consejo": "Ideal al final del día para recuperarse"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 205,
-            "drive_min": 270,
+            "distance_km": 206,
+            "drive_min": 195,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "BO::potosi",
+          "stay_nights": 1
         },
         {
           "day": 10,
           "slice": 1,
           "region_code": "UYU",
           "suggested_days": 1,
-          "rating": 7.2,
+          "rating": 7.9,
           "night": {
             "place_id": "BO::uyuni",
             "coords": [
@@ -1729,7 +1760,7 @@
               "visit_duration_min": 30
             },
             {
-              "text": "La isla Incahuasi surge del blanco absoluto del salar en su centro. Vestigio de una formación volcánica cubierta de corales petrificados, está colonizada por cactus candelabro de 10 a 12 metros de altura. Desde el mirador en la cima, la vista de 360° sobre la inmensidad salina es impactante.",
+              "text": "Accesible mediante un circuito en 4x4 desde Uyuni, la isla Incahuasi surge del blanco absoluto del centro del salar. Vestigio de una formación volcánica cubierta de corales petrificados, está colonizada por cactus candelabro de entre 10 y 12 metros de altura. Desde el mirador de la cima, la vista de 360° sobre la inmensidad salina es impresionante.",
               "place_id": "",
               "visit_duration_min": 45
             },
@@ -1741,13 +1772,13 @@
           ],
           "activities": [
             {
-              "text": "Circuito 4x4 de 3 días por el salar y el Sud Lípez. Día 1: cementerio de trenes, Colchani, Incahuasi, noche en hotel de sal. Día 2: Laguna Colorada y sus flamencos rosados, Árbol de Piedra, géiseres Sol de Mañana, aguas termales de Polques. Día 3: Laguna Verde y desierto de Dalí, regreso a Uyuni. La 2ª noche se pasa en refugio cerca de la Laguna Colorada (4.278 m): temperaturas nocturnas regularmente bajo -10°C entre mayo y octubre, los refugios no están calefaccionados y el agua se congela. Saco de dormir -15°C indispensable.",
+              "text": "Este circuito en 4x4 dura 3 días por el salar y el Sud Lípez. El día 1 descubres el cementerio de trenes, Colchani e Incahuasi y pasas la noche en un hotel de sal; el día 2 descubres la Laguna Colorada y sus flamencos rosados, el Árbol de Piedra, los géiseres Sol de Mañana y las aguas termales de Polques; el día 3 descubres la Laguna Verde y el desierto de Dalí antes de regresar a Uyuni. La 2ª noche se pasa en refugio cerca de la Laguna Colorada (4.278 m): temperaturas nocturnas regularmente bajo -10°C entre mayo y octubre, los refugios no están calefaccionados y el agua se congela. Es indispensable un saco de dormir apto para -15°C.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "duration": "3 días",
-                "booking": "Reserva obligatoria en Uyuni o con antelación",
-                "tip": "Saco de dormir -15°C obligatorio: no cuentes con las mantas del refugio"
+                "duración": "3 días",
+                "reserva": "Reserva obligatoria en Uyuni o con antelación",
+                "consejo": "Saco de dormir -15°C obligatorio: no cuentes con las mantas del refugio"
               }
             },
             {
@@ -1755,7 +1786,7 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Lleva gafas de sol polarizadas: la reverberación sobre la sal es intensa"
+                "consejo": "Lleva gafas de sol polarizadas: la reverberación sobre la sal es intensa"
               }
             },
             {
@@ -1763,18 +1794,13 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "best_time": "Luna nueva, mayo-septiembre",
-                "tip": "Abrígate bien: las noches pueden descender de -10°C"
+                "mejor momento": "Luna nueva, mayo-septiembre",
+                "consejo": "Abrígate bien: las noches pueden descender de -10°C"
               }
             }
           ],
-          "to_next_leg": {
-            "distance_km": 350,
-            "drive_min": 55,
-            "transport_mode": "car",
-            "road_type": "",
-            "method": "heuristic"
-          }
+          "stay_at": "BO::uyuni",
+          "stay_nights": 1
         }
       ],
       "segments": [
@@ -1828,25 +1854,26 @@
         "audience": []
       },
       "seo": {
-        "h1_title": "Road Trip Bolivia: Salar de Uyuni y Ruta de los Andes",
+        "h1_title": "Ruta por Bolivia en 11 días: La Paz, Uyuni y Amazonía",
         "intro_paragraph": "Descubre el lago Titicaca y la Isla del Sol, La Paz vertiginosa a 3.600 m, la selva amazónica desde Rurrenabaque, Cochabamba la gastronómica, Sucre la blanca, las minas de Potosí y la inmensidad del salar de Uyuni. Bolivia en un solo viaje.",
-        "seo_hook": "Donde el lago refleja montañas sagradas, las salinas brillan con un blanco irreal y la selva zumba en el horizonte: este es el llamado de la altitud boliviana.",
+        "seo_hook": "Esta ruta enlaza Copacabana, la Isla del Sol, La Paz, la selva de Rurrenabaque, Sucre, Potosí y el salar de Uyuni: qué ver cada día y cómo llegar.",
         "featured_list": [
-          "Copacabana e Isla del Sol: el lago sagrado de los incas",
-          "La Paz: capital vertiginosa a 3.600 m de altitud",
-          "Rurrenabaque: delfines rosados y caimanes en la Amazonía",
-          "Potosí: las minas de plata que financiaron el mundo",
-          "Salar de Uyuni: el desierto de sal más grande del planeta"
+          "Isla del Sol: la Escalera del Inca sube 206 peldaños tallados en la roca",
+          "La Paz: la Ruta de la Muerte baja 64 km en bici desde 4.700 m",
+          "Rurrenabaque: 2h30 de canoa llevan al parque nacional Madidi",
+          "Sucre: Cal Orck'o muestra 5.000 huellas de dinosaurio en un muro de 80 m",
+          "Potosí: los mineros siguen trabajando en las galerías del Cerro Rico",
+          "Uyuni: el salar cubre 10.582 km² a 3.663 m de altitud"
         ],
         "places_taglines": {
-          "BO::copacabana": "Pueblo de peregrinación entre el lago sagrado y las cumbres andinas",
-          "BO::isla-del-sol": "Donde los incas nacieron del lago bajo un sol de piedra",
-          "BO::la-paz": "La ciudad que cuelga del cielo a 3.600 metros de vértigo",
-          "BO::rurrenabaque": "Donde los delfines rosados nadan entre caimanes y selva infinita",
-          "BO::cochabamba": "Capital del sabor boliviano bajo un cielo de primavera eterna",
-          "BO::sucre": "La ciudad blanca donde Bolivia declaró su libertad en 1825",
-          "BO::potosi": "La montaña que vistió de plata al mundo entero durante siglos",
-          "BO::uyuni": "Puerta de entrada al infinito blanco del desierto de sal"
+          "BO::copacabana": "La basílica de 1601 guarda la Virgen negra de Copacabana.",
+          "BO::isla-del-sol": "El laberinto de Chinkana habría formado a los sacerdotes incas.",
+          "BO::la-paz": "Mi Teleférico tiende 30 km de cables sobre la ciudad.",
+          "BO::rurrenabaque": "Las pampas del Yacuma reúnen delfines rosados y caimanes.",
+          "BO::cochabamba": "El Cristo de la Concordia supera en altura al de Río.",
+          "BO::sucre": "En La Recoleta, un cedro de 1.400 años domina los patios.",
+          "BO::potosi": "La Casa Nacional de la Moneda acuñó la plata del imperio español.",
+          "BO::uyuni": "Locomotoras y vagones se oxidan en el cementerio de trenes."
         }
       },
       "seo_keywords": [
@@ -1889,9 +1916,9 @@
       "dept_code": "BO",
       "dept_name": "Bolivia",
       "title": "Ruta Completa por Bolivia: de los Andes a la Amazonía",
-      "subtitle": "Del calor tropical de Santa Cruz a las misiones jesuitas de la Chiquitanía, del salar de Uyuni a los viñedos de altura de Tarija, de la Amazonía de Rurrenabaque a los volcanes nevados de Sajama y las orillas sagradas del lago Titicaca: Bolivia en toda su inmensidad en 3 a 4 semanas.",
-      "notes": "Itinerario de 22 días, 14 etapas en days_plan (incluido un tránsito por Santa Cruz D4). Los días restantes: 3d circuito 4x4 Uyuni/Sud Lipez (D9), 3d selva Madidi o pampas Yacuma (D12), y los 3 días asignados a La Paz (D11). Aclimatación progresiva: Santa Cruz 400m → Samaipata 1650m → Sucre 2790m → Potosí 4070m → La Paz 3600m. Llevar mate de coca desde Sucre.",
-      "climate": "Mejor época: mayo a octubre (estación seca), ideal para el Altiplano, Uyuni y los Andes altos (10-20°C de día, heladas nocturnas frecuentes). Evite noviembre-marzo: lluvias torrenciales vuelven impracticables rutas en altura, Uyuni inaccesible. Prevea ropa abrigada para la altitud (La Paz, Potosí) y ligera para la Amazonía (Rurrenabaque 25-30°C).",
+      "subtitle": "Del calor tropical de Santa Cruz a las misiones jesuitas de la Chiquitania, del salar de Uyuni a los viñedos de altura de Tarija y de la Amazonía de Rurrenabaque a los volcanes nevados de Sajama y las orillas sagradas del lago Titicaca, este circuito de 3 a 4 semanas te permite descubrir Bolivia en toda su inmensidad.",
+      "notes": "Este itinerario de 22 días tiene 14 etapas, incluido un tránsito por Santa Cruz el día 4. Los días restantes se reparten entre un circuito 4x4 de 3 días por Uyuni y el Sud Lípez (día 9), 3 días en la selva de Madidi o en las pampas del Yacuma (día 12) y los 3 días dedicados a La Paz (día 11). La aclimatación es progresiva: Santa Cruz 400 m, Samaipata 1650 m, Sucre 2790 m, Potosí 4070 m y, por último, La Paz 3600 m. Lleva mate de coca desde Sucre.",
+      "climate": "La mejor época para viajar es de mayo a octubre, durante la estación seca. Es ideal para el Altiplano, Uyuni y los altos Andes, donde las temperaturas son de 10–20 °C durante el día y las heladas nocturnas son frecuentes. Lleva ropa de abrigo para la altitud (La Paz, Potosí) y ligera para la Amazonía (Rurrenabaque 25–30 °C).",
       "specialties": [
         "Majadito cruceño (carne seca con arroz, huevos fritos y plátano)",
         "Salteñas (empanadas jugosas de carne especiadas)",
@@ -1919,7 +1946,7 @@
           "slice": 1,
           "region_code": "",
           "suggested_days": 2,
-          "rating": 6.6,
+          "rating": 7.3,
           "night": {
             "place_id": "BO::santa-cruz-de-la-sierra",
             "coords": [
@@ -1937,12 +1964,12 @@
           },
           "visits": [
             {
-              "text": "La Plaza 24 de Septiembre es el corazón histórico de Santa Cruz. Su nombre conmemora el levantamiento independentista del 24 de septiembre de 1810. Sus arcadas coloniales de dos pisos, palmeras y terrazas de cafés la convierten en el punto de encuentro favorito de los cruceños.",
+              "text": "La Plaza 24 de Septiembre es el corazón histórico de Santa Cruz. Su nombre conmemora el levantamiento independentista del 24 de septiembre de 1810. Sus arcadas coloniales de dos pisos, palmeras y terrazas de cafés la convierten en el lugar de encuentro por excelencia de los cruceños.",
               "place_id": "",
               "visit_duration_min": 30
             },
             {
-              "text": "La Catedral Metropolitana Basílica Menor de San Lorenzo domina la plaza con sus dos torres de ladrillo ocre de 40 metros de altura. Construida en el siglo XVI, sus bóvedas de madera tallada y su altar adornado con plata la convierten en el monumento religioso más notable de la ciudad.",
+              "text": "La Catedral Metropolitana Basílica Menor de San Lorenzo domina la plaza con sus dos torres de ladrillo ocre de 40 metros de altura. Construida en el siglo XVI, destaca por sus bóvedas de madera tallada y su altar adornado con plata, que la convierten en el monumento religioso más notable de la ciudad.",
               "place_id": "",
               "visit_duration_min": 30
             },
@@ -1952,7 +1979,7 @@
               "visit_duration_min": 30
             },
             {
-              "text": "El Jardín Botánico de 186 hectáreas preserva la flora de las llanuras tropicales orientales. Dos grandes bosques -subtropical y chaqueño- conviven aquí. Senderos ecológicos bordean una laguna donde habitan capibaras, caimanes y más de 200 especies de aves.",
+              "text": "El Jardín Botánico de 186 hectáreas preserva la flora de las llanuras tropicales orientales. Dos grandes bosques conviven aquí: uno subtropical y otro chaqueño, propio del Chaco, una vasta llanura semiárida de América del Sur. Senderos ecológicos bordean una laguna donde habitan capibaras, caimanes y más de 200 especies de aves.",
               "place_id": "",
               "visit_duration_min": 60
             },
@@ -1964,11 +1991,11 @@
           ],
           "activities": [
             {
-              "text": "Cena en el barrio de Equipetrol, epicentro de la vida nocturna y gastronómica de Santa Cruz. Las terrazas cobran vida por la noche con las especialidades cambas: majadito (carne seca, arroz, huevos fritos y plátanos fritos) y sopa de maní.",
+              "text": "Cena en el barrio de Equipetrol, epicentro de la vida nocturna y gastronómica de Santa Cruz. Las terrazas cobran vida por la noche con las especialidades cambas, de las poblaciones de las llanuras orientales: majadito (carne seca, arroz, huevos fritos y plátano macho) y sopa de maní (sopa de cacahuetes).",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "El barrio Equipetrol se encuentra en el 4º anillo, en taxi desde el centro"
+                "consejo": "El barrio Equipetrol se encuentra en el 4º anillo, en taxi desde el centro"
               }
             },
             {
@@ -1976,33 +2003,35 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "best_time": "A partir de las 21h los fines de semana"
+                "mejor momento": "A partir de las 21h los fines de semana"
               }
             },
             {
-              "text": "Paseo por los parques Lomas de Arena o La Rinconada, a las puertas de la ciudad. El primero ofrece dunas de arena en un entorno de bosque húmedo del Chaco; el segundo cuenta con un lago artificial, cascadas naturales y fauna local.",
+              "text": "Pasea por el parque Lomas de Arena o por La Rinconada, a las puertas de la ciudad. El primero ofrece dunas de arena en un entorno de bosque húmedo del Chaco; el segundo cuenta con un lago artificial, cascadas naturales y fauna local.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "distance": "12-15 km del centro",
-                "tip": "Preferible ir por la mañana para evitar el calor tropical"
+                "distancia": "12-15 km del centro",
+                "consejo": "Preferible ir por la mañana para evitar el calor tropical"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 501,
-            "drive_min": 601,
+            "distance_km": 431,
+            "drive_min": 426,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "BO::santa-cruz-de-la-sierra",
+          "stay_nights": 2
         },
         {
           "day": 2,
           "slice": 1,
           "region_code": "",
           "suggested_days": 0.3,
-          "rating": 4.8,
+          "rating": 5.2,
           "night": {
             "place_id": "BO::santiago-de-chiquitos",
             "coords": [
@@ -2020,65 +2049,67 @@
           },
           "visits": [
             {
-              "text": "La iglesia de la misión jesuita de Santiago de Chiquitos, fundada en 1754, es la última misión establecida en la Chiquitanía. Posee las campanas más antiguas de toda la región. Restaurada en tres ocasiones, conserva varios objetos y ornamentos dejados por los padres jesuitas.",
+              "text": "La iglesia de la misión jesuítica de Santiago de Chiquitos fue fundada en 1754. Conserva las campanas más antiguas de toda la región. Restaurada en tres ocasiones, guarda todavía varios objetos y ornamentos dejados por los padres jesuitas.",
               "place_id": "",
               "visit_duration_min": 45
             },
             {
-              "text": "En el camino desde Santa Cruz, la parada en Chochis es imprescindible. Dominado por el espectacular Cerro Chochis, este pueblo está rodeado de formaciones volcánicas notables. El santuario de la Virgen Asunta, obra del arquitecto Hans Roth -el mismo que restauró las misiones- alberga una bella colección de esculturas en madera.",
+              "text": "De camino desde Santa Cruz, la parada en Chochis es obligada, a unos 63 km de la ciudad de esta etapa, 1 hora en coche. Dominado por el espectacular Cerro Chochis, este pueblo está rodeado de formaciones volcánicas notables. El santuario de la Virgen Asunta, obra del arquitecto Hans Roth, el mismo que restauró las misiones, alberga una hermosa colección de tallas en madera.",
               "place_id": "",
               "visit_duration_min": 45
             },
             {
-              "text": "La reserva natural del Valle de Tucavaca protege el Bosque Seco Chiquitano, un bosque seco tropical único en Sudamérica. Santiago es la puerta de entrada: una decena de senderos están señalizados desde el pueblo.",
+              "text": "La reserva natural del Valle de Tucavaca protege el Bosque Seco Chiquitano, un bosque seco tropical. Santiago es su puerta de entrada: una decena de caminatas están señalizadas desde el pueblo.",
               "place_id": "",
               "visit_duration_min": 30
             }
           ],
           "activities": [
             {
-              "text": "Caminata matutina en la reserva de Tucavaca. Desde un mirador que domina el pueblo, se sube a través del bosque para avistar tucanes, teyús rojos y vicuñas. La caminata ida y vuelta dura aproximadamente dos horas.",
+              "text": "Realiza una caminata matinal por la reserva de Tucavaca. Desde un collado que domina el pueblo, se sube por el bosque para avistar tucanes y tegús rojos. La caminata de ida y vuelta dura unas dos horas.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "duration": "2h ida y vuelta",
-                "difficulty": "Fácil a moderado",
-                "tip": "Salir temprano para la fauna, especialmente los tucanes"
+                "duración": "2h ida y vuelta",
+                "dificultad": "Fácil a moderado",
+                "consejo": "Salir temprano para la fauna, especialmente los tucanes"
               }
             },
             {
-              "text": "Baño en las termas naturales del Río Aguas Calientes, a 15 km de Santiago. Estas aguas tibias en pleno bosque son un lugar de descanso apreciado por los habitantes de la región.",
+              "text": "Báñate en las aguas termales naturales del Río Aguas Calientes; prevé un desplazamiento de ida y vuelta durante el día desde Santiago. Estas aguas templadas en pleno bosque son un lugar de descanso muy apreciado por los habitantes de la región.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "distance": "15 km de Santiago",
-                "tip": "Acceso en vehículo, camino transitable en temporada seca"
+                "distancia": "15 km de Santiago",
+                "consejo": "Acceso en vehículo, camino transitable en temporada seca"
               }
             },
             {
-              "text": "Circuito Los Arcos y Cuevas: un día de trekking a través de formaciones geológicas insólitas, cuevas y pinturas rupestres que representan animales. Este circuito se hace desde Santiago con un guía local.",
+              "text": "El circuito Los Arcos y Cuevas ofrece un día de senderismo a través de formaciones geológicas insólitas, cuevas y pinturas rupestres que representan animales. Este circuito se hace desde Santiago con un guía local.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "duration": "Día completo",
-                "booking": "Guía obligatorio, información en el pueblo"
+                "duración": "Día completo",
+                "reserva": "Guía obligatorio, información en el pueblo"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 26,
-            "drive_min": 31,
+            "distance_km": 27,
+            "drive_min": 41,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "BO::santiago-de-chiquitos",
+          "stay_nights": 3
         },
         {
           "day": 3,
           "slice": 1,
           "region_code": "",
           "suggested_days": 0.2,
-          "rating": 3.8,
+          "rating": 4.8,
           "night": {
             "place_id": "BO::aguas-calientes",
             "coords": [
@@ -2107,37 +2138,39 @@
           ],
           "activities": [
             {
-              "text": "Salida ornitológica en los alrededores del parque natural. La región del Bosque Seco Chiquitano es una de las zonas de Bolivia más ricas en aves endémicas: loros, tucanes, martines pescadores y pájaros campana.",
+              "text": "Sal a observar aves en los alrededores del parque natural. La región del Bosque Seco Chiquitano es una de las zonas de Bolivia más ricas en aves endémicas: loros, tucanes, martines pescadores y aves del trueno.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "best_time": "6h-9h para la fauna aviar",
-                "tip": "Lleva binoculares"
+                "mejor momento": "6h-9h para la fauna aviar",
+                "consejo": "Lleva binoculares"
               }
             },
             {
-              "text": "Baño en las piscinas naturales de Las Pozas. Las pozas se escalonan en varios niveles, cada una con una temperatura ligeramente diferente. La poza de abajo, la más profunda, permite nadar.",
+              "text": "Báñate en las piscinas naturales de Las Pozas. Las pozas se escalonan en varios niveles, cada una con una temperatura ligeramente diferente. La poza de abajo, la más profunda, permite nadar.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Evitar después de lluvias fuertes, la corriente puede ser peligrosa"
+                "consejo": "Evitar después de lluvias fuertes, la corriente puede ser peligrosa"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 430,
-            "drive_min": 330,
+            "distance_km": 409,
+            "drive_min": 386,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "BO::santiago-de-chiquitos",
+          "stay_nights": 0
         },
         {
           "day": 4,
           "slice": 1,
           "region_code": "",
           "suggested_days": 2,
-          "rating": 6.6,
+          "rating": 7.3,
           "night": {
             "place_id": "BO::santa-cruz-de-la-sierra",
             "coords": [
@@ -2154,35 +2187,37 @@
           },
           "visits": [
             {
-              "text": "Noche de tránsito en Santa Cruz después del largo camino desde la Chiquitanía. Aprovecha la tarde para pasear por la Plaza 24 de Septiembre y cenar en el barrio Equipetrol, los dos imprescindibles de la ciudad que la llegada matutina del día 1 no permitió explorar.",
+              "text": "Pasa una noche de tránsito en Santa Cruz después del largo trayecto por carretera desde la Chiquitania. Aprovecha la noche para pasear por la Plaza 24 de Septiembre y cenar en el barrio Equipetrol, los dos imprescindibles de la ciudad que la llegada matutina del día 1 no permitió explorar.",
               "place_id": "",
               "visit_duration_min": 60
             }
           ],
           "activities": [
             {
-              "text": "Cena en el barrio de Equipetrol con las especialidades cambas: majadito (carne seca, arroz, huevos fritos) o sopa de maní. Buena ocasión para recuperarse antes de las rutas de montaña del día siguiente.",
+              "text": "Cena en el barrio de Equipetrol con especialidades cambas, propias de la cultura del oriente boliviano: majadito (carne seca, arroz, huevos fritos) o sopa de maní. Buena ocasión para recuperarse antes de las rutas de montaña del día siguiente.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Cenar temprano, salida temprana al día siguiente hacia Samaipata"
+                "consejo": "Cenar temprano, salida temprana al día siguiente hacia Samaipata"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 120,
-            "drive_min": 150,
+            "distance_km": 122,
+            "drive_min": 125,
             "transport_mode": "car",
             "road_type": "Carretera de montaña",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "BO::santa-cruz-de-la-sierra",
+          "stay_nights": 2
         },
         {
           "day": 5,
           "slice": 1,
           "region_code": "",
           "suggested_days": 0.5,
-          "rating": 7.8,
+          "rating": 7.3,
           "night": {
             "place_id": "BO::samaipata",
             "coords": [
@@ -2200,12 +2235,12 @@
           },
           "visits": [
             {
-              "text": "El Fuerte de Samaipata es la joya de la región, declarada Patrimonio de la Humanidad por la UNESCO en 1998. Sobre esta colina a 10 km del pueblo, una inmensa losa de arenisca tallada -la más grande del mundo- revela asientos, estanques, canales rituales, pumas y serpientes esculpidos en la piedra. El sitio fue sucesivamente ocupado por los chané, los incas y luego los españoles.",
+              "text": "El Fuerte de Samaipata es la joya de la región, declarado Patrimonio de la Humanidad por la UNESCO en 1998. Sobre esta colina a 10 km del pueblo, una inmensa losa de arenisca tallada -la más grande del mundo- revela asientos, estanques, canales rituales, pumas y serpientes esculpidos en la piedra. El sitio fue ocupado sucesivamente por los chané, los incas y luego los españoles.",
               "place_id": "",
               "visit_duration_min": 120
             },
             {
-              "text": "El Museo Arqueológico del pueblo presenta los objetos excavados en el sitio de El Fuerte y recorre las grandes fases de ocupación de la región. Ideal visitarlo antes de El Fuerte para comprender mejor el sitio.",
+              "text": "El Museo Arqueológico del pueblo presenta los objetos excavados en el sitio de El Fuerte y recorre las grandes fases de ocupación de la región. Visítalo preferiblemente antes de El Fuerte para comprender mejor el sitio.",
               "place_id": "",
               "visit_duration_min": 40
             },
@@ -2217,46 +2252,48 @@
           ],
           "activities": [
             {
-              "text": "Caminata guiada en el Parque Nacional Amboró: helechos gigantes de varios metros, orquídeas silvestres, cascadas en el bosque nuboso. Los guías locales proponen varios circuitos de 3 a 6 horas según la temporada.",
+              "text": "La caminata guiada en el Parque Nacional Amboró permite descubrir helechos gigantes de varios metros, orquídeas silvestres y cascadas en el bosque nuboso. Los guías locales proponen varios circuitos de 3 a 6 horas según la temporada.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "duration": "3-6h según circuito",
-                "booking": "Reserva recomendada el día anterior en las agencias del pueblo",
-                "difficulty": "Moderado"
+                "duración": "3-6h según circuito",
+                "reserva": "Reserva recomendada el día anterior en las agencias del pueblo",
+                "dificultad": "Moderado"
               }
             },
             {
-              "text": "Degustación de vinos de altura en la Bodega Uvairenda. Esta explotación de 6 hectáreas produce blancos, tintos y rosados vinificados a 1.750 m. La visita de los viñedos toma 30 minutos, seguida de una degustación.",
+              "text": "Degusta vinos de altura en la Bodega Uvairenda. Esta explotación de 6 hectáreas produce blancos, tintos y rosados vinificados a 1.750 m. La visita a los viñedos dura 30 minutos, seguida de una degustación.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "A 3 km del centro, acceso en taxi o a pie"
+                "consejo": "A 3 km del centro, acceso en taxi o a pie"
               }
             },
             {
-              "text": "Paseo por las calles empedradas del pueblo. Samaipata -«lugar de descanso en las alturas» en quechua- es un pueblo bohemio animado por talleres de artesanos, pequeños cafés y galerías. El ambiente contrasta con el frenesí de Santa Cruz.",
+              "text": "Pasea por las calles empedradas del pueblo. Samaipata -«lugar de descanso en las alturas» en quechua- es un pueblo bohemio animado por talleres de artesanos, pequeños cafés y galerías. El ambiente contrasta con el frenesí de Santa Cruz.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "El fin de semana, la plaza central se anima con el mercado campesino"
+                "consejo": "El fin de semana, la plaza central se anima con el mercado campesino"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 259,
-            "drive_min": 310,
+            "distance_km": 450,
+            "drive_min": 432,
             "transport_mode": "car",
             "road_type": "Carretera de montaña",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "BO::samaipata",
+          "stay_nights": 2
         },
         {
           "day": 6,
           "slice": 1,
           "region_code": "",
           "suggested_days": 0.5,
-          "rating": 6.8,
+          "rating": 7.3,
           "night": {
             "place_id": "BO::torotoro",
             "coords": [
@@ -2274,12 +2311,12 @@
           },
           "visits": [
             {
-              "text": "Carreras Pampa, a la salida del pueblo, es el sitio principal de huellas de dinosaurios del parque. Esta vasta planicie arcillosa concentra cientos de rastros fossilizados que datan del Cretácico Superior, hace aproximadamente 65 millones de años. El guía descifra las especies representadas y los escenarios de caza.",
+              "text": "Carreras Pampa, a la salida del pueblo, es el sitio principal de huellas de dinosaurios del parque. Esta vasta planicie arcillosa concentra cientos de rastros fosilizados que datan del Cretácico Superior, hace aproximadamente 65 millones de años. El guía descifra las especies representadas y los escenarios de caza.",
               "place_id": "",
               "visit_duration_min": 90
             },
             {
-              "text": "La Ciudad de Itas es un laberinto natural de bloques calcáreos que pueden alcanzar 20 m de altura, erosionados en formas animales o fantásticas a 3.700 m de altitud. Pinturas rupestres son visibles en varias cavernas del sitio.",
+              "text": "La Ciudad de Itas, a unos 21 km de Torotoro, 1 hora por carretera, es un laberinto natural de bloques de piedra caliza que alcanzan los 20 m de altura, erosionados en formas animales o fantásticas a 3.700 m de altitud. Se pueden ver pinturas rupestres en varias cavernas del lugar.",
               "place_id": "",
               "visit_duration_min": 90
             },
@@ -2289,54 +2326,56 @@
               "visit_duration_min": 120
             },
             {
-              "text": "El Cañón de Torotoro, llamado El Vergel, se extiende por 14 km. Desde los miradores, el anfiteatro de rocas estratificadas revela millones de años de geología andina. La cascada en el fondo del cañón requiere bajar 800 escalones -y subirlos.",
+              "text": "El Cañón de Torotoro, llamado El Vergel, se extiende por 14 km. Desde los miradores, el anfiteatro de rocas estratificadas revela millones de años de geología andina. La cascada del fondo del cañón exige bajar 800 escalones -y volver a subirlos.",
               "place_id": "",
               "visit_duration_min": 150
             }
           ],
           "activities": [
             {
-              "text": "Caminata al mirador de los cóndores. Este mirador suspendido sobre el cañón permite observar el Ara rubrogenys -el loro de frente roja, especie por la cual se creó el parque en 1989- y los cóndores que planean en las corrientes ascendentes.",
+              "text": "Haz una caminata hasta el mirador de los cóndores. Este mirador suspendido sobre el cañón permite observar el Ara rubrogenys —el guacamayo de frente roja, especie por la cual se creó el parque en 1989— y los cóndores que planean en las corrientes ascendentes.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "best_time": "Temprano por la mañana para los cóndores",
-                "tip": "Binoculares recomendados"
+                "mejor momento": "Temprano por la mañana para los cóndores",
+                "consejo": "Binoculares recomendados"
               }
             },
             {
-              "text": "Baño en las aguas cristalinas de la cascada El Vergel, al fondo del cañón. El esfuerzo del descenso (800 escalones) queda ampliamente recompensado por esta piscina natural bordeada de acantilados.",
+              "text": "Báñate en las aguas cristalinas de la cascada El Vergel, al fondo del cañón. El esfuerzo del descenso (800 escalones) queda ampliamente recompensado por esta piscina natural bordeada de acantilados.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "difficulty": "Descenso y subida de 800 escalones, prever 4-5h",
-                "tip": "Llevar comida y agua, no hay abastecimiento abajo"
+                "dificultad": "Descenso y subida de 800 escalones, prever 4-5h",
+                "consejo": "Llevar comida y agua, no hay abastecimiento abajo"
               }
             },
             {
-              "text": "Observación del Ara rubrogenys en el valle. Este loro de frente roja viva, endémico de los valles de Bolivia, está en peligro de extinción y Torotoro es uno de los pocos lugares donde se puede observar en libertad.",
+              "text": "Observa el Ara rubrogenys en el valle. Este guacamayo de frente roja intensa, endémico de los valles de Bolivia, está en peligro de extinción y Torotoro es uno de los pocos lugares donde se puede observar en libertad.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "best_time": "6h30-8h y 16h-18h",
-                "tip": "Permanecer en silencio, los loros huyen al menor ruido"
+                "mejor momento": "6h30-8h y 16h-18h",
+                "consejo": "Permanecer en silencio, los loros huyen al menor ruido"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 148,
-            "drive_min": 330,
+            "distance_km": 198,
+            "drive_min": 264,
             "transport_mode": "car",
-            "road_type": "Camino de ripio y luego carretera de montaña",
-            "method": "heuristic"
-          }
+            "road_type": "Pista y luego carretera de montaña",
+            "method": "osrm"
+          },
+          "stay_at": "BO::torotoro",
+          "stay_nights": 2
         },
         {
           "day": 7,
           "slice": 1,
           "region_code": "",
           "suggested_days": 1.5,
-          "rating": 8.9,
+          "rating": 9,
           "night": {
             "place_id": "BO::sucre",
             "coords": [
@@ -2355,12 +2394,12 @@
           },
           "visits": [
             {
-              "text": "La Plaza 25 de Mayo es el corazón de Sucre. La catedral metropolitana del siglo XVI y los edificios coloniales inmaculados la enmarcan. Por la tarde, los habitantes conversan aquí en traje tradicional o moderno: una escena de vida boliviana auténtica que no te puedes perder.",
+              "text": "La Plaza 25 de Mayo es el corazón de Sucre. La catedral metropolitana del siglo XVI y los edificios coloniales inmaculados la enmarcan. Por la noche, los habitantes conversan aquí vestidos con ropa tradicional o moderna: una escena de vida boliviana auténtica que no te puedes perder.",
               "place_id": "",
               "visit_duration_min": 30
             },
             {
-              "text": "La Casa de la Libertad es el monumento histórico más importante de Bolivia. Fue en la capilla de este antiguo monasterio jesuita construido en 1621 donde se proclamó la independencia de Bolivia el 6 de agosto de 1825. La Sala de la Independencia conserva el acta original, los retratos de los libertadores y dos espadas de Bolívar. La visita guiada es indispensable para comprender los 50 presidentes de la República que desfilan en los muros de la sala siguiente.",
+              "text": "La Casa de la Libertad es el monumento histórico más importante de Bolivia. Fue en la capilla de este antiguo monasterio jesuita construido en 1621 donde se proclamó la independencia de Bolivia el 6 de agosto de 1825. La Sala de la Independencia conserva el acta original, los retratos de los libertadores y dos espadas de Bolívar. La visita guiada es indispensable para conocer a los 50 presidentes de la República cuyos retratos se suceden en las paredes de la sala siguiente.",
               "place_id": "",
               "visit_duration_min": 75
             },
@@ -2380,54 +2419,56 @@
               "visit_duration_min": 45
             },
             {
-              "text": "El Parque Cretácico Cal Orck'o, a 5 km del centro, exhibe 5.000 huellas de dinosaurios en una pared calcárea vertical de 80 metros de altura. Se trata del yacimiento de rastros de dinosaurios más grande del mundo, con 294 especies identificadas.",
+              "text": "El Parque Cretácico Cal Orck'o, a 5 km del centro, muestra 5.000 huellas de dinosaurios en una pared vertical de piedra caliza de 80 metros de altura, con 294 especies identificadas.",
               "place_id": "",
               "visit_duration_min": 60
             }
           ],
           "activities": [
             {
-              "text": "Mercado artesanal de Tarabuco, a 64 km de Sucre, cada domingo por la mañana. Las comunidades Yampara venden sus textiles con motivos guerreros únicos, instrumentos musicales y platos tradicionales. Llega temprano para encontrar a los campesinos en traje tradicional bajados de los pueblos.",
+              "text": "El mercado artesanal de Tarabuco se celebra a 64 km de Sucre cada domingo por la mañana; prevé un desplazamiento de ida y vuelta durante el día desde Sucre. Las comunidades Yampara venden sus tejidos con motivos guerreros únicos, sus instrumentos musicales y sus platos tradicionales. Llegue temprano para encontrarse con los campesinos que bajan de los pueblos con su vestimenta tradicional.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "best_time": "Domingo, 8h-12h",
-                "tip": "Prever 1h30 de trayecto desde Sucre"
+                "mejor momento": "Domingo, 8h-12h",
+                "consejo": "Prever 1h30 de trayecto desde Sucre"
               }
             },
             {
-              "text": "Caminata al cráter de Maragua en la Cordillera de los Frailes, a 50 km de Sucre. Un día de marcha (7h ida y vuelta) lleva al borde de este cráter geológico espectacular, entre cultivos de maíz, huellas de dinosaurios y paisajes andinos.",
+              "text": "Haz una caminata al cráter de Maragua en la Cordillera de los Frailes, a 50 km de Sucre. Un día de marcha (7 horas de ida y vuelta) lleva al borde de este cráter geológico espectacular, entre cultivos de maíz, huellas de dinosaurios y paisajes andinos.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "duration": "Día completo",
-                "difficulty": "Moderado",
-                "booking": "Recomendado con guía local"
+                "duración": "Día completo",
+                "dificultad": "Moderado",
+                "reserva": "Recomendado con guía local"
               }
             },
             {
-              "text": "Paseo gastronómico por los mercados de Sucre. El Mercado Central ofrece desde las 7h salteñas (empanadas rellenas de carne y aceitunas), luego almuerzos bolivianos completos al mediodía. No te pierdas las frutas tropicales de los valles y el Singani, aguardiente nacional a base de moscatel.",
+              "text": "Pasea por los mercados de Sucre para descubrir la gastronomía local. El Mercado Central ofrece desde las 7:00 salteñas (empanadas rellenas de carne y aceitunas), luego almuerzos bolivianos completos al mediodía. No te pierdas las frutas tropicales de los valles y el Singani, aguardiente nacional a base de moscatel.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "best_time": "7h-12h para las salteñas"
+                "mejor momento": "7h-12h para las salteñas"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 104,
-            "drive_min": 125,
+            "distance_km": 156,
+            "drive_min": 149,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "BO::sucre",
+          "stay_nights": 2
         },
         {
           "day": 8,
           "slice": 1,
           "region_code": "",
           "suggested_days": 1,
-          "rating": 7.9,
+          "rating": 8.3,
           "night": {
             "place_id": "BO::potosi",
             "coords": [
@@ -2446,7 +2487,7 @@
           },
           "visits": [
             {
-              "text": "Llegada desde Sucre (2.790 m) a Potosí (4.070 m): tómate el tiempo para aclimatarte. La subida de 1.300 m en 2h puede provocar el soroche (mal de altura). Descansa las dos primeras horas en el hotel, bebe mate de coca y evita cualquier esfuerzo físico antes de la tarde.",
+              "text": "Al llegar desde Sucre (2.790 m) a Potosí (4.070 m), tómate el tiempo para aclimatarte. La subida de 1.300 m en 2 horas puede provocar el soroche (mal de altura). Descansa las dos primeras horas en el hotel, bebe mate de coca y evita cualquier esfuerzo físico antes de la tarde.",
               "place_id": "",
               "visit_duration_min": 60
             },
@@ -2456,7 +2497,7 @@
               "visit_duration_min": 120
             },
             {
-              "text": "El Cerro Rico (Montaña Rica) domina Potosí con sus 4.782 m. Su ladera está perforada de entradas de galerías: los mineros todavía trabajan hoy en día en la extracción de estaño y zinc, en los mismos túneles excavados desde 1545. De noche, las pequeñas luces de las lámparas de los mineros descienden lentamente por la montaña.",
+              "text": "El Cerro Rico (Montaña Rica) domina Potosí con sus 4.782 m. Su ladera está acribillada de bocas de galería: los mineros siguen trabajando hoy en la extracción de estaño y zinc, en los mismos túneles excavados desde 1545. De noche, las pequeñas luces de las lámparas de los mineros bajan lentamente por la montaña.",
               "place_id": "",
               "visit_duration_min": 30
             },
@@ -2473,48 +2514,50 @@
           ],
           "activities": [
             {
-              "text": "Visita guiada a las minas activas del Cerro Rico. Entra en las galerías donde los mineros todavía extraen estaño y zinc en condiciones extremas. Antes del descenso, para en el mercado de los mineros para comprar ofrendas que entregar a los trabajadores: hojas de coca, dinamita, jugo de caña. En el interior, conoce al Tío, la figura diabólica protectora del mundo subterráneo.",
+              "text": "Haz una visita guiada a las minas activas del Cerro Rico. Entra en las galerías donde los mineros todavía extraen estaño y zinc en condiciones extremas. Antes del descenso, para en el mercado de los mineros para comprar ofrendas que entregar a los trabajadores: hojas de coca, dinamita, jugo de caña. En el interior, conoce al Tío, la figura diabólica protectora del mundo subterráneo.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "duration": "~3h",
-                "booking": "Obligatoria con una agencia local",
-                "tip": "Lleva ropa que no te importe ensuciar"
+                "duración": "~3h",
+                "reserva": "Obligatoria con una agencia local",
+                "consejo": "Lleva ropa que no te importe ensuciar"
               }
             },
             {
-              "text": "Paseo por el centro histórico declarado Patrimonio de la Humanidad por UNESCO. Las calles empedradas, las casas coloniales con balcones de madera tallada y las 36 iglesias barrocas testimonian el fasto de la ciudad en el siglo XVI, cuando Potosí contaba con 160.000 habitantes, tanto como París o Londres en aquella época.",
+              "text": "Pasea por el centro histórico declarado Patrimonio de la Humanidad por la UNESCO. Las calles empedradas, las casas coloniales con balcones de madera tallada y las 36 iglesias barrocas dan testimonio del esplendor de la ciudad en el siglo XVI, cuando Potosí contaba con 160.000 habitantes, tantos como París o Londres en aquella época.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "duration": "2-3h",
-                "tip": "Contrata un guía local para las anécdotas históricas ocultas"
+                "duración": "2-3h",
+                "consejo": "Contrata un guía local para las anécdotas históricas ocultas"
               }
             },
             {
-              "text": "Baño termal en el Ojo del Inca, fuente caliente natural a pocos kilómetros del centro. Un descanso bienvenido después de los esfuerzos físicos a 4.000 m de altitud.",
+              "text": "Date un baño termal en el Ojo del Inca, un manantial natural de aguas calientes situado a unos 13 km de la ciudad de esta etapa, a 20 minutos en coche. Una pausa bienvenida tras los esfuerzos físicos a 4.000 m de altitud.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "duration": "1-2h",
-                "tip": "Ideal al final del día para recuperarse"
+                "duración": "1-2h",
+                "consejo": "Ideal al final del día para recuperarse"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 193,
-            "drive_min": 232,
+            "distance_km": 205,
+            "drive_min": 195,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "BO::potosi",
+          "stay_nights": 2
         },
         {
           "day": 9,
           "slice": 1,
           "region_code": "",
           "suggested_days": 1,
-          "rating": 7.2,
+          "rating": 7.9,
           "night": {
             "place_id": "BO::uyuni",
             "coords": [
@@ -2536,64 +2579,66 @@
               "visit_duration_min": 40
             },
             {
-              "text": "En Colchani, pueblo a las puertas del salar, artesanos trabajan la sal extraída de las salinas: objetos decorativos, bloques de sal, mobiliario en bruto. Una pequeña refinería artesanal explica las etapas de transformación de la sal. Justo enfrente, los Ojos de Sal -resurgencias de agua subterránea que perforan la costra- revelan la actividad geotérmica bajo el desierto.",
+              "text": "En Colchani, pueblo a las puertas del salar, los artesanos trabajan la sal extraída de las salinas: objetos decorativos, placas de sal, mobiliario en bruto. Una pequeña refinería artesanal explica las etapas de transformación de la sal. Justo enfrente, los Ojos de Sal -resurgencias de agua subterránea que perforan la costra- revelan la actividad geotérmica bajo el desierto.",
               "place_id": "",
               "visit_duration_min": 30
             },
             {
-              "text": "La isla Incahuasi surge del blanco absoluto del salar en su centro. Vestigio de una formación volcánica cubierta de corales petrificados, está colonizada por cactus candelabro de 10 a 12 metros de altura. Desde el mirador en la cumbre, la vista 360° sobre la inmensidad salina es sobrecogedor.",
+              "text": "La isla Incahuasi surge del blanco absoluto del salar, en su centro. Vestigio de una formación volcánica cubierta de corales petrificados, está colonizada por cactus candelabro de 10 a 12 metros de altura. Desde el mirador de la cumbre, la vista de 360° sobre la inmensidad salina es sobrecogedora.",
               "place_id": "",
               "visit_duration_min": 45
             },
             {
-              "text": "El Salar de Uyuni se extiende sobre 10.582 km², el mayor desierto de sal del mundo, a 3.663 m de altitud. Su costra blanca, formada hace unos 10.000 años durante el secado de un mar interior, esconde bajo sus polígonos de halita el 40% de las reservas mundiales de litio.",
+              "text": "El Salar de Uyuni, el mayor desierto de sal del mundo, se extiende sobre 10.582 km² a 3.663 m de altitud. Su costra blanca, formada hace unos 10.000 años durante la desecación de un mar interior, esconde bajo sus polígonos de sal gema el 40 % de las reservas mundiales de litio.",
               "place_id": "",
               "visit_duration_min": 90
             }
           ],
           "activities": [
             {
-              "text": "Circuito 4x4 de 3 días en el salar y el Sud Lípez. Día 1: cementerio de trenes, Colchani, Incahuasi, noche en hotel de sal. Día 2: Laguna Colorada y sus flamencos rosados, Árbol de Piedra, géiseres Sol de Mañana, aguas termales de Polques. Día 3: Laguna Verde y desierto de Dalí, regreso a Uyuni.",
+              "text": "Este circuito 4x4 de 3 días por el salar y el Sud Lípez incluye, el día 1, el cementerio de trenes, Colchani e Incahuasi, con una noche en un hotel de sal; el día 2, incluye la Laguna Colorada y sus flamencos rosados, el Árbol de Piedra, los géiseres Sol de Mañana y las aguas termales de Polques. El día 3, incluye la Laguna Verde y el desierto de Dalí, seguidos del regreso a Uyuni.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "duration": "3 días",
-                "booking": "Reserva obligatoria en Uyuni o con anticipación",
-                "tip": "Temporada seca (mayo-noviembre) para la costra firme; temporada de lluvias (ene-mar) para el efecto espejo"
+                "duración": "3 días",
+                "reserva": "Reserva obligatoria en Uyuni o con anticipación",
+                "consejo": "Temporada seca (mayo-noviembre) para la costra firme; temporada de lluvias (ene-mar) para el efecto espejo"
               }
             },
             {
-              "text": "Fotos de perspectiva en el salar. La superficie perfectamente plana engaña al ojo: juega con objetos en miniatura en segundo plano para crear ilusiones ópticas. Los mejores ángulos se encuentran al final de la tarde cuando la luz rasante tiñe el blanco de rosa.",
+              "text": "Haz fotos de perspectiva en el salar. La superficie perfectamente plana engaña al ojo: juega con objetos en miniatura en segundo plano para crear ilusiones ópticas. Los mejores ángulos se encuentran al final de la tarde cuando la luz rasante tiñe el blanco de rosa.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Lleva gafas de sol polarizadas: el reflejo sobre la sal es intenso"
+                "consejo": "Lleva gafas de sol polarizadas: el reflejo sobre la sal es intenso"
               }
             },
             {
-              "text": "Observación del cielo estrellado desde el salar en noche oscura. A 3.663 m de altitud, sin contaminación lumínica, la Vía Láctea es visible a simple vista. Las noches de luna nueva entre mayo y septiembre ofrecen las mejores condiciones.",
+              "text": "Observa el cielo estrellado desde el salar en una noche oscura. A 3.663 m de altitud, sin contaminación lumínica, la Vía Láctea es visible a simple vista. Las noches de luna nueva entre mayo y septiembre ofrecen las mejores condiciones.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "best_time": "Luna nueva, mayo-septiembre",
-                "tip": "Abrígate bien: las noches pueden bajar de -10°C"
+                "mejor momento": "Luna nueva, mayo-septiembre",
+                "consejo": "Abrígate bien: las noches pueden bajar de -10°C"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 480,
-            "drive_min": 120,
-            "transport_mode": "car",
-            "road_type": "",
-            "method": "heuristic"
-          }
+            "distance_km": 1125,
+            "drive_min": 310,
+            "transport_mode": "flight",
+            "road_type": "avión",
+            "method": "qualifie-ia"
+          },
+          "stay_at": "BO::uyuni",
+          "stay_nights": 2
         },
         {
           "day": 10,
           "slice": 1,
           "region_code": "",
           "suggested_days": 1,
-          "rating": 5.8,
+          "rating": 6.1,
           "night": {
             "place_id": "BO::tarija",
             "coords": [
@@ -2612,17 +2657,17 @@
           },
           "visits": [
             {
-              "text": "La Plaza Luis de Fuentes, del nombre del fundador de la ciudad (1574), es el centro de la vida tarijeña. Sus palmeras, cafés en terraza y edificios coloniales de fachadas blancas respiran una serenidad que contrasta con la agitación de las grandes ciudades bolivianas.",
+              "text": "La Plaza Luis de Fuentes, que lleva el nombre del fundador de la ciudad (1574), es el centro de la vida tarijeña. Sus palmeras, sus cafés con terraza y sus edificios coloniales de fachadas blancas respiran una serenidad que contrasta con la agitación de las grandes ciudades bolivianas.",
               "place_id": "",
               "visit_duration_min": 30
             },
             {
-              "text": "La Casa Dorada es el edificio más emblemático de Tarija. Esta casa de estilo ecléctico Art Nouveau construida en 1930 por ricos propietarios alberga hoy el museo y la casa de cultura de la ciudad. Su fachada dorada es reconocible entre todas.",
+              "text": "La Casa Dorada es el edificio más emblemático de Tarija. Esta casa de estilo ecléctico art nouveau construida en 1930 por ricos propietarios alberga hoy el museo y la casa de cultura de la ciudad. Su fachada de color amarillo dorado es inconfundible.",
               "place_id": "",
               "visit_duration_min": 45
             },
             {
-              "text": "La iglesia de San Roque, en la cima de su colina, es el monumento religioso más importante de Tarija. Su fachada azul y blanca, terminada en 1887, era visible desde lejos por los viajeros. Su balcón servía antiguamente de puesto de vigilancia para los guardias de la ciudad.",
+              "text": "La iglesia de San Roque, en la cima de su colina, es el monumento religioso más importante de Tarija. Los viajeros podían ver desde lejos su fachada azul y blanca, terminada en 1887. Su balcón servía antiguamente de puesto de vigilancia para los guardias de la ciudad.",
               "place_id": "",
               "visit_duration_min": 30
             },
@@ -2632,52 +2677,54 @@
               "visit_duration_min": 20
             },
             {
-              "text": "El Mirador Loma de San Juan ofrece un panorama 360° sobre Tarija y el valle del Guadalquivir, un río que lleva el mismo nombre que el de Andalucía, y la semejanza no se detiene ahí: paisajes, terrazas y viñedos recuerdan al sur de España.",
+              "text": "El Mirador Loma de San Juan ofrece un panorama de 360° sobre Tarija y el valle del Guadalquivir, un río que lleva el mismo nombre que el de Andalucía, y la semejanza no se detiene ahí: paisajes, terrazas y viñedos recuerdan al sur de España.",
               "place_id": "",
               "visit_duration_min": 30
             }
           ],
           "activities": [
             {
-              "text": "Ruta del vino en el valle de la Concepción y Los Cintis. Los viñedos bolivianos, entre 1.700 y 2.400 m de altitud, están entre los más elevados del mundo. Las bodegas proponen visitas comentadas por enólogos: Malbec, Tannat, Cabernet Sauvignon de aromas intensos gracias a los UV de altura.",
+              "text": "Sigue la ruta del vino en el Valle de la Concepción. Los viñedos bolivianos, entre 1.700 y 2.400 m de altitud, están entre los más altos del mundo. Las bodegas ofrecen visitas comentadas por enólogos: Malbec, Tannat y Cabernet Sauvignon de aromas intensos gracias a la radiación ultravioleta de altura.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "duration": "Medio día a día completo",
-                "tip": "Reservar en agencia en Tarija; el valle de Concepción está a 30 km"
+                "duración": "Medio día a día completo",
+                "consejo": "Reservar en agencia en Tarija; el valle de Concepción está a 30 km"
               }
             },
             {
-              "text": "Degustación de Singani, aguardiente nacional destilado a partir de moscatel. La casa Campos de Solana, una de las más premiadas del país en el Concours Mondial de Bruxelles, propone visitas de bodega y degustaciones. El Singani se bebe puro o en Chuflay, mezclado con ginger ale.",
+              "text": "Degusta el Singani, aguardiente nacional destilado a partir de moscatel. La casa Campos de Solana, una de las más premiadas del país en el Concurso Mundial de Bruselas, propone visitas de bodega y degustaciones. El Singani se bebe puro o en Chuflay, mezclado con ginger ale.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "La Bodega Campos de Solana se encuentra en Uriondo, a 20 km de Tarija"
+                "consejo": "La Bodega Campos de Solana se encuentra en Uriondo, a 20 km de Tarija"
               }
             },
             {
-              "text": "Almuerzo en el Mercado Central. Este mercado cubierto es el lugar ideal para probar el Saice, especialidad tarijeña: carne picada picante servida con arroz y guisantes. Los puestos de frutas tropicales y especias completan el descubrimiento de la cocina local.",
+              "text": "Almuerza en el Mercado Central. Este mercado cubierto es el lugar ideal para probar el Saice, especialidad tarijeña: carne picada picante servida con arroz y guisantes. Los puestos de frutas tropicales y especias completan el descubrimiento de la cocina local.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "best_time": "11h-14h para los platos del día"
+                "mejor momento": "11h-14h para los platos del día"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 480,
-            "drive_min": 70,
-            "transport_mode": "car",
-            "road_type": "",
-            "method": "heuristic"
-          }
+            "distance_km": 670,
+            "drive_min": 250,
+            "transport_mode": "flight",
+            "road_type": "avión",
+            "method": "qualifie-ia"
+          },
+          "stay_at": "BO::tarija",
+          "stay_nights": 1
         },
         {
           "day": 11,
           "slice": 1,
           "region_code": "",
           "suggested_days": 2.5,
-          "rating": 8.7,
+          "rating": 8.8,
           "night": {
             "place_id": "BO::la-paz",
             "coords": [
@@ -2697,22 +2744,22 @@
           },
           "visits": [
             {
-              "text": "El Mercado de las Brujas se extiende por la Calle Linares entre las calles Sagarnaga y Santa Cruz. Los puestos están repletos de fetos de llama secos, piedras mágicas, hierbas medicinales y polvos misteriosos: ofrendas a la Pachamama y remedios aymaras. Los yatiris, con su sombrero negro, leen el futuro en las hojas de coca.",
+              "text": "El Mercado de las Brujas se extiende por la Calle Linares entre las calles Sagarnaga y Santa Cruz. Los puestos están repletos de fetos de llama secos, piedras mágicas, hierbas medicinales y polvos misteriosos: son ofrendas a la Pachamama, divinidad de la tierra, y remedios aymaras. Los yatiris, con su sombrero negro, leen el futuro en las hojas de coca.",
               "place_id": "",
               "visit_duration_min": 50
             },
             {
-              "text": "La iglesia de San Francisco domina la plaza del mismo nombre. Su fachada barroca mestiza del siglo XVIII mezcla motivos indígenas y ornamentos españoles. La nave interior alberga esculturas doradas y cuadros religiosos. El campanario ofrece una vista impresionante sobre La Paz.",
+              "text": "La iglesia de San Francisco domina la plaza del mismo nombre. Su fachada de estilo barroco mesquín del siglo XVIII mezcla motivos indígenas y ornamentos españoles. La nave interior alberga esculturas doradas y cuadros religiosos. El campanario ofrece una vista incomparable de La Paz.",
               "place_id": "",
               "visit_duration_min": 40
             },
             {
-              "text": "La Plaza Murillo es el corazón político de Bolivia. El Palacio de Gobierno de estilo neoclásico, el Palacio Legislativo y la catedral metropolitana del siglo XIX la enmarcan. Por la tarde iluminada, la plaza se anima con vendedores de periódicos, lustrabotas enmascarados y palomas.",
+              "text": "La Plaza Murillo es el corazón político de Bolivia. El Palacio de Gobierno de estilo neoclásico, el Palacio Legislativo y la catedral metropolitana del siglo XIX la enmarcan. De noche, iluminada, la plaza se anima con vendedores de periódicos, lustrabotas enmascarados y palomas.",
               "place_id": "",
               "visit_duration_min": 30
             },
             {
-              "text": "La Calle Jaén es la calle colonial mejor conservada de La Paz. Sus casas de fachadas ocre y azules albergan varios pequeños museos: el Museo del Litoral, el Museo de Metales Preciosos y el Museo de la Coca. Un paréntesis de calma en medio del torbellino urbano.",
+              "text": "La Calle Jaén es la calle colonial mejor conservada de La Paz. Sus casas de fachadas ocres y azules albergan varios pequeños museos: el Museo del Litoral y el Museo de Metales Preciosos. Un paréntesis de calma en medio del bullicio urbano.",
               "place_id": "",
               "visit_duration_min": 45
             },
@@ -2729,66 +2776,68 @@
           ],
           "activities": [
             {
-              "text": "Sube a la red Mi Teleférico, el teleférico urbano más grande del mundo con sus 30 km de cables. La línea roja conecta el centro con El Alto; la línea amarilla desciende hacia Sopocachi. Desde las cabinas, La Paz se revela en toda su desmesura: el barrio colorido de Chualluma y sus murales de street art, los mercados en terraza, las cumbres nevadas.",
+              "text": "Sube a la red Mi Teleférico, el teleférico urbano más grande del mundo con sus 30 km de cables. La línea roja conecta el centro con El Alto; la línea amarilla desciende hacia Sopocachi. Desde las cabinas, La Paz se revela en toda su desmesura: el barrio colorido de Chualluma y sus murales de arte urbano, los mercados en terrazas, las cumbres nevadas.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Prefiere la línea roja al atardecer para luces espectaculares"
+                "consejo": "Prefiere la línea roja al atardecer para luces espectaculares"
               }
             },
             {
-              "text": "Espectáculo de las Cholitas Wrestling en El Alto, cada domingo por la tarde. Estas mujeres con pollera de volantes y trenzas largas se enfrentan en un ring de lucha libre en una puesta en escena muy colorida. Más allá del espectáculo, es un mensaje de emancipación poderoso de la mujer boliviana.",
+              "text": "Asiste al espectáculo de las Cholitas Wrestling en El Alto, cada domingo por la tarde. Estas mujeres con pollera de volantes y largas trenzas se enfrentan en un ring de lucha libre en una puesta en escena muy colorida. Más allá del espectáculo, es un poderoso mensaje de emancipación de la mujer boliviana.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "best_time": "Domingo hacia las 16h",
-                "tip": "Accesible en teleférico desde el centro"
+                "mejor momento": "Domingo hacia las 16h",
+                "consejo": "Accesible en teleférico desde el centro"
               }
             },
             {
-              "text": "Descenso en bicicleta por la Ruta de los Yungas, apodada 'Carretera de la Muerte'. 64 km de desnivel desde 4.700 m hasta las estribaciones de la Amazonía, entre acantilados vertiginosos, cascadas y bosque nuboso. Una experiencia reservada a los amantes de la adrenalina.",
+              "text": "Desciende en bicicleta por la Ruta de los Yungas, apodada «Carretera de la Muerte». 64 km de desnivel desde 4.700 m hasta las estribaciones de la Amazonía, entre acantilados vertiginosos, cascadas y bosque nuboso. Una experiencia reservada a los amantes de la adrenalina.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "distance": "64 km",
-                "duration": "Día completo",
-                "difficulty": "Accesible pero intenso",
-                "booking": "Reserva obligatoria en una agencia"
+                "distancia": "64 km",
+                "duración": "Día completo",
+                "dificultad": "Accesible pero intenso",
+                "reserva": "Reserva obligatoria en una agencia"
               }
             },
             {
-              "text": "Paseo a pie por el barrio de Chualluma: sus fachadas cubiertas de murales gigantes rivalizan con la Comuna 13 de Medellín. Baja desde la estación Cementerio del teleférico y sube a pie por las calles empinadas.",
+              "text": "Pasea a pie por el barrio de Chualluma, donde las fachadas cubiertas de murales gigantes rivalizan con las de la Comuna 13 de Medellín. Baja desde la estación Cementerio del teleférico y sube a pie por las calles empinadas.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "duration": "~2h",
-                "tip": "Por la mañana para la luz y menos gente"
+                "duración": "~2h",
+                "consejo": "Por la mañana para la luz y menos gente"
               }
             },
             {
-              "text": "Caminata en el Valle de las Ánimas, a 30 minutos del centro. Este cañón fantasmagórico alberga formaciones rocosas en obeliscos y lugares de culto precolombinos. Según las creencias locales, los espíritus protectores Achachilas residen aquí.",
+              "text": "Haz una caminata en el Valle de las Ánimas, a 30 minutos del centro. Este cañón fantasmagórico alberga formaciones rocosas en obeliscos y lugares de culto precolombinos. Según las creencias locales, los espíritus protectores Achachilas residen aquí.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "duration": "3-4h",
-                "difficulty": "Fácil a moderado"
+                "duración": "3-4h",
+                "dificultad": "Fácil a moderado"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 300,
-            "drive_min": 45,
-            "transport_mode": "car",
-            "road_type": "",
-            "method": "heuristic"
-          }
+            "distance_km": 240,
+            "drive_min": 220,
+            "transport_mode": "flight",
+            "road_type": "avión",
+            "method": "qualifie-ia"
+          },
+          "stay_at": "BO::la-paz",
+          "stay_nights": 1
         },
         {
           "day": 12,
           "slice": 1,
           "region_code": "",
           "suggested_days": 0.5,
-          "rating": 5,
+          "rating": 8.8,
           "night": {
             "place_id": "BO::rurrenabaque",
             "coords": [
@@ -2805,68 +2854,70 @@
           },
           "visits": [
             {
-              "text": "Rurrenabaque está asentada en la orilla del río Beni, a 45 minutos de vuelo de La Paz. Este pequeño pueblo de ambiente tropical relajado contrasta radicalmente con el Altiplano. Es el punto de partida para dos regiones de naturaleza salvaje: el Parque Nacional Madidi al oeste (selva densa) y las Pampas del Yacuma al este (humedales abiertos).",
+              "text": "Rurrenabaque está asentada en la orilla del río Beni, a 45 minutos de vuelo de La Paz. Esta pequeña ciudad de ambiente tropical relajado contrasta radicalmente con el Altiplano. Es el punto de partida para dos regiones de naturaleza salvaje: el Parque Nacional Madidi al oeste (selva densa) y las Pampas del Yacuma al este (humedales abiertos).",
               "place_id": "",
               "visit_duration_min": 30
             },
             {
-              "text": "El Parque Nacional Madidi es una de las zonas más ricas en biodiversidad del mundo. Accesible en 2h30 de canoa desde Rurrenabaque, se extiende sobre 1,8 millones de hectáreas de selva tropical primaria, valles andinos y praderas. Más de 1.000 especies de aves han sido registradas.",
+              "text": "El Parque Nacional Madidi es una de las zonas más ricas en biodiversidad del mundo. Accesible en 2 horas y 30 minutos en canoa desde Rurrenabaque, se extiende sobre 1,8 millones de hectáreas de selva tropical primaria, valles andinos y praderas. Se han registrado allí más de 1.000 especies de aves.",
               "place_id": "",
               "visit_duration_min": 60
             }
           ],
           "activities": [
             {
-              "text": "Excursión de 3 días en el Parque Madidi. Navegación por los ríos Beni y Tuichi hasta el ecolodge comunitario. En el programa: caminatas por los senderos temáticos (plantas medicinales, árboles gigantes), observación de monos araña, pecaríes y guacamayos, y construcción de una balsa de balsa en el río Tuichi. Las noches en la selva resuenan con monos aulladores.",
+              "text": "Haz una excursión de 3 días en el Parque Madidi. Navegación por los ríos Beni y Tuichi hasta el alojamiento ecológico comunitario. El programa incluye caminatas por los senderos temáticos (plantas medicinales, árboles gigantes), observación de monos araña, pecaríes y guacamayos, y construcción de una balsa de madera de balsa en el río Tuichi. Las noches en la selva resuenan con los aullidos de los monos aulladores.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "duration": "3 días mínimo",
-                "booking": "Reserva obligatoria en una agencia en Rurrenabaque",
-                "tip": "Lleva repelente potente y linterna frontal"
+                "duración": "3 días mínimo",
+                "reserva": "Reserva obligatoria en una agencia en Rurrenabaque",
+                "consejo": "Lleva repelente potente y linterna frontal"
               }
             },
             {
-              "text": "Excursión de 3 días en las Pampas del Yacuma. Navegación en canoa por el río Yacuma para observar la fauna en pleno día: caimanes holgazaneando en las orillas, delfines rosados surgiendo del agua, capibaras al borde del camino, anacondas buscadas a pie en los humedales.",
+              "text": "Haz una excursión de 3 días en las Pampas del Yacuma. Navegación en canoa por el río Yacuma para observar la fauna en pleno día: caimanes descansando en las orillas, delfines rosados emergiendo del agua, capibaras al borde del camino y búsqueda de anacondas a pie en los humedales.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "duration": "3 días",
-                "booking": "Reserva obligatoria",
-                "tip": "Combinar selva + pampas en 4-5 días para ver los dos ecosistemas"
+                "duración": "3 días",
+                "reserva": "Reserva obligatoria",
+                "consejo": "Combinar selva + pampas en 4-5 días para ver los dos ecosistemas"
               }
             },
             {
-              "text": "Amanecer desde la canoa en el río Yacuma. A las 5h30, los monos aulladores anuncian el día desde los árboles de las orillas, seguidos de los gritos de los guacamayos y loros. La luz rosa sobre el río tranquilo y la niebla que sube del agua ofrecen un espectáculo silencioso inolvidable.",
+              "text": "Contempla el amanecer desde la canoa en el río Yacuma. A las 5:30, los monos aulladores anuncian el día desde los árboles de las orillas, seguidos de los gritos de los guacamayos y loros. La luz rosa sobre el río tranquilo y la niebla que sube del agua ofrecen un espectáculo silencioso inolvidable.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "best_time": "5h30-6h30"
+                "mejor momento": "5h30-6h30"
               }
             },
             {
-              "text": "Pesca de pirañas en las lagunas de la Pampa del Yacuma. Los guías proporcionan los hilos y explican las técnicas. Estos peces carnívoros solo constituyen un peligro real en caso de herida abierta en el agua.",
+              "text": "Pesca pirañas en las lagunas de la Pampa del Yacuma. Los guías facilitan los sedales y explican las técnicas. Estos peces carnívoros solo suponen un peligro real en caso de herida abierta en el agua.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Actividad incluida en la mayoría de los circuitos de pampas"
+                "consejo": "Actividad incluida en la mayoría de los circuitos de pampas"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 560,
-            "drive_min": 672,
+            "distance_km": 678,
+            "drive_min": 693,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "BO::rurrenabaque",
+          "stay_nights": 1
         },
         {
           "day": 13,
           "slice": 1,
           "region_code": "",
           "suggested_days": 0.5,
-          "rating": 5.6,
+          "rating": 8.7,
           "night": {
             "place_id": "BO::sajama",
             "coords": [
@@ -2890,39 +2941,39 @@
               "visit_duration_min": 30
             },
             {
-              "text": "La iglesia de Curahuara de Carangas, a 30 minutos del pueblo de Sajama en la carretera de Patacamaya, data de 1608. Sus frescos bíblicos que tapizan la totalidad de los muros interiores están perfectamente conservados. Los habitantes la llaman la Capilla Sixtina del Altiplano.",
+              "text": "La iglesia de Curahuara de Carangas, en la carretera de Patacamaya, data de 1608: prevea un desplazamiento de ida y vuelta durante el día desde el pueblo de Sajama. Sus frescos bíblicos, que cubren todas las paredes interiores, están perfectamente conservados. Los habitantes la llaman la Capilla Sixtina del Altiplano.",
               "place_id": "",
               "visit_duration_min": 45
             },
             {
-              "text": "El bosque de Queñuas -especie de Polylepis de corteza roja en papel- trepa por las laderas del Sajama hasta 5.000 m de altitud. Es el bosque más alto del mundo. El parque nacional fue creado en 1939 precisamente para salvarlo de la desaparición.",
+              "text": "El bosque de queñuas -especie de Polylepis de corteza roja y papirácea- trepa por las laderas del Sajama hasta los 5.000 m de altitud. Es el bosque más alto del mundo. El parque nacional se creó en 1939 precisamente para preservarlo de la desaparición.",
               "place_id": "",
               "visit_duration_min": 40
             },
             {
-              "text": "Las pinturas rupestres de Putulma recorren la historia del parque desde el período prehispánico -llamas, representación del volcán, bovinos- hasta el período colonial con jinetes. Las de Yaraque, policromas (rojo, negro, blanco), eran un lugar de ritual mayor para las comunidades aymaras.",
+              "text": "Las pinturas rupestres de Putulma recorren la historia del parque desde el período prehispánico -llamas, representación del volcán, bovinos- hasta el período colonial con jinetes. Las de Yaraque, policromas (rojo, negro, blanco), eran un importante lugar ritual para las comunidades aymaras.",
               "place_id": "",
               "visit_duration_min": 40
             }
           ],
           "activities": [
             {
-              "text": "Caminata a las aguas termales Manasaya: desde el pueblo, 45 minutos de marcha a través del Altiplano llevan a piscinas naturales a 35-40°C con vista directa sobre el Nevado Sajama. Después de una noche fría a 4.200 m, una de las experiencias más agradables del viaje.",
+              "text": "Caminata a las aguas termales Manasaya: desde el pueblo, 45 minutos de marcha a través del Altiplano llevan a piscinas naturales a 35–40 °C con vista directa sobre el Nevado Sajama. Después de una noche fría a 4.200 m, una de las experiencias más agradables del viaje.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "duration": "~3h ida y vuelta",
-                "tip": "Lleva bañador y toalla; posible volver vía el bosque de Queñuas"
+                "duración": "~3h ida y vuelta",
+                "consejo": "Lleva bañador y toalla; posible volver vía el bosque de Queñuas"
               }
             },
             {
-              "text": "Caminata a los géiseres de Juchusuma. Desde la iglesia del pueblo, un sendero de 8 km hacia el volcán Pomerape conduce a los campos geotérmicos: chorros de agua hirviendo surgiendo cada 2 a 3 horas, ollas de barro, fumarolas. En el camino, cientos de llamas, alpacas y vicuñas salvajes pastan sin preocuparse por los visitantes.",
+              "text": "Caminata a los géiseres de Juchusuma. Desde la iglesia del pueblo, un sendero de 8 km hacia el volcán Pomerape conduce a los campos geotérmicos: chorros de agua hirviendo que surgen cada 2 a 3 horas, pozas de lodo y fumarolas. En el camino, cientos de llamas, alpacas y vicuñas salvajes pastan sin preocuparse por los visitantes.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "distance": "8 km desde el pueblo",
-                "duration": "~4h ida y vuelta",
-                "difficulty": "Moderado - altitud a tener en cuenta"
+                "distancia": "8 km desde el pueblo",
+                "duración": "~4h ida y vuelta",
+                "dificultad": "Moderado - altitud a tener en cuenta"
               }
             },
             {
@@ -2930,24 +2981,26 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "best_time": "Temprano por la mañana o al final de la tarde"
+                "mejor momento": "Temprano por la mañana o al final de la tarde"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 281,
-            "drive_min": 480,
+            "distance_km": 382,
+            "drive_min": 390,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "BO::sajama",
+          "stay_nights": 1
         },
         {
           "day": 14,
           "slice": 1,
           "region_code": "",
           "suggested_days": 1,
-          "rating": 7.1,
+          "rating": 7.6,
           "night": {
             "place_id": "BO::copacabana",
             "coords": [
@@ -2970,7 +3023,7 @@
               "visit_duration_min": 45
             },
             {
-              "text": "Ve al atrio de la basílica para asistir a la bendición de los vehículos. Las familias bolivianas hacen decorar y rociar con agua bendita sus vehículos para atraer la protección de la Virgen: un ritual diario único en el mundo.",
+              "text": "Acércate al atrio de la basílica para presenciar la bendición de los coches. Las familias bolivianas hacen decorar y rociar con agua bendita sus vehículos para recibir la protección de la Virgen - un ritual cotidiano.",
               "place_id": "",
               "visit_duration_min": 20
             },
@@ -2980,7 +3033,7 @@
               "visit_duration_min": 60
             },
             {
-              "text": "Pasea por el paseo del lago y sus muelles de madera. Los pescadores locales descargan sus truchas; los restaurantes de playa las cocinan al ajo, con mantequilla o en ceviche. El lago Titicaca alcanza aquí los 3.812 m de altitud, el lago navegable más alto del mundo.",
+              "text": "Pasea por la orilla del lago y sus muelles de madera. Los pescadores locales descargan sus truchas; los restaurantes de playa las cocinan al ajo, con mantequilla o en ceviche. El lago Titicaca alcanza aquí los 3.812 m de altitud, el lago navegable más alto del mundo.",
               "place_id": "",
               "visit_duration_min": 30
             },
@@ -2990,28 +3043,28 @@
               "visit_duration_min": 30
             },
             {
-              "text": "La Isla del Sol es accesible en 1h30 de barco desde Copacabana. La isla sagrada de los incas, cuna legendaria del dios Sol y de la fundación del Imperio inca, ofrece caminos de piedra antiguos entre los pueblos de Challapampa al norte y Yumani al sur. El sitio de Chincana (ruinas del norte) y la Fuente del Inca merecen la exploración.",
+              "text": "A la Isla del Sol se llega en 1 hora y 30 minutos en barco desde Copacabana. La isla sagrada de los incas, cuna legendaria del dios Sol y de la fundación del Imperio inca, ofrece antiguos caminos de piedra entre los pueblos de Challapampa al norte y Yumani al sur. Merece la pena explorar el sitio de Chincana (ruinas del norte) y la Fuente del Inca.",
               "place_id": "",
               "visit_duration_min": 240
             }
           ],
           "activities": [
             {
-              "text": "Atardecer desde el Cerro El Calvario. La luz dorada transforma el lago Titicaca en un espejo de oro. Los peregrinos encienden velas en los altares votivos recitando sus intenciones.",
+              "text": "Contempla el atardecer desde el Cerro El Calvario. La luz dorada transforma el lago Titicaca en un espejo de oro. Los peregrinos encienden velas en los altares votivos recitando sus intenciones.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "best_time": "1h30 antes del atardecer",
-                "tip": "Subida 30-40 min desde la plaza"
+                "mejor momento": "1h30 antes del atardecer",
+                "consejo": "Subida 30-40 min desde la plaza"
               }
             },
             {
-              "text": "Salida en kayak o bote a pedales en el lago Titicaca desde el puerto. El agua, de un azul intenso a esta altitud, ofrece una perspectiva única sobre la bahía y las montañas.",
+              "text": "Haz una salida en kayak o bote a pedales en el lago Titicaca desde el puerto. El agua, de un azul intenso a esta altitud, ofrece una perspectiva única sobre la bahía y las montañas.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "duration": "1h-2h",
-                "tip": "Prefiere la mañana, el viento se levanta por la tarde"
+                "duración": "1h-2h",
+                "consejo": "Prefiere la mañana, el viento se levanta por la tarde"
               }
             },
             {
@@ -3019,27 +3072,22 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "distance": "10 km",
-                "duration": "~3h",
-                "difficulty": "Moderado"
+                "distancia": "10 km",
+                "duración": "~3h",
+                "dificultad": "Moderado"
               }
             },
             {
-              "text": "Degustación de truchas del lago en los pequeños restaurantes a la orilla del agua. Trucha al ajo, con mantequilla o en ceviche: los peces se sacan del agua la misma mañana.",
+              "text": "Degusta truchas del lago en los pequeños restaurantes a la orilla del agua. Trucha al ajo, con mantequilla o en ceviche: los peces se sacan del agua la misma mañana.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Los restaurantes del puerto tienen la vista más agradable al atardecer"
+                "consejo": "Los restaurantes del puerto tienen la vista más agradable al atardecer"
               }
             }
           ],
-          "to_next_leg": {
-            "distance_km": 155,
-            "drive_min": 180,
-            "transport_mode": "car",
-            "road_type": "",
-            "method": "heuristic"
-          }
+          "stay_at": "BO::copacabana",
+          "stay_nights": 1
         }
       ],
       "segments": [
@@ -3112,31 +3160,31 @@
         "audience": []
       },
       "seo": {
-        "h1_title": "Ruta Completa por Bolivia: de los Andes a la Amazonía",
-        "intro_paragraph": "De las tierras bajas tropicales de Santa Cruz al salar de Uyuni, de Sucre la blanca a La Paz encaramada a 3.600 metros, de las misiones jesuitas de la Chiquitanía a los viñedos de altura de Tarija, Bolivia concentra todos los extremos de Sudamérica.",
-        "seo_hook": "Donde las salinas se extienden en un blanco irreal, los picos andinos perforan las nubes y las tradiciones indígenas perpetúan lo ancestral",
+        "h1_title": "Ruta por Bolivia en 22 días: Uyuni, Sucre y La Paz",
+        "intro_paragraph": "De las tierras bajas tropicales de Santa Cruz al salar de Uyuni, de Sucre la blanca a La Paz encaramada a 3.600 metros, de las misiones jesuitas de la Chiquitania a los viñedos de altura de Tarija, Bolivia concentra todos los extremos de Sudamérica.",
+        "seo_hook": "Este viaje de 22 días reúne Samaipata, el salar de Uyuni, las minas de Potosí, La Paz y la Amazonía de Rurrenabaque, con qué ver en cada etapa.",
         "featured_list": [
-          "Uyuni: salina blanca infinita y circuito 4x4 Sud Lípez",
-          "La Paz: caos vertiginoso de la capital andina",
-          "Sucre: ciudad blanca colonial cuna de la independencia",
-          "Torotoro: huellas de dinosaurios y cañones secretos",
-          "Rurrenabaque: selva amazónica y delfines rosados de las pampas",
-          "Tarija: vinos de altura y sabores andaluces de Bolivia"
+          "Uyuni: el salar se extiende sobre 10 582 km² a 3 663 m",
+          "Torotoro: la caverna de Umajalanta suma 7 km de galerías",
+          "Potosí: la Casa de la Moneda se construyó en 1572 para acuñar monedas de plata",
+          "La Paz: Mi Teleférico despliega 30 km de cables sobre la ciudad",
+          "Rurrenabaque: el parque Madidi se alcanza en 2h30 de piragua",
+          "Sajama: la cumbre más alta de Bolivia llega a 6 542 m"
         ],
         "places_taglines": {
-          "BO::santa-cruz-de-la-sierra": "Donde el calor tropical abraza las arcadas coloniales y las misiones jesuitas duermen en la selva",
-          "BO::santiago-de-chiquitos": "Un pueblo de adobe donde las campanas jesuitas repican sobre el bosque seco más antiguo del continente",
-          "BO::aguas-calientes": "Pozas termales que brotan en el corazón de un bosque que solo existe aquí",
-          "BO::samaipata": "La piedra tallada más grande del mundo espera en las alturas donde los incas tocaron el cielo",
-          "BO::torotoro": "Donde los dinosaurios dejaron su huella hace 65 millones de años y los cóndores aún vuelan sobre cañones verticales",
-          "BO::sucre": "Blanca como la cal, rebelde como su historia, la ciudad donde nació Bolivia bajo techos de teja colonial",
-          "BO::potosi": "La montaña que vistió de plata a medio mundo y sigue sangrando estaño bajo 4.000 metros de cielo andino",
-          "BO::uyuni": "Donde el horizonte desaparece en un espejo de sal que guarda el litio del futuro bajo la costra del pasado",
-          "BO::tarija": "Viñedos que escalan hasta los 2.400 metros y destilan el alma andaluza de Bolivia en cada copa de Singani",
-          "BO::la-paz": "Una ciudad colgada del abismo donde teleféricos cruzan el cielo y brujas leen el futuro en hojas de coca",
-          "BO::rurrenabaque": "Puerta de la selva donde los delfines rosados nadan y la Amazonía respira bajo el manto verde del Madidi",
-          "BO::sajama": "El volcán más alto de Bolivia se alza sobre bosques imposibles y aguas termales que humean bajo las estrellas del Altiplano",
-          "BO::copacabana": "Orillas sagradas donde la Virgen Morena bendice los autos y el Titicaca refleja las nieves eternas de la Cordillera Real"
+          "BO::santa-cruz-de-la-sierra": "La catedral San Lorenzo levanta sus dos torres de 40 metros.",
+          "BO::santiago-de-chiquitos": "Los jesuitas fundaron esta iglesia misional en 1754.",
+          "BO::aguas-calientes": "El río termal ha excavado en la roca las piscinas de Las Pozas.",
+          "BO::samaipata": "El Fuerte es Patrimonio Mundial de la UNESCO desde 1998.",
+          "BO::torotoro": "Carreras Pampa reúne huellas de dinosaurios a la salida del pueblo.",
+          "BO::sucre": "La Casa de la Libertad recuerda la independencia de Bolivia.",
+          "BO::potosi": "Los mineros aún perforan las galerías del Cerro Rico, a 4 782 m.",
+          "BO::uyuni": "Locomotoras y vagones se oxidan en el cementerio de trenes de Uyuni.",
+          "BO::tarija": "Los viñedos de la Concepción crecen entre 1 700 y 2 400 metros.",
+          "BO::la-paz": "Los puestos del Mercado de las Brujas se extienden por la calle Linares.",
+          "BO::rurrenabaque": "A las 5:30 los monos aulladores despiertan el río Yacuma.",
+          "BO::sajama": "Las aguas termales de Manasaya quedan a 45 minutos a pie.",
+          "BO::copacabana": "La basílica de 1601 acoge la bendición de los autos."
         }
       },
       "seo_keywords": [
@@ -3164,10 +3212,10 @@
         ],
         "highlights": [
           "Salar de Uyuni y circuito 4x4 Sud Lípez con Laguna Colorada",
-          "Misiones jesuitas de la Chiquitanía declaradas Patrimonio UNESCO",
+          "Misiones jesuitas de la Chiquitania declaradas Patrimonio de la Humanidad por la UNESCO",
           "Parque de Torotoro: huellas de dinosaurios y espeleología",
-          "Amazonía de Rurrenabaque: delfines rosados, caimanes y selva Madidi",
-          "Viñedos de altura de Tarija, los más altos del mundo",
+          "Amazonía de Rurrenabaque: delfines rosados, caimanes y selva de Madidi",
+          "Viñedos de altura de Tarija",
           "Volcán Sajama y aguas termales bajo las estrellas del Altiplano"
         ]
       }

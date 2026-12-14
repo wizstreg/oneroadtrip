@@ -41,7 +41,7 @@
           "slice": 1,
           "region_code": "AUK",
           "suggested_days": 2,
-          "rating": 8.5,
+          "rating": 8.9,
           "night": {
             "place_id": "NZ::auckland",
             "coords": [
@@ -61,7 +61,7 @@
               "visit_duration_min": 75
             },
             {
-              "text": "Le Viaduct Basin est l'ancien port industriel reconverti en front de mer animé après l'America's Cup 2000. Promenez-vous le long des quais pour voir les voiliers de course amarrés, puis remontez vers Wynyard Quarter pour observer l'Urban Loft - la passerelle tournante qui s'ouvre pour laisser passer les bateaux. Bonne introduction à la ville sans effort.",
+              "text": "Le Viaduct Basin est l'ancien port industriel reconverti en front de mer animé après l'America's Cup 2000. Promenez-vous le long des quais pour voir les voiliers de course amarrés, puis remontez vers Wynyard Quarter pour observer la passerelle qui s'ouvre pour laisser passer les bateaux. Bonne introduction à la ville sans effort.",
               "place_id": "",
               "visit_duration_min": 60
             }
@@ -74,19 +74,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 175,
-            "drive_min": 165,
+            "distance_km": 176,
+            "drive_min": 150,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "NZ::auckland",
+          "stay_nights": 2
         },
         {
           "day": 2,
           "slice": 1,
           "region_code": "WKO",
           "suggested_days": 0.5,
-          "rating": 7.1,
+          "rating": 6.9,
           "night": {
             "place_id": "NZ::hahei",
             "coords": [
@@ -101,7 +103,7 @@
           },
           "visits": [
             {
-              "text": "Cathedral Cove (Te Whanganui-A-Hei) est accessible à pied depuis le parking de Grange Road - comptez 35 minutes de marche aller sur un sentier en forêt qui débouche sur une arche de roche volcanique blanche de 10 m de haut. La plage en dessous est protégée des vents et l'eau y est d'un vert-bleu laiteux. En été, le sentier est accessible uniquement à pied ou en navette depuis Hahei - pas de voiture jusqu'au bout.",
+              "text": "Cathedral Cove (Te Whanganui-A-Hei) est accessible à pied depuis l'entrée du sentier de Grange Road - comptez 35 minutes de marche aller sur un sentier en forêt qui débouche sur une arche de roche volcanique blanche de 10 m de haut. La plage en dessous est protégée des vents et l'eau y est d'un vert-bleu laiteux. Il n'y a pas de parking à l'entrée du sentier : on la rejoint à pied ou en navette depuis le parking des visiteurs de Hahei - pas de voiture jusqu'au bout.",
               "place_id": "",
               "visit_duration_min": 120
             },
@@ -118,25 +120,27 @@
               "activity_duration_min": 180,
               "practical_info": {
                 "distance": "6 km aller-retour",
-                "duration": "~3h",
-                "difficulty": "Facile"
+                "durée": "~3h",
+                "difficulté": "Facile"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 215,
-            "drive_min": 195,
+            "distance_km": 207,
+            "drive_min": 182,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "NZ::hahei",
+          "stay_nights": 2
         },
         {
           "day": 3,
           "slice": 1,
           "region_code": "BOP",
           "suggested_days": 1.5,
-          "rating": 8,
+          "rating": 8.6,
           "night": {
             "place_id": "NZ::rotorua",
             "coords": [
@@ -167,18 +171,20 @@
               "place_id": "",
               "activity_duration_min": 150,
               "practical_info": {
-                "duration": "~2h30",
-                "booking": "Réservation recommandée en haute saison"
+                "durée": "~2h30",
+                "réservation": "Réservation recommandée en haute saison"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 82,
-            "drive_min": 80,
+            "distance_km": 181,
+            "drive_min": 155,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "NZ::rotorua",
+          "stay_nights": 1
         },
         {
           "day": 4,
@@ -201,7 +207,7 @@
           },
           "visits": [
             {
-              "text": "Les chutes Huka sont sur la Waikato River, à 3 km au nord de Taupo : en 10 secondes, 220 000 litres d'eau s'engouffrent dans un canyon de 15 m de large avant de tomber à 11 m. L'eau est d'un bleu turquoise presque artificiel. La passerelle d'observation est à 5 minutes à pied du parking - arrêt facile en route vers Tongariro.",
+              "text": "Les chutes Huka sont sur la Waikato River, à 3 km au nord de Taupo : en 10 secondes, 220 000 litres d'eau s'engouffrent dans un canyon de 15 m de large avant de tomber à 11 m. L'eau est d'un bleu turquoise presque artificiel. La passerelle d'observation est à 5 minutes à pied du parking - arrêt facile en route vers Tongariro, à environ 100 km depuis Whakapapa Village, 1 heure 25 de route.",
               "place_id": "",
               "visit_duration_min": 30
             },
@@ -218,25 +224,27 @@
               "activity_duration_min": 420,
               "practical_info": {
                 "distance": "19,4 km (linéaire)",
-                "duration": "6-8h",
-                "difficulty": "Modéré à difficile - dénivelé 765 m"
+                "durée": "6-8h",
+                "difficulté": "Modéré à difficile - dénivelé 765 m"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 165,
-            "drive_min": 155,
+            "distance_km": 313,
+            "drive_min": 255,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "NZ::whakapapa-village",
+          "stay_nights": 1
         },
         {
           "day": 5,
           "slice": 1,
           "region_code": "WGN",
           "suggested_days": 2,
-          "rating": 8.4,
+          "rating": 8.8,
           "night": {
             "place_id": "NZ::wellington",
             "coords": [
@@ -275,19 +283,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 92,
-            "drive_min": 230,
-            "transport_mode": "car",
-            "road_type": "",
-            "method": "heuristic"
-          }
+            "distance_km": 96,
+            "drive_min": 330,
+            "transport_mode": "ferry",
+            "road_type": "ferry",
+            "method": "qualifie-ia"
+          },
+          "stay_at": "NZ::wellington",
+          "stay_nights": 1
         },
         {
           "day": 6,
           "slice": 1,
           "region_code": "MBH",
           "suggested_days": 0.5,
-          "rating": 5.7,
+          "rating": 7.3,
           "night": {
             "place_id": "NZ::picton",
             "coords": [
@@ -307,36 +317,38 @@
               "visit_duration_min": 210
             },
             {
-              "text": "La Queen Charlotte Drive relie Picton à Havelock en 35 km de route sinueuse au-dessus des Sounds : le point de vue à Ngākuta Bay, à mi-parcours, est le meilleur arrêt photo. La route passe à travers des vignobles de Sauvignon Blanc - le Marlborough représente 77 % de la production nationale de ce cépage.",
+              "text": "La Queen Charlotte Drive relie Picton à Havelock en 35 km de route sinueuse au-dessus des Sounds : le point de vue à Ngākuta Bay, à mi-parcours, est le meilleur arrêt photo.",
               "place_id": "",
               "visit_duration_min": 90
             }
           ],
           "activities": [
             {
-              "text": "Kayak dans les Marlborough Sounds depuis Picton : des prestataires proposent des locations à la demi-journée pour explorer les bras de mer calmes autour de Ship Cove, point de départ historique de James Cook lors de ses trois passages en Nouvelle-Zélande entre 1770 et 1777. L'eau est limpide et le trafic maritime rare dans les petits bras.",
+              "text": "Kayak dans les Marlborough Sounds depuis Picton : des prestataires proposent des locations à la demi-journée pour explorer les bras de mer calmes proches de la ville. L'eau est limpide et le trafic maritime rare dans les petits bras.",
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
-                "duration": "3h",
-                "difficulty": "Facile"
+                "durée": "3h",
+                "difficulté": "Facile"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 155,
-            "drive_min": 125,
+            "distance_km": 156,
+            "drive_min": 129,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "NZ::picton",
+          "stay_nights": 1
         },
         {
           "day": 7,
           "slice": 1,
           "region_code": "CAN",
           "suggested_days": 1,
-          "rating": 6.4,
+          "rating": 9,
           "night": {
             "place_id": "NZ::kaikoura",
             "coords": [
@@ -356,7 +368,7 @@
               "visit_duration_min": 150
             },
             {
-              "text": "La colonie de phoques à fourrure d'Ohau Point est à 25 km au nord de Kaikoura sur SH1 : une cascade dans la forêt juste derrière la route abrite des centaines de jeunes phoques qui jouent dans les bassins. On les voit depuis le sentier en 20 minutes - un arrêt court mais difficile à oublier.",
+              "text": "La colonie de phoques à fourrure d'Ohau Point est à 25 km au nord de Kaikoura sur SH1 : depuis le belvédère aménagé au bord de la route, on voit de nombreux phoques se reposer et jouer sur les rochers juste en contrebas. La cascade d'Ohau Stream, où les jeunes phoques venaient se baigner, n'est plus accessible : son sentier est fermé depuis le séisme de 2016. Un arrêt court mais difficile à oublier.",
               "place_id": "",
               "visit_duration_min": 30
             }
@@ -367,25 +379,27 @@
               "place_id": "",
               "activity_duration_min": 150,
               "practical_info": {
-                "duration": "~2h30",
-                "booking": "Réservation obligatoire"
+                "durée": "~2h30",
+                "réservation": "Réservation obligatoire"
               }
             }
           ],
           "to_next_leg": {
             "distance_km": 180,
-            "drive_min": 145,
+            "drive_min": 158,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "NZ::kaikoura",
+          "stay_nights": 1
         },
         {
           "day": 8,
           "slice": 1,
           "region_code": "CAN",
           "suggested_days": 1.5,
-          "rating": 7.3,
+          "rating": 7.7,
           "night": {
             "place_id": "NZ::christchurch",
             "coords": [
@@ -411,7 +425,7 @@
               "visit_duration_min": 45
             },
             {
-              "text": "Le Re:START Mall est né dans les décombres du centre-ville après le séisme : des conteneurs maritimes reconvertis en boutiques et restaurants forment un quartier commerçant éphémère devenu permanent. C'est le symbole le plus visible de la reconstruction créative de Christchurch depuis 2011.",
+              "text": "Le Re:START Mall, quartier de conteneurs maritimes reconvertis en boutiques après le séisme de 2011, a fermé ses portes. Pour voir la reconstruction du centre-ville de Christchurch, rejoignez le Riverside Market sur Oxford Terrace, grande halle couverte où se regroupent producteurs, épiciers et restaurants, puis remontez New Regent Street, rue piétonne aux façades colorées des années 1930 que traverse le tramway historique.",
               "place_id": "",
               "visit_duration_min": 60
             }
@@ -424,12 +438,14 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 225,
-            "drive_min": 195,
+            "distance_km": 226,
+            "drive_min": 184,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "NZ::christchurch",
+          "stay_nights": 1
         },
         {
           "day": 9,
@@ -467,25 +483,27 @@
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "duration": "~2h",
-                "booking": "Réservation recommandée, disponible de novembre à mars"
+                "durée": "~2h",
+                "réservation": "Réservation recommandée, disponible de novembre à mars"
               }
             }
           ],
           "to_next_leg": {
             "distance_km": 105,
-            "drive_min": 90,
+            "drive_min": 81,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "NZ::lake-tekapo",
+          "stay_nights": 1
         },
         {
           "day": 10,
           "slice": 1,
           "region_code": "CAN",
           "suggested_days": 1,
-          "rating": 8.3,
+          "rating": 8,
           "night": {
             "place_id": "NZ::mount-cook",
             "coords": [
@@ -500,12 +518,12 @@
           },
           "visits": [
             {
-              "text": "Le lac Pukaki est sur la route entre Tekapo et Mount Cook : la vue depuis le belvédère sur SH80 avec Aoraki/Mount Cook (3 724 m) en fond est l'une des cartes postales du pays. L'eau est alimentée directement par le glacier Tasman - la même farine glaciaire que Tekapo mais en plus concentré. Arrêtez-vous 20 minutes au point de vue officiel.",
+              "text": "Le lac Pukaki est sur la route entre Tekapo et Mount Cook, à moins d'une heure de route d'Aoraki/Mount Cook Village : la vue depuis le belvédère sur SH80 avec Aoraki/Mount Cook (3 724 m) en fond est l'une des cartes postales du pays. L'eau est alimentée directement par le glacier Tasman - la même farine glaciaire que Tekapo mais en plus concentré. Arrêtez-vous 20 minutes au point de vue officiel.",
               "place_id": "",
               "visit_duration_min": 25
             },
             {
-              "text": "Le Hooker Valley Track est la randonnée la plus accessible du parc national d'Aoraki/Mount Cook : 10 km aller-retour, trois ponts suspendus au-dessus de torrents glaciaires, et en bout de piste, le lac terminal du glacier Hooker où flottent des icebergs. Le dénivelé est minimal (100 m) mais le cadre est alpin - Aoraki est visible tout du long. Comptez 3 heures sans se presser.",
+              "text": "Le Hooker Valley Track est une randonnée facile du parc national d'Aoraki/Mount Cook : 10 km aller-retour, trois ponts suspendus au-dessus de torrents glaciaires, et en bout de piste, le lac terminal du glacier Hooker où flottent des icebergs. Le dénivelé est minimal (100 m) mais le cadre est alpin - Aoraki est visible tout du long. Comptez 3 heures sans se presser.",
               "place_id": "",
               "visit_duration_min": 180
             }
@@ -516,25 +534,27 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "duration": "40-60 min",
-                "booking": "Réservation obligatoire - annulation possible en cas de mauvaise météo"
+                "durée": "40-60 min",
+                "réservation": "Réservation obligatoire - annulation possible en cas de mauvaise météo"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 210,
-            "drive_min": 185,
+            "distance_km": 208,
+            "drive_min": 161,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "NZ::mount-cook",
+          "stay_nights": 1
         },
         {
           "day": 11,
           "slice": 1,
           "region_code": "OTA",
           "suggested_days": 1.5,
-          "rating": 7.4,
+          "rating": 7.9,
           "night": {
             "place_id": "NZ::wanaka",
             "coords": [
@@ -550,42 +570,44 @@
           },
           "visits": [
             {
-              "text": "Le Lindis Pass (SH8) à 971 m d'altitude est la route entre Mount Cook et Wanaka : les collines pelées dorées ressemblent à une savane en été. C'est un paysage de haute-country typique de Nouvelle-Zélande - quasi désert avec des moutons et des tussocks (herbes hautes), sans aucun arbre sur des dizaines de kilomètres. Arrêtez-vous au sommet du col.",
+              "text": "Le Lindis Pass (SH8) à 971 m d'altitude est la route entre Mount Cook et Wanaka, à près d'une heure de route de Wanaka : les collines pelées dorées ressemblent à une savane en été. C'est un paysage de haute-country typique de Nouvelle-Zélande - quasi désert avec des moutons et des tussocks (herbes hautes), sans aucun arbre sur des dizaines de kilomètres. Arrêtez-vous au sommet du col.",
               "place_id": "",
               "visit_duration_min": 20
             },
             {
-              "text": "Le lac Wanaka est le quatrième plus grand lac de Nouvelle-Zélande (192 km²), alimenté par les glaciers des monts Harris. Le willow solitaire planté dans l'eau à la rive est devenu l'objet photo le plus connu du pays - il figure sur des milliers d'Instagram. La promenade sur le front de lac entre le village et le parc Roys Bay est plate et agréable.",
+              "text": "Le lac Wanaka est le quatrième plus grand lac de Nouvelle-Zélande (192 km²), alimenté par les glaciers des monts Harris. Le willow solitaire planté dans l'eau à la rive est devenu un objet photo célèbre - il figure sur des milliers d'Instagram. La promenade sur le front de lac entre le village et le parc Roys Bay est plate et agréable.",
               "place_id": "",
               "visit_duration_min": 45
             }
           ],
           "activities": [
             {
-              "text": "Rob Roy Glacier Track dans la vallée de la Matukituki : 10 km aller-retour dans une vallée glaciaire avec vue directe sur le glacier Rob Roy suspendu à 2 644 m. Le sentier traverse une forêt de hêtres (beech forest) puis débouche sur un cirque glaciaire - des avalanches se déclenchent régulièrement sur les parois en face. Comptez 4h au total. La route d'accès (SH6 puis piste de Matukituki) requiert parfois un véhicule à garde au sol suffisante.",
+              "text": "Rob Roy Glacier Track dans la vallée de la Matukituki : 10 km aller-retour dans une vallée glaciaire avec vue directe sur le glacier Rob Roy suspendu à 2 644 m. Le sentier traverse une forêt de hêtres (beech forest) puis débouche sur un cirque glaciaire - des avalanches se déclenchent régulièrement sur les parois en face. Comptez 4h de marche au total. Le sentier part du parking de Raspberry Creek, à environ 54 km depuis Wanaka, 1 heure de route par la Wanaka-Mount Aspiring Road, dont la dernière partie non goudronnée requiert parfois un véhicule à garde au sol suffisante.",
               "place_id": "",
               "activity_duration_min": 240,
               "practical_info": {
                 "distance": "10 km aller-retour",
-                "duration": "~4h",
-                "difficulty": "Modéré"
+                "durée": "~4h",
+                "difficulté": "Modéré"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 68,
-            "drive_min": 65,
+            "distance_km": 67,
+            "drive_min": 74,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "NZ::wanaka",
+          "stay_nights": 1
         },
         {
           "day": 12,
           "slice": 1,
           "region_code": "OTA",
           "suggested_days": 2,
-          "rating": 8.9,
+          "rating": 9.5,
           "night": {
             "place_id": "NZ::queenstown",
             "coords": [
@@ -619,19 +641,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 175,
-            "drive_min": 155,
+            "distance_km": 171,
+            "drive_min": 135,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "NZ::queenstown",
+          "stay_nights": 1
         },
         {
           "day": 13,
           "slice": 1,
           "region_code": "STL",
           "suggested_days": 1,
-          "rating": 7.7,
+          "rating": 7.3,
           "night": {
             "place_id": "NZ::te-anau",
             "coords": [
@@ -648,46 +672,48 @@
           },
           "visits": [
             {
-              "text": "Les Mirror Lakes sont un arrêt de 10 minutes sur SH94 à 58 km de Te Anau : une passerelle en bois longe deux étangs où les Eglinton Mountains se reflètent parfaitement quand il n'y a pas de vent. Arrivez tôt - la surface est lisse avant que le vent ne se lève en matinée.",
+              "text": "Les Mirror Lakes sont un arrêt de 10 minutes sur SH94 à 58 km de Te Anau : une passerelle en bois longe deux étangs où les montagnes environnantes se reflètent parfaitement quand il n'y a pas de vent. Arrivez tôt - la surface est lisse avant que le vent ne se lève en matinée.",
               "place_id": "",
               "visit_duration_min": 20
             },
             {
-              "text": "The Chasm est un arrêt de 20 minutes à 10 km avant Milford Sound : la Cleddau River s'est creusé un canyon en spirale dans la roche granitique sur des millions d'années. Un sentier de 500 m en forêt mène à des passerelles au-dessus des gorges - l'eau tourbillonne à 3 m en dessous avec une force impressionnante même en été. Ne pas manquer si le temps le permet.",
+              "text": "The Chasm est un arrêt de 20 minutes à 10 km avant Milford Sound, sur la route à parcourir en aller-retour dans la journée depuis Te Anau : la Cleddau River s'est creusé un canyon en spirale dans la roche granitique sur des millions d'années. Un sentier de 500 m en forêt mène à des passerelles au-dessus des gorges - l'eau tourbillonne à 3 m en dessous avec une force impressionnante même en été. Ne pas manquer si le temps le permet.",
               "place_id": "",
               "visit_duration_min": 25
             },
             {
-              "text": "Milford Sound (Piopiotahi) : les parois en granit tombent à pic sur 1 200 m, dont la Mitre Peak (1 692 m) qui monte directement de l'eau. Le fjord reçoit entre 6 000 et 8 000 mm de pluie par an - ce qui alimente une couche d'eau douce de 3 m flottant sur l'eau salée et permet à des coraux d'eau froide normalement profonds de vivre ici à 40 m. La route SH94 depuis Te Anau traverse le tunnel d'Homer (1 270 m, creusé à la main à partir de 1935, terminé en 1954) sous les Darran Mountains - l'entrée côté Milford est vertigineuse.",
+              "text": "Milford Sound (Piopiotahi) : les parois en granit tombent à pic sur 1 200 m, dont la Mitre Peak (1 692 m) qui monte directement de l'eau. Le fjord reçoit entre 6 000 et 8 000 mm de pluie par an - ce qui alimente une couche d'eau douce de 3 m flottant sur l'eau salée et permet à des coraux d'eau froide normalement profonds de vivre ici à 40 m. La route SH94 depuis Te Anau, environ 118 km et 2 heures de route, traverse le tunnel d'Homer (1 270 m, creusé à la main à partir de 1935, terminé en 1954) sous les Darran Mountains - l'entrée côté Milford est vertigineuse.",
               "place_id": "",
               "visit_duration_min": 30
             }
           ],
           "activities": [
             {
-              "text": "Croisière dans Milford Sound : les bateaux naviguent 16 km jusqu'à l'embouchure sur l'océan Tasman, passent devant les chutes Stirling (151 m) et les chutes Bowen (162 m), et s'approchent des colonies d'otaries sur les rochers. Les dauphins de Hector (les plus petits dauphins du monde, endémiques à Nouvelle-Zélande) accompagnent souvent les bateaux. Comptez 2h de croisière. Des prestataires proposent des traversées en kayak de nuit avec bivouac pour les plus aventureux.",
+              "text": "Croisière dans Milford Sound : les bateaux naviguent 16 km jusqu'à l'embouchure sur l'océan Tasman, passent devant les chutes Stirling (151 m) et les chutes Bowen (162 m), et s'approchent des colonies d'otaries sur les rochers. Comptez 2h de croisière. Des prestataires proposent des traversées en kayak de nuit avec bivouac pour les plus aventureux.",
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "duration": "2h",
-                "booking": "Réservation recommandée en haute saison"
+                "durée": "2h",
+                "réservation": "Réservation recommandée en haute saison"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 290,
-            "drive_min": 250,
+            "distance_km": 171,
+            "drive_min": 135,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "NZ::te-anau",
+          "stay_nights": 1
         },
         {
           "day": 14,
           "slice": 1,
           "region_code": "OTA",
           "suggested_days": 2,
-          "rating": 8.9,
+          "rating": 9.5,
           "night": {
             "place_id": "NZ::queenstown",
             "coords": [
@@ -702,7 +728,7 @@
           },
           "visits": [
             {
-              "text": "Dernière matinée libre à Queenstown : le marché du samedi sur la Earnslaw Wharf (si vous partez un samedi) rassemble des producteurs locaux de la région Otago. Sinon, la promenade sur le front de lac depuis le Steamer Wharf jusqu'aux jardins (2 km aller-retour) suffit pour une dernière vue sur les Remarkables avant l'aéroport.",
+              "text": "Dernière matinée libre à Queenstown : le marché d'artisans du samedi à Earnslaw Park, au bord du lac (si vous partez un samedi), rassemble des créateurs locaux. Sinon, la promenade sur le front de lac depuis le Steamer Wharf jusqu'aux jardins (2 km aller-retour) suffit pour une dernière vue sur les Remarkables avant l'aéroport.",
               "place_id": "",
               "visit_duration_min": 60
             }
@@ -713,11 +739,13 @@
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "duration": "1h30 sur place",
-                "booking": "Réservation recommandée"
+                "durée": "1h30 sur place",
+                "réservation": "Réservation recommandée"
               }
             }
-          ]
+          ],
+          "stay_at": "NZ::queenstown",
+          "stay_nights": 1
         }
       ],
       "segments": [
@@ -785,14 +813,16 @@
         ]
       },
       "seo": {
-        "h1_title": "Nouvelle-Zélande : Les Essentiels en 16 jours",
+        "h1_title": "Road trip Nouvelle-Zélande 16 jours : Auckland, Queenstown",
         "intro_paragraph": "16 jours pour relier Auckland à Queenstown en traversant les deux îles : volcans actifs, fjords taillés dans le granit, côtes à baleines et lacs turquoise sous les Alpes du Sud. Ce circuit enchaîne les sites majeurs des deux îles sans temps mort, avec le ferry Cook Strait comme frontière naturelle entre deux mondes radicalement différents. Idéal pour un premier voyage en Nouvelle-Zélande, il offre un équilibre entre routes spectaculaires, randonnées emblématiques et immersion dans la culture maorie.",
-        "seo_hook": "Volcans actifs, fjords de Fiordland, baleines de Kaikoura et lac Tekapo sous les étoiles - le circuit classique des deux îles en 16 jours.",
+        "seo_hook": "Ce circuit de 16 jours relie Auckland à Queenstown par les deux îles : Tongariro, Kaikoura, Tekapo, Milford Sound et le ferry Cook Strait.",
         "featured_list": [
-          "Tongariro : traversée alpine de 19,4 km sur le volcan actif le plus sacré du pays",
-          "Milford Sound : fjord à 1 200 m de profondeur, accessible par l'une des plus belles routes de Nouvelle-Zélande",
-          "Kaikoura : cachalots observables toute l'année à quelques centaines de mètres du rivage",
-          "Lake Tekapo : eaux turquoise alimentées par les glaciers et ciel étoilé classé parmi les plus purs au monde"
+          "Tongariro Alpine Crossing : 19,4 km de traversée sur un volcan actif",
+          "Milford Sound : les parois de granit tombent à pic sur 1 200 m dans le fjord",
+          "Kaikoura : des cachalots se nourrissent toute l'année dans le canyon voisin",
+          "Lake Tekapo : le bassin Mackenzie est une réserve internationale de ciel sombre depuis 2012",
+          "Ferry Interislander : 3h30 de traversée du détroit de Cook jusqu'à Picton",
+          "Hot Water Beach : des sources à 64 °C montent du sable à marée basse"
         ],
         "places_taglines": {
           "NZ::auckland": "Première ville de Nouvelle-Zélande, bâtie sur un champ volcanique de 53 cratères encore actifs.",
@@ -881,7 +911,7 @@
           "slice": 1,
           "region_code": "AKL",
           "suggested_days": 2,
-          "rating": 8.5,
+          "rating": 8.9,
           "night": {
             "place_id": "NZ::auckland",
             "coords": [
@@ -897,12 +927,12 @@
           },
           "visits": [
             {
-              "text": "La Sky Tower domine Auckland à 328 mètres - c'est la plus haute structure de l'hémisphère sud. Montez à l'observatoire pour situer la ville avant d'explorer : l'isthme entre deux ports, les volcans endormis parsemant la banlieue, et par temps clair, Waiheke Island à l'est. Prévoyez 45 minutes.",
+              "text": "La Sky Tower domine Auckland à 328 mètres. Montez à l'observatoire pour situer la ville avant d'explorer : l'isthme entre deux ports, les volcans endormis parsemant la banlieue, et par temps clair, Waiheke Island à l'est. Prévoyez 45 minutes.",
               "place_id": "",
               "visit_duration_min": 60
             },
             {
-              "text": "Le Viaduct Harbour est le point de départ naturel d'une balade sur le front de mer. C'est d'ici que partent les ferries pour Waiheke - repérez les horaires pour le lendemain matin et vérifiez que votre location de voiture peut se faire à l'arrivée sur l'île.",
+              "text": "Le Viaduct Harbour est le point de départ naturel d'une balade sur le front de mer.",
               "place_id": "",
               "visit_duration_min": 45
             },
@@ -920,12 +950,14 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 18,
-            "drive_min": 40,
-            "transport_mode": "car",
+            "distance_km": 33,
+            "drive_min": 185,
+            "transport_mode": "ferry",
             "road_type": "ferry",
-            "method": "heuristic"
-          }
+            "method": "qualifie-ia"
+          },
+          "stay_at": "NZ::auckland",
+          "stay_nights": 1
         },
         {
           "day": 2,
@@ -948,7 +980,7 @@
           },
           "visits": [
             {
-              "text": "Le ferry Fullers 360 part du Viaduct Harbour et met 35 à 45 minutes pour rejoindre Matiatia. Dès le terminal, vous êtes à portée de marche ou de bus de la plupart des vignobles. Waiheke compte 216 hectares de vignes répartis entre une trentaine de producteurs - l'île est surnommée 'l'île du vin' et spécialisée en rouges de type Bordeaux et en Syrah.",
+              "text": "Le ferry Fullers 360 met 35 à 45 minutes pour rejoindre Matiatia. Dès le terminal, vous êtes à portée de marche ou de bus de la plupart des vignobles. Waiheke compte 216 hectares de vignes répartis entre une trentaine de producteurs - l'île est surnommée 'l'île du vin' et spécialisée en rouges de type Bordeaux et en Syrah.",
               "place_id": "",
               "visit_duration_min": 45
             },
@@ -974,25 +1006,27 @@
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
-                "duration": "3h",
-                "booking": "Réservation recommandée, surtout le week-end"
+                "durée": "3h",
+                "réservation": "Réservation recommandée, surtout le week-end"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 115,
-            "drive_min": 95,
-            "transport_mode": "car",
+            "distance_km": 85,
+            "drive_min": 231,
+            "transport_mode": "ferry",
             "road_type": "ferry",
-            "method": "heuristic"
-          }
+            "method": "qualifie-ia"
+          },
+          "stay_at": "NZ::hahei",
+          "stay_nights": 0
         },
         {
           "day": 3,
           "slice": 1,
           "region_code": "WKT",
           "suggested_days": 0.5,
-          "rating": 7.1,
+          "rating": 6.9,
           "night": {
             "place_id": "NZ::hahei",
             "coords": [
@@ -1023,25 +1057,27 @@
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
-                "duration": "3h",
-                "booking": "Réservation recommandée"
+                "durée": "3h",
+                "réservation": "Réservation recommandée"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 100,
-            "drive_min": 90,
+            "distance_km": 203,
+            "drive_min": 173,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "NZ::hahei",
+          "stay_nights": 2
         },
         {
           "day": 4,
           "slice": 1,
           "region_code": "BOP",
           "suggested_days": 1.5,
-          "rating": 8,
+          "rating": 8.6,
           "night": {
             "place_id": "NZ::rotorua",
             "coords": [
@@ -1077,25 +1113,27 @@
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
-                "duration": "3h environ",
-                "booking": "Réservation obligatoire"
+                "durée": "3h environ",
+                "réservation": "Réservation obligatoire"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 80,
-            "drive_min": 65,
+            "distance_km": 141,
+            "drive_min": 121,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "NZ::rotorua",
+          "stay_nights": 1
         },
         {
           "day": 5,
           "slice": 1,
           "region_code": "WKT",
           "suggested_days": 0.3,
-          "rating": 6.1,
+          "rating": 8.6,
           "night": {
             "place_id": "NZ::waitomo",
             "coords": [
@@ -1126,26 +1164,28 @@
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
-                "duration": "3h (Black Labyrinth) ou 5h (Black Abyss)",
-                "difficulty": "Modéré / Sportif",
-                "booking": "Réservation obligatoire - la base est cashless"
+                "durée": "3h (Black Labyrinth) ou 5h (Black Abyss)",
+                "difficulté": "Modéré / Sportif",
+                "réservation": "Réservation obligatoire - la base est cashless"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 155,
-            "drive_min": 125,
+            "distance_km": 148,
+            "drive_min": 124,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "NZ::taupo",
+          "stay_nights": 0
         },
         {
           "day": 6,
           "slice": 1,
           "region_code": "MWT",
           "suggested_days": 1,
-          "rating": 6.2,
+          "rating": 6.8,
           "night": {
             "place_id": "NZ::taupo",
             "coords": [
@@ -1160,7 +1200,7 @@
           },
           "visits": [
             {
-              "text": "La Tongariro Alpine Crossing est souvent citée comme la meilleure randonnée d'une journée au monde. Le parcours fait 19,4 km et traverse le flanc de l'Aoraki/Mount Tongariro, volcan encore actif - une petite éruption a projeté des blocs d'un mètre de diamètre sur la piste en août 2012. Comptez 6 à 8 heures selon votre rythme. Point culminant : Red Crater à 1 868 m.",
+              "text": "La Tongariro Alpine Crossing est souvent citée comme la meilleure randonnée d'une journée au monde. Le parcours fait 19,4 km et traverse le flanc du Mount Tongariro, volcan encore actif - une petite éruption a projeté des blocs d'un mètre de diamètre sur la piste en août 2012. Comptez 6 à 8 heures selon votre rythme. Point culminant : Red Crater à 1 868 m.",
               "place_id": "",
               "visit_duration_min": 420
             },
@@ -1181,24 +1221,26 @@
               "place_id": "",
               "activity_duration_min": 30,
               "practical_info": {
-                "booking": "À réserver la veille - plusieurs opérateurs depuis Taupo et National Park Village"
+                "réservation": "À réserver la veille - plusieurs opérateurs depuis Taupo et National Park Village"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 290,
-            "drive_min": 240,
+            "distance_km": 278,
+            "drive_min": 228,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "NZ::taupo",
+          "stay_nights": 2
         },
         {
           "day": 7,
           "slice": 1,
           "region_code": "TKI",
           "suggested_days": 1,
-          "rating": 6,
+          "rating": 7,
           "night": {
             "place_id": "NZ::new-plymouth",
             "coords": [
@@ -1219,7 +1261,7 @@
               "visit_duration_min": 120
             },
             {
-              "text": "Le Len Lye Centre, ouvert en 2015, est le seul musée au monde entièrement consacré à un artiste cinétique - le néo-zélandais Len Lye (1901-1980), pionnier du cinéma abstrait et de la sculpture animée. L'extérieur en acier ondulant est lui-même une sculpture. À l'intérieur, 'Wind Wand', son oeuvre la plus connue, trône devant la mer sur le bord de mer de New Plymouth.",
+              "text": "Le Len Lye Centre, ouvert en 2015, est consacré à un artiste cinétique - le néo-zélandais Len Lye (1901-1980), pionnier du cinéma abstrait et de la sculpture animée. L'extérieur en acier ondulant est lui-même une sculpture. 'Wind Wand', son oeuvre la plus connue, trône devant la mer sur le bord de mer de New Plymouth.",
               "place_id": "",
               "visit_duration_min": 90
             },
@@ -1242,19 +1284,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 355,
-            "drive_min": 260,
+            "distance_km": 352,
+            "drive_min": 293,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "NZ::new-plymouth",
+          "stay_nights": 1
         },
         {
           "day": 8,
           "slice": 1,
           "region_code": "WGN",
           "suggested_days": 2,
-          "rating": 8.4,
+          "rating": 8.8,
           "night": {
             "place_id": "NZ::wellington",
             "coords": [
@@ -1291,24 +1335,26 @@
               "place_id": "",
               "activity_duration_min": 30,
               "practical_info": {
-                "booking": "Réservation obligatoire, surtout avec véhicule. Arrivez au terminal 45 min avant le départ."
+                "réservation": "Réservation obligatoire, surtout avec véhicule. Arrivez au terminal 45 min avant le départ."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 370,
-            "drive_min": 440,
-            "transport_mode": "car",
+            "distance_km": 267,
+            "drive_min": 490,
+            "transport_mode": "ferry",
             "road_type": "ferry",
-            "method": "heuristic"
-          }
+            "method": "qualifie-ia"
+          },
+          "stay_at": "NZ::wellington",
+          "stay_nights": 1
         },
         {
           "day": 9,
           "slice": 1,
           "region_code": "MBH",
           "suggested_days": 0.5,
-          "rating": 5.6,
+          "rating": 8.5,
           "night": {
             "place_id": "NZ::marahau",
             "coords": [
@@ -1339,17 +1385,19 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "booking": "Réservation du kayak fortement recommandée à l'avance en haute saison"
+                "réservation": "Réservation du kayak fortement recommandée à l'avance en haute saison"
               }
             }
-          ]
+          ],
+          "stay_at": "NZ::marahau",
+          "stay_nights": 1
         },
         {
           "day": 10,
           "slice": 1,
           "region_code": "MBH",
           "suggested_days": 0.5,
-          "rating": 5.6,
+          "rating": 8.5,
           "night": {
             "place_id": "NZ::marahau",
             "coords": [
@@ -1386,26 +1434,28 @@
               "place_id": "",
               "activity_duration_min": 300,
               "practical_info": {
-                "duration": "Demi-journée à journée complète",
-                "difficulty": "Modéré - accessible sans expérience sur mer calme",
-                "booking": "Réservation obligatoire"
+                "durée": "Demi-journée à journée complète",
+                "difficulté": "Modéré - accessible sans expérience sur mer calme",
+                "réservation": "Réservation obligatoire"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 235,
-            "drive_min": 185,
+            "distance_km": 348,
+            "drive_min": 281,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "NZ::marahau",
+          "stay_nights": 1
         },
         {
           "day": 11,
           "slice": 1,
           "region_code": "WTC",
           "suggested_days": 0.5,
-          "rating": 6.2,
+          "rating": 7.4,
           "night": {
             "place_id": "NZ::punakaiki",
             "coords": [
@@ -1443,19 +1493,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 145,
-            "drive_min": 115,
+            "distance_km": 216,
+            "drive_min": 174,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "NZ::punakaiki",
+          "stay_nights": 1
         },
         {
           "day": 12,
           "slice": 1,
           "region_code": "WTC",
           "suggested_days": 0.5,
-          "rating": 6.7,
+          "rating": 8.8,
           "night": {
             "place_id": "NZ::franz-josef",
             "coords": [
@@ -1475,12 +1527,12 @@
               "visit_duration_min": 90
             },
             {
-              "text": "Lake Matheson est à 6 km au sud du village de Fox Glacier. Lors des matins calmes, les eaux taniques du lac reflètent les Aoraki/Mount Cook (3 724 m) et Mount Tasman (3 497 m) avec une précision photographique. Le sentier circulaire autour du lac fait 4,5 km et prend environ 1h30. Arrivez à l'aube ou en fin d'après-midi pour les meilleures lumières.",
+              "text": "Lake Matheson est à 6 km au sud du village de Fox Glacier. Compter un aller-retour dans la journée depuis Franz Josef. Lors des matins calmes, les eaux taniques du lac reflètent les Aoraki/Mount Cook (3 724 m) et Mount Tasman (3 497 m) avec une précision photographique. Le sentier circulaire autour du lac fait 4,5 km et prend environ 1h30. Arrivez à l'aube ou en fin d'après-midi pour les meilleures lumières.",
               "place_id": "",
               "visit_duration_min": 90
             },
             {
-              "text": "L'Okarito Lagoon, à 15 km au nord de Franz Josef, est la plus grande lagune côtière intacte de Nouvelle-Zélande. C'est l'un des seuls endroits au monde où l'on peut voir le kotuku (grande aigrette blanche), symbole de rareté dans la culture maorie. Des prestataires locaux proposent des tours en kayak au lever du soleil.",
+              "text": "L'Okarito Lagoon est la plus grande lagune côtière intacte de Nouvelle-Zélande. Compter un aller-retour dans la journée depuis Franz Josef. On peut y voir le kotuku (grande aigrette blanche), symbole de rareté dans la culture maorie. Des prestataires locaux proposent des tours en kayak au lever du soleil.",
               "place_id": "",
               "visit_duration_min": 90
             }
@@ -1491,25 +1543,27 @@
               "place_id": "",
               "activity_duration_min": 210,
               "practical_info": {
-                "duration": "3h30 environ",
-                "booking": "Réservation obligatoire - annulation fréquente par mauvais temps"
+                "durée": "3h30 environ",
+                "réservation": "Réservation obligatoire - annulation fréquente par mauvais temps"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 265,
-            "drive_min": 215,
+            "distance_km": 286,
+            "drive_min": 228,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "NZ::franz-josef",
+          "stay_nights": 1
         },
         {
           "day": 13,
           "slice": 1,
           "region_code": "OTA",
           "suggested_days": 1.5,
-          "rating": 7.4,
+          "rating": 7.9,
           "night": {
             "place_id": "NZ::wanaka",
             "coords": [
@@ -1545,14 +1599,16 @@
               "place_id": "",
               "activity_duration_min": 90
             }
-          ]
+          ],
+          "stay_at": "NZ::wanaka",
+          "stay_nights": 1
         },
         {
           "day": 14,
           "slice": 1,
           "region_code": "OTA",
           "suggested_days": 1.5,
-          "rating": 7.4,
+          "rating": 7.9,
           "night": {
             "place_id": "NZ::wanaka",
             "coords": [
@@ -1585,19 +1641,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 115,
-            "drive_min": 75,
+            "distance_km": 67,
+            "drive_min": 74,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "NZ::wanaka",
+          "stay_nights": 1
         },
         {
           "day": 15,
           "slice": 1,
           "region_code": "OTA",
           "suggested_days": 2,
-          "rating": 8.9,
+          "rating": 9.5,
           "night": {
             "place_id": "NZ::queenstown",
             "coords": [
@@ -1617,7 +1675,7 @@
               "visit_duration_min": 90
             },
             {
-              "text": "La Gibbston Valley, à 25 km à l'est de Queenstown dans les gorges de l'Aroraki, est la zone viticole la plus haute d'altitude de Nouvelle-Zélande. Les vignes y poussent à 320-450 m, dans un microclimat continental exceptionnel. La région est réputée pour son Pinot Noir. La Cave Vineyard propose une visite de sa cave creusée dans la roche avec dégustation.",
+              "text": "La Gibbston Valley, à 25 km à l'est de Queenstown, est la zone viticole la plus haute d'altitude de Nouvelle-Zélande. Les vignes y poussent à 320-450 m, dans un microclimat continental exceptionnel. La région est réputée pour son Pinot Noir. Visitez la cave creusée dans la roche avec dégustation.",
               "place_id": "",
               "visit_duration_min": 120
             },
@@ -1635,19 +1693,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 175,
-            "drive_min": 135,
+            "distance_km": 171,
+            "drive_min": 136,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "NZ::queenstown",
+          "stay_nights": 1
         },
         {
           "day": 16,
           "slice": 1,
           "region_code": "STL",
           "suggested_days": 1,
-          "rating": 7.7,
+          "rating": 7.3,
           "night": {
             "place_id": "NZ::te-anau",
             "coords": [
@@ -1678,22 +1738,31 @@
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "booking": "Réservation de la croisière Milford indispensable à l'avance"
+                "réservation": "Réservation de la croisière Milford indispensable à l'avance"
               }
             }
-          ]
+          ],
+          "to_next_leg": {
+            "distance_km": 119,
+            "drive_min": 100,
+            "transport_mode": "car",
+            "road_type": "",
+            "method": "osrm"
+          },
+          "stay_at": "NZ::te-anau",
+          "stay_nights": 2
         },
         {
           "day": 17,
           "slice": 1,
           "region_code": "STL",
-          "suggested_days": 1,
-          "rating": 7.7,
+          "suggested_days": 0.3,
+          "rating": 7.3,
           "night": {
-            "place_id": "NZ::te-anau",
+            "place_id": "NZ::milford-sound",
             "coords": [
-              -45.4142,
-              167.7193
+              -44.619,
+              167.8688
             ],
             "map_keywords": [
               "Milford Sound cruise Piopiotahi",
@@ -1709,7 +1778,7 @@
               "visit_duration_min": 120
             },
             {
-              "text": "La croisière de 2 heures parcourt le fjord jusqu'à l'embouchure sur la mer de Tasman. Vous passez devant les Bowen Falls (160 m de haut), la rookerie de phoques à fourrure sur leurs rochers habituels, et peut-être des dauphins à dos strié - Milford abrite la population la plus australe de dauphins communs sauvages du monde. L'observatoire sous-marin de Harrison's Cove permet de voir des coraux noirs à seulement 10 m de profondeur, un phénomène rare dû à la couche d'eau douce tannique qui filtre la lumière.",
+              "text": "La croisière de 2 heures parcourt le fjord jusqu'à l'embouchure sur la mer de Tasman. Vous passez devant les Bowen Falls (160 m de haut), la rookerie de phoques à fourrure sur leurs rochers habituels, et peut-être des dauphins. L'observatoire sous-marin de Harrison's Cove permet de voir des coraux noirs à seulement 10 m de profondeur, un phénomène rare dû à la couche d'eau douce tannique qui filtre la lumière.",
               "place_id": "",
               "visit_duration_min": 120
             },
@@ -1725,25 +1794,27 @@
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
-                "duration": "3h",
-                "booking": "Réservation obligatoire"
+                "durée": "3h",
+                "réservation": "Réservation obligatoire"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 310,
-            "drive_min": 245,
+            "distance_km": 356,
+            "drive_min": 286,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "NZ::te-anau",
+          "stay_nights": 0
         },
         {
           "day": 18,
           "slice": 1,
           "region_code": "STL",
           "suggested_days": 0.2,
-          "rating": 3.4,
+          "rating": 7.1,
           "night": {
             "place_id": "NZ::owaka",
             "coords": [
@@ -1768,7 +1839,7 @@
               "visit_duration_min": 75
             },
             {
-              "text": "Curio Bay est célèbre pour sa forêt pétrifiée vieille de 180 millions d'années, l'une des trois seules forêts fossiles accessibles au monde. À marée basse, les troncs et racines silicifiés sont visibles sur le rocher de lave. À l'autre bout de la baie (Porpoise Bay), des dauphins d'Hector viennent régulièrement jouer dans le surf - ce sont les plus petits dauphins marins du monde.",
+              "text": "Curio Bay est célèbre pour sa forêt pétrifiée vieille de 180 millions d'années, l'une des trois seules forêts fossiles accessibles au monde. Le site se trouve à environ 69 km depuis Owaka, 1 heure 10 de route. À marée basse, les troncs et racines silicifiés sont visibles sur le rocher de lave. À l'autre bout de la baie (Porpoise Bay), des dauphins d'Hector viennent régulièrement jouer dans le surf - ce sont les plus petits dauphins marins du monde.",
               "place_id": "",
               "visit_duration_min": 90
             }
@@ -1781,19 +1852,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 90,
-            "drive_min": 80,
+            "distance_km": 109,
+            "drive_min": 91,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "NZ::owaka",
+          "stay_nights": 1
         },
         {
           "day": 19,
           "slice": 1,
           "region_code": "OTA",
           "suggested_days": 1.5,
-          "rating": 4.5,
+          "rating": 7.4,
           "night": {
             "place_id": "NZ::dunedin",
             "coords": [
@@ -1809,12 +1882,12 @@
           },
           "visits": [
             {
-              "text": "La péninsule d'Otago s'étire sur 25 km à l'est de Dunedin. Taiaroa Head, à son extrémité, abrite la seule colonie continentale d'albatros royaux au monde - ces oiseaux qui peuvent avoir une envergure de 3 mètres nichent à quelques mètres des visiteurs. La colonie est active d'octobre à mars. Le centre d'interprétation explique le suivi scientifique des oiseaux bagués.",
+              "text": "La péninsule d'Otago s'étire sur 25 km à l'est de Dunedin. Taiaroa Head, à son extrémité, abrite la seule colonie continentale d'albatros royaux au monde - ces oiseaux qui peuvent avoir une envergure de 3 mètres nichent à quelques mètres des visiteurs. Compter un aller-retour dans la journée depuis Dunedin. La colonie est active d'octobre à septembre. Le centre d'interprétation explique le suivi scientifique des oiseaux bagués.",
               "place_id": "",
               "visit_duration_min": 120
             },
             {
-              "text": "Les manchots à oeil jaune (hoiho) viennent à terre à Sandfly Bay en fin d'après-midi. Un abri d'observation en bois permet de les regarder sans les approcher. Ce sont les manchots les plus rares du monde - moins de 4 000 individus subsistent. La marche jusqu'à l'abri depuis le parking de Sandfly Bay prend 15 minutes.",
+              "text": "Les manchots à oeil jaune (hoiho) viennent à terre à Sandfly Bay en fin d'après-midi. Un abri d'observation en bois permet de les regarder sans les approcher. Moins de 4 000 individus subsistent. La marche jusqu'à l'abri depuis le parking de Sandfly Bay prend 15 minutes.",
               "place_id": "",
               "visit_duration_min": 90
             },
@@ -1830,24 +1903,26 @@
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "booking": "Réservation obligatoire"
+                "réservation": "Réservation obligatoire"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 115,
-            "drive_min": 90,
+            "distance_km": 113,
+            "drive_min": 95,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "NZ::dunedin",
+          "stay_nights": 1
         },
         {
           "day": 20,
           "slice": 1,
           "region_code": "OTA",
           "suggested_days": 0.5,
-          "rating": 5.2,
+          "rating": 6.4,
           "night": {
             "place_id": "NZ::oamaru",
             "coords": [
@@ -1885,19 +1960,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 230,
-            "drive_min": 170,
+            "distance_km": 209,
+            "drive_min": 165,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "NZ::oamaru",
+          "stay_nights": 1
         },
         {
           "day": 21,
           "slice": 1,
           "region_code": "CAN",
           "suggested_days": 1,
-          "rating": 8.3,
+          "rating": 8,
           "night": {
             "place_id": "NZ::mount-cook",
             "coords": [
@@ -1930,25 +2007,27 @@
           ],
           "activities": [
             {
-              "text": "Le parc national Aoraki/Mount Cook est certifié zone Dark Sky par l'International Dark-Sky Association. Par nuit claire, la voie lactée et les nuages de Magellan (galaxies satellites visibles à l'oeil nu uniquement depuis l'hémisphère sud) sont spectaculaires. L'Alpine Guides Observatory propose des séances d'observation guidées avec télescopes.",
+              "text": "Le parc national Aoraki/Mount Cook est certifié zone Dark Sky par l'International Dark-Sky Association. Par nuit claire, la voie lactée et les nuages de Magellan (galaxies satellites visibles à l'oeil nu uniquement depuis l'hémisphère sud) sont spectaculaires.",
               "place_id": "",
               "activity_duration_min": 120
             }
           ],
           "to_next_leg": {
-            "distance_km": 255,
-            "drive_min": 190,
+            "distance_km": 329,
+            "drive_min": 261,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "NZ::mount-cook",
+          "stay_nights": 1
         },
         {
           "day": 22,
           "slice": 1,
           "region_code": "CAN",
           "suggested_days": 1.5,
-          "rating": 7.3,
+          "rating": 7.7,
           "night": {
             "place_id": "NZ::christchurch",
             "coords": [
@@ -1974,23 +2053,25 @@
               "visit_duration_min": 60
             },
             {
-              "text": "Le séisme de 2011 (6,3 sur l'échelle de Richter) a tué 185 personnes et détruit 80% du centre historique de Christchurch. La reconstruction est devenue un laboratoire d'architecture et d'urbanisme mondial. Le Re:START Mall, construit en containers maritimes colorés pour remplacer temporairement le centre commercial effondré, est devenu une attraction permanente. Le Transitional Cathedral (la 'Cardboard Cathedral') conçu par Shigeru Ban est couvert de carton structurel recyclé.",
+              "text": "Le séisme de 2011 (6,3 sur l'échelle de Richter) a tué 185 personnes et détruit 80% du centre historique de Christchurch. La reconstruction est devenue un laboratoire d'architecture et d'urbanisme mondial. Le Transitional Cathedral (la 'Cardboard Cathedral') conçu par Shigeru Ban est couvert de carton structurel recyclé.",
               "place_id": "",
               "visit_duration_min": 90
             },
             {
-              "text": "La Christchurch Art Gallery (Te Puna o Waiwhetū) a réouvert en 2015 après restauration post-séisme. Elle abrite la collection nationale d'art néo-zélandais la plus importante du pays hors Wellington, avec des oeuvres maories et des artistes contemporains.",
+              "text": "La Christchurch Art Gallery (Te Puna o Waiwhetū) a réouvert en 2015 après restauration post-séisme. Elle abrite une collection d'art néo-zélandais, avec des oeuvres maories et des artistes contemporains.",
               "place_id": "",
               "visit_duration_min": 75
             }
           ],
           "activities": [
             {
-              "text": "Le marché des artisans de Christchurch se tient le samedi matin dans le quartier de Riccarton - producteurs locaux, artisans et stands de street food dans un cadre de marché couvert historique. Si votre départ est le dimanche ou plus tard, c'est une belle façon de terminer le voyage.",
+              "text": "Le marché de Christchurch se tient le samedi matin dans le quartier de Riccarton - producteurs locaux et stands de street food. Si votre départ est le dimanche ou plus tard, c'est une belle façon de terminer le voyage.",
               "place_id": "",
               "activity_duration_min": 90
             }
-          ]
+          ],
+          "stay_at": "NZ::christchurch",
+          "stay_nights": 1
         }
       ],
       "segments": [
@@ -2101,14 +2182,16 @@
         ]
       },
       "seo": {
-        "h1_title": "La Grande Traversée Auckland-Christchurch : 22 jours en Nouvelle-Zélande",
+        "h1_title": "Itinéraire Nouvelle-Zélande 22 jours : Auckland–Christchurch",
         "intro_paragraph": "Ce circuit de 22 jours traverse la Nouvelle-Zélande de bout en bout, de l'île du Nord à l'île du Sud, en combinant volcans actifs, glaciers de la côte ouest, fjords de Fiordland et côte sauvage des Catlins. C'est le format idéal pour qui veut aller au-delà des incontournables habituels - Waiheke, Taranaki, Abel Tasman et les Catlins sont autant d'étapes que les circuits courts laissent de côté. 22 jours, deux îles, zéro étape superflue.",
-        "seo_hook": "Volcans actifs, glacier à 4 m/jour, fjord profond de 512 m et forêt fossile jurassique - 22 jours pour voir la vraie Nouvelle-Zélande.",
+        "seo_hook": "Ce road trip relie Auckland à Christchurch en 22 jours : Tongariro, Waitomo, Franz Josef, Milford Sound et les Catlins, étape par étape.",
         "featured_list": [
-          "Tongariro : 19,4 km sur un volcan actif avec les Emerald Lakes au coeur de la traversée",
-          "Franz Josef : glacier qui descend de 3 000 m à 300 m d'altitude, unique au monde",
-          "Milford Sound : fjord de 16 km avec le Mitre Peak (1 683 m) à la verticale de l'eau",
-          "Catlins : forêt fossile vieille de 180 millions d'années et manchots à oeil jaune sauvages"
+          "Tongariro : 19,4 km de traversée sur un volcan actif, avec les Emerald Lakes",
+          "Waitomo : croisière en barque silencieuse sous des milliers de vers luisants",
+          "Franz Josef : le glacier descend de 3 000 m à 300 m d'altitude en 11 km",
+          "Milford Sound : croisière de 2 heures dans le fjord jusqu'à la mer de Tasman",
+          "Curio Bay : forêt pétrifiée vieille de 180 millions d'années dans les Catlins",
+          "Ōamaru : la colonie de manchots bleus la plus accessible de Nouvelle-Zélande"
         ],
         "places_taglines": {
           "NZ::auckland": "Métropole de l'île du Nord posée sur un isthme entre deux ports, parsemée de cônes volcaniques",
@@ -2203,7 +2286,7 @@
           "slice": 1,
           "region_code": "NZ-NI",
           "suggested_days": 2,
-          "rating": 8.5,
+          "rating": 8.9,
           "night": {
             "place_id": "NZ::auckland",
             "coords": [
@@ -2236,7 +2319,7 @@
           ],
           "activities": [
             {
-              "text": "Montez au Sky Tower pour la vue à 360° - la tour s'élève à 328 m et reste le point culminant de l'hémisphère sud. Les plus téméraires peuvent s'inscrire au SkyJump (chute libre guidée depuis le sommet). Pour les autres, le restaurant vitré au 52e étage suffit amplement.",
+              "text": "Montez au Sky Tower pour la vue à 360° - la tour s'élève à 328 m. Les plus téméraires peuvent s'inscrire au SkyJump (chute libre guidée depuis le sommet). Pour les autres, le restaurant vitré au 52e étage suffit amplement.",
               "place_id": "",
               "activity_duration_min": 60
             },
@@ -2247,19 +2330,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 240,
-            "drive_min": 210,
+            "distance_km": 227,
+            "drive_min": 197,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "NZ::auckland",
+          "stay_nights": 1
         },
         {
           "day": 2,
           "slice": 1,
           "region_code": "NZ-NI",
           "suggested_days": 1,
-          "rating": 6.2,
+          "rating": 6.1,
           "night": {
             "place_id": "NZ::paihia",
             "coords": [
@@ -2280,7 +2365,7 @@
               "visit_duration_min": 120
             },
             {
-              "text": "Prenez le ferry depuis le quai de Paihia pour rejoindre Russell (15 minutes), première capitale officieuse de la Nouvelle-Zélande. C'est ici que les baleiniers, les commerçants et les missionnaires débarquaient dès les années 1830. Le Christ Church (1836) est l'église la plus ancienne du pays - ses murs portent encore les impacts de balles des guerres de 1845. Le Pompallier Mission House, construit en 1842, a été le premier établissement catholique de toute l'Asie-Pacifique.",
+              "text": "Prenez le ferry depuis le quai de Paihia pour rejoindre Russell (15 minutes), première capitale officieuse de la Nouvelle-Zélande. C'est ici que les baleiniers, les commerçants et les missionnaires débarquaient dès les années 1830. Le Christ Church (1836) est l'église la plus ancienne du pays - ses murs portent encore les impacts de balles des guerres de 1845. Le Pompallier Mission House, construit en 1842, se visite également.",
               "place_id": "",
               "visit_duration_min": 90
             }
@@ -2291,8 +2376,8 @@
               "place_id": "",
               "activity_duration_min": 150,
               "practical_info": {
-                "duration": "2h30",
-                "booking": "Réservation obligatoire, disponible oct-avr"
+                "durée": "2h30",
+                "réservation": "Réservation obligatoire, disponible oct-avr"
               }
             },
             {
@@ -2302,19 +2387,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 110,
-            "drive_min": 130,
+            "distance_km": 102,
+            "drive_min": 84,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "NZ::paihia",
+          "stay_nights": 1
         },
         {
           "day": 3,
           "slice": 1,
           "region_code": "NZ-NI",
           "suggested_days": 0.3,
-          "rating": 3.2,
+          "rating": 7.2,
           "night": {
             "place_id": "NZ::kaitaia",
             "coords": [
@@ -2330,24 +2417,24 @@
           },
           "visits": [
             {
-              "text": "Cape Reinga - Te Rerenga Wairua en maori, « le lieu d'où partent les esprits » - est le site le plus sacré de toute la Nouvelle-Zélande. Selon la tradition maorie, les âmes des défunts plongent depuis le pohutukawa vieux de 800 ans accroché aux rochers pour rejoindre Hawaiki, la patrie ancestrale. Un chemin d'un kilomètre depuis le parking mène au phare et au fameux promontoire où la mer de Tasman et le Pacifique se rencontrent en un tourbillon visible à l'oeil nu. Ce n'est pas le point le plus au nord - cet honneur revient aux falaises de Surville, inaccessibles à droite à l'horizon.",
+              "text": "Aujourd'hui, vous montez jusqu'au cap Reinga, avec un arrêt à Ninety Mile Beach. Le soir, vous redescendez dormir à Kaitaia. Cape Reinga - Te Rerenga Wairua en maori, « le lieu d'où partent les esprits » - est le site le plus sacré de toute la Nouvelle-Zélande. Selon la tradition maorie, les âmes des défunts plongent depuis le pohutukawa vieux de 800 ans accroché aux rochers pour rejoindre Hawaiki, la patrie ancestrale. Un chemin d'un kilomètre depuis le parking mène au phare et au fameux promontoire où la mer de Tasman et le Pacifique se rencontrent en un tourbillon visible à l'oeil nu. Ce n'est pas le point le plus au nord - cet honneur revient aux falaises de Surville, inaccessibles à droite à l'horizon. Comptez un aller-retour dans la journée depuis Kaitaia.",
               "place_id": "",
               "visit_duration_min": 90
             },
             {
-              "text": "Ninety Mile Beach ne fait en réalité que 88 km (55 miles) - son nom est dû aux cavaliers européens qui estimaient que leurs chevaux marchaient 30 miles par jour, oubliant que le sable ralentit la cadence. La plage est officiellement une route nationale : les véhicules 4x4 peuvent y circuler, et des bus touristiques s'y aventurent régulièrement entre les marées. Arrêtez-vous à Spirits Bay, une plage protégée à l'est du cap, plus calme et souvent déserte.",
+              "text": "Ninety Mile Beach ne fait en réalité que 88 km (55 miles) - son nom est dû aux cavaliers européens qui estimaient que leurs chevaux marchaient 30 miles par jour, oubliant que le sable ralentit la cadence. La plage est officiellement une route nationale : les véhicules 4x4 peuvent y circuler, et des bus touristiques s'y aventurent régulièrement entre les marées. Arrêtez-vous à Spirits Bay, une plage protégée à l'est du cap, plus calme et souvent déserte, à combiner avec le cap Reinga dans un aller-retour à la journée depuis Kaitaia.",
               "place_id": "",
               "visit_duration_min": 60
             }
           ],
           "activities": [
             {
-              "text": "Sandboard sur les dunes de Te Paki Stream : au nord de la Ninety Mile Beach, d'immenses dunes de sable s'élèvent comme des montagnes du désert - un paysage totalement inattendu en Nouvelle-Zélande. Des prestataires locaux proposent la location de planches. Comptez environ 20 minutes d'ascension pour des descentes mémorables.",
+              "text": "Sandboard sur les dunes de Te Paki Stream : au nord de la Ninety Mile Beach, d'immenses dunes de sable s'élèvent comme des montagnes du désert - un paysage totalement inattendu en Nouvelle-Zélande. Des prestataires locaux proposent la location de planches. Comptez environ 20 minutes d'ascension pour des descentes mémorables. Prévoyez un aller-retour dans la journée depuis Kaitaia.",
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "duration": "1h30",
-                "booking": "Location de planches sur place ou via les tours depuis Paihia"
+                "durée": "1h30",
+                "réservation": "Location de planches sur place ou via les tours depuis Paihia"
               }
             },
             {
@@ -2357,19 +2444,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 350,
-            "drive_min": 300,
+            "distance_km": 480,
+            "drive_min": 392,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "NZ::kaitaia",
+          "stay_nights": 1
         },
         {
           "day": 4,
           "slice": 1,
           "region_code": "NZ-NI",
           "suggested_days": 0.5,
-          "rating": 7.1,
+          "rating": 6.9,
           "night": {
             "place_id": "NZ::hahei",
             "coords": [
@@ -2401,9 +2490,9 @@
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
-                "duration": "3h",
+                "durée": "3h",
                 "distance": "env. 8 km",
-                "booking": "Réservation conseillée en saison"
+                "réservation": "Réservation conseillée en saison"
               }
             },
             {
@@ -2413,19 +2502,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 110,
-            "drive_min": 100,
+            "distance_km": 203,
+            "drive_min": 175,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "NZ::hahei",
+          "stay_nights": 1
         },
         {
           "day": 5,
           "slice": 1,
           "region_code": "NZ-NI",
           "suggested_days": 1.5,
-          "rating": 8,
+          "rating": 8.6,
           "night": {
             "place_id": "NZ::rotorua",
             "coords": [
@@ -2457,8 +2548,8 @@
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
-                "duration": "3h",
-                "booking": "Réservation obligatoire"
+                "durée": "3h",
+                "réservation": "Réservation obligatoire"
               }
             },
             {
@@ -2468,19 +2559,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 290,
-            "drive_min": 240,
+            "distance_km": 331,
+            "drive_min": 293,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "NZ::rotorua",
+          "stay_nights": 1
         },
         {
           "day": 6,
           "slice": 1,
           "region_code": "NZ-NI",
           "suggested_days": 0.3,
-          "rating": 4.6,
+          "rating": 5.2,
           "night": {
             "place_id": "NZ::tolaga-bay",
             "coords": [
@@ -2513,8 +2606,8 @@
               "activity_duration_min": 120,
               "practical_info": {
                 "distance": "5 km aller-retour",
-                "duration": "~2h",
-                "difficulty": "Facile"
+                "durée": "~2h",
+                "difficulté": "Facile"
               }
             },
             {
@@ -2524,19 +2617,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 55,
-            "drive_min": 50,
+            "distance_km": 56,
+            "drive_min": 55,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "NZ::gisborne",
+          "stay_nights": 0
         },
         {
           "day": 7,
           "slice": 1,
           "region_code": "NZ-NI",
           "suggested_days": 1,
-          "rating": 5.2,
+          "rating": 6.3,
           "night": {
             "place_id": "NZ::gisborne",
             "coords": [
@@ -2552,17 +2647,17 @@
           },
           "visits": [
             {
-              "text": "Christ Church Raukokore est une église anglicane isolée construite en 1894 sur un petit promontoire rocheux battu par les flots de Papatea Bay. Elle est si petite et si exposée qu'elle semble surgir de la mer. L'Automobile Association néo-zélandaise l'a classée parmi les 101 sites remarquables de la région - les pingouins nichent parfois sous le plancher. C'est l'une des images les plus connues de la route de l'East Cape.",
+              "text": "Montez au belvédère de Titirangi, au sommet de la colline de Kaiti qui domine Gisborne, à pied depuis le port ou en voiture. La vue embrasse la ville, l'embouchure de la rivière Tūranganui et toute la baie de Poverty Bay jusqu'à la falaise blanche de Young Nick's Head. Au pied de la colline, le site du débarquement de Cook commémore la première arrivée du capitaine sur le sol néo-zélandais, en octobre 1769, et les premiers contacts, souvent violents, avec les Maori de la baie.",
               "place_id": "",
               "visit_duration_min": 30
             },
             {
-              "text": "À Te Araroa, sur le bord de la route, trône le plus vieux pohutukawa de Nouvelle-Zélande - 600 ans d'âge, des branches tentaculaires qui couvrent plus de 20 mètres de diamètre. Le pohutukawa est l'arbre de Noël néo-zélandais : il s'embrase de fleurs rouge vif en décembre. De Te Araroa, une piste de 22 km mène au phare d'East Cape, déplacé ici en 1922 depuis la petite île au large (l'île originale était trop instable). Il faut grimper 700 marches depuis le parking pour atteindre le phare - la vue sur le Pacifique depuis là-haut vaut chaque marche.",
+              "text": "En fin de journée, marchez le long de Waikanae Beach, la plage qui borde le centre de Gisborne, jusqu'à l'embouchure de la rivière Tūranganui. En face, de l'autre côté de Poverty Bay, se dresse Young Nick's Head (Te Kurī a Pāoa), la falaise blanche nommée d'après Nicholas Young, le mousse de l'Endeavour qui fut le premier de l'équipage à apercevoir la côte en 1769. Terminez au port intérieur, où se regroupent les cafés et les restaurants de poisson de la ville.",
               "place_id": "",
               "visit_duration_min": 150
             },
             {
-              "text": "Gisborne est la première ville au monde à accueillir le soleil chaque matin. Le Tairawhiti Museum, en bord de rivière, expose des collections maories et coloniales dont la barre du navire Star of Canada, échoué ici en 1912. Les vignobles de Hawke's Bay commencent aux abords de la ville - Gisborne produit notamment du chardonnay réputé.",
+              "text": "Le Tairawhiti Museum, en bord de rivière, expose des collections maories et coloniales dont la barre du navire Star of Canada, échoué ici en 1912. Les vignobles de la région de Gisborne commencent aux abords de la ville - Gisborne produit notamment du chardonnay réputé.",
               "place_id": "",
               "visit_duration_min": 60
             }
@@ -2575,19 +2670,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 215,
-            "drive_min": 170,
+            "distance_km": 216,
+            "drive_min": 174,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "NZ::gisborne",
+          "stay_nights": 2
         },
         {
           "day": 8,
           "slice": 1,
           "region_code": "NZ-NI",
           "suggested_days": 1,
-          "rating": 6.6,
+          "rating": 7.3,
           "night": {
             "place_id": "NZ::napier",
             "coords": [
@@ -2603,7 +2700,7 @@
           },
           "visits": [
             {
-              "text": "Le 3 février 1931 à 10h47, un séisme de magnitude 7,8 a rasé le centre de Napier en deux minutes et demie, tuant 256 personnes. Les incendies qui ont suivi ont achevé de détruire les quartiers commerciaux. La reconstruction, menée en pleine Grande Dépression en moins de deux ans, a tout naturellement adopté le style Art Déco, alors en vogue, et ce d'autant plus que ses bâtiments à armature béton résistaient mieux aux tremblements de terre. Napier possède aujourd'hui la plus grande concentration de bâtiments Art Déco au monde - 144 bâtiments construits entre 1931 et 1937 sur un total de 160 sont encore intacts. Le National Tobacco Company Building (1933), avec son entrée en arche, son dôme et ses vitraux ornés de raupo, est l'édifice le plus photographié.",
+              "text": "Le 3 février 1931 à 10h47, un séisme de magnitude 7,8 a rasé le centre de Napier en deux minutes et demie, tuant 256 personnes. Les incendies qui ont suivi ont achevé de détruire les quartiers commerciaux. La reconstruction, menée en pleine Grande Dépression en moins de deux ans, a tout naturellement adopté le style Art Déco, alors en vogue, et ce d'autant plus que ses bâtiments à armature béton résistaient mieux aux tremblements de terre. À Napier, 144 bâtiments construits entre 1931 et 1937 sur un total de 160 sont encore intacts. Le National Tobacco Company Building (1933), avec son entrée en arche, son dôme et ses vitraux ornés de raupo, est l'édifice le plus photographié.",
               "place_id": "",
               "visit_duration_min": 120
             },
@@ -2619,8 +2716,8 @@
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "duration": "1h30",
-                "booking": "Réservation conseillée en haute saison"
+                "durée": "1h30",
+                "réservation": "Réservation conseillée en haute saison"
               }
             },
             {
@@ -2630,19 +2727,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 300,
-            "drive_min": 270,
+            "distance_km": 335,
+            "drive_min": 299,
             "transport_mode": "car",
-            "road_type": "gravel",
-            "method": "heuristic"
-          }
+            "road_type": "piste de gravier",
+            "method": "osrm"
+          },
+          "stay_at": "NZ::napier",
+          "stay_nights": 1
         },
         {
           "day": 9,
           "slice": 1,
           "region_code": "NZ-NI",
           "suggested_days": 0.1,
-          "rating": 3.7,
+          "rating": 4.8,
           "night": {
             "place_id": "NZ::whangamomona",
             "coords": [
@@ -2670,12 +2769,12 @@
           ],
           "activities": [
             {
-              "text": "Détour vers les chutes de Mount Damper : à mi-parcours entre Taumarunui et Whangamomona, une piste de 3 km mène aux chutes les plus hautes de l'Île du Nord (88 m selon certaines sources). Le sentier passe par l'ancienne communauté d'Aotuhia, abandonnée dans les années 1940 après l'isolement total dû aux inondations.",
+              "text": "Détour vers les chutes de Mount Damper : à mi-parcours entre Taumarunui et Whangamomona, une piste de 3 km mène à une chute de 88 m selon certaines sources.",
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
                 "distance": "6 km aller-retour",
-                "duration": "~1h30"
+                "durée": "~1h30"
               }
             },
             {
@@ -2683,25 +2782,27 @@
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "duration": "demi-journée",
-                "booking": "Réservation obligatoire"
+                "durée": "demi-journée",
+                "réservation": "Réservation obligatoire"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 80,
-            "drive_min": 90,
+            "distance_km": 112,
+            "drive_min": 94,
             "transport_mode": "car",
-            "road_type": "gravel",
-            "method": "heuristic"
-          }
+            "road_type": "piste de gravier",
+            "method": "osrm"
+          },
+          "stay_at": "NZ::whangamomona",
+          "stay_nights": 1
         },
         {
           "day": 10,
           "slice": 1,
           "region_code": "NZ-NI",
           "suggested_days": 1,
-          "rating": 6,
+          "rating": 7,
           "night": {
             "place_id": "NZ::new-plymouth",
             "coords": [
@@ -2717,7 +2818,7 @@
           },
           "visits": [
             {
-              "text": "Le mont Taranaki (2 518 m) est l'un des volcans les plus symétriques du monde - sa silhouette est si parfaite qu'il a doublé le Fuji dans le film Le dernier samouraï. Il trône seul dans une plaine de laiterie, sans chaîne montante, ce qui le rend visible de très loin. Le Pouakai Circuit (2 jours) et le Around the Mountain Track (4 jours) sont les grandes randonnées du parc national d'Egmont. Depuis New Plymouth, l'Egmont Road mène jusqu'au Visitor Centre à 900 m d'altitude d'où partent plusieurs sentiers plus courts.",
+              "text": "Le mont Taranaki (2 518 m) est l'un des volcans les plus symétriques du monde - sa silhouette est si parfaite qu'il a doublé le Fuji dans le film Le dernier samouraï. Il trône seul dans une plaine de laiterie, sans chaîne montante, ce qui le rend visible de très loin. Le Pouakai Circuit (2 jours) et le Around the Mountain Track (4 jours) sont les grandes randonnées du parc national d'Egmont. Depuis New Plymouth, à moins d'une heure de route, l'Egmont Road mène jusqu'au Visitor Centre à 900 m d'altitude d'où partent plusieurs sentiers plus courts.",
               "place_id": "",
               "visit_duration_min": 90
             },
@@ -2734,30 +2835,32 @@
           ],
           "activities": [
             {
-              "text": "Randonnée vers le Pouakai Tarn depuis le North Egmont Visitor Centre : ce petit lac de montagne, à 2 heures de marche aller depuis le parking, offre une réflexion parfaite du Taranaki par temps calme - l'une des photos les plus réputées de toute la Nouvelle-Zélande. Partez tôt le matin pour trouver les eaux calmes.",
+              "text": "Randonnée vers le Pouakai Tarn depuis le parking au bout de Mangorei Road : ce petit lac de montagne, à 2 heures de marche aller depuis le parking, offre une réflexion parfaite du Taranaki par temps calme - l'une des photos les plus réputées de toute la Nouvelle-Zélande. Partez tôt le matin pour trouver les eaux calmes.",
               "place_id": "",
               "activity_duration_min": 240,
               "practical_info": {
                 "distance": "17 km boucle",
-                "duration": "4-5h",
-                "difficulty": "Modérée"
+                "durée": "4-5h",
+                "difficulté": "Modérée"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 360,
-            "drive_min": 300,
+            "distance_km": 352,
+            "drive_min": 293,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "NZ::new-plymouth",
+          "stay_nights": 1
         },
         {
           "day": 11,
           "slice": 1,
           "region_code": "NZ-NI",
           "suggested_days": 2,
-          "rating": 8.4,
+          "rating": 8.8,
           "night": {
             "place_id": "NZ::wellington",
             "coords": [
@@ -2794,14 +2897,16 @@
               "place_id": "",
               "activity_duration_min": 120
             }
-          ]
+          ],
+          "stay_at": "NZ::wellington",
+          "stay_nights": 1
         },
         {
           "day": 12,
           "slice": 1,
           "region_code": "NZ-NI",
           "suggested_days": 2,
-          "rating": 8.4,
+          "rating": 8.8,
           "night": {
             "place_id": "NZ::wellington",
             "coords": [
@@ -2822,7 +2927,7 @@
               "visit_duration_min": 180
             },
             {
-              "text": "Old St Paul's Cathedral (1866) est une cathédrale gothique entièrement construite en bois de pin local avec des renforts en kauri - une technique unique au monde dictée par l'absence de pierres de taille disponibles lors de la colonisation. L'intérieur avec ses vitraux colorés et sa charpente apparente a une acoustique remarquable. C'est l'un des édifices les plus précieux du patrimoine néo-zélandais.",
+              "text": "Old St Paul's Cathedral (1866) est une cathédrale gothique entièrement construite en bois de pin local avec des renforts en kauri, un choix dicté par l'absence de pierres de taille disponibles lors de la colonisation. L'intérieur avec ses vitraux colorés et sa charpente apparente a une acoustique remarquable. C'est l'un des édifices les plus précieux du patrimoine néo-zélandais.",
               "place_id": "",
               "visit_duration_min": 45
             },
@@ -2838,25 +2943,27 @@
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "duration": "2h",
-                "booking": "Réservation obligatoire, petit groupe"
+                "durée": "2h",
+                "réservation": "Réservation obligatoire, petit groupe"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 95,
-            "drive_min": 245,
-            "transport_mode": "car",
+            "distance_km": 96,
+            "drive_min": 330,
+            "transport_mode": "ferry",
             "road_type": "ferry",
-            "method": "heuristic"
-          }
+            "method": "qualifie-ia"
+          },
+          "stay_at": "NZ::wellington",
+          "stay_nights": 1
         },
         {
           "day": 13,
           "slice": 1,
           "region_code": "NZ-SI",
           "suggested_days": 0.5,
-          "rating": 5.7,
+          "rating": 7.3,
           "night": {
             "place_id": "NZ::picton",
             "coords": [
@@ -2888,25 +2995,27 @@
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
-                "duration": "3h",
-                "booking": "Réservation conseillée en saison"
+                "durée": "3h",
+                "réservation": "Réservation conseillée en saison"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 110,
-            "drive_min": 115,
+            "distance_km": 133,
+            "drive_min": 116,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "NZ::picton",
+          "stay_nights": 1
         },
         {
           "day": 14,
           "slice": 1,
           "region_code": "NZ-SI",
           "suggested_days": 1,
-          "rating": 6.5,
+          "rating": 7.2,
           "night": {
             "place_id": "NZ::nelson",
             "coords": [
@@ -2939,7 +3048,7 @@
           ],
           "activities": [
             {
-              "text": "Visite des ateliers d'artisans à Nelson : la ville est connue pour sa forte communauté d'artisans - potiers, souffleurs de verre, bijoutiers et peintres y ont établi leurs ateliers. La Nelson Arts Gallery et la Suter Art Gallery exposent le meilleur de la création locale. Le quartier Bridge Street concentre bon nombre de ces studios.",
+              "text": "Visite des ateliers d'artisans à Nelson : la ville est connue pour sa forte communauté d'artisans - potiers, souffleurs de verre, bijoutiers et peintres y ont établi leurs ateliers. La Suter Art Gallery expose le meilleur de la création locale. Le quartier Bridge Street concentre bon nombre de ces studios.",
               "place_id": "",
               "activity_duration_min": 90
             },
@@ -2950,19 +3059,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 65,
-            "drive_min": 70,
+            "distance_km": 130,
+            "drive_min": 119,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "NZ::nelson",
+          "stay_nights": 1
         },
         {
           "day": 15,
           "slice": 1,
           "region_code": "NZ-SI",
           "suggested_days": 0.5,
-          "rating": 5.6,
+          "rating": 8.5,
           "night": {
             "place_id": "NZ::marahau",
             "coords": [
@@ -2990,12 +3101,12 @@
           ],
           "activities": [
             {
-              "text": "Kayak de mer dans l'Abel Tasman : c'est l'activité phare du parc. Des prestataires proposent des sorties à la journée ou en plusieurs jours avec nuit en lodge. La formule kayak + water taxi permet de pagayer dans un sens et rentrer en bateau. Les phoques à fourrure et les huîtres-perlières sont fréquents dans les criques.",
+              "text": "Kayak de mer dans l'Abel Tasman : c'est l'activité phare du parc. Des prestataires proposent des sorties à la journée ou en plusieurs jours avec nuit en lodge. La formule kayak + water taxi permet de pagayer dans un sens et rentrer en bateau. Les phoques à fourrure sont fréquents dans les criques.",
               "place_id": "",
               "activity_duration_min": 240,
               "practical_info": {
-                "duration": "4h (demi-journée)",
-                "booking": "Réservation obligatoire, location de kayak disponible à Marahau"
+                "durée": "4h (demi-journée)",
+                "réservation": "Réservation obligatoire, location de kayak disponible à Marahau"
               }
             },
             {
@@ -3004,25 +3115,27 @@
               "activity_duration_min": 300,
               "practical_info": {
                 "distance": "13 km",
-                "duration": "4-5h",
-                "difficulty": "Facile à modérée"
+                "durée": "4-5h",
+                "difficulté": "Facile à modérée"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 75,
-            "drive_min": 90,
+            "distance_km": 35,
+            "drive_min": 39,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "NZ::takaka",
+          "stay_nights": 0
         },
         {
           "day": 16,
           "slice": 1,
           "region_code": "NZ-SI",
           "suggested_days": 0.3,
-          "rating": 4.1,
+          "rating": 8.8,
           "night": {
             "place_id": "NZ::takaka",
             "coords": [
@@ -3038,46 +3151,49 @@
           },
           "visits": [
             {
-              "text": "Les Pupu Springs - Te Waikoropupu - sont les plus grandes sources d'eau douce de toute la Nouvelle-Zélande et les plus grandes sources d'eau froide de l'hémisphère sud. La mesure de visibilité effectuée par le NIWA en 1993 a établi 63 m de transparence, frôlant l'eau optiquement pure - seule la mer de Weddell en Antarctique fait mieux. Pour les Maori locaux ces eaux sont wahi tapu (sacrées) - baignade, boire et fumer sont strictement interdits dans l'enceinte. Une courte promenade en boucle (1 km) longe la rivière jusqu'à la source Dancing Sands, qui semble « danser » sous l'effet des remontées du fond.",
+              "text": "Les Pupu Springs - Te Waikoropupu - sont les plus grandes sources d'eau douce de toute la Nouvelle-Zélande et les plus grandes sources d'eau froide de l'hémisphère sud. La mesure de visibilité effectuée par le NIWA en 1993 a établi 63 m de transparence, frôlant l'eau optiquement pure. Pour les Maori locaux ces eaux sont wahi tapu (sacrées) - baignade, boire et fumer sont strictement interdits dans l'enceinte. Une courte promenade en boucle (1 km) longe la rivière jusqu'à la source Dancing Sands, qui semble « danser » sous l'effet des remontées du fond.",
               "place_id": "",
               "visit_duration_min": 60
             },
             {
-              "text": "Farewell Spit est une flèche de sable de 35 km qui s'avance dans la mer de Tasman depuis le cap Farewell, point le plus au nord de l'île du Sud. C'est la réserve naturelle la plus strictement protégée de Nouvelle-Zélande - seuls les 4 premiers km sont accessibles au public, le reste uniquement via des tours guidés autorisés. La spit accueille chaque printemps plusieurs milliers de fous de Bassan dans la seule colonie au niveau de la mer du pays, plus de 90 espèces d'oiseaux, et des observations régulières d'échouages de baleines pilotes.",
+              "text": "Farewell Spit est une flèche de sable de 35 km qui s'avance dans la mer de Tasman depuis le cap Farewell, point le plus au nord de l'île du Sud. C'est la réserve naturelle la plus strictement protégée de Nouvelle-Zélande - seuls les 4 premiers km sont accessibles au public, le reste uniquement via des tours guidés autorisés. La spit accueille chaque printemps plusieurs milliers de fous de Bassan dans la seule colonie au niveau de la mer du pays, plus de 90 espèces d'oiseaux, et des observations régulières d'échouages de baleines pilotes. Comptez un aller-retour dans la journée depuis Takaka.",
               "place_id": "",
               "visit_duration_min": 90
             },
             {
-              "text": "Wharariki Beach, à l'ouest du cap Farewell, est peut-être la plage la plus spectaculaire de Nouvelle-Zélande - pas pour la baignade (courants dangereux) mais pour ses arches rocheuses sculptées par le vent et les dunes géantes que l'on traverse à pied depuis le parking (20 minutes). Des phoques à fourrure se prélassent sur les rochers à l'entrée de la plage.",
+              "text": "Wharariki Beach, à l'ouest du cap Farewell, est peut-être la plage la plus spectaculaire de Nouvelle-Zélande - pas pour la baignade (courants dangereux) mais pour ses arches rocheuses sculptées par le vent et les dunes géantes que l'on traverse à pied depuis le parking (20 minutes). Des phoques à fourrure se prélassent sur les rochers à l'entrée de la plage. Comptez un aller-retour dans la journée depuis Takaka.",
               "place_id": "",
               "visit_duration_min": 75
             }
           ],
           "activities": [
             {
-              "text": "Tour guidé de Farewell Spit en 4x4 : des prestataires autorisés partent chaque jour depuis Collingwood pour traverser les dunes, rejoindre le phare de 1869 et observer les oiseaux aux postes de nourrissage de la spit. C'est le seul moyen légal d'explorer la partie fermée de la réserve.",
+              "text": "Tour guidé de Farewell Spit en 4x4 : des prestataires autorisés partent chaque jour depuis Collingwood, à une trentaine de minutes de route de Takaka, pour traverser les dunes, rejoindre le phare de 1869 et observer les oiseaux aux postes de nourrissage de la spit. C'est le seul moyen légal d'explorer la partie fermée de la réserve.",
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
-                "duration": "3h",
-                "booking": "Réservation obligatoire, départ depuis Collingwood"
+                "durée": "3h",
+                "réservation": "Réservation obligatoire, départ depuis Collingwood"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 245,
-            "drive_min": 210,
+            "distance_km": 425,
+            "drive_min": 370,
             "transport_mode": "car",
-            "road_type": "",
-            "method": "heuristic"
-          }
+            "road_type": "Grand contournement par Nelson, Murchison et Westport.",
+            "method": "corrige-audit",
+            "justification": "Aucune route ne traverse le parc de Kahurangi entre Takaka et Karamea, il faut repasser par Nelson puis descendre sur la côte ouest, soit plus de six heures de conduite."
+          },
+          "stay_at": "NZ::takaka",
+          "stay_nights": 2
         },
         {
           "day": 17,
           "slice": 1,
           "region_code": "NZ-SI",
           "suggested_days": 0.5,
-          "rating": 3.9,
+          "rating": 6.1,
           "night": {
             "place_id": "NZ::karamea",
             "coords": [
@@ -3093,7 +3209,7 @@
           },
           "visits": [
             {
-              "text": "Le bassin d'Ōpārara, 20 km au nord de Karamea dans le parc national de Kahurangi, est l'une des curiosités les moins connues de Nouvelle-Zélande. La Grande Arche d'Ōpārara, la plus grande arche calcaire naturelle de l'hémisphère sud, mesure 219 m de long, 79 m de large et 43 m de hauteur - la rivière l'a creusée dans un calcaire vieux de 35 millions d'années pendant plus d'un million d'années. À l'intérieur, on marche sur des berges de sable fin tandis que la rivière couleur thé (teintée par les acides humiques de la forêt) s'écoule silencieusement en dessous. Le sentier depuis le parking prend 25 minutes.",
+              "text": "Le bassin d'Ōpārara, environ 23 km au nord de Karamea, 30 minutes de route dont une partie sur gravier, dans le parc national de Kahurangi, est l'une des curiosités les moins connues de Nouvelle-Zélande. La Grande Arche d'Ōpārara, la plus grande arche calcaire naturelle de l'hémisphère sud, mesure 219 m de long, 79 m de large et 43 m de hauteur - la rivière l'a creusée dans un calcaire vieux de 35 millions d'années pendant plus d'un million d'années. À l'intérieur, on marche sur des berges de sable fin tandis que la rivière couleur thé (teintée par les acides humiques de la forêt) s'écoule silencieusement en dessous. Le sentier depuis le parking prend 25 minutes.",
               "place_id": "",
               "visit_duration_min": 90
             },
@@ -3115,24 +3231,26 @@
               "activity_duration_min": 120,
               "practical_info": {
                 "distance": "9 km aller-retour",
-                "duration": "2-3h"
+                "durée": "2-3h"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 100,
-            "drive_min": 90,
+            "distance_km": 155,
+            "drive_min": 148,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "NZ::karamea",
+          "stay_nights": 1
         },
         {
           "day": 18,
           "slice": 1,
           "region_code": "NZ-SI",
           "suggested_days": 0.5,
-          "rating": 6.2,
+          "rating": 7.4,
           "night": {
             "place_id": "NZ::punakaiki",
             "coords": [
@@ -3165,30 +3283,32 @@
               "activity_duration_min": 180,
               "practical_info": {
                 "distance": "10 km aller-retour",
-                "duration": "3h",
-                "difficulty": "Facile"
+                "durée": "3h",
+                "difficulté": "Facile"
               }
             },
             {
-              "text": "Observation des otaries et dauphins d'Hector depuis les falaises de Punakaiki : la réserve marine de Punakaiki (créée en 2014, 3 520 ha) protège cette côte exposée. Les dauphins d'Hector - les plus petits et les plus rares du monde - fréquentent la zone, et des otaries à fourrure se reposent régulièrement sur les rochers au pied des falaises.",
+              "text": "Observation des otaries et dauphins d'Hector depuis les falaises de Punakaiki : la réserve marine de Punakaiki (créée en 2014, 3 520 ha) protège cette côte exposée. Les dauphins d'Hector, parmi les plus petits du monde, fréquentent la zone, et des otaries à fourrure se reposent régulièrement sur les rochers au pied des falaises.",
               "place_id": "",
               "activity_duration_min": 60
             }
           ],
           "to_next_leg": {
-            "distance_km": 175,
-            "drive_min": 180,
+            "distance_km": 216,
+            "drive_min": 174,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "NZ::punakaiki",
+          "stay_nights": 1
         },
         {
           "day": 19,
           "slice": 1,
           "region_code": "NZ-SI",
           "suggested_days": 0.5,
-          "rating": 6.7,
+          "rating": 8.8,
           "night": {
             "place_id": "NZ::franz-josef",
             "coords": [
@@ -3204,12 +3324,12 @@
           },
           "visits": [
             {
-              "text": "Le glacier Franz Josef (Kā Roimata o Hine Hukatere) descend depuis les Alpes du Sud jusqu'à moins de 300 m d'altitude - l'un des rares glaciers au monde à plonger à ce niveau dans une forêt tempérée. Le sentier de la vallée (5,4 km aller-retour) longe le lit de la rivière glaciaire jusqu'à la face terminale avec ses tours de glace bleue. La dernière partie est sur terrain non balisé depuis les modifications du glacier - arrêtez-vous aux barrières de sécurité. Les vols en hélicoptère avec atterrissage sur le glacier sont la façon la plus impressionnante de l'explorer.",
+              "text": "Le glacier Franz Josef (Kā Roimata o Hine Hukatere) descend depuis les Alpes du Sud jusqu'à moins de 300 m d'altitude - l'un des rares glaciers au monde à plonger à ce niveau dans une forêt tempérée. Le sentier de la vallée ne mène plus à la face terminale : depuis le parking au bout de la Glacier Access Road, une courte marche en forêt aboutit à un belvédère face au glacier, et les passages au-delà sont fermés. Respectez les barrières de sécurité. Les vols en hélicoptère avec atterrissage sur le glacier sont la façon la plus impressionnante de l'explorer.",
               "place_id": "",
               "visit_duration_min": 150
             },
             {
-              "text": "Lake Matheson, à 5 km du village de Fox Glacier, est un lac de toundra formé il y a 14 000 ans par la retraite du glacier Fox. L'eau est colorée en brun foncé par les tanins de la forêt environnante - ce miroir parfait reflète Aoraki/Mount Cook (3 724 m, le plus haut sommet de Nouvelle-Zélande) et le mont Tasman (3 497 m) dans les meilleures conditions. Le circuit complet (1h30) passe par Reflection Island, le meilleur point de vue. Lever du soleil et coucher du soleil sont les moments privilégiés.",
+              "text": "Lake Matheson, à 5 km du village de Fox Glacier et à une quarantaine de minutes de route de Franz Josef, est un lac de toundra formé il y a 14 000 ans par la retraite du glacier Fox. L'eau est colorée en brun foncé par les tanins de la forêt environnante - ce miroir parfait reflète Aoraki/Mount Cook (3 724 m, le plus haut sommet de Nouvelle-Zélande) et le mont Tasman (3 497 m) dans les meilleures conditions. Le circuit complet (1h30) passe par Reflection Island, le meilleur point de vue. Lever du soleil et coucher du soleil sont les moments privilégiés.",
               "place_id": "",
               "visit_duration_min": 90
             }
@@ -3220,8 +3340,8 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "duration": "20-45 min de vol",
-                "booking": "Réservation obligatoire, météo-dépendant"
+                "durée": "20-45 min de vol",
+                "réservation": "Réservation obligatoire, météo-dépendant"
               }
             },
             {
@@ -3231,19 +3351,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 145,
-            "drive_min": 150,
+            "distance_km": 286,
+            "drive_min": 227,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "NZ::franz-josef",
+          "stay_nights": 1
         },
         {
           "day": 20,
           "slice": 1,
           "region_code": "NZ-SI",
           "suggested_days": 1.5,
-          "rating": 7.4,
+          "rating": 7.9,
           "night": {
             "place_id": "NZ::wanaka",
             "coords": [
@@ -3259,7 +3381,7 @@
           },
           "visits": [
             {
-              "text": "Le col de Haast (Tioripatea, 562 m) est l'une des trois routes qui franchissent les Alpes du Sud. Les Ngāi Tahu l'utilisaient pour rejoindre la côte ouest et ses gisements de pounamu (jade/greenstone). Le géologue Julius von Haast l'a officiellement exploré en 1863 - il est rentré à Wanaka « quasiment sans chaussures » après six semaines d'expédition. Le long de la route, plusieurs arrêts s'imposent : les Blue Pools (eau turquoise glaciaire sur passerelles suspendues, 3 km aller-retour), Thunder Creek Falls (96 m de chute), et les chutes Fantail (23 m) - toutes accessibles en moins de 15 minutes de marche depuis la route.",
+              "text": "Le col de Haast (Tioripatea, 562 m) est l'une des trois routes qui franchissent les Alpes du Sud. Les Ngāi Tahu l'utilisaient pour rejoindre la côte ouest et ses gisements de pounamu (jade/greenstone). Le géologue Julius von Haast l'a officiellement exploré en 1863 - il est rentré à Wanaka « quasiment sans chaussures » après six semaines d'expédition. Le long de la route depuis Franz Josef, loin de Wanaka, plusieurs arrêts s'imposent : les Blue Pools (eau turquoise glaciaire sur passerelles suspendues, 3 km aller-retour), Thunder Creek Falls (96 m de chute), et les chutes Fantail (23 m) - toutes accessibles en moins de 15 minutes de marche depuis la route.",
               "place_id": "",
               "visit_duration_min": 90
             },
@@ -3271,35 +3393,37 @@
           ],
           "activities": [
             {
-              "text": "Randonnée Roy's Peak : depuis le centre de Wanaka, ce sentier de 16 km aller-retour monte jusqu'à 1 578 m avec une vue panoramique sur le lac et les Alpes. La montée demande environ 3h. Partez avant l'aube pour le lever du soleil - c'est la photo la plus partagée de toute la Nouvelle-Zélande.",
+              "text": "Randonnée Roy's Peak : depuis le parking de Mount Aspiring Road, à quelques minutes de Wanaka, ce sentier de 16 km aller-retour monte jusqu'à 1 578 m avec une vue panoramique sur le lac et les Alpes. La montée demande environ 3h. Partez avant l'aube pour le lever du soleil.",
               "place_id": "",
               "activity_duration_min": 360,
               "practical_info": {
                 "distance": "16 km aller-retour",
-                "duration": "6-8h",
-                "difficulty": "Difficile, 1 250 m de dénivelé"
+                "durée": "6-8h",
+                "difficulté": "Difficile, 1 250 m de dénivelé"
               }
             },
             {
-              "text": "Dégustations de vins de Central Otago depuis Wanaka : la région est la zone viticole la plus au sud du monde et produit le pinot noir le plus réputé du pays. Plusieurs domaines viticoles sont accessibles en 20-30 minutes de Wanaka en direction de Cromwell.",
+              "text": "Dégustations de vins de Central Otago depuis Wanaka : la région produit le pinot noir le plus réputé du pays. Plusieurs domaines viticoles sont accessibles en 20-30 minutes de Wanaka en direction de Cromwell.",
               "place_id": "",
               "activity_duration_min": 120
             }
           ],
           "to_next_leg": {
-            "distance_km": 75,
+            "distance_km": 68,
             "drive_min": 75,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "NZ::wanaka",
+          "stay_nights": 1
         },
         {
           "day": 21,
           "slice": 1,
           "region_code": "NZ-SI",
           "suggested_days": 2,
-          "rating": 8.9,
+          "rating": 9.5,
           "night": {
             "place_id": "NZ::queenstown",
             "coords": [
@@ -3331,7 +3455,7 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "booking": "Réservation obligatoire"
+                "réservation": "Réservation obligatoire"
               }
             },
             {
@@ -3339,25 +3463,27 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "duration": "1h (dont 25 min sur l'eau)",
-                "booking": "Réservation conseillée"
+                "durée": "1h (dont 25 min sur l'eau)",
+                "réservation": "Réservation conseillée"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 170,
-            "drive_min": 130,
+            "distance_km": 171,
+            "drive_min": 136,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "NZ::queenstown",
+          "stay_nights": 1
         },
         {
           "day": 22,
           "slice": 1,
           "region_code": "NZ-SI",
           "suggested_days": 1,
-          "rating": 7.7,
+          "rating": 7.3,
           "night": {
             "place_id": "NZ::te-anau",
             "coords": [
@@ -3390,17 +3516,19 @@
               "activity_duration_min": 240,
               "practical_info": {
                 "distance": "variable",
-                "duration": "3-5h selon le point d'arrêt"
+                "durée": "3-5h selon le point d'arrêt"
               }
             }
-          ]
+          ],
+          "stay_at": "NZ::te-anau",
+          "stay_nights": 1
         },
         {
           "day": 23,
           "slice": 1,
           "region_code": "NZ-SI",
           "suggested_days": 1,
-          "rating": 7.7,
+          "rating": 7.3,
           "night": {
             "place_id": "NZ::te-anau",
             "coords": [
@@ -3416,41 +3544,43 @@
           },
           "visits": [
             {
-              "text": "La route de Milford depuis Te Anau (120 km) est en elle-même spectaculaire : Mirror Lakes, les paysages alpins de Fiordland, et le tunnel d'Homer (1 270 m, creusé à la main entre 1935 et 1954 sous le col d'Homer à 945 m d'altitude) avant la descente en lacets vers le fjord. Partez tôt pour éviter les bus.",
+              "text": "La route de Milford depuis Te Anau (environ 120 km, 2 heures de route sans les arrêts) est en elle-même spectaculaire : Mirror Lakes, les paysages alpins de Fiordland, et le tunnel d'Homer (1 270 m, creusé à la main entre 1935 et 1954 sous le col d'Homer à 945 m d'altitude) avant la descente en lacets vers le fjord. Partez tôt pour éviter les bus.",
               "place_id": "",
               "visit_duration_min": 90
             },
             {
-              "text": "La croisière de Milford Sound traverse le fjord sur 22 km depuis le quai jusqu'à l'embouchure sur la mer de Tasman. Mitre Peak (1 692 m) surgit presque verticalement de l'eau à moins d'un kilomètre du quai. Le capitaine s'approche des chutes de Stirling (155 m) et Bowen (162 m) au point de se retrouver dans les embruns. Dauphins à gros nez, phoques à fourrure et parfois des pingouins huppés de Fiordland se montrent régulièrement. Milford Sound reçoit 7 m de pluie par an - la lumière après une averse sur les falaises est inoubliable.",
+              "text": "La croisière de Milford Sound traverse le fjord sur 22 km depuis le quai jusqu'à l'embouchure sur la mer de Tasman. Mitre Peak (1 692 m) surgit presque verticalement de l'eau à moins d'un kilomètre du quai. Le capitaine s'approche des chutes de Stirling (155 m) et Bowen (162 m) au point de se retrouver dans les embruns. Dauphins à gros nez, phoques à fourrure et parfois des pingouins huppés de Fiordland se montrent régulièrement. Milford Sound reçoit 7 m de pluie par an - la lumière après une averse sur les falaises est inoubliable. Le quai est à environ 2 heures de route de Te Anau.",
               "place_id": "",
               "visit_duration_min": 150
             }
           ],
           "activities": [
             {
-              "text": "Kayak dans Milford Sound : des prestataires proposent des sorties matinales de 3 heures au ras de l'eau, sous les falaises verticales. On perçoit la hauteur des parois à l'échelle humaine, et les phoques se laissent approcher à quelques mètres. Le calme matinal contraste avec l'animation des bateaux de croisière en milieu de journée.",
+              "text": "Kayak dans Milford Sound, à environ 2 heures de route de Te Anau : des prestataires proposent des sorties matinales de 3 heures au ras de l'eau, sous les falaises verticales. On perçoit la hauteur des parois à l'échelle humaine, et les phoques se laissent approcher à quelques mètres. Le calme matinal contraste avec l'animation des bateaux de croisière en milieu de journée.",
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
-                "duration": "3h",
-                "booking": "Réservation obligatoire, départ tôt le matin"
+                "durée": "3h",
+                "réservation": "Réservation obligatoire, départ tôt le matin"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 240,
-            "drive_min": 200,
+            "distance_km": 421,
+            "drive_min": 324,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "NZ::te-anau",
+          "stay_nights": 1
         },
         {
           "day": 24,
           "slice": 1,
           "region_code": "NZ-SI",
           "suggested_days": 1,
-          "rating": 8.3,
+          "rating": 8,
           "night": {
             "place_id": "NZ::mount-cook",
             "coords": [
@@ -3471,7 +3601,7 @@
               "visit_duration_min": 60
             },
             {
-              "text": "La Hooker Valley Track est la randonnée la plus populaire du parc national d'Aoraki/Mount Cook. Ce sentier de 10 km aller-retour (3-4h, facile) traverse trois ponts suspendus au-dessus de la rivière Hooker et aboutit au lac Hooker, où des icebergs flottent devant la face terminale du glacier Hooker. C'est le point accessible le plus proche du sommet de Mount Cook. Le pied du glacier Tasman, le plus long du pays (29 km), est visible sur le côté. Au printemps, la renoncule de Mount Cook - la plus grande du monde - fleurit sur les bords du sentier.",
+              "text": "La Hooker Valley Track est la randonnée la plus populaire du parc national d'Aoraki/Mount Cook. Ce sentier de 10 km aller-retour (3-4h, facile) traverse trois ponts suspendus au-dessus de la rivière Hooker et aboutit au lac Hooker, où des icebergs flottent devant la face terminale du glacier Hooker. C'est le point accessible le plus proche du sommet de Mount Cook. Au printemps, la renoncule de Mount Cook - la plus grande du monde - fleurit sur les bords du sentier.",
               "place_id": "",
               "visit_duration_min": 240
             }
@@ -3482,8 +3612,8 @@
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "duration": "2h",
-                "booking": "Réservation obligatoire"
+                "durée": "2h",
+                "réservation": "Réservation obligatoire"
               }
             },
             {
@@ -3493,12 +3623,14 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 105,
-            "drive_min": 90,
+            "distance_km": 103,
+            "drive_min": 79,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "NZ::mount-cook",
+          "stay_nights": 2
         },
         {
           "day": 25,
@@ -3526,7 +3658,7 @@
               "visit_duration_min": 45
             },
             {
-              "text": "La réserve internationale de ciel sombre d'Aoraki Mackenzie couvre 4 367 km² incluant le parc national d'Aoraki/Mount Cook et le bassin de Mackenzie. Désignée par l'International Dark-Sky Association en 2012, elle est la plus grande réserve de ciel sombre du monde et la seule de la catégorie Gold dans l'hémisphère sud. Le niveau 2 sur l'échelle de Bortle signifie que la Voie Lactée projette des ombres portées par temps clair.",
+              "text": "La réserve internationale de ciel sombre d'Aoraki Mackenzie couvre 4 367 km² incluant le parc national d'Aoraki/Mount Cook et le bassin de Mackenzie. Désignée par l'International Dark-Sky Association en 2012, elle est la plus grande réserve de ciel sombre de l'hémisphère sud. Le niveau 2 sur l'échelle de Bortle signifie que la Voie Lactée projette des ombres portées par temps clair.",
               "place_id": "",
               "visit_duration_min": 45
             }
@@ -3537,8 +3669,8 @@
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "duration": "2h",
-                "booking": "Réservation obligatoire, météo-dépendant"
+                "durée": "2h",
+                "réservation": "Réservation obligatoire, météo-dépendant"
               }
             },
             {
@@ -3546,25 +3678,27 @@
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "duration": "2h",
-                "booking": "Réservation obligatoire"
+                "durée": "2h",
+                "réservation": "Réservation obligatoire"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 215,
-            "drive_min": 185,
+            "distance_km": 400,
+            "drive_min": 333,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "NZ::mount-cook",
+          "stay_nights": 0
         },
         {
           "day": 26,
           "slice": 1,
           "region_code": "NZ-SI",
           "suggested_days": 1,
-          "rating": 6.4,
+          "rating": 9,
           "night": {
             "place_id": "NZ::kaikoura",
             "coords": [
@@ -3580,7 +3714,7 @@
           },
           "visits": [
             {
-              "text": "Kaikoura - « manger des langoustes » en maori - est positionné à l'intersection de la chaîne des Kaikōura et d'un canyon sous-marin qui plonge à plus de 1 000 m à quelques kilomètres du bord. C'est cette convergence de courants froids et chauds, associée à la remontée des profondeurs, qui attire une concentration de vie marine unique au monde. La colonie de phoques à fourrure de Point Kean est accessible à pied depuis le parking - certains individus viennent régulièrement inspecter les voitures garées là.",
+              "text": "Kaikoura - « manger des langoustes » en maori - est positionné à l'intersection de la chaîne des Kaikōura et d'un canyon sous-marin qui plonge à plus de 1 000 m à quelques kilomètres du bord. C'est cette convergence de courants froids et chauds, associée à la remontée des profondeurs, qui attire une concentration exceptionnelle de vie marine. La colonie de phoques à fourrure de Point Kean est accessible à pied depuis le parking - certains individus viennent régulièrement inspecter les voitures garées là.",
               "place_id": "",
               "visit_duration_min": 60
             },
@@ -3592,12 +3726,12 @@
           ],
           "activities": [
             {
-              "text": "Croisière observation de baleines avec Whale Watch Kaikoura : le cachalot géant est résident permanent à Kaikōura toute l'année, se nourrissant de calmars géants dans les profondeurs du canyon. Whale Watch Kaikoura, la seule compagnie de bateaux du genre en Nouvelle-Zélande, affiche un taux de succès de 95 % et rembourse 80 % du prix si aucune baleine n'est observée. On peut également croiser des dauphins dusky, des orques et des albatros selon la saison. Réservez plusieurs jours à l'avance en haute saison.",
+              "text": "Croisière observation de baleines avec Whale Watch Kaikoura : le cachalot géant est résident permanent à Kaikōura toute l'année, se nourrissant de calmars géants dans les profondeurs du canyon. Whale Watch Kaikoura, la seule compagnie de bateaux du genre à Kaikōura, affiche un taux de succès de 95 % et rembourse 80 % du prix si aucune baleine n'est observée. On peut également croiser des dauphins dusky, des orques et des albatros selon la saison. Réservez plusieurs jours à l'avance en haute saison.",
               "place_id": "",
               "activity_duration_min": 150,
               "practical_info": {
-                "duration": "2h30 (dont 2h en mer)",
-                "booking": "Réservation obligatoire, plusieurs semaines à l'avance en été"
+                "durée": "2h30 (dont 2h en mer)",
+                "réservation": "Réservation obligatoire, plusieurs semaines à l'avance en été"
               }
             },
             {
@@ -3605,25 +3739,27 @@
               "place_id": "",
               "activity_duration_min": 150,
               "practical_info": {
-                "duration": "3h",
-                "booking": "Réservation obligatoire, limité à 16 nageurs par bateau"
+                "durée": "3h",
+                "réservation": "Réservation obligatoire, limité à 16 nageurs par bateau"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 135,
-            "drive_min": 120,
+            "distance_km": 180,
+            "drive_min": 158,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "NZ::kaikoura",
+          "stay_nights": 1
         },
         {
           "day": 27,
           "slice": 1,
           "region_code": "NZ-SI",
           "suggested_days": 1.5,
-          "rating": 7.3,
+          "rating": 7.7,
           "night": {
             "place_id": "NZ::christchurch",
             "coords": [
@@ -3639,12 +3775,12 @@
           },
           "visits": [
             {
-              "text": "Akaroa, à 85 km de Christchurch, est la seule ville fondée par des colons français en Nouvelle-Zélande. En août 1840, 63 Français et Allemands arrivent pour coloniser la péninsule de Banks au nom de la France - mais la frégate britannique HMS Britomart les a précédés de quelques jours avec le traité de Waitangi en poche. Les colons s'installent finalement sous drapeau britannique. Le souvenir français est partout : Rue Jolie, Rue Lavaud, bistros servant du bouillabaisse, et même le Tricolore flottant à certaines fenêtres. La péninsule de Banks est le résidu érodé d'un volcan éteint il y a 9 millions d'années - le port est un ancien cratère noyé.",
+              "text": "Akaroa, à 85 km de Christchurch, à faire en aller-retour dans la journée, est la seule ville fondée par des colons français en Nouvelle-Zélande. En août 1840, 63 Français et Allemands arrivent pour coloniser la péninsule de Banks au nom de la France - mais la frégate britannique HMS Britomart les a précédés de quelques jours avec le traité de Waitangi en poche. Les colons s'installent finalement sous drapeau britannique. Le souvenir français est partout : Rue Jolie, Rue Lavaud, bistros servant du bouillabaisse, et même le Tricolore flottant à certaines fenêtres. La péninsule de Banks est le résidu érodé d'un volcan éteint il y a 9 millions d'années - le port est un ancien cratère noyé.",
               "place_id": "",
               "visit_duration_min": 90
             },
             {
-              "text": "Les dauphins d'Hector d'Akaroa : ces dauphins sont les plus petits du monde (jusqu'à 1,4 m de long) et l'une des espèces les plus menacées - la sous-espèce de l'île du Sud compte moins de 15 000 individus. Le port d'Akaroa est l'un des meilleurs endroits au monde pour les voir. Des prestataires proposent des croisières nature avec un taux de détection supérieur à 98 %, et des sorties nage avec les dauphins sont également disponibles.",
+              "text": "Les dauphins d'Hector d'Akaroa : ces dauphins comptent parmi les plus petits du monde (jusqu'à 1,4 m de long) et l'une des espèces les plus menacées - la sous-espèce de l'île du Sud compte moins de 15 000 individus. Le port d'Akaroa est l'un des meilleurs endroits au monde pour les voir. Des prestataires proposent des croisières nature avec un taux de détection supérieur à 98 %, et des sorties nage avec les dauphins sont également disponibles.",
               "place_id": "",
               "visit_duration_min": 120
             },
@@ -3660,7 +3796,9 @@
               "place_id": "",
               "activity_duration_min": 90
             }
-          ]
+          ],
+          "stay_at": "NZ::christchurch",
+          "stay_nights": 1
         }
       ],
       "segments": [
@@ -3786,14 +3924,16 @@
         ]
       },
       "seo": {
-        "h1_title": "Le Grand Tour - L'intégrale de la Nouvelle-Zélande",
+        "h1_title": "Itinéraire Nouvelle-Zélande 27 jours : Cape Reinga, Milford",
         "intro_paragraph": "27 jours pour traverser la Nouvelle-Zélande du cap Reinga à Christchurch sans rien laisser de côté : Far North sacré, East Cape isolé, Napier Art Déco, Forgotten World Highway, côte ouest sauvage, Milford Sound, Hooker Valley et les dauphins d'Hector d'Akaroa. C'est l'itinéraire des voyageurs qui veulent comprendre le pays dans sa totalité, des plages de sable noir de l'île du Nord jusqu'aux icebergs flottants des lacs glaciaires du Sud.",
-        "seo_hook": "Cape Reinga + East Cape + Napier Art Déco + Milford Sound + Kaikoura : 27 jours pour tout voir, des coins les plus reculés aux paysages les plus spectaculaires.",
+        "seo_hook": "Ce road trip de 27 jours relie Auckland à Christchurch jour par jour : Cape Reinga, Napier Art Déco, Forgotten World Highway, Milford Sound, Kaikoura.",
         "featured_list": [
-          "Cape Reinga : site sacré maori où la mer de Tasman et le Pacifique se rencontrent en un tourbillon visible à l'oeil nu",
-          "Napier : plus de 144 bâtiments Art Déco datant de 1931-1937, la plus grande concentration au monde",
-          "Karamea : l'arche d'Ōpārara (219 m de long), la plus grande arche calcaire de l'hémisphère sud",
-          "Kaikoura : cachalots résidents toute l'année dans un canyon sous-marin à 2 km du rivage"
+          "Auckland : la ville est bâtie sur 53 cônes volcaniques",
+          "Cape Reinga : point sacré maori où la mer de Tasman rencontre le Pacifique",
+          "Napier : centre-ville Art Déco reconstruit en deux ans après le séisme de 1931",
+          "Whangamomona : ce village s'est déclaré république indépendante en 1989",
+          "Milford Sound : la croisière traverse le fjord sur 22 km jusqu'à la mer de Tasman",
+          "Kaikoura : des cachalots résidents toute l'année dans un canyon sous-marin"
         ],
         "places_taglines": {
           "NZ::auckland": "Ville de 1,7 million d'habitants construite sur 53 cônes volcaniques, surnommée la Cité des Voiles pour sa passion de la navigation",
@@ -3855,8 +3995,8 @@
         ],
         "highlights": [
           "Cape Reinga : point sacré maori où la mer de Tasman rencontre le Pacifique, avec le pohutukawa vieux de 800 ans",
-          "East Cape : la route la plus reculée de l'Île du Nord, premier endroit au monde à voir le soleil se lever",
-          "Napier : la plus grande concentration de bâtiments Art Déco au monde, reconstruite en deux ans après le séisme de 1931",
+          "East Cape : la route la plus reculée de l'Île du Nord",
+          "Napier : un centre-ville Art Déco reconstruit en deux ans après le séisme de 1931",
           "Milford Sound : l'un des fjords les plus spectaculaires du monde, dans le parc national de Fiordland classé UNESCO"
         ]
       }

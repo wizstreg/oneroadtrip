@@ -85,7 +85,9 @@
             "transport_mode": "car",
             "road_type": "",
             "method": "heuristic"
-          }
+          },
+          "stay_at": "PA::panama-city",
+          "stay_nights": 1
         },
         {
           "day": 2,
@@ -113,7 +115,7 @@
               "visit_duration_min": 75
             },
             {
-              "text": "Panamá Viejo é onde tudo começou. O conquistador Pedrarias Dávila fundou aqui em 15 de agosto de 1519 o primeiro assentamento europeu permanente na costa pacífica das Américas. A cidade rapidamente se tornou um centro estratégico para o ouro e a prata destinados à Espanha, atingindo 10.000 habitantes em meados do século XVII - antes de ser saqueada por Morgan em 1671. O que você vê hoje: 28 hectares de ruínas distribuídas em 19 sítios diferentes, incluindo a torre da catedral, única estrutura ainda de pé após o incêndio. Suba na torre para ver o horizonte da Cidade do Panamá desde os escombros coloniais - o contraste é marcante. O museu no local é bem organizado e vale 1h de visita.",
+              "text": "Panamá Viejo é onde tudo começou. O conquistador Pedrarias Dávila fundou aqui, em 15 de agosto de 1519, o primeiro assentamento europeu permanente na costa do Pacífico das Américas. A cidade tornou-se rapidamente um centro de passagem do ouro e da prata com destino à Espanha, chegando a 10.000 habitantes em meados do século XVII - antes de ser saqueada por Morgan em 1671. O que se vê hoje: 28 hectares de ruínas distribuídas por 19 sítios diferentes, entre eles a torre da catedral. Suba à torre para ver o skyline da Cidade do Panamá a partir dos escombros coloniais - o contraste é impressionante. O museu no local é bem concebido e vale uma hora de visita.",
               "place_id": "",
               "visit_duration_min": 90
             },
@@ -129,26 +131,28 @@
               "place_id": "",
               "activity_duration_min": 240,
               "practical_info": {
-                "distance": "45 min da Cidade do Panamá",
-                "duration": "3-4h de trilha",
-                "difficulty": "Fácil a moderado"
+                "distância": "45 min da Cidade do Panamá",
+                "duração": "3-4h de trilha",
+                "dificuldade": "Fácil a moderado"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 98,
-            "drive_min": 98,
+            "distance_km": 123,
+            "drive_min": 138,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "PA::panama-city",
+          "stay_nights": 1
         },
         {
           "day": 3,
           "slice": 1,
           "region_code": "pa-cocle-el-valle",
           "suggested_days": 0.5,
-          "rating": 6.2,
+          "rating": 6.8,
           "night": {
             "place_id": "PA::el-valle-de-anton",
             "coords": [
@@ -163,7 +167,7 @@
           },
           "visits": [
             {
-              "text": "Na estrada Cidade do Panamá → El Valle, faça uma parada no parque Altos de Campana - o parque nacional mais antigo do Panamá, criado em 1966, com panoramas sobre a costa do Pacífico e a cordilheira de vulcões. A estrada então mergulha na caldeira: você desce literalmente para dentro da cratera de um antigo estratovulcão adormecido há 13.000 anos, um dos únicos no mundo a ser habitado de forma contínua.",
+              "text": "Na estrada Cidade do Panamá → El Valle, faça uma parada no parque Altos de Campana - o parque nacional mais antigo do Panamá, criado em 1966, com panoramas sobre a costa do Pacífico e a cadeia de vulcões. Em seguida, a estrada mergulha na caldeira: você desce literalmente para dentro da cratera de um antigo estratovulcão adormecido há 13.000 anos.",
               "place_id": "",
               "visit_duration_min": 60
             },
@@ -179,14 +183,16 @@
               "place_id": "",
               "activity_duration_min": 90
             }
-          ]
+          ],
+          "stay_at": "PA::el-valle-de-anton",
+          "stay_nights": 1
         },
         {
           "day": 4,
           "slice": 1,
           "region_code": "pa-cocle-el-valle",
           "suggested_days": 0.5,
-          "rating": 6.2,
+          "rating": 6.8,
           "night": {
             "place_id": "PA::el-valle-de-anton",
             "coords": [
@@ -231,19 +237,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 201,
-            "drive_min": 150,
+            "distance_km": 230,
+            "drive_min": 250,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "PA::el-valle-de-anton",
+          "stay_nights": 1
         },
         {
           "day": 5,
           "slice": 1,
           "region_code": "pa-veraguas-santa-catalina",
           "suggested_days": 0.5,
-          "rating": 5.2,
+          "rating": 8.6,
           "night": {
             "place_id": "PA::santa-catalina",
             "coords": [
@@ -264,7 +272,7 @@
           ],
           "activities": [
             {
-              "text": "Playa El Estero, a 2 km a leste da aldeia, é uma ampla praia de areia escura com fundo arenoso e ondas longas e regulares - a melhor praia para iniciantes do Panamá segundo a maioria dos instrutores locais. Sem recifes, sem correntes traiçoeiras neste local, ondas de 1 a 1,5 metro que permitem ficar de pé por muito tempo. É aqui que você se instala para localizar os picos, tomar uma aula se for iniciante, ou simplesmente observar as sessões no final da tarde.",
+              "text": "A Playa El Estero, a 2 km a leste da vila, é uma ampla praia de areia escura com fundo arenoso e ondas longas e regulares, adequada para iniciantes. Sem recifes nem correntes traiçoeiras neste ponto, com ondas de 1 a 1,5 metro que permitem ficar de pé por muito tempo. É aqui que você se instala para conhecer os picos, fazer uma aula se estiver começando ou simplesmente assistir às sessões do fim da tarde.",
               "place_id": "",
               "activity_duration_min": 120
             },
@@ -273,14 +281,16 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "PA::santa-catalina",
+          "stay_nights": 1
         },
         {
           "day": 6,
           "slice": 1,
           "region_code": "pa-veraguas-santa-catalina",
           "suggested_days": 0.5,
-          "rating": 5.2,
+          "rating": 8.6,
           "night": {
             "place_id": "PA::santa-catalina",
             "coords": [
@@ -306,14 +316,16 @@
               "place_id": "",
               "activity_duration_min": 300
             }
-          ]
+          ],
+          "stay_at": "PA::santa-catalina",
+          "stay_nights": 1
         },
         {
           "day": 7,
           "slice": 1,
           "region_code": "pa-veraguas-santa-catalina",
           "suggested_days": 0.5,
-          "rating": 5.2,
+          "rating": 8.6,
           "night": {
             "place_id": "PA::santa-catalina",
             "coords": [
@@ -339,8 +351,8 @@
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
-                "duration": "Meio dia ou dia inteiro",
-                "difficulty": "El Estero: iniciantes / La Punta: confirmados"
+                "duração": "Meio dia ou dia inteiro",
+                "dificuldade": "El Estero: iniciantes / La Punta: confirmados"
               }
             },
             {
@@ -350,19 +362,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 227,
-            "drive_min": 170,
+            "distance_km": 248,
+            "drive_min": 258,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "PA::santa-catalina",
+          "stay_nights": 1
         },
         {
           "day": 8,
           "slice": 1,
           "region_code": "pa-chiriqui-boquete",
           "suggested_days": 0.5,
-          "rating": 7,
+          "rating": 7.2,
           "night": {
             "place_id": "PA::boquete",
             "coords": [
@@ -387,14 +401,16 @@
               "place_id": "",
               "activity_duration_min": 90
             }
-          ]
+          ],
+          "stay_at": "PA::boquete",
+          "stay_nights": 1
         },
         {
           "day": 9,
           "slice": 1,
           "region_code": "pa-chiriqui-boquete",
           "suggested_days": 0.5,
-          "rating": 7,
+          "rating": 7.2,
           "night": {
             "place_id": "PA::boquete",
             "coords": [
@@ -420,8 +436,8 @@
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "duration": "1h30",
-                "booking": "Reserva recomendada na véspera"
+                "duração": "1h30",
+                "reserva": "Reserva recomendada na véspera"
               }
             },
             {
@@ -429,18 +445,20 @@
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
-                "best_season": "Fevereiro a maio",
-                "difficulty": "Fácil - trilha na floresta"
+                "melhor época": "Fevereiro a maio",
+                "dificuldade": "Fácil - trilha na floresta"
               }
             }
-          ]
+          ],
+          "stay_at": "PA::boquete",
+          "stay_nights": 1
         },
         {
           "day": 10,
           "slice": 1,
           "region_code": "pa-chiriqui-boquete",
           "suggested_days": 0.5,
-          "rating": 7,
+          "rating": 7.2,
           "night": {
             "place_id": "PA::boquete",
             "coords": [
@@ -466,27 +484,29 @@
               "place_id": "",
               "activity_duration_min": 480,
               "practical_info": {
-                "distance": "13,5 km (ida)",
-                "duration": "5-7h subida",
-                "difficulty": "Difícil - boa condição física necessária",
-                "tip": "Partida noturna por volta da meia-noite recomendada para nascer do sol no cume"
+                "distância": "13,5 km (ida)",
+                "duração": "5-7h subida",
+                "dificuldade": "Difícil - boa condição física necessária",
+                "dica": "Partida noturna por volta da meia-noite recomendada para nascer do sol no cume"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 175,
-            "drive_min": 210,
-            "transport_mode": "car",
-            "road_type": "",
-            "method": "heuristic"
-          }
+            "distance_km": 170,
+            "drive_min": 360,
+            "transport_mode": "boat",
+            "road_type": "barco",
+            "method": "qualifie-ia"
+          },
+          "stay_at": "PA::boquete",
+          "stay_nights": 1
         },
         {
           "day": 11,
           "slice": 1,
           "region_code": "pa-bocas-del-toro",
           "suggested_days": 2,
-          "rating": 7.6,
+          "rating": 8.1,
           "night": {
             "place_id": "PA::bocas-del-toro",
             "coords": [
@@ -512,14 +532,16 @@
               "place_id": "",
               "activity_duration_min": 120
             }
-          ]
+          ],
+          "stay_at": "PA::bocas-del-toro",
+          "stay_nights": 1
         },
         {
           "day": 12,
           "slice": 1,
           "region_code": "pa-bocas-del-toro",
           "suggested_days": 2,
-          "rating": 7.6,
+          "rating": 8.1,
           "night": {
             "place_id": "PA::bocas-del-toro",
             "coords": [
@@ -541,18 +563,20 @@
           ],
           "activities": [
             {
-              "text": "Snorkeling leve e caminhada costeira entre Bocas del Drago e Playa Estrella: a trilha costeira que liga os dois sítios margeia rochas, pequenas enseadas e manguezal. Leve sua máscara e snorkel - os recifes pouco profundos entre as duas praias abrigam peixes tropicais coloridos. A caminhada completa ida e volta com snorkeling leva cerca de 3 horas.",
+              "text": "Snorkeling leve e caminhada costeira entre Bocas del Drago e Playa Estrella: o trilho costeiro que liga os dois sítios margeia rochas, pequenas enseadas e manguezal. Leve a sua máscara e snorkel - os recifes pouco profundos entre as duas praias abrigam peixes tropicais coloridos. A caminhada completa ida e volta com snorkeling leva cerca de 3 horas.",
               "place_id": "",
               "activity_duration_min": 180
             }
-          ]
+          ],
+          "stay_at": "PA::bocas-del-toro",
+          "stay_nights": 1
         },
         {
           "day": 13,
           "slice": 1,
           "region_code": "pa-bocas-del-toro",
           "suggested_days": 2,
-          "rating": 7.6,
+          "rating": 8.1,
           "night": {
             "place_id": "PA::bocas-del-toro",
             "coords": [
@@ -567,30 +591,32 @@
           },
           "visits": [
             {
-              "text": "Red Frog Beach, em Isla Bastimentos, tira seu nome das rãs-de-flecha-venenosa vermelho-vivo (dendrobates) que povoam a vegetação costeira. A própria ilha foi nomeada \"Bastimentos\" (provisões) por Cristóvão Colombo durante sua quarta viagem em 1502, pela frescura da água e abundância dos frutos que lá encontrou. A praia é uma grande faixa de areia branca margeada por selva densa, com ondas mais poderosas que no resto do arquipélago - banho possível mas vigie as correntes. Para ver as rãs vermelhas, caminhe na vegetação na borda da praia assim que chegar desde o píer.",
+              "text": "Red Frog Beach, em Isla Bastimentos, tira o seu nome das rãs-de-flecha-venenosa vermelho-vivo (dendrobates) que povoam a vegetação costeira. A própria ilha foi nomeada «Bastimentos» (provisões) por Cristóvão Colombo durante a sua quarta viagem em 1502, pela frescura da água e abundância dos frutos que lá encontrou. A praia é uma grande faixa de areia branca margeada por selva densa, com ondas mais poderosas que no resto do arquipélago - banho possível mas vigie as correntes. Para ver as rãs vermelhas, caminhe na vegetação na borda da praia assim que chegar desde o píer.",
               "place_id": "",
               "visit_duration_min": 180
             }
           ],
           "activities": [
             {
-              "text": "Táxi-aquático Isla Colón ↔ Bastimentos e caminhada na vegetação costeira: o táxi-aquático desde Bocas Town leva 15 minutos e deixa você no píer de Red Frog. Alternativamente, pegue o barco até Old Bank (a aldeia afro-caribenha da ilha) e faça a trilha através da selva até Wizard Beach e Red Frog Beach (cerca de 45 minutos). Este caminho através da floresta é nitidamente mais imersivo que a chegada direta de barco.",
+              "text": "Táxi-aquático Isla Colón ↔ Bastimentos e caminhada na vegetação costeira: o táxi-aquático desde Bocas Town leva 15 minutos e deixa você no píer de Red Frog. Alternativamente, pegue o barco até Old Bank (a aldeia afro-caribenha da ilha) e faça o trilho através da selva até Wizard Beach e Red Frog Beach (cerca de 45 minutos). Este caminho através da floresta é nitidamente mais imersivo que a chegada direta de barco.",
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
-                "transport": "Táxi-aquático desde Bocas Town",
-                "duration": "Dia inteiro",
-                "tip": "Trilha Old Bank → Wizard Beach → Red Frog mais interessante que a chegada direta de barco"
+                "transporte": "Táxi-aquático desde Bocas Town",
+                "duração": "Dia inteiro",
+                "dica": "Trilha Old Bank → Wizard Beach → Red Frog mais interessante que a chegada direta de barco"
               }
             }
-          ]
+          ],
+          "stay_at": "PA::bocas-del-toro",
+          "stay_nights": 1
         },
         {
           "day": 14,
           "slice": 1,
           "region_code": "pa-bocas-del-toro",
           "suggested_days": 2,
-          "rating": 7.6,
+          "rating": 8.1,
           "night": {
             "place_id": "PA::bocas-del-toro",
             "coords": [
@@ -605,7 +631,7 @@
           },
           "visits": [
             {
-              "text": "Excursão aos Cayos Zapatillas via Bahía de los Delfines: os dois ilhéus Zapatilla (seu nome vem de \"zapatilla\", sapatinho, sua forma lembrando um par de sapatos) fazem parte do parque marinho nacional de Bastimentos, criado em 1988, o primeiro parque marinho do Panamá. Cercados por praias imaculadas e águas turquesa, são totalmente desabitados. O trajeto de barco desde Bocas Town atravessa a Bahía de los Delfines onde golfinhos são frequentemente observados, mas nada é garantido - a probabilidade depende das condições e da estação.",
+              "text": "Excursão aos Cayos Zapatillas via Bahía de los Delfines: os dois ilhéus Zapatilla (o seu nome vem de «zapatilla», sapatinho, a sua forma lembrando um par de sapatos) fazem parte do parque marinho nacional de Bastimentos, criado em 1988, o primeiro parque marinho do Panamá. Cercados por praias imaculadas e águas turquesa, são totalmente desabitados. O trajeto de barco desde Bocas Town atravessa a Bahía de los Delfines onde golfinhos são frequentemente observados, mas nada é garantido - a probabilidade depende das condições e da estação.",
               "place_id": "",
               "visit_duration_min": 360
             }
@@ -618,19 +644,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 25,
-            "drive_min": 90,
-            "transport_mode": "car",
-            "road_type": "",
-            "method": "heuristic"
-          }
+            "distance_km": 545,
+            "drive_min": 395,
+            "transport_mode": "flight",
+            "road_type": "avião",
+            "method": "corrige-audit"
+          },
+          "stay_at": "PA::bocas-del-toro",
+          "stay_nights": 1
         },
         {
           "day": 15,
           "slice": 1,
           "region_code": "pa-guna-yala-san-blas",
           "suggested_days": 1,
-          "rating": 6.6,
+          "rating": 6.2,
           "night": {
             "place_id": "PA::guna-yala",
             "coords": [
@@ -645,25 +673,28 @@
           },
           "visits": [
             {
-              "text": "Transferência Bocas → San Blas: o trajeto direto pela estrada é fisicamente irrealista num único dia (10h+ de estrada de terra). A opção mais honesta e mais confiável é pegar um voo doméstico Bocas del Toro → Cidade do Panamá (cerca de 1h), depois a estrada 4x4 em direção ao porto de Cartí (2h30 a 3h dependendo da estrada) seguido de um barco até as ilhas (30 a 45 minutos). Parta muito cedo de Bocas para ter margem. San Blas (oficialmente Guna Yala, \"Terra Guna\") formam um arquipélago de 365 ilhéus coralinos gerido em total autonomia pelo povo Guna desde sua revolução de 1925 contra o governo panamenho. Sem grandes hotéis, sem estrada asfaltada: as acomodações são bangalôs construídos pelas próprias famílias Gunas, em pensão completa. Uma taxa de entrada é cobrada na chegada ao território.",
+              "text": "Transferência Bocas → San Blas: o trajeto direto pela estrada é fisicamente irrealista num único dia (10h+ de estrada de terra). A opção mais honesta e mais confiável é pegar um voo doméstico Bocas del Toro → Cidade do Panamá (cerca de 1h), depois a estrada 4x4 em direção ao porto de Cartí (2h30 a 3h dependendo da estrada) seguido de um barco até as ilhas (30 a 45 minutos). Parta muito cedo de Bocas para ter margem. San Blas (oficialmente Guna Yala, «Terra Guna») formam um arquipélago de 365 ilhéus coralinos gerido em total autonomia pelo povo Guna desde a sua revolução de 1925 contra o governo panamenho. Sem grandes hotéis, sem estrada asfaltada: as acomodações são bangalôs construídos pelas próprias famílias Gunas, em pensão completa. Uma taxa de entrada é cobrada na chegada ao território.",
               "place_id": "",
               "visit_duration_min": 120
             }
           ],
           "activities": [
             {
-              "text": "Banho nos bancos de areia e snorkeling no naufrágio de Isla Perro: Isla Perro é a ilha mais conhecida de San Blas. Sua atração principal é o naufrágio de uma canhoneira afundada em suas águas rasas, transformada num recife artificial vibrante visível a poucos metros da superfície desde a praia. O mergulho com cilindro é proibido em todo o arquipélago Guna Yala - apenas snorkeling é autorizado. As águas são cristalinas, os fundos rasos e a diversidade dos peixes é notável.",
+              "text": "Banho nos bancos de areia e snorkeling no naufrágio de Isla Perro: Isla Perro é a ilha mais conhecida de San Blas. A sua atração principal é o naufrágio de uma canhoneira afundada nas suas águas rasas, transformada num recife artificial vibrante visível a poucos metros da superfície desde a praia. O mergulho com cilindro é proibido em todo o arquipélago Guna Yala - apenas snorkeling é autorizado. As águas são cristalinas, os fundos rasos e a diversidade dos peixes é notável.",
               "place_id": "",
               "activity_duration_min": 180
             }
           ],
           "to_next_leg": {
-            "distance_km": 430,
-            "drive_min": 600,
+            "distance_km": 120,
+            "drive_min": 180,
             "transport_mode": "car",
-            "road_type": "flight",
-            "method": "heuristic"
-          }
+            "road_type": "Pista de Cartí, depois estrada El Llano e Panamericana até à Cidade do Panamá.",
+            "method": "corrige-audit",
+            "justification": "L'accès au Guna Yala se fait par la route très pentue d'El Llano à Cartí, lente et sinueuse, avant de rejoindre la Panaméricaine, soit environ trois heures."
+          },
+          "stay_at": "PA::guna-yala",
+          "stay_nights": 1
         },
         {
           "day": 16,
@@ -685,23 +716,25 @@
           },
           "visits": [
             {
-              "text": "Aproveite a manhã em San Blas para um último banho nas piscinas naturais - esses bancos de areia no meio do oceano onde se tem água na altura da cintura, cercado de palmeiras e estrelas-do-mar. Pegue o barco em direção a Cartí no meio da manhã para chegar à Cidade do Panamá à tarde. Preveja uma margem no seu planejamento: a estrada 4x4 desde Cartí pode ser longa dependendo do estado da estrada.",
+              "text": "Aproveite a manhã em San Blas para um último banho nas piscinas naturais - esses bancos de areia no meio do oceano onde se tem água na altura da cintura, cercado de palmeiras e estrelas-do-mar. Pegue o barco em direção a Cartí no meio da manhã para chegar à Cidade do Panamá à tarde. Preveja uma margem no seu planeamento: a estrada 4x4 desde Cartí pode ser longa dependendo do estado da estrada.",
               "place_id": "",
               "visit_duration_min": 120
             },
             {
-              "text": "Últimas vistas sobre o horizonte desde a Cinta Costera: reserve um tempo para sentar à beira-mar antes de seguir para o aeroporto. Se seu voo for tarde, a hora azul por volta das 18h30 é a melhor para fotografar as torres de vidro com a baía do Pacífico ao fundo. É também a oportunidade de tomar um último ceviche no mercado de Mariscos a dois passos.",
+              "text": "Últimas vistas sobre o horizonte desde a Cinta Costera: reserve um tempo para sentar à beira-mar antes de seguir para o aeroporto. Se o seu voo for tarde, a hora azul por volta das 18h30 é a melhor para fotografar as torres de vidro com a baía do Pacífico ao fundo. É também a oportunidade de tomar um último ceviche no mercado de Mariscos a dois passos.",
               "place_id": "",
               "visit_duration_min": 60
             }
           ],
           "activities": [
             {
-              "text": "Caminhada final no Casco Viejo: volte aos seus passos do primeiro dia no bairro colonial com um olhar renovado. Demore-se na Plaza de la Independencia, onde o Panamá declarou sua independência da Colômbia em 3 de novembro de 1903, e peça um café Geisha num dos cafés especializados do bairro - o melhor do mundo cultivado a poucas centenas de quilômetros dali, nos flancos de um vulcão que você talvez tenha acabado de escalar.",
+              "text": "Caminhada final no Casco Viejo: volte aos seus passos do primeiro dia no bairro colonial com um olhar renovado. Demore-se na Plaza de la Independencia, onde o Panamá declarou a sua independência da Colômbia em 3 de novembro de 1903, e peça um café Geisha num dos cafés especializados do bairro - o melhor do mundo cultivado a poucas centenas de quilómetros dali, nos flancos de um vulcão que você talvez tenha acabado de escalar.",
               "place_id": "",
               "activity_duration_min": 120
             }
-          ]
+          ],
+          "stay_at": "PA::panama-city",
+          "stay_nights": 1
         }
       ],
       "segments": [
@@ -791,14 +824,16 @@
         ]
       },
       "seo": {
-        "h1_title": "Roteiro Panamá: Canal, Vulcões e Ilhas San Blas",
+        "h1_title": "Roteiro Panamá 16 dias: Boquete, Bocas del Toro e San Blas",
         "intro_paragraph": "Dezesseis dias para atravessar o Panamá de ponta a ponta: do canal onde 14.000 navios transitam a cada ano aos 365 ilhéus turquesa de Guna Yala geridos em autonomia pelo povo Guna, passando pelo café Geisha de Boquete vendido até 1.000 dólares a libra e pelo Volcán Barú de onde se veem os dois oceanos. Entre surfe nos recifes de Santa Catalina, floresta de nuvens, rãs vermelhas e naufrágios coralinos, o Panamá desenrola uma diversidade de ecossistemas e culturas raras para um país tão pequeno.",
-        "seo_hook": "16 dias do Canal do Panamá aos ilhéus Guna Yala: vulcão Barú (vista para 2 oceanos), recifes de Coiba UNESCO e café Geisha.",
+        "seo_hook": "O roteiro cruza o Panamá do Pacífico ao Caribe em 16 dias: El Valle, o surf de Santa Catalina, o café de Boquete, Bocas del Toro e as ilhas San Blas.",
         "featured_list": [
-          "Cidade do Panamá: eclusas de Miraflores e Casco Viejo fundado em 1673 após o saque de Morgan",
-          "Boquete: café Geisha cultivado a 1.800 m e Volcán Barú, teto do Panamá a 3.474 m",
-          "Bocas del Toro: arquipélago caribenho com Red Frog Beach, estrelas-do-mar e Zapatillas",
-          "San Blas: 365 ilhéus geridos pelo povo Guna em autonomia desde 1925"
+          "Cidade do Panamá: nas eclusas de Miraflores os navios sobem 16 metros",
+          "El Valle de Antón: a vila fica dentro de uma caldeira vulcânica de 6 km",
+          "Santa Catalina: barcos partem para Coiba, a maior ilha da América Central",
+          "Boquete: visita a uma fazenda de café Geisha com degustação",
+          "Bocas del Toro: Red Frog Beach deve o nome às rãs vermelhas venenosas",
+          "Guna Yala: 365 ilhéus geridos em autonomia pelo povo Guna desde 1925"
         ],
         "places_taglines": {
           "PA::panama-city": "Capital do canal onde o Casco Viejo colonial respira história e arranha-céus de vidro tocam o céu sobre a baía do Pacífico",
@@ -835,7 +870,7 @@
         ],
         "highlights": [
           "Canal do Panamá: as eclusas de Miraflores elevam os navios em 26 metros entre Pacífico e Atlântico - uma das obras hidráulicas mais visitadas do mundo",
-          "Volcán Barú (3.474 m): único lugar no mundo de onde se veem simultaneamente os dois oceanos em dias claros, desde o ponto culminante do Panamá",
+          "Vulcão Barú (3.474 m): um dos raros lugares do mundo de onde se avistam simultaneamente os dois oceanos em dias claros, a partir do ponto mais alto do Panamá",
           "Coiba (UNESCO): antiga colônia penitenciária (1919-2004) cujo isolamento preservou 80% de sua floresta primária e um dos recifes mais ricos do Pacífico oriental",
           "San Blas / Guna Yala: 365 ilhéus coralinos geridos em autonomia pelo povo Guna desde sua revolução de 1925, sem hotéis de rede nem turismo de massa"
         ]
@@ -851,8 +886,8 @@
       "dept_name": "Panamá",
       "title": "Panamá Fora dos Roteiros: Caribe, Azuero e Ilhas do Pacífico",
       "subtitle": "Canal pelo lado atlântico, fortalezas piratas de Portobelo, folclore de Azuero, montanhas de Santa Fé e arquipélago das Pérolas - o Panamá autêntico, longe dos circuitos clássicos.",
-      "notes": "OTIMIZAÇÕES POSSÍVEIS: (1) O D5 pode ser encurtado eliminando a noite na Cidade do Panamá - fazer Portobelo → Emberá (parque Chagres, no caminho) → Chitré diretamente (~5h de estrada no total, dia intenso mas viável com partida às 6h30). Isso economiza um dia de trânsito. (2) El Caño e Natá (atualmente D6) podem ser visitados pela manhã partindo de Chitré em direção ao sul, antes de Las Tablas e Pedasí - estão no caminho. (3) O ferry Las Perlas (D11-D12) não circula todos os dias na baixa temporada: verificar os dias de operação antes de fixar as datas. Se o ferry não estiver disponível, a excursão pode ser substituída pela ilha de Taboga (1h de ferry, mais frequente). (4) Um SUV é recomendado para Santa Fé (montanhas, trilhas) e alguns acessos de praia em Azuero. (5) Se você passar por Penonomé (entre Cidade do Panamá e Chitré), é o melhor lugar para comprar um sombrero pintao, chapéu tradicional classificado pela UNESCO.",
-      "climate": "Melhor período: janeiro-abril (estação seca), temperaturas de 27 a 32°C, mar calmo para as ilhas. Evite maio-novembro: chuvas torrenciais diárias, umidade sufocante, mar agitado. A costa caribenha (Portobelo) permanece úmida mesmo na estação seca.",
+      "notes": "OTIMIZAÇÕES POSSÍVEIS: (1) O D5 pode ser encurtado eliminando a noite em Panama City - fazer Portobelo → Emberá (parque Chagres, no caminho) → Chitré diretamente (~5h de estrada no total, dia intenso mas viável com partida às 6h30). Isso economiza um dia de trânsito. (2) El Caño e Natá (atualmente D6) podem ser visitados pela manhã partindo de Chitré em direção ao sul, antes de Las Tablas e Pedasí - estão no caminho. (3) O ferry Las Perlas (D11-D12) não circula todos os dias na baixa temporada: verificar os dias de operação antes de fixar as datas. Se o ferry não estiver disponível, a excursão pode ser substituída pela ilha de Taboga (1h de ferry, mais frequente). (4) Um SUV é recomendado para Santa Fé (montanhas, trilhos) e alguns acessos de praia em Azuero. (5) Se você passar por Penonomé (entre Panama City e Chitré), é o melhor lugar para comprar um sombrero pintao, chapéu tradicional classificado pela UNESCO.",
+      "climate": "Melhor período: janeiro-abril (estação seca), temperaturas de 27 a 32°C, mar calmo para as ilhas. Evite maio-novembro: chuvas torrenciais diárias, humidade sufocante, mar agitado. A costa caribenha (Portobelo) permanece húmida mesmo na estação seca.",
       "specialties": [
         "arqueologia pré-colombiana",
         "folclore panamenho",
@@ -895,12 +930,12 @@
           },
           "visits": [
             {
-              "text": "No Amador Causeway, mesmo à beira da entrada do Pacífico do canal, prepare-se para se surpreender com a arquitetura do Biomuseo - um edifício assinado por Frank Gehry, sua única obra na América Latina, inaugurado em outubro de 2014 após 15 anos de construção e 100 milhões de dólares. Os tetos multicoloridos ondulantes contam uma ideia simples mas vertiginosa: foi o istmo do Panamá que modificou a biodiversidade de todo o planeta. Suas oito galerias permanentes contam como o fechamento do istmo há alguns milhões de anos separou um oceano em dois, criou o Grande Intercâmbio Biótico Americano e talvez até influenciou a evolução humana ao secar as florestas da África Oriental. Reserve no mínimo 2h para percorrê-lo.",
+              "text": "No Amador Causeway, mesmo à beira da entrada do Pacífico do canal, prepare-se para se surpreender com a arquitetura do Biomuseo - um edifício assinado por Frank Gehry, a sua única obra na América Latina, inaugurado em outubro de 2014 após 15 anos de construção e 100 milhões de dólares. Os tetos multicoloridos ondulantes contam uma ideia simples mas vertiginosa: foi o istmo do Panamá que modificou a biodiversidade de todo o planeta. As suas oito galerias permanentes contam como o fechamento do istmo há alguns milhões de anos separou um oceano em dois, criou o Grande Intercâmbio Biótico Americano e talvez até influenciou a evolução humana ao secar as florestas da África Oriental. Reserve no mínimo 2h para percorrê-lo.",
               "place_id": "",
               "visit_duration_min": 120
             },
             {
-              "text": "O dique do Amador Causeway foi construído com as rochas extraídas durante a escavação do canal - um gesto de engenharia reciclado em calçadão. Ele liga a cidade a três pequenas ilhas ao longo de 6 km e oferece as melhores vistas da entrada do canal e do skyline da Cidade do Panamá. No fim da tarde, passeie de bicicleta: há locadoras instaladas no início do dique, e a luz rasante sobre os navios porta-contêineres que deslizam rumo às eclusas de Miraflores já vale o passeio por si só.",
+              "text": "O dique do Amador Causeway foi construído com as rochas extraídas durante a escavação do canal - um gesto de engenharia reciclado numa avenida marginal. Ele liga a cidade a três pequenas ilhas ao longo de 6 km e oferece as melhores vistas da entrada do canal e do skyline de Panama City. No fim da tarde, passeie de bicicleta: há postos de aluguer instalados no início do dique, e a luz rasante sobre os navios porta-contêineres que deslizam rumo às eclusas de Miraflores já vale o passeio por si só.",
               "place_id": "",
               "visit_duration_min": 60
             },
@@ -912,11 +947,13 @@
           ],
           "activities": [
             {
-              "text": "Passeio de bicicleta no Amador Causeway no fim da tarde. Há locadoras com bicicletas no local. Reserve 1h ida e volta para os 6 km de dique com vistas do canal.",
+              "text": "Passeio de bicicleta no Amador Causeway no fim da tarde. Há postos de aluguer de bicicletas no local. Reserve 1h ida e volta para os 6 km de dique com vistas do canal.",
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "PA::panama-city",
+          "stay_nights": 2
         },
         {
           "day": 2,
@@ -938,41 +975,43 @@
           },
           "visits": [
             {
-              "text": "As eclusas de Gatún, no lado atlântico do canal, são menos frequentadas que as de Miraflores mas muito mais espetaculares: você vê os navios atravessarem três bacias seguidas para subir 26 metros acima do nível do mar e alcançar o lago Gatún. O lago em si tem 425 km² - quando foi inaugurado em 1913, era o maior lago artificial do mundo. Você pode observar a passagem dos navios da plataforma do centro de visitantes de Agua Clara, uma instalação recente e bem estruturada. Chegue cedo pela manhã para ver os navios em plena luz.",
+              "text": "As eclusas de Gatún, no lado atlântico do canal e a cerca de 1 hora e 30 de estrada de Panama City, são menos frequentadas do que as de Miraflores, mas muito mais espetaculares: ali você vê os navios atravessarem três câmaras seguidas para subir 26 metros acima do nível do mar e chegar ao lago Gatún. O próprio lago tem 425 km² - na sua inauguração, em 1913, era o maior lago artificial do mundo. Você pode observar a passagem dos navios da plataforma do centro de visitantes de Agua Clara, uma instalação recente e bem equipada. Chegue cedo pela manhã para ver os navios em plena luz.",
               "place_id": "",
               "visit_duration_min": 90
             },
             {
-              "text": "A 12 km das eclusas, sobre um promontório rochoso na foz do Rio Chagres, as ruínas do Forte San Lorenzo fixam o horizonte desde 1590. Os espanhóis o construíram em coral talhado - tão duro quanto granito, dizem - para proteger o acesso ao rio Chagres, via de trânsito do ouro peruano. Francis Drake o atacou em 1596, Henry Morgan o tomou em 1671 antes de subir o rio com 1.200 homens para saquear a Cidade do Panamá. Classificado pela UNESCO desde 1980, o forte hoje está invadido pela selva, os canhões jazem em fileiras na vegetação. Não perca a vista da foz do rio desde as muralhas.",
+              "text": "A cerca de 2 horas de estrada de Panama City, depois da ponte do Atlântico e da antiga base de Fort Sherman, num promontório rochoso na foz do Río Chagres, as ruínas do Forte San Lorenzo fitam o horizonte desde 1590. Os espanhóis o construíram em coral talhado - tão duro quanto o granito, dizem - para proteger o acesso ao rio Chagres, rota de trânsito do ouro peruano. Francis Drake o atacou em 1596 e Henry Morgan o tomou em 1671 antes de subir o rio com 1.200 homens para saquear Panama City. Património da UNESCO desde 1980, o forte está hoje tomado pela selva, e os canhões jazem em fileiras no meio da erva. Não perca a vista sobre a foz do rio a partir das muralhas.",
               "place_id": "",
               "visit_duration_min": 75
             }
           ],
           "activities": [
             {
-              "text": "Navegação no lago Gatún: há operadores que oferecem excursões de barco no lago a partir da área das eclusas. Você cruza com macacos bugios e caiarara nas árvores que se debruçam sobre a água, crocodilos ao sol nas margens e eventualmente tucanos. O lago inundou um vale inteiro quando foi enchido entre 1907 e 1913 - torres de igrejas ainda emergem em alguns pontos na maré baixa.",
+              "text": "Navegação no lago Gatún: operadores oferecem passeios de barco pelo lago a partir da zona das eclusas. Você verá bugios e macacos-prego nas árvores debruçadas sobre a água, crocodilos tomando sol nas margens e, eventualmente, tucanos. O lago inundou um vale inteiro durante o enchimento, entre 1907 e 1913.",
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "duration": "~2h",
-                "booking": "Reserva recomendada junto aos operadores locais"
+                "duração": "~2h",
+                "reserva": "Reserva recomendada junto aos operadores locais"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 97,
-            "drive_min": 90,
+            "distance_km": 98,
+            "drive_min": 89,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "PA::panama-city",
+          "stay_nights": 1
         },
         {
           "day": 3,
           "slice": 1,
           "region_code": "PA-0",
           "suggested_days": 0.3,
-          "rating": 7.8,
+          "rating": 8.4,
           "night": {
             "place_id": "PA::portobelo",
             "coords": [
@@ -989,35 +1028,37 @@
           },
           "visits": [
             {
-              "text": "Portobelo foi fundada em 20 de março de 1597 - os espanhóis viam ali o porto ideal para transferir o ouro das Américas para a Espanha. Durante mais de dois séculos, os galeões aguardavam aqui sua carga: ouro do Peru, prata da Bolívia, tabaco, cacau. A baía, bem protegida, era o coração do comércio transatlântico do império. Você tem uma noção disso vendo os fortes San Jerónimo, San Fernando e Santiago de la Gloria que ainda a cercam - classificados pela UNESCO em 1980 como exemplos excepcionais da arquitetura militar dos séculos XVII e XVIII. Caminhe ao longo das muralhas: os canhões jazem na vegetação sobre suas carretas enferrujadas, a selva retoma seus direitos. Reserve 1h30 para percorrer os fortes.",
+              "text": "Portobelo foi fundada em 20 de março de 1597 - os espanhóis viam ali o porto ideal para transferir o ouro das Américas para a Espanha. Durante mais de dois séculos, os galeões aguardavam aqui a sua carga: ouro do Peru, prata da Bolívia, tabaco, cacau. A baía, bem protegida, era o coração do comércio transatlântico do império. Você tem uma noção disso vendo os fortes San Jerónimo, San Fernando e Santiago de la Gloria que ainda a cercam - classificados pela UNESCO em 1980 como exemplos excepcionais da arquitetura militar dos séculos XVII e XVIII. Caminhe ao longo das muralhas: os canhões jazem na vegetação sobre as suas carretas enferrujadas, a selva retoma os seus direitos. Reserve 1h30 para percorrer os fortes.",
               "place_id": "",
               "visit_duration_min": 90
             },
             {
-              "text": "A Real Aduana - a alfândega real - é o edifício de dois andares com suas altas colunas que domina a vila. Foi ali que o ouro e as pérolas da América Central e do Sul eram armazenados, contados e pesados antes de serem embarcados para a Espanha. Destruída pelos canhões ingleses em 1744, depois por um terremoto em 1882, foi restaurada nos anos 1990. Seus grandes salões abrigam hoje exposições temporárias. Note que durante a restauração, os espanhóis usaram coral do recife vizinho para as paredes - o que provocou a destruição quase total do recife.",
+              "text": "A Real Aduana - a alfândega real - é o edifício de dois andares com as suas altas colunas que domina a vila. Foi ali que o ouro e as pérolas da América Central e do Sul eram armazenados, contados e pesados antes de serem embarcados para a Espanha. Destruída pelos canhões ingleses em 1744, depois por um terramoto em 1882, foi restaurada nos anos 1990. Os seus grandes salões abrigam hoje exposições temporárias. Note que durante a restauração, os espanhóis usaram coral do recife vizinho para as paredes - o que provocou a destruição quase total do recife.",
               "place_id": "",
               "visit_duration_min": 45
             },
             {
-              "text": "Na igreja San Felipe, procure o Cristo Negro - uma estátua de madeira escura, vestida com um manto de veludo roxo, objeto de uma devoção intensa. Todo 21 de outubro, milhares de peregrinos convergem para Portobelo para a festa do Cristo Negro, alguns de joelhos nos últimos quilômetros. A origem da estátua permanece misteriosa. Se você não estiver lá em outubro, ainda pode ver o Cristo Negro em sua capela e entender por que essa figura se tornou o símbolo do sincretismo religioso afro-panamenho.",
+              "text": "Na igreja San Felipe, procure o Cristo Negro - uma estátua de madeira escura, vestida com um manto de veludo roxo, objeto de uma devoção intensa. Todos os anos, no dia 21 de outubro, milhares de peregrinos convergem para Portobelo para a festa do Cristo Negro, alguns de joelhos nos últimos quilómetros. A origem da estátua permanece misteriosa. Se você não estiver lá em outubro, ainda pode ver o Cristo Negro na sua capela e entender por que essa figura se tornou o símbolo do sincretismo religioso afro-panamenho.",
               "place_id": "",
               "visit_duration_min": 30
             }
           ],
           "activities": [
             {
-              "text": "Passeio pela vila para descobrir a cultura Congo - os descendentes dos escravos africanos que construíram os fortes e habitaram Portobelo preservaram suas danças e músicas de origem, classificadas como patrimônio imaterial da UNESCO. Caminhando, você talvez veja ensaios ou apresentações na vila, especialmente no fim de semana.",
+              "text": "Passeio pela vila para descobrir a cultura Congo - os descendentes dos escravos africanos que construíram os fortes e habitaram Portobelo preservaram as suas danças e músicas de origem, classificadas como património imaterial da UNESCO. Caminhando, você talvez veja ensaios ou apresentações na vila, especialmente no fim de semana.",
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "PA::portobelo",
+          "stay_nights": 1
         },
         {
           "day": 4,
           "slice": 1,
           "region_code": "PA-0",
           "suggested_days": 0.3,
-          "rating": 7.8,
+          "rating": 8.4,
           "night": {
             "place_id": "PA::portobelo",
             "coords": [
@@ -1033,39 +1074,41 @@
           },
           "visits": [
             {
-              "text": "A uma curta travessia de barco desde a costa ao norte de Portobelo, Isla Grande e Isla Mamey vivem no ritmo da pesca e do coqueiro. Sem carros, algumas famílias, um clima caribenho descontraído. São escapadas de meio dia típicas para os habitantes de Colón nos fins de semana - você as achará bem mais calmas durante a semana. Leve algo para fazer piquenique, as opções de restaurante no local são limitadas.",
+              "text": "Isla Grande fica a poucos minutos de barco de La Guaira, a uns trinta minutos de estrada a leste de Portobelo, e Isla Mamey também se alcança de barco a partir desta costa. As duas ilhas vivem ao ritmo da pesca e dos coqueiros. Sem carros, poucas famílias, um clima caribenho descontraído. São passeios típicos de meio dia para os moradores de Colón nos fins de semana - você as encontrará bem mais tranquilas durante a semana.",
               "place_id": "",
               "visit_duration_min": 180
             },
             {
-              "text": "O parque nacional de Portobelo cerca a cidade com uma floresta tropical densa onde serpenteiam várias trilhas. A cachoeira Salto de Tigre pode ser alcançada a pé desde a vila em menos de uma hora. A água é fresca, a piscina natural embaixo é perfeita para nadar - leve bons calçados, o caminho fica lamacento na estação das chuvas.",
+              "text": "O parque nacional de Portobelo envolve a cidade com uma densa floresta tropical que desce até a baía. Para percorrê-lo sem deixar a história de lado, atravesse a baía de barco a partir da vila até o Forte San Fernando, na margem norte: um trilho curto sobe pela floresta até a bateria alta, de onde se avista toda a baía, a vila e as ruínas de Santiago de la Gloria em frente. Bugios e tucanos costumam ser ouvidos nas árvores. Leve calçados adequados, o caminho fica enlameado na estação das chuvas.",
               "place_id": "",
               "visit_duration_min": 90
             }
           ],
           "activities": [
             {
-              "text": "Mergulho ou snorkeling na baía de Portobelo: as águas abrigam vários recifes de corais e destroços de galeões. Os fundos são menos frequentados que os sites turísticos clássicos. Há operadores locais que oferecem passeios de snorkeling a partir da praia.",
+              "text": "Mergulho ou snorkel na baía de Portobelo: as águas abrigam vários recifes de coral. Os fundos são menos frequentados do que os locais turísticos clássicos. Operadores locais oferecem saídas de snorkel a partir da praia.",
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "duration": "~2h",
-                "booking": "Informe-se no local"
+                "duração": "~2h",
+                "reserva": "Informe-se no local"
               }
             },
             {
-              "text": "Excursão de barco nos manguezais ao redor da baía de Portobelo. A vegetação é densa, as garças e socós abundam, e se você tiver sorte, verá peixes-boi nas águas calmas. Reserve 1h30.",
+              "text": "Passeio de barco pelos manguezais ao redor da baía de Portobelo. A vegetação é densa e as garças abundam. Reserve 1h30.",
               "place_id": "",
               "activity_duration_min": 90
             }
           ],
           "to_next_leg": {
-            "distance_km": 97,
-            "drive_min": 90,
+            "distance_km": 96,
+            "drive_min": 87,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "PA::portobelo",
+          "stay_nights": 1
         },
         {
           "day": 5,
@@ -1087,7 +1130,7 @@
           },
           "visits": [
             {
-              "text": "O parque Chagres fica no caminho de volta para a Cidade do Panamá - um desvio de alguns quilômetros desde a Panamericana. Uma vez no porto, você embarca numa piroga motorizada para subir o rio. O rio Chagres é também a fonte de água do lago Gatún e portanto do canal - os Emberá são seus guardiões há décadas. Várias famílias se instalaram nas margens desde os anos 1950, vindas do Darién. Reserve 30 minutos de navegação para alcançar a aldeia.",
+              "text": "O parque Chagres fica no caminho de volta para Panama City. Chegando ao porto, você embarca numa piroga motorizada para subir o rio. O rio Chagres é também a fonte de água do lago Gatún e, portanto, do canal - os emberá são os seus guardiões há décadas. Várias famílias vindas do Darién vivem nas suas margens desde os anos 1950. Conte 30 minutos de navegação para chegar à aldeia.",
               "place_id": "",
               "visit_duration_min": 60
             },
@@ -1099,25 +1142,27 @@
           ],
           "activities": [
             {
-              "text": "Banho no Rio Chagres na cachoeira que os guias Emberá mostram durante o percurso. A água é fresca e límpida. Leve seu traje de banho sob as roupas - não há vestiários no local.",
+              "text": "Banho no Rio Chagres na cascata que os guias Emberá mostram durante o percurso. A água é fresca e límpida. Leve o seu traje de banho sob as roupas - não há vestiários no local.",
               "place_id": "",
               "activity_duration_min": 60
             }
           ],
           "to_next_leg": {
-            "distance_km": 245,
+            "distance_km": 256,
             "drive_min": 240,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "PA::panama-city",
+          "stay_nights": 1
         },
         {
           "day": 6,
           "slice": 1,
           "region_code": "PA-2",
           "suggested_days": 0.5,
-          "rating": 3.5,
+          "rating": 5.9,
           "night": {
             "place_id": "PA::chitre",
             "coords": [
@@ -1156,12 +1201,14 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 76,
-            "drive_min": 75,
+            "distance_km": 73,
+            "drive_min": 79,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "PA::chitre",
+          "stay_nights": 1
         },
         {
           "day": 7,
@@ -1184,7 +1231,7 @@
           },
           "visits": [
             {
-              "text": "Las Tablas é a capital do carnaval panamenho - todo ano em fevereiro ou março, a cidade se divide em dois campos rivais, Calle Arriba e Calle Abajo, que se enfrentam a golpes de carros alegóricos, fanfarras e rainhas coroadas desde 1906. Fora de temporada, a cidade guarda os traços dessa paixão: as polleras bordadas à mão (cada vestido representa vários meses de trabalho) estão expostas em vitrines nas casas das artesãs, e a rua principal é ladeada de fotos do carnaval. A UNESCO inscreveu a pollera no patrimônio imaterial em 2022.",
+              "text": "Las Tablas é a capital do carnaval panamenho - todos os anos, em fevereiro ou março, a cidade divide-se em dois campos rivais, Calle Arriba e Calle Abajo, que se enfrentam a golpes de carros alegóricos, fanfarras e rainhas coroadas desde 1906. Fora de temporada, a cidade guarda os traços dessa paixão: as polleras bordadas à mão (cada vestido representa vários meses de trabalho) estão expostas em vitrines nas casas das artesãs, e a rua principal é ladeada de fotos do carnaval. A UNESCO inscreveu a pollera no património imaterial em 2022.",
               "place_id": "",
               "visit_duration_min": 60
             },
@@ -1194,18 +1241,20 @@
               "visit_duration_min": 45
             },
             {
-              "text": "Pedasí é uma vila de pescadores com casas coloniais coloridas - ruas limpas, quiosques de sorvete, cavalos amarrados em frente à igreja. É a cidade natal de Mireya Moscoso, primeira presidente do Panamá (1999-2004), que financiou parques e infraestruturas ali. É também a base ideal para as excursões ao redor. Reserve um tempo para flanar antes do jantar.",
+              "text": "Pedasí é uma vila de pescadores com casas coloniais coloridas - ruas limpas, quiosques de gelados, cavalos amarrados em frente à igreja. É a cidade natal de Mireya Moscoso, primeira presidente do Panamá (1999-2004), que financiou parques e infraestruturas ali. É também a base ideal para as excursões ao redor. Reserve um tempo para flanar antes do jantar.",
               "place_id": "",
               "visit_duration_min": 45
             }
           ],
           "activities": [
             {
-              "text": "Playa Venao, a 34 km a sudoeste de Pedasí, é uma das melhores praias de surfe do Panamá: as ondas se formam nas duas direções e convêm a todos os níveis. Escolas de surfe, pousadas de frente para o mar e um clima boêmio se instalaram ali. Mesmo que você não surfe, a praia é bonita e pouco frequentada durante a semana.",
+              "text": "Playa Venao, a 34 km a sudoeste de Pedasí, é uma das melhores praias de surfe do Panamá: as ondas formam-se nas duas direções e convêm a todos os níveis. Escolas de surfe, pousadas de frente para o mar e um ambiente boémio instalaram-se ali. Mesmo que você não surfe, a praia é bonita e pouco frequentada durante a semana.",
               "place_id": "",
               "activity_duration_min": 180
             }
-          ]
+          ],
+          "stay_at": "PA::pedasi",
+          "stay_nights": 1
         },
         {
           "day": 8,
@@ -1233,42 +1282,44 @@
               "visit_duration_min": 180
             },
             {
-              "text": "O Parque Nacional Sarigua, a uma hora de carro ao norte de Pedasí, sempre surpreende: é uma paisagem quase desértica num Panamá que imaginamos inteiramente tropical. O desmatamento desde a era colonial transformou essa zona em semideserto. Mas é também o sítio pré-colombiano mais antigo do país - uma ocupação humana que remonta a 11.000 anos foi atestada ali. Vista impressionante de uma paisagem que vai contra tudo o que você terá visto até então.",
+              "text": "O Parque Nacional Sarigua, perto de Parita, ao norte de Chitré, sempre surpreende: é uma paisagem quase desértica num Panamá que se imagina inteiramente tropical. Conte com uma ida e volta no mesmo dia a partir de Pedasí. A desflorestação desde a era colonial transformou esta área em semideserto. Mas é também um sítio pré-colombiano - ali foi comprovada uma ocupação humana de 11.000 anos. Vista deslumbrante sobre uma paisagem que contrasta com tudo o que você terá visto até então.",
               "place_id": "",
               "visit_duration_min": 60
             }
           ],
           "activities": [
             {
-              "text": "Snorkeling em Isla Iguana no recife de corais. A água é clara e pouco profunda no norte da ilha, perfeita para iniciantes. Providencie seu equipamento em Pedasí - há locadoras que oferecem na cidade. O acesso pode estar fechado por mau tempo entre janeiro e março.",
+              "text": "Snorkeling em Isla Iguana no recife de corais. A água é clara e pouco profunda no norte da ilha, perfeita para iniciantes. Providencie o seu equipamento em Pedasí - há postos de aluguer na cidade. O acesso pode estar fechado por mau tempo entre janeiro e março.",
               "place_id": "",
               "activity_duration_min": 120
             },
             {
-              "text": "Se você viaja entre julho e novembro, a Isla Cañas (1h30 de estrada ao sul) é um dos principais sítios de desova de tartarugas marinhas do Pacífico panamenho - cinco espécies nidificam ali. Guias comunitários organizam passeios noturnos com luz vermelha para não perturbar as tartarugas. Reserve na véspera.",
+              "text": "Se você viajar entre julho e novembro, a Isla Cañas (1h30 de estrada rumo ao sudoeste até Puerto Cañas, depois uns dez minutos de barco pelo manguezal) é um dos principais locais de desova de tartarugas marinhas do Pacífico panamenho - cinco espécies nidificam ali. Guias comunitários organizam passeios noturnos com luz vermelha para não perturbar as tartarugas. Reserve na véspera.",
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
-                "duration": "~3h (noite)",
-                "booking": "Reserva obrigatória junto aos guias locais",
-                "season": "julho-novembro"
+                "duração": "~3h (noite)",
+                "reserva": "Reserva obrigatória junto aos guias locais",
+                "época": "julho-novembro"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 250,
-            "drive_min": 300,
+            "distance_km": 207,
+            "drive_min": 236,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "PA::pedasi",
+          "stay_nights": 1
         },
         {
           "day": 9,
           "slice": 1,
           "region_code": "PA-9",
           "suggested_days": 1,
-          "rating": 3.9,
+          "rating": 6.7,
           "night": {
             "place_id": "PA::santa-fe",
             "coords": [
@@ -1283,12 +1334,12 @@
           },
           "visits": [
             {
-              "text": "A estrada Pedasí-Santa Fé leva 5h via Santiago - uma travessia da Panamericana e depois uma subida pelas colinas de Veraguas até 500 metros de altitude. Santa Fé foi fundada em 1557 pelo capitão Francisco Vásquez para apoiar as minas de ouro da costa. Hoje é um fim de mundo apaziguado: algumas centenas de habitantes, fazendas de café nas colinas, o Rio Santa María - terceiro rio do país - que atravessa a vila. Depois de Santiago, a estrada é boa até a chegada. Reserve um tempo em Santiago para abastecer e fazer compras.",
+              "text": "O trajeto Pedasí-Santa Fé leva 5h via Santiago - um trecho pela Pan-Americana e depois uma subida pelas colinas de Veraguas até 500 metros de altitude. Santa Fé foi fundada em 1557 pelo capitão Francisco Vásquez para apoiar as minas de ouro da costa. Hoje é um recanto tranquilo no fim do mundo: algumas centenas de habitantes, fincas de café nas colinas e o Río Santa María, que atravessa a vila. Depois de Santiago, a estrada é boa até a chegada. Aproveite a parada em Santiago para abastecer e fazer compras.",
               "place_id": "",
               "visit_duration_min": 60
             },
             {
-              "text": "Uma vez instalado, primeiro passeio pela vila de Santa Fé. As fazendas dos arredores cultivam café, cana-de-açúcar, e mais de 1.200 espécies de orquídeas crescem na região - incluindo a Espíritu Santo, flor nacional do Panamá. Produtores locais de mudas vendem plantas. Informe-se sobre as trilhas do dia seguinte junto aos habitantes ou guias locais.",
+              "text": "Uma vez instalado, primeiro passeio pela vila de Santa Fé. As fazendas dos arredores cultivam café, cana-de-açúcar, e mais de 1.200 espécies de orquídeas crescem na região - incluindo a Espíritu Santo, flor nacional do Panamá. Produtores locais de mudas vendem plantas. Informe-se sobre os trilhos do dia seguinte junto aos habitantes ou guias locais.",
               "place_id": "",
               "visit_duration_min": 75
             }
@@ -1299,14 +1350,16 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "PA::santa-fe",
+          "stay_nights": 1
         },
         {
           "day": 10,
           "slice": 1,
           "region_code": "PA-9",
           "suggested_days": 1,
-          "rating": 3.9,
+          "rating": 6.7,
           "night": {
             "place_id": "PA::santa-fe",
             "coords": [
@@ -1321,34 +1374,36 @@
           },
           "visits": [
             {
-              "text": "O parque nacional de Santa Fé protege 72.636 hectares de floresta tropical na cordilheira Central desde 2001. Parta cedo com um guia local - as trilhas são pouco sinalizadas, os rastros na lama são sua melhor bússola. A trilha para as cachoeiras de Alto Piedra (fácil, ~4 km ida e volta) atravessa a floresta tropical úmida e desemboca em piscinas naturais onde nadar é indispensável. Se você quer mais desafio, a trilha para as cachoeiras Las Golondrinas (mais longe e menos frequentada) é considerada por muitos como a mais bonita da região.",
+              "text": "O parque nacional de Santa Fé protege 72.636 hectares de floresta tropical na cordilheira Central desde 2001. Parta cedo com um guia local - os trilhos são pouco sinalizados, os rastros na lama são a sua melhor bússola. O trilho para as cascatas de Alto Piedra (fácil, ~4 km ida e volta) atravessa a floresta tropical húmida e desemboca em piscinas naturais onde nadar é indispensável. Se quiser mais desafio, o trilho para as cascatas Las Golondrinas (mais longe e menos frequentado) é considerado por muitos como o mais bonito da região.",
               "place_id": "",
               "visit_duration_min": 240
             },
             {
-              "text": "Nas colinas ao redor de Santa Fé, famílias da cooperativa cafeeira local recebem visitantes em suas fazendas. Você verá a transformação do café desde o fruto até a xícara, com uma degustação. É um dos cafés de altitude mais desconhecidos do Panamá, e também um dos melhores.",
+              "text": "Nas colinas ao redor de Santa Fé, famílias da cooperativa cafeeira local recebem os visitantes em suas fincas. Você verá a transformação do café da cereja à xícara, com degustação. É um dos cafés de altitude menos conhecidos do Panamá.",
               "place_id": "",
               "visit_duration_min": 90
             }
           ],
           "activities": [
             {
-              "text": "Observação de aves na floresta nublada: o parque de Santa Fé é um paraíso ornitológico com mais de 100 espécies registradas, incluindo quetzais, tucanos, beija-flores e hárpias. Os guias locais conhecem os corredores de passagem. Parta ao amanhecer - é quando as aves estão ativas.",
+              "text": "Observação de aves na floresta nebulosa: o parque de Santa Fé é um paraíso ornitológico com mais de 100 espécies registadas, incluindo quetzais, tucanos, beija-flores e harpias. Os guias locais conhecem os corredores de passagem. Parta ao amanhecer - é quando as aves estão ativas.",
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "duration": "~2h",
-                "booking": "Guia local recomendado"
+                "duração": "~2h",
+                "reserva": "Guia local recomendado"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 245,
-            "drive_min": 240,
+            "distance_km": 299,
+            "drive_min": 328,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "PA::santa-fe",
+          "stay_nights": 1
         },
         {
           "day": 11,
@@ -1370,23 +1425,25 @@
           },
           "visits": [
             {
-              "text": "A estrada Santa Fé-Cidade do Panamá leva 4h via Santiago. Parta o mais cedo possível pela manhã para ter a tarde livre na capital. Se o ferry para as Pérolas partir na manhã seguinte (o que é frequentemente o caso), aproveite a tarde para recuperar seu alojamento e descansar.",
+              "text": "A estrada Santa Fé-Panama City leva 4h via Santiago. Parta o mais cedo possível pela manhã para ter a tarde livre na capital. Se o ferry para as Perlas partir na manhã seguinte (o que é frequentemente o caso), aproveite a tarde para recuperar o seu alojamento e descansar.",
               "place_id": "",
               "visit_duration_min": 30
             }
           ],
           "activities": [
             {
-              "text": "Excursão de ferry para o arquipélago das Pérolas desde a Flamenco Marina no Amador Causeway - se os horários do dia permitirem. A travessia leva 1h30 de catamarã até Contadora ou Saboga. O arquipélago conta com mais de 200 ilhas e ilhéus: leva seu nome da exploração de pérolas naturais pelos ameríndios, que os espanhóis descobriram já no século XVI. Antes de 1530, a produção anual atingia 800.000 piastras. Três temporadas do Survivor americano foram filmadas ali. Se a excursão não acontecer hoje, será amanhã (D12).",
+              "text": "Excursão de ferry para o arquipélago das Perlas desde a Flamenco Marina no Amador Causeway - se os horários do dia permitirem. A travessia leva 1h30 de catamarã até Contadora ou Saboga. O arquipélago conta com mais de 200 ilhas e ilhéus: leva o seu nome da exploração de pérolas naturais pelos ameríndios, que os espanhóis descobriram já no século XVI. Antes de 1530, a produção anual atingia 800.000 piastras. Três temporadas do Survivor americano foram filmadas ali. Se a excursão não acontecer hoje, será amanhã (D12).",
               "place_id": "",
               "activity_duration_min": 480,
               "practical_info": {
-                "duration": "Dia completo",
-                "booking": "Reserva obrigatória junto às companhias de ferry no Amador Causeway",
-                "note": "Verifique os horários - sem serviço em certos dias da semana"
+                "duração": "Dia completo",
+                "reserva": "Reserva obrigatória junto às companhias de ferry no Amador Causeway",
+                "nota": "Verifique os horários - sem serviço em certos dias da semana"
               }
             }
-          ]
+          ],
+          "stay_at": "PA::panama-city",
+          "stay_nights": 1
         },
         {
           "day": 12,
@@ -1410,7 +1467,7 @@
           },
           "visits": [
             {
-              "text": "Se a excursão às Pérolas não aconteceu na véspera, é agora. Desde a Flamenco Marina no Amador Causeway, o ferry leva 1h30 para alcançar Contadora ou a escala de Saboga. Contadora (1,4 km²) é a mais turística das ilhas - praias de areia branca, snorkeling em recifes intactos, dolce far niente. Saboga, primeira escala do ferry, é mais autêntica: os habitantes vivem da pesca e a vila é pouco visitada. Entre julho e setembro, você pode avistar baleias jubarte. Se você já fez as Pérolas na véspera, dia livre na Cidade do Panamá.",
+              "text": "Se a excursão às Perlas não aconteceu na véspera, é agora. Desde a Flamenco Marina no Amador Causeway, o ferry leva 1h30 para alcançar Contadora ou a escala de Saboga. Contadora (1,4 km²) é a mais turística das ilhas - praias de areia branca, snorkeling em recifes intactos, farniente. Saboga, primeira escala do ferry, é mais autêntica: os habitantes vivem da pesca e a vila é pouco visitada. Entre julho e setembro, você pode avistar baleias jubarte. Se você já fez as Perlas na véspera, dia livre na Cidade do Panamá.",
               "place_id": "",
               "visit_duration_min": 360
             },
@@ -1426,7 +1483,9 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "PA::panama-city",
+          "stay_nights": 1
         }
       ],
       "segments": [
@@ -1503,14 +1562,16 @@
         ]
       },
       "seo": {
-        "h1_title": "Panamá Fora dos Roteiros: Caribe, Azuero e Ilhas do Pacífico",
+        "h1_title": "Roteiro Panamá 13 dias fora das rotas: Portobelo, Azuero",
         "intro_paragraph": "Descubra um Panamá que os circuitos clássicos ignoram: o canal visto pelo lado atlântico, as fortalezas piratas de Portobelo classificadas pela UNESCO desde 1980, a península de Azuero e suas tradições folclóricas seculares (polleras, carnaval de Las Tablas), depois a vila de montanha esquecida de Santa Fé antes de terminar no arquipélago das Pérolas, essas 200 ilhas do Pacífico que os conquistadores espanhóis exploraram por suas pérolas no século XVI. Pelo caminho, uma piroga leva você até os Emberá no Rio Chagres e as ruínas milenares de El Caño revelam os ourives pré-colombianos de Coclé.",
-        "seo_hook": "Fortalezas de Portobelo, aldeias Emberá, folclore de Azuero, cachoeiras de Santa Fé e arquipélago das Pérolas: Panamá autêntico fora das rotas.",
+        "seo_hook": "Panamá fora das rotas em 13 dias: os fortes de Portobelo, uma aldeia emberá no Chagres, o folclore de Azuero, Santa Fé e El Caño.",
         "featured_list": [
-          "Portobelo: fortalezas espanholas do século XVII classificadas pela UNESCO, lugar emblemático da pirataria do Caribe",
-          "El Caño: necrópole pré-colombiana dos séculos VIII-XI com sepulturas de elite em ouro",
-          "Pedasí & Isla Iguana: reserva natural marinha, surfe de Playa Venao e desova de tartarugas",
-          "Las Pérolas: arquipélago de mais de 200 ilhas do Pacífico, antiga fonte de pérolas espanholas"
+          "Portobelo: as fortalezas espanholas são patrimônio da UNESCO desde 1980",
+          "Río Chagres: uma piroga sobe o rio até a aldeia emberá",
+          "El Caño: necrópole pré-colombiana com tumbas de chefes escavadas no local",
+          "Isla Iguana: a reserva de 53 hectares abriga o maior recife do golfo",
+          "Santa Fé: o parque nacional protege 72 636 hectares de floresta tropical",
+          "Las Perlas: o catamarã do Amador Causeway chega a Contadora em 1h30"
         ],
         "places_taglines": {
           "PA::panama-city": "Onde o Biomuseo de Gehry se ergue sobre as águas do Pacífico",
@@ -1550,7 +1611,7 @@
           "Portobelo: fortalezas classificadas pela UNESCO em 1980, teatro dos ataques de Francis Drake (morto aqui em 1596) e Henry Morgan",
           "Emberá Chagres: piroga no rio que alimenta o canal do Panamá, recepção com música e artesanato em marfim vegetal",
           "El Caño: necrópole pré-colombiana séculos VIII-XI, escavações em curso pela Fundação El Caño - National Geographic fala dela como uma das mais importantes descobertas das Américas",
-          "Las Pérolas: mais de 200 ilhas do Pacífico, baleias jubarte julho-setembro, exploradas por suas pérolas até 1530"
+          "Las Perlas: mais de 200 ilhas do Pacífico, baleias jubarte julho-setembro, exploradas pelas suas pérolas até 1530"
         ]
       }
     }

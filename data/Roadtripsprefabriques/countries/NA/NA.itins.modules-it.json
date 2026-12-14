@@ -11,7 +11,7 @@
       "source_url": "",
       "dept_code": "KH",
       "dept_name": "Khomas",
-      "title": "Namibia in 4x4 con Tenda da Tetto: Itinerario Completo di 16 Giorni",
+      "title": "Namibia in 4x4 con Tenda da Tetto: Deserti e Safari - 16 Giorni",
       "subtitle": "Dalle dune di Sossusvlei ai safari di Etosha, l'avventura in famiglia nel cuore del deserto",
       "notes": "",
       "climate": "Periodo migliore: maggio-ottobre (stagione secca), temperature diurne 15-25°C, notturne 0-10°C. Evitate dicembre-marzo: caldo estremo nei deserti (40°C+), piogge occasionali, strade talvolta impraticabili. Portate vestiti caldi per le notti fredde, anche d'estate.",
@@ -36,7 +36,7 @@
           "slice": 1,
           "region_code": "NA-KH",
           "suggested_days": 1.5,
-          "rating": 6.3,
+          "rating": 6.8,
           "night": {
             "place_id": "NA::windhoek",
             "coords": [
@@ -92,10 +92,10 @@
               "activity_duration_min": 120,
               "practical_info": {
                 "providers": "Asco Car Hire (rinomato), African Car Hire (buon rapporto qualità-prezzo), Britz (flotta recente)",
-                "vehicle": "Toyota Hilux doppia cabina con tenda da tetto 4 posti",
-                "equipment": "Cucina completa, frigo 12V, 60L acqua, 140L gasolio, sedie, tavolo, gas",
+                "veicolo": "Toyota Hilux doppia cabina con tenda da tetto 4 posti",
+                "attrezzatura": "Cucina completa, frigo 12V, 60L acqua, 140L gasolio, sedie, tavolo, gas",
                 "deposit": "Cauzione ~20 000 NAD su carta bancaria",
-                "tip": "Prenotare 6 mesi in anticipo per agosto (alta stagione)"
+                "consiglio": "Prenotare 6 mesi in anticipo per agosto (alta stagione)"
               }
             },
             {
@@ -109,11 +109,11 @@
               "practical_info": {
                 "supermarkets": "Checkers (Maerua Mall), Pick n Pay (Grove Mall), Spar",
                 "essentials": "Acqua 5L/pers/giorno, conserve, pasta, pane, biltong, legna, carbone, borsa frigo",
-                "tip": "Ultimo grande rifornimento possibile - i negozi nella savana sono molto limitati"
+                "consiglio": "Ultimo grande rifornimento possibile - i negozi nella savana sono molto limitati"
               }
             },
             {
-              "text": "Campeggio vicino all'aeroporto in caso di arrivo tardivo. La riserva di Daan Viljoen a 25 km offre un primo contatto con la fauna namibiana: orice, giraffe, zebre. Piazzole ombreggiate con servizi igienici, ideale per una notte di recupero dopo il volo.",
+              "text": "Campeggio alle porte di Windhoek in caso di arrivo in tarda serata. La riserva di Daan Viljoen, a 25 km, a ovest della città e dal lato opposto rispetto all'aeroporto internazionale, offre un primo contatto con la fauna namibiana: orici, giraffe, zebre. Piazzole ombreggiate con servizi igienici, ideali per una notte di recupero dopo il volo.",
               "place_id": "NA::daan-viljoen",
               "coords": [
                 -22.5167,
@@ -121,27 +121,29 @@
               ],
               "activity_duration_min": 60,
               "practical_info": {
-                "distance": "25 km da Windhoek",
-                "type": "Riserva NWR",
-                "facilities": "Campeggio, chalet, piscina, escursioni",
-                "wildlife": "Orice, giraffe, zebre, 200+ specie di uccelli"
+                "distanza": "25 km da Windhoek",
+                "tipo": "Riserva NWR",
+                "servizi": "Campeggio, chalet, piscina, escursioni",
+                "fauna": "Orice, giraffe, zebre, 200+ specie di uccelli"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 270,
-            "drive_min": 210,
+            "distance_km": 271,
+            "drive_min": 180,
             "transport_mode": "car",
-            "road_type": "Asfalto poi sterrato",
-            "method": "heuristic"
-          }
+            "road_type": "Asfalto, poi pista sterrata",
+            "method": "osrm"
+          },
+          "stay_at": "NA::windhoek",
+          "stay_nights": 1
         },
         {
           "day": 2,
           "slice": 1,
           "region_code": "NA-HA",
           "suggested_days": 0.2,
-          "rating": 3.9,
+          "rating": 6.4,
           "night": {
             "place_id": "NA::mariental",
             "coords": [
@@ -166,7 +168,7 @@
               "visit_duration_min": 120
             },
             {
-              "text": "Scrutate i predatori in agguato. Leoni dalla criniera nera, ghepardi e leopardi cacciano in queste distese dove orici e springbok costituiscono le loro prede preferite.",
+              "text": "Osservate la fauna delle dune. Orici, springbok e struzzi percorrono queste distese, mentre sciacalli e otocioni cacciano al crepuscolo.",
               "place_id": "NA::kalahari",
               "coords": [
                 -24.5,
@@ -221,26 +223,28 @@
               ],
               "activity_duration_min": 60,
               "practical_info": {
-                "temperature": "Giornate 20-25°C, notti che possono scendere sotto i 5°C",
-                "clothing": "Pile, berretto e guanti per la sera",
-                "tip": "Fuoco da campo indispensabile per le serate"
+                "temperatura": "Giornate 20-25°C, notti che possono scendere sotto i 5°C",
+                "abbigliamento": "Pile, berretto e guanti per la sera",
+                "consiglio": "Fuoco da campo indispensabile per le serate"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 400,
-            "drive_min": 300,
+            "distance_km": 331,
+            "drive_min": 243,
             "transport_mode": "car",
             "road_type": "Strade sterrate ben tenute",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "NA::mariental",
+          "stay_nights": 1
         },
         {
           "day": 3,
           "slice": 1,
           "region_code": "NA-KA",
           "suggested_days": 0.2,
-          "rating": 5,
+          "rating": 7.1,
           "night": {
             "place_id": "NA::aus",
             "coords": [
@@ -293,9 +297,9 @@
               ],
               "activity_duration_min": 120,
               "practical_info": {
-                "best_time": "Alba",
-                "frequency": "I cavalli vengono ogni 2-3 giorni",
-                "tip": "Rifugio coperto sul posto, restare in silenzio"
+                "momento migliore": "Alba",
+                "frequenza": "I cavalli vengono ogni 2-3 giorni",
+                "consiglio": "Rifugio coperto sul posto, restare in silenzio"
               }
             },
             {
@@ -307,9 +311,9 @@
               ],
               "activity_duration_min": 240,
               "practical_info": {
-                "distance": "120 km andata da Aus",
+                "distanza": "120 km andata da Aus",
                 "visit": "Visita guidata obbligatoria a Kolmanskop",
-                "note": "Opzione se avete tempo - aggiunge mezza giornata"
+                "nota": "Opzione se avete tempo - aggiunge mezza giornata"
               }
             },
             {
@@ -323,19 +327,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 340,
-            "drive_min": 270,
+            "distance_km": 344,
+            "drive_min": 330,
             "transport_mode": "car",
-            "road_type": "Sterrato poi asfalto",
-            "method": "heuristic"
-          }
+            "road_type": "Pista sterrata, poi asfalto",
+            "method": "corrige-audit"
+          },
+          "stay_at": "NA::aus",
+          "stay_nights": 1
         },
         {
           "day": 4,
           "slice": 1,
           "region_code": "NA-HA",
           "suggested_days": 1,
-          "rating": 8.4,
+          "rating": 8.7,
           "night": {
             "place_id": "NA::sesriem",
             "coords": [
@@ -362,7 +368,7 @@
               "visit_duration_min": 45
             },
             {
-              "text": "Scendete sul fondo del canyon attraverso il sentiero attrezzato. È l'unico punto d'acqua permanente della regione: una piscina naturale dove si abbeverano gli animali del deserto.",
+              "text": "Scendete sul fondo del canyon lungo il sentiero attrezzato. Dopo le piogge vi si formano pozze d'acqua che attirano gli animali del deserto.",
               "place_id": "NA::sesriem-canyon",
               "coords": [
                 -24.5081,
@@ -382,7 +388,7 @@
           ],
           "activities": [
             {
-              "text": "Fate il pieno a Solitaire. Questa stazione di servizio mitica persa nel deserto possiede una panetteria rinomata per la sua torta di mele. Le carcasse di auto arrugginite sotto gli alberi faretra offrono foto memorabili.",
+              "text": "Fate il pieno a Solitaire, a circa 83 km a nord di Sesriem, 1 ora di strada. Questa mitica stazione di servizio sperduta nel deserto ha una panetteria famosa per la sua torta di mele. Le carcasse di auto arrugginite sotto gli alberi faretra regalano foto memorabili.",
               "place_id": "NA::solitaire",
               "coords": [
                 -23.8928,
@@ -391,7 +397,7 @@
               "activity_duration_min": 45,
               "practical_info": {
                 "services": "Carburante, panetteria, caffè, servizi igienici",
-                "specialty": "Apfelstrudel leggendario",
+                "specialità": "Apfelstrudel leggendario",
                 "photo_spot": "Carcasse di auto d'epoca sotto alberi faretra"
               }
             },
@@ -404,13 +410,13 @@
               ],
               "activity_duration_min": 20,
               "practical_info": {
-                "entry_fee": "~150 NAD/adulto, ~50 NAD/veicolo",
+                "tariffa": "~150 NAD/adulto, ~50 NAD/veicolo",
                 "validity": "24h - entrate/uscite illimitate",
-                "important": "Acquistare il giorno prima per entrare all'alba!"
+                "avvertenza": "Acquistare il giorno prima per entrare all'alba!"
               }
             },
             {
-              "text": "Campeggio a Sesriem. Il campo NWR all'interno del parco permette di accedere alle dune un'ora prima dell'alba - unico modo per essere in cima a Big Daddy all'aurora. Bar, piscina, stazione di servizio sul posto.",
+              "text": "Campeggio a Sesriem. Il campo NWR all'interno del parco consente di accedere alle dune un'ora prima dell'alba, per essere sulla Dune 45 alle prime luci. Bar, piscina e distributore di carburante sul posto.",
               "place_id": "NA::sesriem",
               "coords": [
                 -24.4833,
@@ -420,8 +426,8 @@
               "practical_info": {
                 "camp_type": "NWR Sesriem Camp (dentro il parco)",
                 "advantage": "Unico modo per accedere alle dune PRIMA dell'alba",
-                "facilities": "Bar, ristorante, piscina, stazione di servizio, negozio",
-                "alternative": "Sesriem Oshana Campsite (più comfort, bagni privati)"
+                "servizi": "Bar, ristorante, piscina, stazione di servizio, negozio",
+                "alternativa": "Sesriem Oshana Campsite (più comfort, bagni privati)"
               }
             }
           ],
@@ -431,14 +437,16 @@
             "transport_mode": "car",
             "road_type": "Asfalto 60 km poi sabbia 5 km",
             "method": "heuristic"
-          }
+          },
+          "stay_at": "NA::sesriem",
+          "stay_nights": 2
         },
         {
           "day": 5,
           "slice": 1,
           "region_code": "NA-HA",
           "suggested_days": 1,
-          "rating": 8.4,
+          "rating": 8.7,
           "night": {
             "place_id": "NA::sesriem",
             "coords": [
@@ -503,9 +511,9 @@
               "activity_duration_min": 60,
               "practical_info": {
                 "gate": "Desert Gate apre 1h prima dell'alba",
-                "road": "60 km asfalto + 6 km sabbia profonda",
+                "strada": "60 km asfalto + 6 km sabbia profonda",
                 "shuttle": "Navetta 200 NAD/adulto, 100 NAD/bambino",
-                "warning": "Ultimi 6 km solo in 4x4 - auto regolarmente insabbiate"
+                "avvertenza": "Ultimi 6 km solo in 4x4 - auto regolarmente insabbiate"
               }
             },
             {
@@ -526,13 +534,13 @@
               ],
               "activity_duration_min": 45,
               "practical_info": {
-                "water": "MINIMO 2L a persona",
+                "acqua": "MINIMO 2L a persona",
                 "food": "Nessun rifornimento nel parco",
                 "shade": "Molto rara - cappello e crema solare indispensabili"
               }
             },
             {
-              "text": "Ritorno al campo per il caldo di mezzogiorno. Approfittate della piscina del campo NWR prima di riuscire nel tardo pomeriggio per la Dune 45 al tramonto.",
+              "text": "Ritorno al campo per il caldo di mezzogiorno. Approfittate della piscina del campo NWR prima di uscire di nuovo nel tardo pomeriggio per la Dune 45 al tramonto.",
               "place_id": "NA::sesriem",
               "coords": [
                 -24.4833,
@@ -542,19 +550,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 350,
-            "drive_min": 300,
+            "distance_km": 343,
+            "drive_min": 255,
             "transport_mode": "car",
             "road_type": "Asfalto via Solitaire e Walvis Bay",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "NA::sesriem",
+          "stay_nights": 1
         },
         {
           "day": 6,
           "slice": 1,
           "region_code": "NA-ER",
           "suggested_days": 1,
-          "rating": 7,
+          "rating": 7.6,
           "night": {
             "place_id": "NA::swakopmund",
             "coords": [
@@ -610,7 +620,7 @@
               "activity_duration_min": 30
             },
             {
-              "text": "Rifornimento completo a Walvis Bay. Fate il pieno di carburante E di spesa fresca - è la vostra ultima occasione prima delle zone isolate del nord. Supermercati ben forniti.",
+              "text": "Rifornimento completo a Walvis Bay. Fate il pieno di carburante E di spesa fresca prima delle zone isolate del nord. Supermercati ben forniti.",
               "place_id": "NA::walvis-bay",
               "coords": [
                 -22.9575,
@@ -619,8 +629,8 @@
               "activity_duration_min": 60,
               "practical_info": {
                 "services": "Carburante, supermercati, banche, ATM",
-                "important": "Ultimo rifornimento importante prima del Damaraland e Etosha",
-                "tip": "Acquistare provviste fresche per i giorni seguenti"
+                "avvertenza": "Ultimo rifornimento importante prima del Damaraland e Etosha",
+                "consiglio": "Acquistare provviste fresche per i giorni seguenti"
               }
             },
             {
@@ -632,14 +642,16 @@
               ],
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "NA::swakopmund",
+          "stay_nights": 1
         },
         {
           "day": 7,
           "slice": 1,
           "region_code": "NA-ER",
           "suggested_days": 1,
-          "rating": 7,
+          "rating": 7.6,
           "night": {
             "place_id": "NA::swakopmund",
             "coords": [
@@ -657,7 +669,7 @@
           },
           "visits": [
             {
-              "text": "Il National Marine Aquarium immerge i visitatori nell'Atlantico namibiano. Un tunnel di vetro attraversa la vasca principale dove scivolano squali e razze sopra le vostre teste.",
+              "text": "Il National Marine Aquarium è chiuso per lavori dalla fine del 2023. A due passi, il pontile di Swakopmund si protende nell'Atlantico: camminate fino alla sua estremità per vedere le onde infrangersi sui piloni e la città stagliarsi tra l'oceano e le dune.",
               "place_id": "NA::swakopmund-aquarium",
               "coords": [
                 -22.6819,
@@ -695,7 +707,7 @@
               "activity_duration_min": 180,
               "practical_info": {
                 "types": "In piedi (tecnico) o sdraiati (velocità)",
-                "age": "Accessibile dagli 8 anni",
+                "età": "Accessibile dagli 8 anni",
                 "included": "Trasporto, attrezzatura, istruzione"
               }
             },
@@ -708,12 +720,12 @@
               ],
               "activity_duration_min": 150,
               "practical_info": {
-                "age": "Dai 12 anni (passeggero) o 16 anni (conducente)",
-                "duration": "2-3h secondo circuito"
+                "età": "Dai 12 anni (passeggero) o 16 anni (conducente)",
+                "durata": "2-3h secondo circuito"
               }
             },
             {
-              "text": "Kayak con le otarie a Walvis Bay. Paggiate nella laguna tra le colonie di otarie curiose che vengono a giocare attorno ai kayak. Delfini, pellicani e fenicotteri completano il quadro.",
+              "text": "Kayak con le otarie a Walvis Bay. Pagaiate nella laguna tra le colonie di otarie curiose che vengono a giocare attorno ai kayak. Delfini, pellicani e fenicotteri completano il quadro.",
               "place_id": "NA::walvis-bay-lagoon",
               "coords": [
                 -22.94,
@@ -721,9 +733,9 @@
               ],
               "activity_duration_min": 180,
               "practical_info": {
-                "best_time": "Mattina (mare più calmo)",
-                "wildlife": "Otarie, delfini, pellicani, fenicotteri",
-                "level": "Principiante accettato"
+                "momento migliore": "Mattina (mare più calmo)",
+                "fauna": "Otarie, delfini, pellicani, fenicotteri",
+                "livello": "Principiante accettato"
               }
             },
             {
@@ -735,9 +747,9 @@
               ],
               "activity_duration_min": 240,
               "practical_info": {
-                "duration": "Mezza giornata (mattina o pomeriggio)",
+                "durata": "Mezza giornata (mattina o pomeriggio)",
                 "highlights": "Geco Palmato, ragno White Lady, vipera sidewinder, lucertola tuffatrice, camaleonte",
-                "tip": "Affascinante per capire l'adattamento al deserto"
+                "consiglio": "Affascinante per capire l'adattamento al deserto"
               }
             },
             {
@@ -750,7 +762,7 @@
               "activity_duration_min": 210
             },
             {
-              "text": "Escursione a Sandwich Harbour. Le dune più alte del mondo si tuffano direttamente nell'Atlantico. Accessibile solo in 4x4 con guida, secondo le maree. Paesaggio irreale garantito.",
+              "text": "Escursione a Sandwich Harbour. Alte dune si tuffano direttamente nell'Atlantico. Accessibile solo in 4x4 con guida, a seconda delle maree. Paesaggio irreale garantito.",
               "place_id": "NA::sandwich-harbour",
               "coords": [
                 -23.35,
@@ -758,26 +770,28 @@
               ],
               "activity_duration_min": 300,
               "practical_info": {
-                "access": "4x4 con guida obbligatoria (maree)",
-                "duration": "Giornata intera",
-                "highlight": "Dune che si tuffano nell'oceano - paesaggio unico al mondo"
+                "accesso": "4x4 con guida obbligatoria (maree)",
+                "durata": "Giornata intera",
+                "punto forte": "Dune che si tuffano nell'oceano - paesaggio unico al mondo"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 200,
-            "drive_min": 180,
+            "distance_km": 158,
+            "drive_min": 147,
             "transport_mode": "car",
-            "road_type": "Asfalto poi sterrato",
-            "method": "heuristic"
-          }
+            "road_type": "Asfalto, poi pista sterrata",
+            "method": "osrm"
+          },
+          "stay_at": "NA::swakopmund",
+          "stay_nights": 1
         },
         {
           "day": 8,
           "slice": 1,
           "region_code": "NA-KU",
           "suggested_days": 0.5,
-          "rating": 7.1,
+          "rating": 7.5,
           "night": {
             "place_id": "NA::spitzkoppe",
             "coords": [
@@ -794,7 +808,7 @@
           },
           "visits": [
             {
-              "text": "Cape Cross ospita la più grande colonia di otarie orsine al mondo. Più di 100 000 mammiferi marini si ammassano su questa spiaggia battuta dai venti, in un concerto assordante di latrati e un odore indimenticabile.",
+              "text": "Cape Cross ospita una delle più grandi colonie di otarie orsine del Capo. Oltre 100.000 mammiferi marini si ammassano su questa spiaggia battuta dai venti, in un concerto assordante di latrati e un odore indimenticabile.",
               "place_id": "NA::cape-cross",
               "coords": [
                 -21.7833,
@@ -832,7 +846,7 @@
           ],
           "activities": [
             {
-              "text": "Osservate le otarie di Cape Cross all'alba. Le femmine allattano i piccoli mentre i maschi pattugliano il loro territorio. In novembre-dicembre, la stagione delle nascite trasforma la colonia in un asilo nido gigante. Prevedete vestiti caldi (vento atlantico gelido) e accettate l'odore potente - fa parte dell'esperienza!",
+              "text": "Osservate le otarie di Cape Cross in mattinata, lungo la strada da Swakopmund: Spitzkoppe si trova poi a più di due ore di pista. Le femmine allattano i piccoli mentre i maschi pattugliano il loro territorio. A novembre-dicembre, la stagione delle nascite trasforma la colonia in una nursery gigante. Portate abiti caldi (vento atlantico gelido) e accettate l'odore intenso – fa parte dell'esperienza!",
               "place_id": "NA::cape-cross",
               "coords": [
                 -21.7833,
@@ -840,10 +854,10 @@
               ],
               "activity_duration_min": 60,
               "practical_info": {
-                "opening_hours": "Alba - 17h",
-                "entry_fee": "~80 NAD/adulto",
-                "best_season": "Nov-Dic per le nascite",
-                "tips": "Vestiti caldi, binocolo, accettare l'odore!"
+                "orari": "Alba - 17h",
+                "tariffa": "~80 NAD/adulto",
+                "stagione migliore": "Nov-Dic per le nascite",
+                "consiglio": "Vestiti caldi, binocolo, accettare l'odore!"
               }
             },
             {
@@ -866,9 +880,9 @@
               "practical_info": {
                 "camp_type": "Campo comunitario rustico",
                 "best_spots": "Piazzole 8, 9, 10 (tra 3 montagne, meno passaggio)",
-                "facilities": "Servizi igienici a secco, docce calde alla reception, niente elettricità",
-                "booking": "Primo arrivato primo servito - arrivare prima di mezzogiorno!",
-                "tip": "Portare carta igienica, provviste complete"
+                "servizi": "Servizi igienici a secco, docce calde alla reception, niente elettricità",
+                "prenotazione": "Primo arrivato primo servito - arrivare prima di mezzogiorno!",
+                "consiglio": "Portare carta igienica, provviste complete"
               }
             },
             {
@@ -881,24 +895,26 @@
               "activity_duration_min": 120,
               "practical_info": {
                 "best_feature": "Cielo stellato tra i più puri al mondo",
-                "tip": "Treppiede foto per catturare la Via Lattea"
+                "consiglio": "Treppiede foto per catturare la Via Lattea"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 250,
-            "drive_min": 210,
+            "distance_km": 232,
+            "drive_min": 256,
             "transport_mode": "car",
             "road_type": "Strade sterrate",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "NA::spitzkoppe",
+          "stay_nights": 1
         },
         {
           "day": 9,
           "slice": 1,
           "region_code": "NA-KU",
           "suggested_days": 0.3,
-          "rating": 8.8,
+          "rating": 9,
           "night": {
             "place_id": "NA::twyfelfontein",
             "coords": [
@@ -915,7 +931,7 @@
           },
           "visits": [
             {
-              "text": "L'arco naturale di Spitzkoppe incornicia l'alba come una finestra aperta sull'infinito. Arrampicatevi sulle rocce ancora fresche per raggiungere questo belvedere prima dell'aurora - i colori che infiammano il granito valgono la sveglia mattutina.",
+              "text": "Oggi assistete all'alba a Spitzkoppe prima di prendere la strada verso nord. Lungo il percorso vi fermate al massiccio del Brandberg, poi dormite a Twyfelfontein. L'arco naturale di Spitzkoppe incornicia l'alba come una finestra aperta sull'infinito. Arrampicatevi sulle rocce ancora fresche per raggiungere questo belvedere prima dell'aurora - i colori che infiammano il granito valgono la sveglia mattutina.",
               "place_id": "NA::spitzkoppe-arch",
               "coords": [
                 -21.83,
@@ -924,7 +940,7 @@
               "visit_duration_min": 90
             },
             {
-              "text": "Le pitture rupestri di Spitzkoppe testimoniano la presenza dei San più di 2 000 anni fa. Al sito delle Chain Bushman Paintings, una catena metallica aiuta a salire il pendio roccioso fino al riparo dove cacciatori e animali danzano ancora sulla pietra.",
+              "text": "Le pitture rupestri di Spitzkoppe testimoniano la presenza dei San più di 2.000 anni fa. Al sito delle Chain Bushman Paintings, una catena metallica aiuta a salire il pendio roccioso fino al riparo dove cacciatori e animali danzano ancora sulla pietra.",
               "place_id": "NA::spitzkoppe-paintings",
               "coords": [
                 -21.825,
@@ -933,7 +949,7 @@
               "visit_duration_min": 60
             },
             {
-              "text": "Il massiccio del Brandberg, la montagna più alta della Namibia, custodisce la celebre White Lady. Questa pittura rupestre di 2 000 anni rappresenta in realtà uno sciamano San - né donna, né bianca, ma figura sacra con pigmenti chiari.",
+              "text": "Il massiccio del Brandberg, la montagna più alta della Namibia, custodisce la celebre White Lady. Questa pittura rupestre di 2.000 anni rappresenta in realtà uno sciamano San – né donna, né bianca, ma figura sacra con pigmenti chiari.",
               "place_id": "NA::brandberg",
               "coords": [
                 -21.15,
@@ -961,10 +977,10 @@
               ],
               "activity_duration_min": 120,
               "practical_info": {
-                "difficulty": "Facile a moderata (scrambling)",
-                "best_time": "30 min prima dell'alba",
-                "gear": "Torcia frontale, scarpe chiuse",
-                "tip": "Portare caffè in thermos e colazione"
+                "difficoltà": "Facile a moderata (scrambling)",
+                "momento migliore": "30 min prima dell'alba",
+                "attrezzatura": "Torcia frontale, scarpe chiuse",
+                "consiglio": "Portare caffè in thermos e colazione"
               }
             },
             {
@@ -976,10 +992,10 @@
               ],
               "activity_duration_min": 60,
               "practical_info": {
-                "guide": "Obbligatoria",
-                "hours": "8-18",
+                "guida": "Obbligatoria",
+                "orari": "8-18",
                 "payment": "Mancia in contanti (prevedere 100-200 NAD)",
-                "access": "Arrampicata con catena metallica"
+                "accesso": "Arrampicata con catena metallica"
               }
             },
             {
@@ -992,9 +1008,9 @@
               "activity_duration_min": 150,
               "practical_info": {
                 "walk_duration": "45 min andata",
-                "entry_fee": "~100 NAD/adulto",
-                "warning": "MAI camminare a mezzogiorno - rischio colpo di calore",
-                "water": "MINIMO 2L a persona",
+                "tariffa": "~100 NAD/adulto",
+                "avvertenza": "MAI camminare a mezzogiorno - rischio colpo di calore",
+                "acqua": "MINIMO 2L a persona",
                 "protection": "Pitture dietro grata (vandalismo passato)"
               }
             },
@@ -1008,24 +1024,26 @@
               "activity_duration_min": 60,
               "practical_info": {
                 "camps": "Twyfelfontein Campsite, Aba Huab Camp",
-                "facilities": "Servizi igienici, talvolta piscina e ristorante"
+                "servizi": "Servizi igienici, talvolta piscina e ristorante"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 280,
-            "drive_min": 240,
+            "distance_km": 342,
+            "drive_min": 300,
             "transport_mode": "car",
             "road_type": "Strade sterrate",
-            "method": "heuristic"
-          }
+            "method": "corrige-audit"
+          },
+          "stay_at": "NA::twyfelfontein",
+          "stay_nights": 1
         },
         {
           "day": 10,
           "slice": 1,
           "region_code": "NA-KU",
           "suggested_days": 1,
-          "rating": 6.3,
+          "rating": 8.9,
           "night": {
             "place_id": "NA::okaukuejo",
             "coords": [
@@ -1042,7 +1060,7 @@
           },
           "visits": [
             {
-              "text": "Twyfelfontein ospita la più grande concentrazione di incisioni rupestri d'Africa. Classificato Patrimonio Mondiale dell'UNESCO, questo museo a cielo aperto presenta più di 2 500 figure cesellate nell'arenaria rossa da 2 000 a 6 000 anni fa.",
+              "text": "Stamattina scoprite le incisioni rupestri di Twyfelfontein. Poi un lungo tragitto vi porta a Okaukuejo, nel parco di Etosha, dove dormite. Twyfelfontein ospita una delle più grandi concentrazioni di incisioni rupestri dell'Africa. Patrimonio mondiale dell'UNESCO, questo museo a cielo aperto presenta oltre 2.500 figure scolpite nell'arenaria rossa tra 2.000 e 6.000 anni fa.",
               "place_id": "NA::twyfelfontein",
               "coords": [
                 -20.5926,
@@ -1088,14 +1106,14 @@
               ],
               "activity_duration_min": 90,
               "practical_info": {
-                "guide": "Obbligatoria, inclusa nel prezzo",
-                "duration": "Anello 2 km, ~1h30",
+                "guida": "Obbligatoria, inclusa nel prezzo",
+                "durata": "Anello 2 km, ~1h30",
                 "payment": "SOLO CONTANTI (~100 NAD/adulto)",
-                "tip": "Prelievo contanti al Twyfelfontein Country Lodge nelle vicinanze"
+                "consiglio": "Prelievo contanti al Twyfelfontein Country Lodge nelle vicinanze"
               }
             },
             {
-              "text": "Scrutate gli elefanti del deserto in direzione di Etosha. Questi pachidermi unici al mondo possono sopravvivere 5 giorni senza bere. I loro branchi seguono i fiumi in secca dell'Huab. Guidate lentamente, scrutate le tracce nella sabbia - un incontro magico può avvenire in qualsiasi momento.",
+              "text": "Cercate gli elefanti del deserto lungo la strada per Etosha. Questi pachidermi adattati all'aridità possono sopravvivere 5 giorni senza bere. Le loro mandrie seguono i fiumi in secca dell'Huab. Guidate piano, scrutate le tracce nella sabbia – un incontro magico può avvenire in qualsiasi momento.",
               "place_id": "NA::damaraland",
               "coords": [
                 -20.5,
@@ -1105,7 +1123,7 @@
               "practical_info": {
                 "best_spots": "Letto del fiume Huab, dintorni di Twyfelfontein",
                 "population": "~350 individui (specie minacciata)",
-                "tip": "Mantenere le distanze, mai tagliare la strada a un branco"
+                "consiglio": "Mantenere le distanze, mai tagliare la strada a un branco"
               }
             },
             {
@@ -1117,7 +1135,7 @@
               ],
               "activity_duration_min": 30,
               "practical_info": {
-                "entry_fee": "150 NAD/adulto + 50 NAD/veicolo al giorno",
+                "tariffa": "150 NAD/adulto + 50 NAD/veicolo al giorno",
                 "children": "Gratis sotto i 16 anni",
                 "validity": "24h - entrate/uscite illimitate",
                 "documents": "Passaporto o patente richiesti"
@@ -1133,26 +1151,28 @@
               "activity_duration_min": 180,
               "practical_info": {
                 "camp_type": "NWR (governativo)",
-                "facilities": "Ristorante buffet, bar, piscina, stazione di servizio, negozio",
-                "highlight": "Waterhole illuminato - MIGLIORE di Etosha per osservazione notturna",
-                "tip": "Portare torcia frontale (campo poco illuminato)"
+                "servizi": "Ristorante buffet, bar, piscina, stazione di servizio, negozio",
+                "punto forte": "Waterhole illuminato - MIGLIORE di Etosha per osservazione notturna",
+                "consiglio": "Portare torcia frontale (campo poco illuminato)"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 70,
-            "drive_min": 90,
+            "distance_km": 86,
+            "drive_min": 110,
             "transport_mode": "car",
             "road_type": "Strade sterrate del parco",
-            "method": "heuristic"
-          }
+            "method": "corrige-audit"
+          },
+          "stay_at": "NA::okaukuejo",
+          "stay_nights": 1
         },
         {
           "day": 11,
           "slice": 1,
           "region_code": "NA-ON",
           "suggested_days": 1,
-          "rating": 5.9,
+          "rating": 6.8,
           "night": {
             "place_id": "NA::halali",
             "coords": [
@@ -1168,7 +1188,7 @@
           },
           "visits": [
             {
-              "text": "Il pan di Etosha si estende a perdita d'occhio, vasta distesa di sale bianco accecante sotto il sole. Questa depressione di 5 000 km² si riempie d'acqua nella stagione delle piogge, attirando migliaia di fenicotteri.",
+              "text": "Il pan di Etosha si estende a perdita d'occhio, vasta distesa di sale bianco accecante sotto il sole. Questa depressione di 5.000 km² si riempie d'acqua nella stagione delle piogge, attirando migliaia di fenicotteri.",
               "place_id": "NA::etosha-pan",
               "coords": [
                 -18.8,
@@ -1186,7 +1206,7 @@
               "visit_duration_min": 240
             },
             {
-              "text": "Groot Okevi è tra i migliori spot per osservare i leoni. Questi grandi felini cacciano all'alba attorno al punto d'acqua, approfittando della concentrazione di prede. Arrivate all'apertura dei cancelli per massimizzare le vostre possibilità.",
+              "text": "Groot Okevi è tra i luoghi migliori per osservare i leoni. Questa pozza si trova nell'est del parco, vicino a Namutoni, a più di un'ora di pista da Halali. Questi grandi felini cacciano all'alba intorno alla pozza, approfittando della concentrazione di prede. Arrivate all'apertura dei cancelli per massimizzare le vostre possibilità.",
               "place_id": "NA::groot-okevi",
               "coords": [
                 -19.05,
@@ -1216,7 +1236,7 @@
               "practical_info": {
                 "speed_limit": "60 km/h max (consigliati 40 km/h)",
                 "gates": "Apertura all'alba, chiusura al tramonto RIGOROSA",
-                "fuel": "Stazioni solo a Okaukuejo e Halali",
+                "carburante": "Stazioni solo a Okaukuejo e Halali",
                 "rule": "MAI scendere sotto i 2/3 del serbatoio"
               }
             },
@@ -1244,25 +1264,27 @@
               "activity_duration_min": 60,
               "practical_info": {
                 "camp_type": "NWR (governativo)",
-                "facilities": "Ristorante buffet, bar, piscina, stazione di servizio",
-                "wildlife": "Buono per leopardi, rinoceronti, elefanti"
+                "servizi": "Ristorante buffet, bar, piscina, stazione di servizio",
+                "fauna": "Buono per leopardi, rinoceronti, elefanti"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 75,
-            "drive_min": 90,
+            "distance_km": 69,
+            "drive_min": 87,
             "transport_mode": "car",
             "road_type": "Strade sterrate del parco",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "NA::halali",
+          "stay_nights": 1
         },
         {
           "day": 12,
           "slice": 1,
           "region_code": "NA-ON",
           "suggested_days": 0.5,
-          "rating": 6.6,
+          "rating": 8.8,
           "night": {
             "place_id": "NA::namutoni",
             "coords": [
@@ -1305,7 +1327,7 @@
               "visit_duration_min": 30
             },
             {
-              "text": "La regione di Namutoni è un paradiso per gli ornitologi. Più di 340 specie di uccelli popolano Etosha, dai coracie coda lunga turchese ai segretari serpentari.",
+              "text": "La regione di Namutoni è un paradiso per gli ornitologi. Più di 340 specie di uccelli popolano Etosha, dalle ghiandaie marine dalla coda lunga turchese ai segretari serpentari.",
               "place_id": "NA::namutoni",
               "coords": [
                 -18.8167,
@@ -1324,8 +1346,8 @@
               ],
               "activity_duration_min": 300,
               "practical_info": {
-                "distance": "75 km Halali-Namutoni",
-                "duration": "Contate la giornata intera con le soste",
+                "distanza": "75 km Halali-Namutoni",
+                "durata": "Contate la giornata intera con le soste",
                 "best_spots": "Goas (leopardi), Chudob (elefanti), Klein Namutoni"
               }
             },
@@ -1338,8 +1360,8 @@
               ],
               "activity_duration_min": 60,
               "practical_info": {
-                "best_time": "Mattina fresca o fine pomeriggio",
-                "tip": "Osservare il comportamento delle prede - sentono il predatore prima di voi"
+                "momento migliore": "Mattina fresca o fine pomeriggio",
+                "consiglio": "Osservare il comportamento delle prede - sentono il predatore prima di voi"
               }
             },
             {
@@ -1352,26 +1374,28 @@
               "activity_duration_min": 120,
               "practical_info": {
                 "camp_type": "NWR (governativo)",
-                "facilities": "Ristorante, bar, negozio, stazione di servizio",
+                "servizi": "Ristorante, bar, negozio, stazione di servizio",
                 "style": "Forte coloniale restaurato, il più elegante dei campi NWR",
-                "wildlife": "Eccellente per birdwatching, waterhole con canneti"
+                "fauna": "Eccellente per birdwatching, waterhole con canneti"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 280,
-            "drive_min": 210,
+            "distance_km": 318,
+            "drive_min": 274,
             "transport_mode": "car",
-            "road_type": "Asfalto poi sterrato",
-            "method": "heuristic"
-          }
+            "road_type": "Asfalto, poi pista sterrata",
+            "method": "osrm"
+          },
+          "stay_at": "NA::namutoni",
+          "stay_nights": 1
         },
         {
           "day": 13,
           "slice": 1,
           "region_code": "NA-OD",
           "suggested_days": 1,
-          "rating": 5.8,
+          "rating": 6.9,
           "night": {
             "place_id": "NA::waterberg",
             "coords": [
@@ -1407,7 +1431,7 @@
               "visit_duration_min": 30
             },
             {
-              "text": "Il Waterberg ospita la più alta concentrazione di leopardi di tutta la Namibia. Questi fantasmi maculati cacciano al coperto nei burroni boscosi, raramente visti ma sempre presenti - le loro tracce costellano i sentieri al mattino presto.",
+              "text": "Il Waterberg ospita leopardi. Questi fantasmi maculati cacciano al riparo nei burroni boscosi, raramente avvistati ma sempre presenti – le loro tracce punteggiano i sentieri al mattino presto.",
               "place_id": "NA::waterberg",
               "coords": [
                 -20.4167,
@@ -1416,7 +1440,7 @@
               "visit_duration_min": 30
             },
             {
-              "text": "Gli avvoltoi del Capo hanno stabilito la loro unica colonia riproduttiva namibiana sulle falesie occidentali dell'altopiano. Questi maestosi saprofagi planano sulle correnti termiche, ali immense spiegate.",
+              "text": "Gli avvoltoi del Capo non si riproducono più sulle falesie dell'altopiano, che restano però il regno di numerosi rapaci, tra cui l'aquila di Verreaux. Alzate lo sguardo quando le correnti termiche fanno planare questi grandi uccelli lungo le pareti rosse.",
               "place_id": "NA::waterberg",
               "coords": [
                 -20.4167,
@@ -1436,7 +1460,7 @@
               "activity_duration_min": 45,
               "practical_info": {
                 "services": "Carburante, supermercati, banche, ristoranti",
-                "distance": "68 km dal Waterberg"
+                "distanza": "68 km dal Waterberg"
               }
             },
             {
@@ -1448,10 +1472,10 @@
               ],
               "activity_duration_min": 120,
               "practical_info": {
-                "difficulty": "Moderata",
-                "duration": "45 min salita",
-                "best_time": "Fine pomeriggio per il tramonto",
-                "tip": "Torcia frontale per la discesa"
+                "difficoltà": "Moderata",
+                "durata": "45 min salita",
+                "momento migliore": "Fine pomeriggio per il tramonto",
+                "consiglio": "Torcia frontale per la discesa"
               }
             },
             {
@@ -1463,10 +1487,10 @@
               ],
               "activity_duration_min": 180,
               "practical_info": {
-                "type": "Game drive guidato solo (niente self-drive)",
-                "duration": "~3h",
-                "booking": "Alla reception del campo",
-                "wildlife": "Rinoceronti, eland, giraffe, leopardi (con fortuna)"
+                "tipo": "Game drive guidato solo (niente self-drive)",
+                "durata": "~3h",
+                "prenotazione": "Alla reception del campo",
+                "fauna": "Rinoceronti, eland, giraffe, leopardi (con fortuna)"
               }
             },
             {
@@ -1479,25 +1503,27 @@
               "activity_duration_min": 60,
               "practical_info": {
                 "camp_type": "NWR (governativo)",
-                "facilities": "Ristorante, piscina, partenza sentieri",
-                "alternative": "Waterberg Wilderness (riserva privata vicina) per esperienza più esclusiva"
+                "servizi": "Ristorante, piscina, partenza sentieri",
+                "alternativa": "Waterberg Wilderness (riserva privata vicina) per esperienza più esclusiva"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 280,
-            "drive_min": 210,
+            "distance_km": 294,
+            "drive_min": 216,
             "transport_mode": "car",
             "road_type": "Asfalto B1",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "NA::waterberg",
+          "stay_nights": 1
         },
         {
           "day": 14,
           "slice": 1,
           "region_code": "NA-KH",
           "suggested_days": 1.5,
-          "rating": 6.3,
+          "rating": 6.8,
           "night": {
             "place_id": "NA::windhoek",
             "coords": [
@@ -1533,7 +1559,7 @@
               "visit_duration_min": 30
             },
             {
-              "text": "Windhoek accoglie i viaggiatori esausti con i suoi caffè e ristoranti. La capitale più pulita d'Africa mescola architettura coloniale tedesca e modernità africana in un'atmosfera rilassata.",
+              "text": "Windhoek accoglie i viaggiatori stanchi con i suoi caffè e ristoranti. La capitale unisce architettura coloniale tedesca e modernità africana in un'atmosfera rilassata.",
               "place_id": "NA::windhoek",
               "coords": [
                 -22.5609,
@@ -1552,10 +1578,10 @@
               ],
               "activity_duration_min": 240,
               "practical_info": {
-                "options": "Dassie Loop 10,5 km (4h) o Aloe Circle 3,9 km (1h30)",
-                "difficulty": "Moderata",
-                "best_season": "Maggio-Novembre",
-                "water": "Portare minimo 2L"
+                "opzioni": "Dassie Loop 10,5 km (4h) o Aloe Circle 3,9 km (1h30)",
+                "difficoltà": "Moderata",
+                "stagione migliore": "Maggio-Novembre",
+                "acqua": "Portare minimo 2L"
               }
             },
             {
@@ -1567,9 +1593,9 @@
               ],
               "activity_duration_min": 180,
               "practical_info": {
-                "road": "B1 asfalto eccellente",
-                "duration": "~3h senza soste",
-                "fuel": "Otjiwarongo o Okahandja"
+                "strada": "B1 asfalto eccellente",
+                "durata": "~3h senza soste",
+                "carburante": "Otjiwarongo o Okahandja"
               }
             },
             {
@@ -1592,7 +1618,7 @@
               "practical_info": {
                 "checklist": "Pieno carburante, stato pulizia, verifica pneumatici e attrezzature",
                 "documents": "Contratto, carta bancaria (cauzione)",
-                "tip": "Fotografare il veicolo prima della restituzione"
+                "consiglio": "Fotografare il veicolo prima della restituzione"
               }
             },
             {
@@ -1604,8 +1630,8 @@
               ],
               "activity_duration_min": 60,
               "practical_info": {
-                "airport": "Hosea Kutako International (45 km dal centro)",
-                "options": "Lodge con navetta aeroporto, campeggio Daan Viljoen (25 km)"
+                "aeroporto": "Hosea Kutako International (45 km dal centro)",
+                "opzioni": "Lodge con navetta aeroporto, campeggio Daan Viljoen (25 km)"
               }
             }
           ],
@@ -1615,14 +1641,16 @@
             "transport_mode": "car",
             "road_type": "Asfalto",
             "method": "heuristic"
-          }
+          },
+          "stay_at": "NA::windhoek",
+          "stay_nights": 1
         },
         {
           "day": 15,
           "slice": 1,
           "region_code": "NA-KH",
           "suggested_days": 1.5,
-          "rating": 6.3,
+          "rating": 6.8,
           "night": {
             "place_id": "NA::windhoek",
             "coords": [
@@ -1673,7 +1701,9 @@
               ],
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "NA::windhoek",
+          "stay_nights": 1
         }
       ],
       "segments": [
@@ -1736,16 +1766,16 @@
         "audience": []
       },
       "seo": {
-        "h1_title": "Namibia in 4x4 con Tenda da Tetto: Itinerario Completo di 16 Giorni",
-        "intro_paragraph": "Scoprite la Namibia al volante del vostro 4x4 equipaggiato con tenda da tetto. Dalle dune rosse di Sossusvlei ai safari indimenticabili di Etosha, questo itinerario di 16 giorni vi porta attraverso i paesaggi più spettacolari dell'Africa. Un'avventura perfetta per famiglie in cerca di autenticità e libertà.",
-        "seo_hook": "Namibia in 4x4 con tenda da tetto: 16 giorni da Sossusvlei a Etosha, tra dune giganti, safari autentici e cieli stellati.",
+        "h1_title": "Namibia in 4x4 con tenda da tetto: itinerario di 16 giorni",
+        "intro_paragraph": "Il circuito perfetto in Namibia in 4x4 e campeggio: 16 giorni tra le dune di Sossusvlei, il deserto del Namib, la Skeleton Coast e il parco di Etosha. Un'avventura autentica in totale autonomia.",
+        "seo_hook": "Itinerario di 16 giorni in Namibia in 4x4 con tenda da tetto: da Windhoek a Sossusvlei, Swakopmund, Spitzkoppe ed Etosha, con permessi e campeggi.",
         "featured_list": [
-          "Scalate Big Daddy, una delle dune più alte del mondo, all'alba",
-          "Osservate leoni, rinoceronti ed elefanti ai waterhole di Etosha",
-          "Dormite sotto la Via Lattea a Spitzkoppe",
-          "Scoprite i cavalli selvaggi del Namib a Garub",
-          "Ammirate 2500 incisioni rupestri a Twyfelfontein, Patrimonio UNESCO",
-          "Praticate sandboarding sulle dune di Swakopmund"
+          "Sossusvlei: Big Daddy raggiunge 325 metri, tra le dune più alte del mondo",
+          "Deadvlei: acacie svettano su una distesa di argilla bianca",
+          "Etosha: il waterhole di Okaukuejo si osserva di notte dal campo",
+          "Cape Cross: oltre 100.000 otarie del Capo affollano la costa",
+          "Twyfelfontein: l'incisione del Lion-Man raffigura uno sciamano che si trasforma",
+          "Garub: i cavalli selvaggi del Namib arrivano alla pozza all'alba"
         ],
         "places_taglines": {
           "NA::windhoek": "La capitale namibiana dove inizia e finisce l'avventura",
@@ -1807,7 +1837,7 @@
       "title": "Safari Namibia-Botswana: Sossusvlei, Etosha e delta dell'Okavango - 21 giorni",
       "subtitle": "Questo itinerario è stato creato dall'agenzia Mungo Park, con sede a Ginevra e specializzata in viaggi su misura in Africa. Se desiderate adattarlo alle vostre esigenze, potete contattare Mégane al +41 22 940 22 22 o tramite mungopark.ch/. Il budget da prevedere con l'assistenza dell'agenzia si aggira intorno ai 450 euro a persona a notte; attenzione: il nostro strumento al momento non può tenere conto delle piste sterrate e può far sembrare che ci siano deviazioni inesistenti.",
       "notes": "Self-drive in 4x4. Una parte importante del percorso si svolge su piste sterrate, soprattutto tra Caprivi, Savuti e Moremi. Frontiera Namibia/Botswana a Ngoma Bridge. Il tracciato stradale potrebbe non tenere conto di queste piste",
-      "climate": "Periodo migliore: maggio-ottobre (stagione secca), 20-28°C di giorno, notti fresche (5-15°C). Evitate novembre-marzo: caldo opprimente (35-40°C), piogge torrenziali e maggior rischio malaria. L'Okavango raggiunge il massimo livello giugno-agosto, ideale per osservare la fauna concentrata alle pozze d'acqua.",
+      "climate": "Periodo migliore: da maggio a ottobre (stagione secca), 20–28 °C di giorno, notti fresche (5–15 °C). Evitate il periodo da novembre a marzo: caldo opprimente (35–40 °C), piogge torrenziali e maggior rischio di malaria. L'Okavango raggiunge il livello massimo di piena tra giugno e agosto, periodo ideale per osservare la fauna concentrata presso i punti d'acqua.",
       "specialties": [
         "safari",
         "deserto",
@@ -1834,7 +1864,7 @@
           "slice": 1,
           "region_code": "NA-KH",
           "suggested_days": 1.5,
-          "rating": 6.3,
+          "rating": 6.8,
           "night": {
             "place_id": "NA::windhoek",
             "coords": [
@@ -1848,12 +1878,12 @@
           },
           "visits": [
             {
-              "text": "Atterrate all'aeroporto internazionale di Windhoek nel primo pomeriggio. Dopo le formalità doganali, ritirate il veicolo a noleggio. Il team della compagnia vi spiega i punti essenziali per guidare in Namibia, dopodiché prendete la strada verso il centro città. In una quarantina di minuti raggiungete il cuore di Windhoek.",
+              "text": "Atterrate all'aeroporto internazionale di Windhoek a metà giornata. Dopo le formalità, ritirate il veicolo a noleggio. Il personale della società di autonoleggio vi spiega gli aspetti essenziali della guida in Namibia, dopodiché prendete la strada verso il centro città. In una quarantina di minuti raggiungete il centro di Windhoek.",
               "place_id": "",
               "visit_duration_min": 90
             },
             {
-              "text": "Vi sistemate con calma e avete il resto del pomeriggio a disposizione. A seconda dei vostri desideri, potete rilassarvi nella struttura, passeggiare nei dintorni o prenotare un tavolo in uno dei ristoranti del quartiere.",
+              "text": "Vi sistemate con calma e avete il resto del pomeriggio a disposizione, da trascorrere al vostro ritmo. A seconda delle vostre preferenze, potete restare sul posto, passeggiare nelle immediate vicinanze o prenotare un tavolo in uno dei ristoranti del quartiere.",
               "place_id": "",
               "visit_duration_min": 60
             },
@@ -1865,25 +1895,27 @@
           ],
           "activities": [
             {
-              "text": "La capitale è senza dubbio il posto migliore dove mangiare al ristorante in Namibia. I menù riflettono influenze tedesche, francesi, indiane, cinesi, argentine e persino portoghesi.",
+              "text": "La capitale è senza dubbio il posto migliore dove mangiare al ristorante in Namibia. I menù riflettono influenze tedesche, francesi, indiane, cinesi, argentine o anche portoghesi.",
               "place_id": "",
               "activity_duration_min": 90
             }
           ],
           "to_next_leg": {
-            "distance_km": 320,
-            "drive_min": 330,
+            "distance_km": 341,
+            "drive_min": 300,
             "transport_mode": "car",
-            "road_type": "gravel",
-            "method": "heuristic"
-          }
+            "road_type": "pista sterrata",
+            "method": "corrige-audit"
+          },
+          "stay_at": "NA::windhoek",
+          "stay_nights": 1
         },
         {
           "day": 2,
           "slice": 1,
           "region_code": "NA-HA",
           "suggested_days": 1,
-          "rating": 8.4,
+          "rating": 8.7,
           "night": {
             "place_id": "NA::sesriem",
             "coords": [
@@ -1902,7 +1934,7 @@
               "visit_duration_min": 60
             },
             {
-              "text": "Nel primo o nel tardo pomeriggio arrivate nella regione di Sesriem, porta d'ingresso al Parco Nazionale di Namib-Naukluft.",
+              "text": "All'inizio o a metà del pomeriggio arrivate nella regione di Sesriem, porta d'ingresso al Parco Nazionale di Namib-Naukluft.",
               "place_id": "",
               "visit_duration_min": 30
             }
@@ -1919,38 +1951,40 @@
               "activity_duration_min": 60
             },
             {
-              "text": "Campeggio a Sesriem. Il campo NWR all'interno del parco permette di accedere alle dune un'ora prima dell'alba - l'unico modo per raggiungere la cima di Big Daddy all'alba. Bar, piscina, stazione di servizio in loco.",
+              "text": "Campeggio a Sesriem. Il campeggio NWR all'interno del parco permette di accedere alle dune un'ora prima del sorgere del sole. Bar, piscina e distributore di carburante sul posto.",
               "place_id": "",
               "activity_duration_min": 60
             },
             {
-              "text": "Partite prima dell'alba per Big Daddy. Il Desert Gate apre un'ora prima dell'alba. Percorrete i 60 km di asfalto fino al parcheggio 2WD, poi prendete la navetta per gli ultimi 6 km di sabbia profonda - solo i 4x4 esperti ce la fanno.",
+              "text": "Partite prima dell'alba per Big Daddy. La Desert Gate apre un'ora prima del sorgere del sole. Percorrete i 60 km di strada asfaltata fino al parcheggio 2WD, poi prendete la navetta per gli ultimi 6 km di sabbia profonda - si passa solo con un 4x4 e con esperienza di guida.",
               "place_id": "",
               "activity_duration_min": 60
             },
             {
-              "text": "Scendete Big Daddy di corsa verso Deadvlei. La pendenza vertiginosa e la sabbia profonda danno una sensazione di volo. Gli adolescenti adorano questa discesa di 15 minuti che risparmia le ginocchia - e le risate sono garantite!",
+              "text": "Scendete da Big Daddy di corsa verso Deadvlei. La pendenza vertiginosa e la sabbia profonda danno una sensazione di volo. Gli adolescenti adorano questa discesa di 15 minuti che non affatica le ginocchia - e le risate sono garantite!",
               "place_id": "",
               "activity_duration_min": 60
             },
             {
-              "text": "Picnic all'ombra rara delle acacie. Portate abbastanza acqua (almeno 2 litri a persona) e qualcosa da mangiare. Non ci sono punti di ristoro nel parco.",
+              "text": "Fate un picnic all'ombra delle poche acacie. Portate acqua a sufficienza (almeno 2 L a persona) e qualcosa da mangiare.",
               "place_id": "",
               "activity_duration_min": 60
             },
             {
-              "text": "Ritorno al campo per il caldo di mezzogiorno. Godetevi la piscina del campo NWR prima di uscire di nuovo nel tardo pomeriggio per la Duna 45 al tramonto.",
+              "text": "Ritorno al campo nelle ore calde di mezzogiorno. Godetevi la piscina del campo NWR prima di uscire di nuovo nel tardo pomeriggio per la Duna 45 al tramonto.",
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "NA::sesriem",
+          "stay_nights": 2
         },
         {
           "day": 3,
           "slice": 1,
           "region_code": "NA-HA",
           "suggested_days": 1,
-          "rating": 8.4,
+          "rating": 8.7,
           "night": {
             "place_id": "NA::sesriem",
             "coords": [
@@ -1967,7 +2001,7 @@
           },
           "visits": [
             {
-              "text": "Vi aspetta una magnifica giornata: eccovi alle porte del canyon di Sesriem, del deserto del Namib e delle famose dune di Sossusvlei, le più alte al mondo. Svegliatevi di buon mattino per raggiungere l'ingresso del sito all'alba, l'ora in cui il cancello apre.",
+              "text": "Si prospetta una magnifica giornata: eccovi alle porte del canyon di Sesriem, del deserto del Namib e delle famose dune di Sossusvlei. Svegliatevi di buon mattino per raggiungere l'ingresso del sito all'alba, quando il cancello apre.",
               "place_id": "",
               "visit_duration_min": 60
             },
@@ -1990,19 +2024,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 350,
-            "drive_min": 390,
+            "distance_km": 346,
+            "drive_min": 330,
             "transport_mode": "car",
-            "road_type": "gravel",
-            "method": "heuristic"
-          }
+            "road_type": "pista sterrata",
+            "method": "corrige-audit"
+          },
+          "stay_at": "NA::sesriem",
+          "stay_nights": 1
         },
         {
           "day": 4,
           "slice": 1,
           "region_code": "NA-ER",
           "suggested_days": 1,
-          "rating": 7,
+          "rating": 7.6,
           "night": {
             "place_id": "NA::swakopmund",
             "coords": [
@@ -2033,14 +2069,16 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "NA::swakopmund",
+          "stay_nights": 2
         },
         {
           "day": 5,
           "slice": 1,
           "region_code": "NA-ER",
           "suggested_days": 1,
-          "rating": 7,
+          "rating": 7.6,
           "night": {
             "place_id": "NA::swakopmund",
             "coords": [
@@ -2063,35 +2101,37 @@
           ],
           "activities": [
             {
-              "text": "Crociere in mare da Walvis Bay.",
+              "text": "Crociere in mare da Walvis Bay: prevedete uno spostamento di andata e ritorno da Swakopmund.",
               "place_id": "",
               "activity_duration_min": 240
             },
             {
-              "text": "La visita del magnifico Sandwich Harbour.",
+              "text": "Visita del magnifico Sandwich Harbour: prevedete uno spostamento di andata e ritorno da Swakopmund, con accesso in 4x4 attraverso le dune.",
               "place_id": "",
               "activity_duration_min": 360
             },
             {
-              "text": "Guidate per un'ora in direzione di Cape Cross (nord) per scoprire la più grande colonia di otarie orsine conosciuta, uno spettacolo rumoroso (e odoroso).",
+              "text": "Guidate verso Cape Cross (a nord), a circa 129 km da Swakopmund, 1 ora e 25 minuti di strada, per scoprire la più grande colonia conosciuta di otarie, uno spettacolo rumoroso (e dall'odore intenso).",
               "place_id": "",
               "activity_duration_min": 180
             }
           ],
           "to_next_leg": {
-            "distance_km": 380,
-            "drive_min": 360,
+            "distance_km": 332,
+            "drive_min": 300,
             "transport_mode": "car",
-            "road_type": "gravel",
-            "method": "heuristic"
-          }
+            "road_type": "pista sterrata",
+            "method": "corrige-audit"
+          },
+          "stay_at": "NA::swakopmund",
+          "stay_nights": 1
         },
         {
           "day": 6,
           "slice": 1,
           "region_code": "NA-ER",
           "suggested_days": 0.3,
-          "rating": 8.8,
+          "rating": 9,
           "night": {
             "place_id": "NA::twyfelfontein",
             "coords": [
@@ -2112,7 +2152,7 @@
               "visit_duration_min": 60
             },
             {
-              "text": "Fermatevi a visitare il massiccio del Brandberg che contiene la vetta più alta della Namibia.",
+              "text": "Fermatevi a visitare il massiccio del Brandberg, di cui fa parte la vetta più alta della Namibia.",
               "place_id": "",
               "visit_duration_min": 60
             },
@@ -2124,21 +2164,23 @@
           ],
           "activities": [
             {
-              "text": "Una passeggiata guidata da una guida locale vi permette di scoprire alcuni dei dipinti rupestri della regione, tra cui la celebre «White Lady», situata in una gola del Tsisab. L'escursione dura circa due ore andata e ritorno.",
+              "text": "Una passeggiata con una guida locale vi permette di scoprire alcuni dei dipinti rupestri della regione, tra cui la celebre «White Lady», situata in una gola del Tsisab. L'escursione dura circa due ore tra andata e ritorno.",
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "duration": "2 ore andata e ritorno"
+                "durata": "2 ore andata e ritorno"
               }
             }
-          ]
+          ],
+          "stay_at": "NA::twyfelfontein",
+          "stay_nights": 1
         },
         {
           "day": 7,
           "slice": 1,
           "region_code": "NA-ER",
           "suggested_days": 0.3,
-          "rating": 8.8,
+          "rating": 9,
           "night": {
             "place_id": "NA::twyfelfontein",
             "coords": [
@@ -2166,19 +2208,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 320,
-            "drive_min": 240,
+            "distance_km": 342,
+            "drive_min": 300,
             "transport_mode": "car",
-            "road_type": "gravel",
-            "method": "heuristic"
-          }
+            "road_type": "pista sterrata",
+            "method": "corrige-audit"
+          },
+          "stay_at": "NA::twyfelfontein",
+          "stay_nights": 1
         },
         {
           "day": 8,
           "slice": 1,
           "region_code": "NA-OS",
           "suggested_days": 2,
-          "rating": 6.1,
+          "rating": 7.2,
           "night": {
             "place_id": "NA::etosha-south",
             "coords": [
@@ -2204,18 +2248,27 @@
           ],
           "activities": [
             {
-              "text": "A seconda del vostro orario, potete partire per un safari nel tardo pomeriggio, alla ricerca dei grandi mammiferi che si avvicinano alle pozze d'acqua a quest'ora, oppure rilassarvi osservando l'attività animale in lontananza.",
+              "text": "A seconda del tempo a disposizione, potete partire per un safari a fine giornata, alla ricerca dei grandi mammiferi che si avvicinano alle pozze d'acqua a quest'ora, oppure rilassarvi osservando gli animali in lontananza.",
               "place_id": "",
               "activity_duration_min": 180
             }
-          ]
+          ],
+          "to_next_leg": {
+            "distance_km": 353,
+            "drive_min": 285,
+            "transport_mode": "car",
+            "road_type": "",
+            "method": "osrm"
+          },
+          "stay_at": "NA::etosha-south",
+          "stay_nights": 1
         },
         {
           "day": 9,
           "slice": 1,
           "region_code": "NA-OS",
           "suggested_days": 2,
-          "rating": 7.2,
+          "rating": 7.3,
           "night": {
             "place_id": "NA::etosha-east",
             "coords": [
@@ -2235,7 +2288,7 @@
               "visit_duration_min": 60
             },
             {
-              "text": "Questa giornata si svolge a ritmo libero, scandita da soste alle pozze d'acqua e alle aree di osservazione dove si concentra la fauna: elefanti, giraffe, gruppi di antilopi, rinoceronti, leoni, ghepardi e persino leopardi.",
+              "text": "Questa giornata si svolge al vostro ritmo, scandita da soste alle pozze d'acqua e alle aree di osservazione dove si concentra la fauna: elefanti, giraffe, gruppi di antilopi, rinoceronti, leoni, ghepardi o anche leopardi.",
               "place_id": "",
               "visit_duration_min": 240
             },
@@ -2267,7 +2320,7 @@
               "activity_duration_min": 60
             },
             {
-              "text": "Questo safari si svolge con una guida naturalistica anglofona che vi porta a vedere gli animali presenti nel cuore della riserva privata.",
+              "text": "Questo safari si svolge con una guida naturalista anglofona che vi porta a vedere gli animali presenti nel cuore della riserva privata.",
               "place_id": "",
               "activity_duration_min": 60
             },
@@ -2276,14 +2329,16 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "NA::etosha-east",
+          "stay_nights": 1
         },
         {
           "day": 10,
           "slice": 1,
           "region_code": "NA-OS",
           "suggested_days": 2,
-          "rating": 7.2,
+          "rating": 7.3,
           "night": {
             "place_id": "NA::etosha-east",
             "coords": [
@@ -2314,25 +2369,27 @@
           ],
           "activities": [
             {
-              "text": "Partecipate a un safari prima dell'alba o al tramonto. Questo safari si svolge con una guida naturalistica anglofona che vi porta a vedere gli animali presenti nel cuore della riserva privata.",
+              "text": "Partecipate a un safari prima dell'alba o al tramonto. Questo safari si svolge con una guida naturalista anglofona che vi porta a vedere gli animali presenti nel cuore della riserva privata.",
               "place_id": "",
               "activity_duration_min": 210
             }
           ],
           "to_next_leg": {
-            "distance_km": 460,
-            "drive_min": 360,
+            "distance_km": 366,
+            "drive_min": 279,
             "transport_mode": "car",
-            "road_type": "gravel",
-            "method": "heuristic"
-          }
+            "road_type": "pista sterrata",
+            "method": "osrm"
+          },
+          "stay_at": "NA::etosha-east",
+          "stay_nights": 1
         },
         {
           "day": 11,
           "slice": 1,
           "region_code": "NA-KA",
           "suggested_days": 0.5,
-          "rating": 5.2,
+          "rating": 4.5,
           "night": {
             "place_id": "NA::rundu",
             "coords": [
@@ -2372,14 +2429,23 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "to_next_leg": {
+            "distance_km": 442,
+            "drive_min": 316,
+            "transport_mode": "car",
+            "road_type": "",
+            "method": "osrm"
+          },
+          "stay_at": "NA::rundu",
+          "stay_nights": 1
         },
         {
           "day": 12,
           "slice": 1,
           "region_code": "NA-KE",
           "suggested_days": 2,
-          "rating": 4.8,
+          "rating": 7.2,
           "night": {
             "place_id": "NA::caprivi",
             "coords": [
@@ -2405,14 +2471,16 @@
               "place_id": "",
               "activity_duration_min": 240
             }
-          ]
+          ],
+          "stay_at": "NA::caprivi",
+          "stay_nights": 1
         },
         {
           "day": 13,
           "slice": 1,
           "region_code": "NA-KE",
           "suggested_days": 2,
-          "rating": 4.8,
+          "rating": 7.2,
           "night": {
             "place_id": "NA::caprivi",
             "coords": [
@@ -2431,7 +2499,7 @@
               "visit_duration_min": 60
             },
             {
-              "text": "Costeggiate il fiume Okavango prima di penetrare nella striscia di Caprivi, una regione più verde e paludosa, caratterizzata dalla presenza costante dell'acqua e da una densità animale più elevata.",
+              "text": "Costeggiate il fiume Okavango prima di entrare nella striscia di Caprivi, una regione più verde e paludosa, caratterizzata dalla presenza costante dell'acqua e da una densità animale più elevata.",
               "place_id": "",
               "visit_duration_min": 60
             },
@@ -2449,19 +2517,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 220,
-            "drive_min": 240,
+            "distance_km": 274,
+            "drive_min": 233,
             "transport_mode": "car",
-            "road_type": "gravel",
-            "method": "heuristic"
-          }
+            "road_type": "pista sterrata",
+            "method": "osrm"
+          },
+          "stay_at": "NA::caprivi",
+          "stay_nights": 1
         },
         {
           "day": 14,
           "slice": 1,
           "region_code": "BW-NW",
           "suggested_days": 1,
-          "rating": 8.9,
+          "rating": 0,
           "night": {
             "place_id": "BW::chobe-riverfront",
             "coords": [
@@ -2476,7 +2546,7 @@
           },
           "visits": [
             {
-              "text": "Dalla striscia di Caprivi, attraversate la frontiera a Ngoma Bridge per raggiungere la sponda botswana del fiume Chobe.",
+              "text": "Dalla striscia di Caprivi, attraversate la frontiera a Ngoma Bridge per raggiungere la sponda botswanese del fiume Chobe.",
               "place_id": "",
               "visit_duration_min": 60
             }
@@ -2487,14 +2557,16 @@
               "place_id": "",
               "activity_duration_min": 240
             }
-          ]
+          ],
+          "stay_at": "BW::chobe-riverfront",
+          "stay_nights": 1
         },
         {
           "day": 15,
           "slice": 1,
           "region_code": "BW-NW",
           "suggested_days": 1,
-          "rating": 8.9,
+          "rating": 0,
           "night": {
             "place_id": "BW::chobe-riverfront",
             "coords": [
@@ -2508,7 +2580,7 @@
           },
           "visits": [
             {
-              "text": "Chobe è rinomata per i suoi elefanti che qui vivono in mandrie immense.",
+              "text": "Chobe è rinomato per i suoi elefanti che qui si muovono in mandrie immense.",
               "place_id": "",
               "visit_duration_min": 30
             }
@@ -2521,19 +2593,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 180,
-            "drive_min": 360,
+            "distance_km": 158,
+            "drive_min": 288,
             "transport_mode": "car",
-            "road_type": "4x4_track",
-            "method": "heuristic"
-          }
+            "road_type": "pista 4x4",
+            "method": "osrm"
+          },
+          "stay_at": "BW::chobe-riverfront",
+          "stay_nights": 1
         },
         {
           "day": 16,
           "slice": 1,
           "region_code": "BW-NW",
           "suggested_days": 2,
-          "rating": 7.1,
+          "rating": 0,
           "night": {
             "place_id": "BW::savuti",
             "coords": [
@@ -2548,19 +2622,21 @@
           },
           "visits": [
             {
-              "text": "Lasciate le rive dello Chobe per raggiungere l'interno del parco, in direzione del settore di Savuti. L'itinerario attraversa un mosaico di paesaggi boschivi e pianure sabbiose. A seconda delle piogge, le condizioni delle piste possono essere più o meno tecniche, in particolare avvicinandosi al canale di Savuti.",
+              "text": "Lasciate le rive del Chobe per raggiungere l'interno del parco, in direzione del settore di Savuti. L'itinerario attraversa un mosaico di paesaggi boschivi e pianure sabbiose. A seconda delle piogge, le piste possono richiedere una guida più o meno tecnica, in particolare in prossimità del canale di Savuti.",
               "place_id": "",
               "visit_duration_min": 60
             }
           ],
-          "activities": []
+          "activities": [],
+          "stay_at": "BW::savuti",
+          "stay_nights": 1
         },
         {
           "day": 17,
           "slice": 1,
           "region_code": "BW-NW",
           "suggested_days": 2,
-          "rating": 7.1,
+          "rating": 0,
           "night": {
             "place_id": "BW::savuti",
             "coords": [
@@ -2590,16 +2666,18 @@
             "distance_km": 150,
             "drive_min": 300,
             "transport_mode": "car",
-            "road_type": "4x4_track",
-            "method": "heuristic"
-          }
+            "road_type": "pista sterrata",
+            "method": "qualifie-ia"
+          },
+          "stay_at": "BW::savuti",
+          "stay_nights": 1
         },
         {
           "day": 18,
           "slice": 1,
           "region_code": "BW-NW",
           "suggested_days": 2,
-          "rating": 6.2,
+          "rating": 8.5,
           "night": {
             "place_id": "BW::moremi",
             "coords": [
@@ -2613,12 +2691,12 @@
           },
           "visits": [
             {
-              "text": "Lasciate il settore di Savuti per raggiungere la riserva di Moremi, attraversando l'asse che collega il nord di Chobe al cuore del delta. Il tragitto è lungo e talvolta impegnativo a seconda delle condizioni delle piste.",
+              "text": "Lasciate il settore di Savuti per raggiungere la riserva di Moremi, percorrendo l'asse che collega il nord di Chobe al cuore del delta. Il tragitto è lungo e talvolta impegnativo a seconda delle condizioni delle piste.",
               "place_id": "",
               "visit_duration_min": 60
             },
             {
-              "text": "L'interesse di questa regione risiede nella sua posizione geografica: siete nel cuore dell'ecosistema del delta, con accesso diretto a piste dove la fauna è particolarmente presente.",
+              "text": "L'interesse di questa regione risiede nella sua posizione geografica: siete nel cuore dell'ecosistema del delta, con accesso diretto a piste lungo le quali la fauna è particolarmente abbondante.",
               "place_id": "",
               "visit_duration_min": 30
             }
@@ -2640,7 +2718,7 @@
               "activity_duration_min": 60
             },
             {
-              "text": "Esplorazione dei diversi ecosistemi del delta: lagune, foreste di mopane, pianure alluvionali.",
+              "text": "Esplorazione dei diversi ecosistemi del delta: lagune, foreste di mopane, pianure inondabili.",
               "place_id": "",
               "activity_duration_min": 60
             },
@@ -2649,14 +2727,16 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "BW::moremi",
+          "stay_nights": 1
         },
         {
           "day": 19,
           "slice": 1,
           "region_code": "BW-NW",
           "suggested_days": 2,
-          "rating": 6.2,
+          "rating": 8.5,
           "night": {
             "place_id": "BW::moremi",
             "coords": [
@@ -2670,7 +2750,7 @@
           },
           "visits": [
             {
-              "text": "Giornata intera di safari sulle piste di Moremi. Seguite l'anello verso Third Bridge e la laguna di Xakanaxa, tra i settori più ricchi del delta per leoni, leopardi ed elefanti.",
+              "text": "Giornata intera di safari sulle piste di Moremi. Seguite il percorso ad anello verso Third Bridge e la laguna di Xakanaxa, tra i settori del delta più ricchi di leoni, leopardi ed elefanti.",
               "place_id": "ChIJs4vDhQCKVhkRFcVDC3Rrn5o",
               "visit_duration_min": 360
             },
@@ -2687,7 +2767,7 @@
           ],
           "activities": [
             {
-              "text": "Avete accesso diretto a piste dove la fauna è particolarmente presente.",
+              "text": "Avete accesso diretto a piste lungo le quali la fauna è particolarmente abbondante.",
               "place_id": "",
               "activity_duration_min": 360
             }
@@ -2696,16 +2776,18 @@
             "distance_km": 110,
             "drive_min": 180,
             "transport_mode": "car",
-            "road_type": "4x4_track",
-            "method": "heuristic"
-          }
+            "road_type": "pista sterrata",
+            "method": "qualifie-ia"
+          },
+          "stay_at": "BW::moremi",
+          "stay_nights": 1
         },
         {
           "day": 20,
           "slice": 1,
           "region_code": "BW-NW",
           "suggested_days": 0.5,
-          "rating": 6.3,
+          "rating": 6.4,
           "night": {
             "place_id": "BW::maun",
             "coords": [
@@ -2719,12 +2801,12 @@
           },
           "visits": [
             {
-              "text": "Godetevi l'ultima mattinata per un safari, poi prendete la strada in direzione di Maun. Terminate il vostro viaggio sulle rive del fiume Thamalakane.",
+              "text": "Approfittate dell'ultima mattinata per fare un safari, poi prendete la strada in direzione di Maun. Terminate il vostro viaggio sulle rive del fiume Thamalakane.",
               "place_id": "",
               "visit_duration_min": 60
             },
             {
-              "text": "Eccoci, il vostro fantastico viaggio volge al termine. Prendete la direzione del deposito per restituire il veicolo, poi venite accompagnati all'aeroporto per imbarcarvi sul volo di ritorno.",
+              "text": "Ci siamo, il vostro fantastico viaggio volge al termine. Vi dirigete al deposito per restituire il veicolo, poi venite accompagnati all'aeroporto per imbarcarvi sul volo di ritorno.",
               "place_id": "",
               "visit_duration_min": 60
             }
@@ -2745,7 +2827,9 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "BW::maun",
+          "stay_nights": 0
         }
       ],
       "segments": [
@@ -2836,15 +2920,16 @@
         ]
       },
       "seo": {
-        "h1_title": "Safari Namibia-Botswana: Sossusvlei, Etosha e delta dell'Okavango - 21 giorni",
+        "h1_title": "Tour Namibia e Botswana in 21 giorni: Sossusvlei, Etosha",
         "intro_paragraph": "21 giorni in self-drive 4x4 tra Namibia e Botswana. L'itinerario collega Windhoek, le dune di Sossusvlei, la costa atlantica, il Damaraland, Etosha, la striscia di Caprivi, Chobe, Savuti e Moremi, per concludersi a Maun.",
-        "seo_hook": "Safari 4x4 di 21 giorni tra Namibia e Botswana: dune di Sossusvlei, Etosha, Damaraland, mandrie di Chobe e delta dell'Okavango.",
+        "seo_hook": "L'itinerario in 4x4 collega Windhoek a Maun in 21 giorni: dune di Sossusvlei, Etosha, Caprivi, gli elefanti di Chobe e Moremi nell'Okavango.",
         "featured_list": [
-          "Sossusvlei: le dune più alte al mondo e gli alberi carbonizzati di Dead Vlei",
-          "Damaraland: la «White Lady» del Brandberg e le incisioni rupestri di Twyfelfontein",
-          "Etosha: traversata completa del parco da ovest a est",
-          "Chobe: mandrie immense di elefanti",
-          "Delta dell'Okavango: Moremi, nel cuore dell'ecosistema"
+          "Sossusvlei: dune giganti e gli alberi carbonizzati di Dead Vlei",
+          "Brandberg: la pittura rupestre della «White Lady», con una guida locale",
+          "Etosha: attraversata completa del parco, da Andersson a Von Lindequist Gate",
+          "Chobe: qui gli elefanti si riuniscono in mandrie immense",
+          "Moremi: safari sulle piste del delta dell'Okavango, patrimonio Unesco",
+          "Solitaire: distributore nel deserto noto per la sua torta di mele"
         ],
         "places_taglines": {
           "NA::windhoek": "Dove l'Africa incontra il sapore della vecchia Europa",

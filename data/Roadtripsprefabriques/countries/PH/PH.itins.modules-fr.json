@@ -41,7 +41,7 @@
           "slice": 1,
           "region_code": "cebu",
           "suggested_days": 2,
-          "rating": 7.7,
+          "rating": 7.8,
           "night": {
             "place_id": "PH::cebu",
             "coords": [
@@ -89,14 +89,16 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "PH::cebu",
+          "stay_nights": 1
         },
         {
           "day": 2,
           "slice": 1,
           "region_code": "cebu",
           "suggested_days": 2,
-          "rating": 7.7,
+          "rating": 7.8,
           "night": {
             "place_id": "PH::cebu",
             "coords": [
@@ -140,12 +142,14 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 115,
-            "drive_min": 180,
+            "distance_km": 86,
+            "drive_min": 84,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "PH::cebu",
+          "stay_nights": 1
         },
         {
           "day": 3,
@@ -188,8 +192,8 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "difficulty": "Facile (depuis la plage)",
-                "tip": "Meilleur le matin tôt quand l'eau est calme"
+                "difficulté": "Facile (depuis la plage)",
+                "astuce": "Meilleur le matin tôt quand l'eau est calme"
               }
             },
             {
@@ -197,7 +201,9 @@
               "place_id": "",
               "activity_duration_min": 50
             }
-          ]
+          ],
+          "stay_at": "PH::moalboal",
+          "stay_nights": 1
         },
         {
           "day": 4,
@@ -236,10 +242,10 @@
               "place_id": "",
               "activity_duration_min": 240,
               "practical_info": {
-                "duration": "~4h",
-                "difficulty": "Modéré à sportif",
-                "booking": "Guide obligatoire, réservation la veille",
-                "tip": "Chaussures d'eau indispensables, laissez vos affaires à l'hôtel"
+                "durée": "~4h",
+                "difficulté": "Modéré à sportif",
+                "réservation": "Guide obligatoire, réservation la veille",
+                "astuce": "Chaussures d'eau indispensables, laissez vos affaires à l'hôtel"
               }
             },
             {
@@ -249,19 +255,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 160,
-            "drive_min": 240,
-            "transport_mode": "car",
+            "distance_km": 124,
+            "drive_min": 293,
+            "transport_mode": "ferry",
             "road_type": "ferry",
-            "method": "heuristic"
-          }
+            "method": "qualifie-ia"
+          },
+          "stay_at": "PH::moalboal",
+          "stay_nights": 1
         },
         {
           "day": 5,
           "slice": 1,
           "region_code": "bohol",
           "suggested_days": 0.5,
-          "rating": 4.3,
+          "rating": 9.7,
           "night": {
             "place_id": "PH::tagbilaran",
             "coords": [
@@ -276,7 +284,7 @@
           },
           "visits": [
             {
-              "text": "Ferry de Cebu (port de Liloan ou Cebu City) vers Tagbilaran, la capitale de Bohol. La traversée prend 2 à 4 heures selon le ferry. Tagbilaran est une petite ville de province sans grand attrait, mais c'est la porte d'entrée de Bohol.",
+              "text": "Ferry de Cebu City vers Tagbilaran, la capitale de Bohol. La traversée prend 2 à 4 heures selon le ferry. Tagbilaran est une petite ville de province sans grand attrait, mais c'est la porte d'entrée de Bohol.",
               "place_id": "",
               "visit_duration_min": 25
             },
@@ -286,34 +294,36 @@
               "visit_duration_min": 40
             },
             {
-              "text": "La rivière Loboc serpente à travers une jungle épaisse dans l'intérieur de Bohol. Les berges sont bordées de cocotiers et de villages sur pilotis. C'est l'un des paysages les plus verts et les plus paisibles des Philippines.",
+              "text": "La rivière Loboc serpente à travers une jungle épaisse dans l'intérieur de Bohol. Comptez un aller-retour par la route depuis Tagbilaran pour la découvrir. Les berges sont bordées de cocotiers et de villages sur pilotis. C'est l'un des paysages les plus verts et les plus paisibles des Philippines.",
               "place_id": "",
               "visit_duration_min": 35
             }
           ],
           "activities": [
             {
-              "text": "Croisière-déjeuner sur la rivière Loboc. Un bateau-restaurant flottant remonte la rivière pendant une heure, buffet philippin à bord, accompagné de musiciens locaux. C'est touristique mais agréable - la rivière est belle et la nourriture honnête.",
+              "text": "Croisière-déjeuner sur la rivière Loboc, à rejoindre par la route depuis Tagbilaran. Un bateau-restaurant flottant remonte la rivière pendant une heure, buffet philippin à bord, accompagné de musiciens locaux. C'est touristique mais agréable - la rivière est belle et la nourriture honnête.",
               "place_id": "",
               "activity_duration_min": 75,
               "practical_info": {
-                "duration": "~1h",
-                "tip": "Les bateaux partent toutes les heures, pas besoin de réserver"
+                "durée": "~1h",
+                "astuce": "Les bateaux partent toutes les heures, pas besoin de réserver"
               }
             },
             {
-              "text": "En option : stand-up paddle ou kayak sur la rivière Loboc, plus authentique que la croisière. Vous pagayez sous la canopée, croisant des martin-pêcheurs et des varans.",
+              "text": "En option : stand-up paddle ou kayak sur la rivière Loboc, à rejoindre par la route depuis Tagbilaran, plus authentique que la croisière. Vous pagayez sous la canopée, croisant des martin-pêcheurs et des varans.",
               "place_id": "",
               "activity_duration_min": 90
             }
-          ]
+          ],
+          "stay_at": "PH::tagbilaran",
+          "stay_nights": 1
         },
         {
           "day": 6,
           "slice": 1,
           "region_code": "bohol",
           "suggested_days": 0.5,
-          "rating": 4.3,
+          "rating": 9.7,
           "night": {
             "place_id": "PH::tagbilaran",
             "coords": [
@@ -329,22 +339,22 @@
           },
           "visits": [
             {
-              "text": "Les Chocolate Hills sont le monument naturel de Bohol - 1 268 collines coniques couvertes d'herbe qui deviennent marron chocolat en saison sèche (d'où le nom). Depuis le belvédère de Carmen, la vue est surréaliste : des centaines de dômes identiques s'étendent jusqu'à l'horizon, comme une maquette géante.",
+              "text": "Les Chocolate Hills sont le monument naturel de Bohol - 1 268 collines coniques couvertes d'herbe qui deviennent marron chocolat en saison sèche (d'où le nom). Prévoyez un aller-retour par la route depuis Tagbilaran jusqu'au belvédère de Carmen. La vue est surréaliste : des centaines de dômes identiques s'étendent jusqu'à l'horizon, comme une maquette géante.",
               "place_id": "",
               "visit_duration_min": 60
             },
             {
-              "text": "Le sanctuaire des tarsiers de Corella est le seul endroit éthique pour observer ces minuscules primates (les plus petits du monde - ils tiennent dans une main). Les tarsiers sont nocturnes et extrêmement sensibles au bruit et à la lumière. Le sanctuaire impose le silence, interdit le flash, et limite le nombre de visiteurs. Respectez les règles - le stress peut littéralement tuer un tarsier.",
+              "text": "Le sanctuaire des tarsiers de Corella permet d'observer ces minuscules primates (ils tiennent dans une main). Les tarsiers sont nocturnes et extrêmement sensibles au bruit et à la lumière. Le sanctuaire impose le silence, interdit le flash, et limite le nombre de visiteurs. Respectez les règles - le stress peut littéralement tuer un tarsier.",
               "place_id": "",
               "visit_duration_min": 45
             },
             {
-              "text": "La Man-Made Forest, une cathédrale d'acajous plantés dans les années 1950, forme un tunnel de verdure sur 2 km de route entre Loboc et Bilar. La lumière filtre à travers la canopée - c'est frais, calme, et photogénique.",
+              "text": "La Man-Made Forest, une cathédrale d'acajous plantés dans les années 1950, forme un tunnel de verdure sur 2 km de route entre Loboc et Bilar. Prévoyez un aller-retour par la route depuis Tagbilaran. La lumière filtre à travers la canopée - c'est frais, calme, et photogénique.",
               "place_id": "",
               "visit_duration_min": 25
             },
             {
-              "text": "Le pont suspendu en bambou de Sevilla enjambe la rivière Loboc à 25 mètres de hauteur. Il tangue quand on marche dessus - amusant ou terrifiant selon votre rapport au vide. La vue sur la rivière en contrebas vaut le vertige.",
+              "text": "Le pont suspendu en bambou de Sevilla enjambe la rivière Loboc à 25 mètres de hauteur. Prévoyez un aller-retour par la route depuis Tagbilaran. Il tangue quand on marche dessus - amusant ou terrifiant selon votre rapport au vide. La vue sur la rivière en contrebas vaut le vertige.",
               "place_id": "",
               "visit_duration_min": 20
             }
@@ -360,14 +370,16 @@
               "place_id": "",
               "activity_duration_min": 45
             }
-          ]
+          ],
+          "stay_at": "PH::tagbilaran",
+          "stay_nights": 1
         },
         {
           "day": 7,
           "slice": 1,
           "region_code": "bohol",
           "suggested_days": 0.5,
-          "rating": 4.3,
+          "rating": 9.7,
           "night": {
             "place_id": "PH::tagbilaran",
             "coords": [
@@ -382,7 +394,7 @@
           },
           "visits": [
             {
-              "text": "Panglao, petite île reliée à Bohol par deux ponts, concentre les plages et les resorts. Alona Beach, la plus connue, est une courbe de sable blanc bordée de restaurants et de centres de plongée. C'est la plage la plus développée de Bohol - animée mais pas étouffante.",
+              "text": "Panglao, petite île reliée à Bohol par deux ponts, concentre les plages et les resorts. Prévoyez un aller-retour par la route depuis Tagbilaran pour rejoindre Alona Beach. Alona Beach, la plus connue, est une courbe de sable blanc bordée de restaurants et de centres de plongée. C'est la plage la plus développée de Bohol - animée mais pas étouffante.",
               "place_id": "",
               "visit_duration_min": 50
             },
@@ -403,8 +415,8 @@
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "duration": "~2-3h (trajet + plongée)",
-                "booking": "Réservation conseillée"
+                "durée": "~2-3h (trajet + plongée)",
+                "réservation": "Réservation conseillée"
               }
             },
             {
@@ -412,25 +424,27 @@
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "best_time": "5h30-7h",
-                "tip": "Départ très tôt, prenez un café à emporter"
+                "meilleur moment": "5h30-7h",
+                "astuce": "Départ très tôt, prenez un café à emporter"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 80,
-            "drive_min": 120,
-            "transport_mode": "car",
+            "distance_km": 57,
+            "drive_min": 240,
+            "transport_mode": "ferry",
             "road_type": "ferry",
-            "method": "heuristic"
-          }
+            "method": "qualifie-ia"
+          },
+          "stay_at": "PH::tagbilaran",
+          "stay_nights": 1
         },
         {
           "day": 8,
           "slice": 1,
           "region_code": "siquijor",
           "suggested_days": 1.5,
-          "rating": 6.2,
+          "rating": 6.1,
           "night": {
             "place_id": "PH::siquijor",
             "coords": [
@@ -450,12 +464,12 @@
               "visit_duration_min": 30
             },
             {
-              "text": "Le bourg de Siquijor Town, autour du port, est minuscule et paisible. L'église Saint Francis d'Assise, blanche et propre, date du XIXe siècle. À côté, un couvent converti en musée expose des artefacts de l'époque coloniale.",
+              "text": "Le bourg de Siquijor Town, autour du port, est minuscule et paisible. L'église Saint Francis d'Assise, blanche et propre, date du XIXe siècle.",
               "place_id": "",
               "visit_duration_min": 35
             },
             {
-              "text": "Capilay Spring Park, à 10 minutes du centre, est un bassin d'eau douce alimenté par une source naturelle. Les habitants viennent s'y baigner en famille le week-end. L'eau est fraîche, limpide, et le parc ombragé - un arrêt simple et agréable.",
+              "text": "Capilay Spring Park, à rejoindre par la route depuis Siquijor Town, est un bassin d'eau douce alimenté par une source naturelle. Les habitants viennent s'y baigner en famille le week-end. L'eau est fraîche, limpide, et le parc ombragé - un arrêt simple et agréable.",
               "place_id": "",
               "visit_duration_min": 30
             }
@@ -471,14 +485,16 @@
               "place_id": "",
               "activity_duration_min": 45
             }
-          ]
+          ],
+          "stay_at": "PH::siquijor",
+          "stay_nights": 1
         },
         {
           "day": 9,
           "slice": 1,
           "region_code": "siquijor",
           "suggested_days": 1.5,
-          "rating": 6.2,
+          "rating": 6.1,
           "night": {
             "place_id": "PH::siquijor",
             "coords": [
@@ -494,22 +510,22 @@
           },
           "visits": [
             {
-              "text": "Les cascades de Cambugahay, dans l'intérieur de l'île, tombent en trois paliers dans des bassins d'eau turquoise. Un système de balançoires en corde permet de se jeter dans l'eau depuis la rive - amusant et rafraîchissant. L'accès est facile, 10 minutes de marche en descente.",
+              "text": "Les cascades de Cambugahay, dans l'intérieur de l'île, tombent en trois paliers dans des bassins d'eau turquoise. Prévoyez un aller-retour par la route depuis Siquijor Town. Un système de balançoires en corde permet de se jeter dans l'eau depuis la rive - amusant et rafraîchissant. L'accès est facile, 10 minutes de marche en descente.",
               "place_id": "",
               "visit_duration_min": 75
             },
             {
-              "text": "Le Balete Tree, un figuier banyane centenaire aux racines aériennes tentaculaires, abrite un bassin naturel à ses pieds où de petits poissons viennent grignoter les peaux mortes de vos pieds (fish spa naturel). L'arbre est impressionnant - ses racines forment un réseau de colonnes organiques.",
+              "text": "Le Balete Tree, un figuier banyane centenaire aux racines aériennes tentaculaires, abrite un bassin naturel à ses pieds où de petits poissons viennent grignoter les peaux mortes de vos pieds (fish spa naturel). Prévoyez un aller-retour par la route depuis Siquijor Town. L'arbre est impressionnant - ses racines forment un réseau de colonnes organiques.",
               "place_id": "",
               "visit_duration_min": 35
             },
             {
-              "text": "L'église et le couvent de Lazi, construits en 1857 en pierre de corail et bois dur, forment l'un des plus beaux ensembles coloniaux des Visayas. Le couvent, énorme pour une île si petite, témoigne de l'ambition des Augustins Récollets qui administraient l'île.",
+              "text": "L'église et le couvent de Lazi, construits en 1857 en pierre de corail et bois dur, forment l'un des plus beaux ensembles coloniaux des Visayas. Prévoyez un aller-retour par la route depuis Siquijor Town. Le couvent, énorme pour une île si petite, témoigne de l'ambition des Augustins Récollets qui administraient l'île.",
               "place_id": "",
               "visit_duration_min": 35
             },
             {
-              "text": "Salagdoong Beach, sur la côte est, est connue pour ses plateformes de saut - 5 et 10 mètres au-dessus d'une eau profonde et claire. Même si vous ne sautez pas, la plage est belle et l'eau parfaite pour le snorkeling.",
+              "text": "Salagdoong Beach, sur la côte est, est connue pour ses plateformes de saut - 5 et 10 mètres au-dessus d'une eau profonde et claire. Prévoyez un aller-retour par la route depuis Siquijor Town. Même si vous ne sautez pas, la plage est belle et l'eau parfaite pour le snorkeling.",
               "place_id": "",
               "visit_duration_min": 50
             }
@@ -521,25 +537,27 @@
               "activity_duration_min": 60
             },
             {
-              "text": "Baignade et détente à Cambugahay Falls. L'après-midi, la foule diminue et vous aurez les bassins presque pour vous. Apportez un pique-nique.",
+              "text": "Baignade et détente à Cambugahay Falls, à rejoindre par la route depuis Siquijor Town. L'après-midi, la foule diminue et vous aurez les bassins presque pour vous. Apportez un pique-nique.",
               "place_id": "",
               "activity_duration_min": 60
             }
           ],
           "to_next_leg": {
-            "distance_km": 60,
-            "drive_min": 90,
-            "transport_mode": "car",
+            "distance_km": 34,
+            "drive_min": 165,
+            "transport_mode": "ferry",
             "road_type": "ferry",
-            "method": "heuristic"
-          }
+            "method": "qualifie-ia"
+          },
+          "stay_at": "PH::siquijor",
+          "stay_nights": 1
         },
         {
           "day": 10,
           "slice": 1,
           "region_code": "dumaguete",
           "suggested_days": 1,
-          "rating": 3.2,
+          "rating": 6.6,
           "night": {
             "place_id": "PH::dumaguete",
             "coords": [
@@ -560,7 +578,7 @@
               "visit_duration_min": 30
             },
             {
-              "text": "Rizal Boulevard, la promenade de bord de mer, est le coeur de Dumaguete. Les habitants s'y retrouvent le soir pour marcher, manger et regarder le coucher de soleil sur l'île de Siquijor en face. Des food stalls servent du barbecue bon marché et des tempura de légumes.",
+              "text": "Rizal Boulevard, la promenade de bord de mer, est le coeur de Dumaguete. Les habitants s'y retrouvent le soir pour marcher et manger. Des food stalls servent du barbecue bon marché et des tempura de légumes.",
               "place_id": "",
               "visit_duration_min": 40
             },
@@ -576,8 +594,8 @@
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
-                "duration": "~4-5h (trajet + plongée)",
-                "booking": "Départ depuis le marché de Malatapay, réservation possible via l'hôtel"
+                "durée": "~4-5h (trajet + plongée)",
+                "réservation": "Départ depuis le marché de Malatapay, réservation possible via l'hôtel"
               }
             },
             {
@@ -585,14 +603,16 @@
               "place_id": "",
               "activity_duration_min": 50
             }
-          ]
+          ],
+          "stay_at": "PH::dumaguete",
+          "stay_nights": 1
         },
         {
           "day": 11,
           "slice": 1,
           "region_code": "dumaguete",
           "suggested_days": 1,
-          "rating": 3.2,
+          "rating": 6.6,
           "night": {
             "place_id": "PH::dumaguete",
             "coords": [
@@ -612,7 +632,7 @@
               "visit_duration_min": 60
             },
             {
-              "text": "Les chutes de Casaroro, près du village de Valencia (20 min de Dumaguete), tombent de 30 mètres dans un canyon étroit tapissé de fougères. L'accès se fait par un escalier de 300 marches - la descente est facile, la remontée moins. L'eau du bassin est froide et le courant fort - prudence.",
+              "text": "Les chutes de Casaroro, près du village de Valencia (20 min de Dumaguete), tombent de 30 mètres dans un canyon étroit tapissé de fougères. Depuis Valencia, poursuivez par la route jusqu'au départ du sentier. L'accès à pied se fait par un escalier de 300 marches, puis une marche parmi les rochers et des traversées de rivière - la remontée est exigeante. L'eau du bassin est froide et le courant fort - prudence.",
               "place_id": "",
               "visit_duration_min": 60
             }
@@ -623,30 +643,32 @@
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "duration": "~1h30",
-                "difficulty": "Facile"
+                "durée": "~1h30",
+                "difficulté": "Facile"
               }
             },
             {
-              "text": "Si c'est un mercredi, passez par le marché de Malatapay en route vers les lacs. C'est un marché aux bestiaux et aux poissons bruyant et coloré - cochons, chèvres, poissons séchés, fruits tropicaux. Authentique et impressionnant.",
+              "text": "Si c'est un mercredi, passez par le marché de Malatapay en prévoyant un aller-retour par la route depuis Dumaguete. C'est un marché aux bestiaux et aux poissons bruyant et coloré - cochons, chèvres, poissons séchés, fruits tropicaux. Authentique et impressionnant.",
               "place_id": "",
               "activity_duration_min": 50
             }
           ],
           "to_next_leg": {
-            "distance_km": 130,
-            "drive_min": 180,
-            "transport_mode": "car",
+            "distance_km": 150,
+            "drive_min": 390,
+            "transport_mode": "ferry",
             "road_type": "ferry",
-            "method": "heuristic"
-          }
+            "method": "qualifie-ia"
+          },
+          "stay_at": "PH::dumaguete",
+          "stay_nights": 1
         },
         {
           "day": 12,
           "slice": 1,
           "region_code": "cebu",
           "suggested_days": 2,
-          "rating": 7.7,
+          "rating": 7.8,
           "night": {
             "place_id": "PH::cebu",
             "coords": [
@@ -692,14 +714,23 @@
               "place_id": "",
               "activity_duration_min": 50
             }
-          ]
+          ],
+          "to_next_leg": {
+            "distance_km": 157,
+            "drive_min": 230,
+            "transport_mode": "car",
+            "road_type": "",
+            "method": "osrm"
+          },
+          "stay_at": "PH::cebu",
+          "stay_nights": 1
         },
         {
           "day": 13,
           "slice": 1,
           "region_code": "bantayan",
           "suggested_days": 1,
-          "rating": 5.7,
+          "rating": 5.6,
           "night": {
             "place_id": "PH::bantayan",
             "coords": [
@@ -737,25 +768,27 @@
               "activity_duration_min": 120
             },
             {
-              "text": "Coucher de soleil à Kota Beach, côte ouest. La plage est étroite mais la vue est dégagée et les couleurs du ciel sont spectaculaires.",
+              "text": "Promenade à Kota Beach. La plage est étroite mais la vue est dégagée et les couleurs du ciel sont spectaculaires.",
               "place_id": "",
               "activity_duration_min": 45
             }
           ],
           "to_next_leg": {
             "distance_km": 180,
-            "drive_min": 300,
-            "transport_mode": "car",
+            "drive_min": 446,
+            "transport_mode": "ferry",
             "road_type": "ferry",
-            "method": "heuristic"
-          }
+            "method": "qualifie-ia"
+          },
+          "stay_at": "PH::bantayan",
+          "stay_nights": 1
         },
         {
           "day": 14,
           "slice": 1,
           "region_code": "cebu",
           "suggested_days": 2,
-          "rating": 7.7,
+          "rating": 7.8,
           "night": {
             "place_id": "PH::cebu",
             "coords": [
@@ -791,7 +824,9 @@
               "place_id": "",
               "activity_duration_min": 40
             }
-          ]
+          ],
+          "stay_at": "PH::cebu",
+          "stay_nights": 1
         }
       ],
       "segments": [
@@ -869,14 +904,16 @@
         ]
       },
       "seo": {
-        "h1_title": "Circuit Visayas : Cebu, Bohol et Siquijor en 14 jours",
+        "h1_title": "Itinéraire Visayas en 14 jours : Cebu, Bohol, Siquijor",
         "intro_paragraph": "Les Visayas centrales en 14 jours : l'histoire coloniale et le lechon de Cebu, les sardines par millions de Moalboal, les Chocolate Hills et les tarsiers de Bohol, les cascades turquoise et les guérisseurs de Siquijor, les tortues d'Apo Island et les lacs de cratère de Negros. Un circuit en boucle au départ de Cebu, de ferry en ferry à travers les plus belles îles du centre des Philippines.",
-        "seo_hook": "Cebu, Bohol, Siquijor : 14 jours à travers les Visayas entre Chocolate Hills, millions de sardines, cascades turquoise et tortues marines",
+        "seo_hook": "Au départ de Cebu, l'itinéraire détaille 14 jours en boucle par ferry : Chocolate Hills, Sardine Run de Moalboal et tortues d'Apo Island.",
         "featured_list": [
-          "Moalboal : le Sardine Run, un banc de millions de sardines à 5 mètres du rivage",
-          "Bohol : Chocolate Hills, tarsiers minuscules et croisière sur la rivière Loboc",
-          "Siquijor : cascades de Cambugahay, guérisseurs traditionnels et île mystique",
-          "Apo Island : sanctuaire marin où nager avec des dizaines de tortues vertes"
+          "Moalboal : un banc de millions de sardines nage à 5 m du rivage de Panagsama",
+          "Chutes de Kawasan : le canyoneering remonte le canyon pendant 3 à 4 heures",
+          "Chocolate Hills : 1 268 collines coniques qui brunissent en saison sèche",
+          "Cambugahay, Siquijor : la cascade tombe en trois paliers dans des bassins turquoise",
+          "Apo Island : un sanctuaire marin de 72 hectares où nagent les tortues vertes",
+          "Cebu City : le fort San Pedro, bâti par les Espagnols en 1565, est le plus ancien du pays"
         ],
         "places_taglines": {
           "PH::cebu": "Plus ancienne ville des Philippines, entre fort colonial, basilique sacrée et lechon croustillant",
@@ -951,7 +988,7 @@
           "slice": 1,
           "region_code": "manila",
           "suggested_days": 2,
-          "rating": 8.9,
+          "rating": 9,
           "night": {
             "place_id": "PH::manila",
             "coords": [
@@ -998,14 +1035,16 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "PH::manila",
+          "stay_nights": 2
         },
         {
           "day": 2,
           "slice": 1,
           "region_code": "manila",
           "suggested_days": 2,
-          "rating": 8.9,
+          "rating": 9,
           "night": {
             "place_id": "PH::manila",
             "coords": [
@@ -1043,18 +1082,20 @@
               "activity_duration_min": 75
             },
             {
-              "text": "Coucher de soleil sur la baie de Manila depuis Rizal Boulevard ou depuis un bar rooftop de Makati. Le ciel de Manila prend des teintes orangées spectaculaires - la pollution a au moins cet avantage.",
+              "text": "Coucher de soleil sur la baie de Manila depuis le front de mer ou depuis un bar rooftop de Makati. Le ciel de Manila prend des teintes orangées spectaculaires - la pollution a au moins cet avantage.",
               "place_id": "",
               "activity_duration_min": 40
             }
           ],
           "to_next_leg": {
-            "distance_km": 370,
-            "drive_min": 540,
+            "distance_km": 349,
+            "drive_min": 330,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "PH::manila",
+          "stay_nights": 1
         },
         {
           "day": 3,
@@ -1109,19 +1150,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 15,
-            "drive_min": 45,
+            "distance_km": 7,
+            "drive_min": 7,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "PH::banaue",
+          "stay_nights": 1
         },
         {
           "day": 4,
           "slice": 1,
           "region_code": "banaue",
           "suggested_days": 0.5,
-          "rating": 7.7,
+          "rating": 8.5,
           "night": {
             "place_id": "PH::batad",
             "coords": [
@@ -1157,9 +1200,9 @@
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
-                "duration": "~3h",
-                "difficulty": "Modéré (sentiers glissants)",
-                "tip": "Guide local obligatoire, chaussures de randonnée recommandées"
+                "durée": "~3h",
+                "difficulté": "Modéré (sentiers glissants)",
+                "astuce": "Guide local obligatoire, chaussures de randonnée recommandées"
               }
             },
             {
@@ -1167,7 +1210,16 @@
               "place_id": "",
               "activity_duration_min": 30
             }
-          ]
+          ],
+          "to_next_leg": {
+            "distance_km": 7,
+            "drive_min": 7,
+            "transport_mode": "car",
+            "road_type": "",
+            "method": "osrm"
+          },
+          "stay_at": "PH::batad",
+          "stay_nights": 1
         },
         {
           "day": 5,
@@ -1189,7 +1241,7 @@
           },
           "visits": [
             {
-              "text": "Remontée de Batad vers le saddle point (45 min de montée raide le matin - partez tôt pour éviter la chaleur), puis jeepney vers Banaue. Si vous avez l'énergie, faites un détour par les rizières de Hapao à Hungduan, moins connues mais aussi belles - et quasiment désertes.",
+              "text": "Remontée de Batad vers le saddle point (45 min de montée raide le matin - partez tôt pour éviter la chaleur), puis jeepney vers Banaue. Si vous avez l'énergie, faites un détour par les rizières de Hapao à Hungduan, à environ une heure de route depuis Banaue, moins connues mais aussi belles - et quasiment désertes.",
               "place_id": "",
               "visit_duration_min": 50
             },
@@ -1217,19 +1269,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 370,
-            "drive_min": 540,
-            "transport_mode": "car",
-            "road_type": "",
-            "method": "heuristic"
-          }
+            "distance_km": 700,
+            "drive_min": 780,
+            "transport_mode": "flight",
+            "road_type": "avion",
+            "method": "corrige-audit"
+          },
+          "stay_at": "PH::banaue",
+          "stay_nights": 1
         },
         {
           "day": 6,
           "slice": 1,
           "region_code": "coron",
           "suggested_days": 2,
-          "rating": 8.5,
+          "rating": 9.2,
           "night": {
             "place_id": "PH::coron",
             "coords": [
@@ -1265,14 +1319,16 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "PH::coron",
+          "stay_nights": 1
         },
         {
           "day": 7,
           "slice": 1,
           "region_code": "coron",
           "suggested_days": 2,
-          "rating": 8.5,
+          "rating": 9.2,
           "night": {
             "place_id": "PH::coron",
             "coords": [
@@ -1316,19 +1372,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 160,
-            "drive_min": 240,
-            "transport_mode": "car",
+            "distance_km": 153,
+            "drive_min": 330,
+            "transport_mode": "ferry",
             "road_type": "ferry",
-            "method": "heuristic"
-          }
+            "method": "qualifie-ia"
+          },
+          "stay_at": "PH::coron",
+          "stay_nights": 1
         },
         {
           "day": 8,
           "slice": 1,
           "region_code": "el-nido",
           "suggested_days": 2,
-          "rating": 8.2,
+          "rating": 7.6,
           "night": {
             "place_id": "PH::el-nido",
             "coords": [
@@ -1349,7 +1407,7 @@
               "visit_duration_min": 30
             },
             {
-              "text": "Après-midi : Tour A d'El Nido. Big Lagoon (kayak entre les falaises), Small Lagoon (nage sous une arche rocheuse), Secret Beach (plage cachée derrière la roche). Trois paysages irréels en quelques heures.",
+              "text": "Après-midi : excursion en bangka au départ d'El Nido. Big Lagoon (kayak entre les falaises), Small Lagoon (nage sous une arche rocheuse), Secret Beach (plage cachée derrière la roche). Trois paysages irréels en quelques heures.",
               "place_id": "",
               "visit_duration_min": 60
             }
@@ -1365,14 +1423,16 @@
               "place_id": "",
               "activity_duration_min": 45
             }
-          ]
+          ],
+          "stay_at": "PH::el-nido",
+          "stay_nights": 1
         },
         {
           "day": 9,
           "slice": 1,
           "region_code": "el-nido",
           "suggested_days": 2,
-          "rating": 8.2,
+          "rating": 7.6,
           "night": {
             "place_id": "PH::el-nido",
             "coords": [
@@ -1386,7 +1446,7 @@
           },
           "visits": [
             {
-              "text": "Nacpan Beach, 45 minutes en scooter au nord d'El Nido : 4 kilomètres de sable doré quasi désert. Pas de resort, pas de jet-ski - juste des cocotiers, quelques paillotes et l'océan.",
+              "text": "Nacpan Beach, 45 minutes en scooter au nord d'El Nido : 4 kilomètres de sable doré quasi désert. Pas de jet-ski - juste des cocotiers, quelques paillotes et l'océan.",
               "place_id": "",
               "visit_duration_min": 90
             },
@@ -1409,19 +1469,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 600,
-            "drive_min": 180,
-            "transport_mode": "car",
-            "road_type": "flight",
-            "method": "heuristic"
-          }
+            "distance_km": 499,
+            "drive_min": 223,
+            "transport_mode": "flight",
+            "road_type": "avion",
+            "method": "vol-calcule"
+          },
+          "stay_at": "PH::el-nido",
+          "stay_nights": 1
         },
         {
           "day": 10,
           "slice": 1,
           "region_code": "cebu",
           "suggested_days": 2,
-          "rating": 7.7,
+          "rating": 7.8,
           "night": {
             "place_id": "PH::cebu",
             "coords": [
@@ -1454,18 +1516,20 @@
               "activity_duration_min": 60
             },
             {
-              "text": "Soirée à IT Park ou Poblacion - les quartiers qui s'animent la nuit grâce aux call centers en horaires américains.",
+              "text": "Soirée à IT Park - le quartier qui s'anime la nuit grâce aux call centers en horaires américains.",
               "place_id": "",
               "activity_duration_min": 60
             }
           ],
           "to_next_leg": {
-            "distance_km": 115,
-            "drive_min": 180,
+            "distance_km": 86,
+            "drive_min": 84,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "PH::cebu",
+          "stay_nights": 1
         },
         {
           "day": 11,
@@ -1503,9 +1567,9 @@
               "place_id": "",
               "activity_duration_min": 240,
               "practical_info": {
-                "duration": "~4h",
-                "difficulty": "Modéré à sportif",
-                "booking": "Guide obligatoire"
+                "durée": "~4h",
+                "difficulté": "Modéré à sportif",
+                "réservation": "Guide obligatoire"
               }
             },
             {
@@ -1515,19 +1579,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 160,
-            "drive_min": 240,
-            "transport_mode": "car",
+            "distance_km": 124,
+            "drive_min": 293,
+            "transport_mode": "ferry",
             "road_type": "ferry",
-            "method": "heuristic"
-          }
+            "method": "qualifie-ia"
+          },
+          "stay_at": "PH::moalboal",
+          "stay_nights": 1
         },
         {
           "day": 12,
           "slice": 1,
           "region_code": "bohol",
           "suggested_days": 0.5,
-          "rating": 4.3,
+          "rating": 9.7,
           "night": {
             "place_id": "PH::tagbilaran",
             "coords": [
@@ -1543,12 +1609,12 @@
           },
           "visits": [
             {
-              "text": "Ferry Cebu → Tagbilaran (2-4h). Circuit intérieur de Bohol : Chocolate Hills (1 268 collines coniques, marron en saison sèche), sanctuaire des tarsiers de Corella (le plus petit primate du monde - silence et pas de flash), Man-Made Forest (tunnel d'acajous de 2 km).",
+              "text": "Ferry Cebu → Tagbilaran (2-4h). Circuit intérieur de Bohol : Chocolate Hills (1 268 collines coniques, marron en saison sèche, environ 51 km depuis Tagbilaran, 1 heure de route), sanctuaire des tarsiers de Corella (silence et pas de flash), Man-Made Forest (tunnel d'acajous de 2 km).",
               "place_id": "",
               "visit_duration_min": 60
             },
             {
-              "text": "Croisière-déjeuner sur la rivière Loboc. Buffet philippin sur un bateau flottant qui remonte une rivière bordée de jungle et de cocotiers. Touristique mais agréable.",
+              "text": "Croisière-déjeuner sur la rivière Loboc, environ 26 km depuis Tagbilaran, 35 minutes de route. Buffet philippin sur un bateau flottant qui remonte une rivière bordée de jungle et de cocotiers. Touristique mais agréable.",
               "place_id": "",
               "visit_duration_min": 50
             }
@@ -1564,14 +1630,16 @@
               "place_id": "",
               "activity_duration_min": 40
             }
-          ]
+          ],
+          "stay_at": "PH::tagbilaran",
+          "stay_nights": 1
         },
         {
           "day": 13,
           "slice": 1,
           "region_code": "bohol",
           "suggested_days": 0.5,
-          "rating": 4.3,
+          "rating": 9.7,
           "night": {
             "place_id": "PH::tagbilaran",
             "coords": [
@@ -1591,7 +1659,7 @@
               "visit_duration_min": 60
             },
             {
-              "text": "Alona Beach à Panglao - sable blanc, centres de plongée, restaurants de bord de mer. La plage la plus développée de Bohol.",
+              "text": "Alona Beach à Panglao, environ 20 km depuis Tagbilaran, 25 minutes de route - sable blanc, centres de plongée, restaurants de bord de mer. La plage la plus développée de Bohol.",
               "place_id": "",
               "visit_duration_min": 50
             },
@@ -1614,19 +1682,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 80,
-            "drive_min": 120,
-            "transport_mode": "car",
+            "distance_km": 57,
+            "drive_min": 240,
+            "transport_mode": "ferry",
             "road_type": "ferry",
-            "method": "heuristic"
-          }
+            "method": "qualifie-ia"
+          },
+          "stay_at": "PH::tagbilaran",
+          "stay_nights": 1
         },
         {
           "day": 14,
           "slice": 1,
           "region_code": "siquijor",
           "suggested_days": 1.5,
-          "rating": 6.2,
+          "rating": 6.1,
           "night": {
             "place_id": "PH::siquijor",
             "coords": [
@@ -1676,18 +1746,20 @@
           ],
           "to_next_leg": {
             "distance_km": 60,
-            "drive_min": 90,
-            "transport_mode": "car",
+            "drive_min": 210,
+            "transport_mode": "ferry",
             "road_type": "ferry",
-            "method": "heuristic"
-          }
+            "method": "corrige-audit"
+          },
+          "stay_at": "PH::siquijor",
+          "stay_nights": 1
         },
         {
           "day": 15,
           "slice": 1,
           "region_code": "siquijor",
           "suggested_days": 1.5,
-          "rating": 6.2,
+          "rating": 6.1,
           "night": {
             "place_id": "PH::siquijor",
             "coords": [
@@ -1702,7 +1774,7 @@
           },
           "visits": [
             {
-              "text": "Journée plus lente sur Siquijor. Le Tubod Marine Sanctuary, sur la côte nord, est un petit récif protégé accessible en snorkeling depuis la plage. Poissons colorés, coraux intacts, et presque personne.",
+              "text": "Journée plus lente sur Siquijor. Le Tubod Marine Sanctuary est un petit récif protégé accessible en snorkeling depuis la plage. Poissons colorés, coraux intacts, et presque personne.",
               "place_id": "",
               "visit_duration_min": 50
             },
@@ -1730,12 +1802,14 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 200,
-            "drive_min": 300,
-            "transport_mode": "car",
-            "road_type": "ferry",
-            "method": "heuristic"
-          }
+            "distance_km": 350,
+            "drive_min": 660,
+            "transport_mode": "flight",
+            "road_type": "avion",
+            "method": "corrige-audit"
+          },
+          "stay_at": "PH::siquijor",
+          "stay_nights": 1
         },
         {
           "day": 16,
@@ -1778,7 +1852,7 @@
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "tip": "Meilleure saison surf : août-novembre"
+                "astuce": "Meilleure saison surf : août-novembre"
               }
             },
             {
@@ -1786,7 +1860,9 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "PH::general-luna",
+          "stay_nights": 2
         },
         {
           "day": 17,
@@ -1813,7 +1889,7 @@
               "visit_duration_min": 60
             },
             {
-              "text": "Les Magpupungko Rock Pools, sur la côte est, sont des piscines naturelles qui n'apparaissent qu'à marée basse. Des formations rocheuses plates créent des bassins d'eau cristalline au milieu du récif - on nage dans un aquarium naturel. Vérifiez l'horaire des marées avant de partir.",
+              "text": "Les Magpupungko Rock Pools, sur la côte est, à environ 45 minutes de route depuis General Luna, sont des piscines naturelles qui n'apparaissent qu'à marée basse. Des formations rocheuses plates créent des bassins d'eau cristalline au milieu du récif - on nage dans un aquarium naturel. Vérifiez l'horaire des marées avant de partir.",
               "place_id": "",
               "visit_duration_min": 50
             }
@@ -1829,7 +1905,9 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "PH::general-luna",
+          "stay_nights": 1
         },
         {
           "day": 18,
@@ -1879,19 +1957,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 800,
-            "drive_min": 120,
-            "transport_mode": "car",
-            "road_type": "flight",
-            "method": "heuristic"
-          }
+            "distance_km": 777,
+            "drive_min": 247,
+            "transport_mode": "flight",
+            "road_type": "avion",
+            "method": "vol-calcule"
+          },
+          "stay_at": "PH::general-luna",
+          "stay_nights": 1
         },
         {
           "day": 19,
           "slice": 1,
           "region_code": "manila",
           "suggested_days": 2,
-          "rating": 8.9,
+          "rating": 9,
           "night": {
             "place_id": "PH::manila",
             "coords": [
@@ -1927,7 +2007,9 @@
               "place_id": "",
               "activity_duration_min": 30
             }
-          ]
+          ],
+          "stay_at": "PH::manila",
+          "stay_nights": 1
         }
       ],
       "segments": [
@@ -2023,14 +2105,16 @@
         ]
       },
       "seo": {
-        "h1_title": "Philippines grand tour : Rizières, Lagons et Visayas en 21 jours",
+        "h1_title": "Itinéraire Philippines 3 semaines : Banaue, Coron, Siargao",
         "intro_paragraph": "Trois semaines à travers les Philippines, de Manila aux rizières millénaires de Banaue, des lagons karstiques de Palawan aux récifs des Visayas et aux vagues de Siargao. Un grand tour qui traverse quatre régions et neuf îles pour voir le meilleur de l'archipel en un seul voyage.",
-        "seo_hook": "Quatre régions, neuf îles, 21 jours : rizières UNESCO, lagons de Coron, sardines de Moalboal et surf de Siargao en un seul circuit",
+        "seo_hook": "Les 19 étapes de ce road trip de 3 semaines relient Manila, les rizières de Banaue, les lagons de Coron et El Nido, Cebu, Bohol et le surf de Siargao.",
         "featured_list": [
-          "Banaue & Batad : rizières en terrasses sculptées il y a 2 000 ans, patrimoine UNESCO",
-          "Coron : Kayangan Lake, épaves japonaises de 1944 et sources chaudes",
-          "Moalboal : le Sardine Run, millions de sardines à 5 mètres du rivage",
-          "Siargao : Cloud 9, Sugba Lagoon et island hopping entre îlots déserts"
+          "Banaue : rizières en terrasses Ifugao classées à l'UNESCO depuis 1995",
+          "Coron : le mont Tapyas se gravit en 721 marches pour le coucher de soleil",
+          "El Nido : kayak dans le Big Lagoon entre des falaises de 200 mètres",
+          "Moalboal : un mur de sardines à 20 mètres de Panagsama Beach",
+          "Bohol : les Chocolate Hills comptent 1 268 collines coniques",
+          "Siargao : Cloud 9, le spot de surf mythique de l'archipel"
         ],
         "places_taglines": {
           "PH::manila": "Mégalopole chaotique et attachante, entre vieille ville coloniale et quartiers créatifs",
@@ -2108,7 +2192,7 @@
           "slice": 1,
           "region_code": "coron",
           "suggested_days": 2,
-          "rating": 8.5,
+          "rating": 9.2,
           "night": {
             "place_id": "PH::coron",
             "coords": [
@@ -2145,9 +2229,9 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "duration": "~1h aller-retour",
-                "difficulty": "Facile mais raide",
-                "tip": "Montez 45 min avant le coucher du soleil"
+                "durée": "~1h aller-retour",
+                "difficulté": "Facile mais raide",
+                "astuce": "Montez 45 min avant le coucher du soleil"
               }
             },
             {
@@ -2155,14 +2239,16 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "PH::coron",
+          "stay_nights": 1
         },
         {
           "day": 2,
           "slice": 1,
           "region_code": "coron",
           "suggested_days": 2,
-          "rating": 8.5,
+          "rating": 9.2,
           "night": {
             "place_id": "PH::coron",
             "coords": [
@@ -2209,14 +2295,16 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "PH::coron",
+          "stay_nights": 1
         },
         {
           "day": 3,
           "slice": 1,
           "region_code": "coron",
           "suggested_days": 2,
-          "rating": 8.5,
+          "rating": 9.2,
           "night": {
             "place_id": "PH::coron",
             "coords": [
@@ -2253,9 +2341,9 @@
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
-                "duration": "~3-4h (2 plongées)",
-                "booking": "Réservation la veille",
-                "difficulty": "Open Water minimum"
+                "durée": "~3-4h (2 plongées)",
+                "réservation": "Réservation la veille",
+                "difficulté": "Open Water minimum"
               }
             },
             {
@@ -2263,25 +2351,27 @@
               "place_id": "",
               "activity_duration_min": 75,
               "practical_info": {
-                "best_time": "16h-18h",
-                "tip": "Apportez de l'eau, la chaleur déshydrate"
+                "meilleur moment": "16h-18h",
+                "astuce": "Apportez de l'eau, la chaleur déshydrate"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 160,
-            "drive_min": 240,
-            "transport_mode": "car",
+            "distance_km": 153,
+            "drive_min": 330,
+            "transport_mode": "ferry",
             "road_type": "ferry",
-            "method": "heuristic"
-          }
+            "method": "qualifie-ia"
+          },
+          "stay_at": "PH::coron",
+          "stay_nights": 1
         },
         {
           "day": 4,
           "slice": 1,
           "region_code": "el-nido",
           "suggested_days": 2,
-          "rating": 8.2,
+          "rating": 7.6,
           "night": {
             "place_id": "PH::el-nido",
             "coords": [
@@ -2322,14 +2412,16 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "PH::el-nido",
+          "stay_nights": 1
         },
         {
           "day": 5,
           "slice": 1,
           "region_code": "el-nido",
           "suggested_days": 2,
-          "rating": 8.2,
+          "rating": 7.6,
           "night": {
             "place_id": "PH::el-nido",
             "coords": [
@@ -2355,7 +2447,7 @@
               "visit_duration_min": 50
             },
             {
-              "text": "Secret Lagoon (Secret Beach), accessible par un trou dans la falaise. Vous nagez à travers une ouverture dans la roche et débouchez dans une mini-plage cachée, cernée de parois sur tous les côtés - un cercle de sable blanc et d'eau turquoise invisible depuis l'extérieur.",
+              "text": "Secret Lagoon, accessible par un trou dans la falaise. Vous nagez à travers une ouverture dans la roche et débouchez dans une mini-plage cachée, cernée de parois sur tous les côtés - un cercle de sable blanc et d'eau turquoise invisible depuis l'extérieur.",
               "place_id": "",
               "visit_duration_min": 40
             },
@@ -2372,18 +2464,20 @@
               "activity_duration_min": 60
             },
             {
-              "text": "Snorkeling autour de Shimizu Island. Les coraux sont colorés et bien préservés, et la visibilité dépasse souvent 15 mètres. Surveillez les méduses en saison humide (juin-octobre).",
+              "text": "Snorkeling autour de Shimizu Island. Les coraux sont colorés et bien préservés, et la visibilité dépasse souvent 15 mètres. Surveillez les méduses.",
               "place_id": "",
               "activity_duration_min": 50
             }
-          ]
+          ],
+          "stay_at": "PH::el-nido",
+          "stay_nights": 1
         },
         {
           "day": 6,
           "slice": 1,
           "region_code": "el-nido",
           "suggested_days": 2,
-          "rating": 8.2,
+          "rating": 7.6,
           "night": {
             "place_id": "PH::el-nido",
             "coords": [
@@ -2398,7 +2492,7 @@
           },
           "visits": [
             {
-              "text": "Nacpan Beach, à 45 minutes en scooter au nord d'El Nido par une route défoncée (améliorée ces dernières années mais encore cahoteuse par endroits). Le détour en vaut la peine : 4 kilomètres de sable doré presque désert, bordé de cocotiers. Pas de resorts en béton, juste quelques paillotes et hamacs. C'est la plage que les cartes postales ne montrent pas parce qu'il n'y a rien dessus - et c'est exactement le point.",
+              "text": "Nacpan Beach, à 45 minutes en scooter au nord d'El Nido par une route défoncée (améliorée ces dernières années mais encore cahoteuse par endroits). Le détour en vaut la peine : 4 kilomètres de sable doré, bordé de cocotiers.",
               "place_id": "",
               "visit_duration_min": 90
             },
@@ -2419,7 +2513,7 @@
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "tip": "Permis de conduire international théoriquement requis, rarement contrôlé"
+                "astuce": "Permis de conduire international théoriquement requis, rarement contrôlé"
               }
             },
             {
@@ -2429,19 +2523,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 145,
-            "drive_min": 180,
+            "distance_km": 153,
+            "drive_min": 164,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "PH::el-nido",
+          "stay_nights": 1
         },
         {
           "day": 7,
           "slice": 1,
           "region_code": "port-barton",
           "suggested_days": 1,
-          "rating": 5.6,
+          "rating": 6,
           "night": {
             "place_id": "PH::port-barton",
             "coords": [
@@ -2455,12 +2551,12 @@
           },
           "visits": [
             {
-              "text": "Le trajet d'El Nido à Port Barton en van prend 3 à 4 heures sur une route qui traverse la jungle de Palawan. La première moitié est goudronnée, la seconde devient une piste - secousses garanties. Mais le paysage compense : forêt tropicale dense, rivières, villages isolés.",
+              "text": "Le trajet d'El Nido à Port Barton en van prend 3 à 4 heures sur une route qui traverse la jungle de Palawan : forêt tropicale dense, rivières, villages isolés.",
               "place_id": "",
               "visit_duration_min": 30
             },
             {
-              "text": "Port Barton est l'antithèse d'El Nido. Un village de 200 habitants, une plage de sable bordée de cocotiers, pas de route goudronnée, pas de distributeur automatique (apportez du cash), pas de vie nocturne. Le wifi est aléatoire. C'est exactement ce que cherchent ceux qui viennent ici.",
+              "text": "Port Barton est l'antithèse d'El Nido. Un village de 200 habitants, une plage de sable bordée de cocotiers, pas de vie nocturne. Le wifi est aléatoire. C'est exactement ce que cherchent ceux qui viennent ici.",
               "place_id": "",
               "visit_duration_min": 40
             },
@@ -2481,14 +2577,16 @@
               "place_id": "",
               "activity_duration_min": 45
             }
-          ]
+          ],
+          "stay_at": "PH::port-barton",
+          "stay_nights": 1
         },
         {
           "day": 8,
           "slice": 1,
           "region_code": "port-barton",
           "suggested_days": 1,
-          "rating": 5.6,
+          "rating": 6,
           "night": {
             "place_id": "PH::port-barton",
             "coords": [
@@ -2525,8 +2623,8 @@
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "difficulty": "Facile",
-                "tip": "Apportez votre masque, ceux prêtés sont souvent en mauvais état"
+                "difficulté": "Facile",
+                "astuce": "Apportez votre masque, ceux prêtés sont souvent en mauvais état"
               }
             },
             {
@@ -2536,19 +2634,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 145,
-            "drive_min": 180,
+            "distance_km": 148,
+            "drive_min": 142,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "PH::port-barton",
+          "stay_nights": 1
         },
         {
           "day": 9,
           "slice": 1,
           "region_code": "puerto-princesa",
           "suggested_days": 1.5,
-          "rating": 8,
+          "rating": 8.5,
           "night": {
             "place_id": "PH::puerto-princesa",
             "coords": [
@@ -2584,9 +2684,9 @@
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "booking": "Permis obligatoire, réservation en ligne ou via votre hébergement",
-                "duration": "~45 min de barque + attente",
-                "tip": "Apportez un chapeau, les chauves-souris survolent les barques"
+                "réservation": "Permis obligatoire, réservation en ligne ou via votre hébergement",
+                "durée": "~45 min de barque + attente",
+                "astuce": "Apportez un chapeau, les chauves-souris survolent les barques"
               }
             },
             {
@@ -2601,14 +2701,16 @@
             "transport_mode": "car",
             "road_type": "",
             "method": "heuristic"
-          }
+          },
+          "stay_at": "PH::puerto-princesa",
+          "stay_nights": 1
         },
         {
           "day": 10,
           "slice": 1,
           "region_code": "puerto-princesa",
           "suggested_days": 1.5,
-          "rating": 8,
+          "rating": 8.5,
           "night": {
             "place_id": "PH::puerto-princesa",
             "coords": [
@@ -2629,7 +2731,7 @@
               "visit_duration_min": 35
             },
             {
-              "text": "Le marché central de Puerto Princesa vaut un passage le matin. Fruits tropicaux en quantité (mangues de Palawan, considérées comme les meilleures des Philippines), poissons séchés, épices. L'ambiance est bruyante et colorée.",
+              "text": "Le marché central de Puerto Princesa vaut un passage le matin. Fruits tropicaux en quantité (mangues de Palawan), poissons séchés, épices. L'ambiance est bruyante et colorée.",
               "place_id": "",
               "visit_duration_min": 40
             },
@@ -2645,8 +2747,8 @@
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
-                "duration": "~4-5h",
-                "booking": "Réservation possible depuis la ville"
+                "durée": "~4-5h",
+                "réservation": "Réservation possible depuis la ville"
               }
             },
             {
@@ -2654,14 +2756,16 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "PH::puerto-princesa",
+          "stay_nights": 1
         },
         {
           "day": 11,
           "slice": 1,
           "region_code": "puerto-princesa",
           "suggested_days": 1.5,
-          "rating": 8,
+          "rating": 8.5,
           "night": {
             "place_id": "PH::puerto-princesa",
             "coords": [
@@ -2682,7 +2786,7 @@
               "visit_duration_min": 25
             },
             {
-              "text": "Prenez un tricycle vers Iwahig, à 20 minutes du centre. La rivière traverse une mangrove dense où l'on circule en paddle ou en kayak. L'écosystème est riche - hérons, martins-pêcheurs, crabes de mangrove. C'est calme, vert, et à l'opposé du bleu turquoise des jours précédents.",
+              "text": "Prenez un tricycle vers Iwahig, environ 20 km depuis la ville d'étape, 35 minutes de route. La rivière traverse une mangrove dense où l'on circule en paddle ou en kayak. L'écosystème est riche - hérons, martins-pêcheurs, crabes de mangrove. C'est calme, vert, et à l'opposé du bleu turquoise des jours précédents.",
               "place_id": "",
               "visit_duration_min": 60
             },
@@ -2698,8 +2802,8 @@
               "place_id": "",
               "activity_duration_min": 75,
               "practical_info": {
-                "best_time": "18h30-19h30",
-                "booking": "Réservation via votre hébergement"
+                "meilleur moment": "18h30-19h30",
+                "réservation": "Réservation via votre hébergement"
               }
             },
             {
@@ -2707,14 +2811,16 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "PH::puerto-princesa",
+          "stay_nights": 1
         },
         {
           "day": 12,
           "slice": 1,
           "region_code": "puerto-princesa",
           "suggested_days": 1.5,
-          "rating": 8,
+          "rating": 8.5,
           "night": {
             "place_id": "PH::puerto-princesa",
             "coords": [
@@ -2733,7 +2839,7 @@
               "visit_duration_min": 40
             },
             {
-              "text": "L'aéroport de Puerto Princesa est à 5 minutes du centre-ville - l'un des rares aéroports philippins aussi accessibles. Vols directs vers Manila (1h20), Cebu (1h30) ou Clark. Si vous enchaînez avec les Visayas, le vol vers Cebu évite de repasser par Manila.",
+              "text": "L'aéroport de Puerto Princesa est à 5 minutes du centre-ville. Vols directs vers Manila (1h20), Cebu (1h30) ou Clark. Si vous enchaînez avec les Visayas, le vol vers Cebu évite de repasser par Manila.",
               "place_id": "",
               "visit_duration_min": 20
             }
@@ -2744,7 +2850,9 @@
               "place_id": "",
               "activity_duration_min": 40
             }
-          ]
+          ],
+          "stay_at": "PH::puerto-princesa",
+          "stay_nights": 1
         }
       ],
       "segments": [
@@ -2819,14 +2927,15 @@
         ]
       },
       "seo": {
-        "h1_title": "Circuit Palawan : de Coron à Puerto Princesa en 12 jours",
+        "h1_title": "Itinéraire Palawan 12 jours : de Coron à Puerto Princesa",
         "intro_paragraph": "Palawan du nord au sud en 12 jours : les lagons karstiques et épaves de guerre de Coron, les falaises et plages secrètes d'El Nido, le village hors du temps de Port Barton, et la rivière souterraine UNESCO de Puerto Princesa. Un itinéraire linéaire qui traverse la plus belle île des Philippines sans revenir sur ses pas.",
-        "seo_hook": "Quatre escales, douze jours : la traversée complète de Palawan entre lagons, épaves, jungle et rivière souterraine UNESCO",
+        "seo_hook": "Ce road trip relie Coron à Puerto Princesa en 12 jours : lagons d'El Nido, îles de Port Barton, rivière souterraine, avec les trajets en bateau.",
         "featured_list": [
-          "Coron : Kayangan Lake, Twin Lagoon et plongée sur les épaves japonaises de 1944",
-          "El Nido : falaises karstiques, Big Lagoon et 4 km de sable désert à Nacpan Beach",
-          "Port Barton : island hopping intimiste, tortues marines et village sans wifi",
-          "Puerto Princesa : rivière souterraine UNESCO et lucioles synchrones d'Iwahig"
+          "Coron : les 721 marches du mont Tapyas mènent au panorama sur la baie",
+          "Coron : une douzaine d'épaves japonaises coulées en 1944 reposent dans la baie",
+          "El Nido : le Tour A enchaîne Big Lagoon, Small Lagoon et Secret Lagoon",
+          "Port Barton : un village de 200 habitants où les tortues nagent près du rivage",
+          "Puerto Princesa : la rivière souterraine UNESCO court sur 8,2 km sous la montagne"
         ],
         "places_taglines": {
           "PH::coron": "Port de pêche devenu spot de plongée mondial, entre lagons émeraude et épaves de guerre",

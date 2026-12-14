@@ -41,7 +41,7 @@
           "slice": 1,
           "region_code": "UZ-TAS",
           "suggested_days": 2,
-          "rating": 7,
+          "rating": 7.6,
           "night": {
             "place_id": "UZ::tashkent",
             "coords": [
@@ -82,14 +82,23 @@
               "place_id": "",
               "activity_duration_min": 45
             }
-          ]
+          ],
+          "to_next_leg": {
+            "distance_km": 100,
+            "drive_min": 99,
+            "transport_mode": "car",
+            "road_type": "",
+            "method": "osrm"
+          },
+          "stay_at": "UZ::tashkent",
+          "stay_nights": 2
         },
         {
           "day": 2,
           "slice": 1,
           "region_code": "UZ-TAS",
           "suggested_days": 0.5,
-          "rating": 4.8,
+          "rating": 6.6,
           "night": {
             "place_id": "UZ::chimgan",
             "coords": [
@@ -117,8 +126,8 @@
               "activity_duration_min": 240,
               "practical_info": {
                 "saison": "Avril à octobre",
-                "equipement": "Bonnes chaussures, eau en quantité",
-                "difficulte": "Modérée - dénivelé ~550 m"
+                "équipement": "Bonnes chaussures, eau en quantité",
+                "difficulté": "Modérée - dénivelé ~550 m"
               }
             },
             {
@@ -128,19 +137,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 80,
-            "drive_min": 100,
+            "distance_km": 94,
+            "drive_min": 99,
             "transport_mode": "car",
-            "road_type": "mountain road",
-            "method": "heuristic"
-          }
+            "road_type": "route de montagne",
+            "method": "osrm"
+          },
+          "stay_at": "UZ::tashkent",
+          "stay_nights": 0
         },
         {
           "day": 3,
           "slice": 1,
           "region_code": "UZ-TAS",
           "suggested_days": 2,
-          "rating": 7,
+          "rating": 7.6,
           "night": {
             "place_id": "UZ::tashkent",
             "coords": [
@@ -179,19 +190,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 344,
-            "drive_min": 130,
-            "transport_mode": "car",
-            "road_type": "high-speed rail",
-            "method": "heuristic"
-          }
+            "distance_km": 354,
+            "drive_min": 220,
+            "transport_mode": "train",
+            "road_type": "train",
+            "method": "qualifie-ia"
+          },
+          "stay_at": "UZ::tashkent",
+          "stay_nights": 1
         },
         {
           "day": 4,
           "slice": 1,
           "region_code": "UZ-SAM",
           "suggested_days": 2,
-          "rating": 9.6,
+          "rating": 9.8,
           "night": {
             "place_id": "UZ::samarkand",
             "coords": [
@@ -229,14 +242,16 @@
               "place_id": "",
               "activity_duration_min": 45
             }
-          ]
+          ],
+          "stay_at": "UZ::samarkand",
+          "stay_nights": 1
         },
         {
           "day": 5,
           "slice": 1,
           "region_code": "UZ-SAM",
           "suggested_days": 2,
-          "rating": 9.6,
+          "rating": 9.8,
           "night": {
             "place_id": "UZ::samarkand",
             "coords": [
@@ -270,12 +285,14 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 236,
-            "drive_min": 92,
-            "transport_mode": "car",
-            "road_type": "high-speed rail",
-            "method": "heuristic"
-          }
+            "distance_km": 277,
+            "drive_min": 197,
+            "transport_mode": "train",
+            "road_type": "train",
+            "method": "qualifie-ia"
+          },
+          "stay_at": "UZ::samarkand",
+          "stay_nights": 1
         },
         {
           "day": 6,
@@ -323,19 +340,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 576,
-            "drive_min": 235,
-            "transport_mode": "car",
-            "road_type": "high-speed rail",
-            "method": "heuristic"
-          }
+            "distance_km": 950,
+            "drive_min": 920,
+            "transport_mode": "train",
+            "road_type": "train",
+            "method": "qualifie-ia"
+          },
+          "stay_at": "UZ::bukhara",
+          "stay_nights": 1
         },
         {
           "day": 7,
           "slice": 1,
           "region_code": "UZ-FAR",
           "suggested_days": 0.5,
-          "rating": 4.5,
+          "rating": 5.6,
           "night": {
             "place_id": "UZ::fergana",
             "coords": [
@@ -351,7 +370,7 @@
           },
           "visits": [
             {
-              "text": "Rishtan (25 km de Fergana) est le village mondial de la céramique bleue et blanche. Ses artisans utilisent un émail minéral local qui produit un bleu cobalt impossible à reproduire industriellement - la technique remonte au XIIe siècle, inscrite au patrimoine immatériel de l'UNESCO. Dans les ateliers familiaux, on voit tourner la roue, peindre le pinceau et cuire au four de brique.",
+              "text": "Rishtan, à l'ouest de Fergana, est le village de la céramique bleue et blanche : comptez un aller-retour dans la journée depuis Fergana. Ses artisans utilisent un émail minéral local qui produit un bleu cobalt impossible à reproduire industriellement - la technique remonte au XIIe siècle, inscrite au patrimoine immatériel de l'UNESCO. Dans les ateliers familiaux, on voit tourner la roue, peindre le pinceau et cuire au four de brique.",
               "place_id": "",
               "visit_duration_min": 120
             }
@@ -365,18 +384,20 @@
           ],
           "to_next_leg": {
             "distance_km": 14,
-            "drive_min": 25,
+            "drive_min": 15,
             "transport_mode": "car",
-            "road_type": "paved",
-            "method": "heuristic"
-          }
+            "road_type": "goudron",
+            "method": "osrm"
+          },
+          "stay_at": "UZ::fergana",
+          "stay_nights": 2
         },
         {
           "day": 8,
           "slice": 1,
           "region_code": "UZ-FAR",
           "suggested_days": 0.3,
-          "rating": 4.3,
+          "rating": 7,
           "night": {
             "place_id": "UZ::margilan",
             "coords": [
@@ -392,7 +413,7 @@
           },
           "visits": [
             {
-              "text": "L'usine Yodgorlik (« souvenir »), fondée en 1972, est la seule manufacture au monde où la soie ikat est entièrement produite à la main, du cocon au tissu fini. On y voit les femmes dévider les cocons dans l'eau bouillante, teindre les fils selon la technique de réserve ikat, puis tisser sur des métiers à bras en bois. 450 employés, 6 000 mètres de tissu par mois. La visite guidée est gratuite.",
+              "text": "L'usine Yodgorlik (« souvenir »), fondée en 1972, est une manufacture où la soie ikat est entièrement produite à la main, du cocon au tissu fini. On y voit les femmes dévider les cocons dans l'eau bouillante, teindre les fils selon la technique de réserve ikat, puis tisser sur des métiers à bras en bois. 450 employés, 6 000 mètres de tissu par mois. La visite guidée est gratuite.",
               "place_id": "",
               "visit_duration_min": 90
             },
@@ -414,19 +435,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 430,
-            "drive_min": 210,
-            "transport_mode": "car",
-            "road_type": "rail",
-            "method": "heuristic"
-          }
+            "distance_km": 233,
+            "drive_min": 392,
+            "transport_mode": "train",
+            "road_type": "train",
+            "method": "qualifie-ia"
+          },
+          "stay_at": "UZ::fergana",
+          "stay_nights": 0
         },
         {
           "day": 9,
           "slice": 1,
           "region_code": "UZ-TAS",
           "suggested_days": 2,
-          "rating": 7,
+          "rating": 7.6,
           "night": {
             "place_id": "UZ::tashkent",
             "coords": [
@@ -457,7 +480,9 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "UZ::tashkent",
+          "stay_nights": 1
         }
       ],
       "segments": [
@@ -512,15 +537,16 @@
         ]
       },
       "seo": {
-        "h1_title": "Ouzbékistan : de Tachkent à la vallée de Fergana sur la Route de la Soie",
+        "h1_title": "Itinéraire Ouzbékistan 9 jours : Samarcande, Boukhara",
         "intro_paragraph": "Montez à bord de l'Afrosiyob, le TGV ouzbek lancé à 250 km/h, et enchaînez les trois grandes cités timourides en quelques jours. Samarcande et ses dômes bleus du Registan, Boukhara et son minaret Kalon vieux de neuf siècles, Tachkent et son métro-musée soviétique : trois visages d'un pays qui a conservé sa splendeur médiévale en la vivant encore. La vallée de Fergana, à l'est, ajoute un autre chapitre - celui des tisserands de soie ikat de Margilan, héritiers d'un savoir-faire de 2 000 ans.",
-        "seo_hook": "Samarcande, Boukhara, Tachkent en train à grande vitesse : trois capitales timourides où les monuments millénaires prennent le temps de vous arrêter.",
+        "seo_hook": "Vous reliez Tachkent, Samarcande et Boukhara en train Afrosiyob, puis la vallée de Fergana : étapes jour par jour et soie ikat de Margilan.",
         "featured_list": [
-          "Samarcande : le Registan et ses trois médersas timourides classées UNESCO",
-          "Boukhara : le minaret Kalon de 1127, seul monument épargné par Gengis Khan",
-          "Tachkent : le métro soviétique et le bazar Chorsu, deux siècles en un quartier",
-          "Chimgan : randonnée au Petit Pic (2 118 m), vue sur le lac Charvak",
-          "Margilan : l'usine Yodgorlik, seule manufacture mondiale de soie ikat entièrement manuelle"
+          "Samarcande : le Registan réunit trois médersas construites entre 1420 et 1660",
+          "Boukhara : le minaret Kalon de 1127 mesure 47,5 mètres",
+          "Margilan : à l'usine Yodgorlik, la soie ikat est tissée à la main sur métiers en bois",
+          "Rishtan : les ateliers de céramique bleue perpétuent une technique du XIIe siècle",
+          "Tachkent : chaque station de métro est décorée dans un style soviétique distinct",
+          "Chimgan : le Petit Chimgan (2 118 m) se monte en 3 à 4 heures aller-retour"
         ],
         "places_taglines": {
           "UZ::tashkent": "Bazar Chorsu médiéval, métro soviétique décoré et place Amir Timour en plein coeur d'Asie centrale.",
@@ -558,8 +584,8 @@
         "highlights": [
           "Meilleure saison : avril-mai et septembre-octobre, températures douces et ciels dégagés. Été caniculaire (jusqu'à 40°C en juillet-août) ; l'été convient aux randonnées à Chimgan (plus frais) mais pèse en ville.",
           "Le train Afrosiyob (Talgo espagnol) relie Tachkent-Samarcande en 2h10 et Samarcande-Boukhara en 1h30 à 250 km/h - réservez plusieurs semaines à l'avance, les places s'épuisent vite.",
-          "Samarcande est l'une des plus vieilles villes du monde (environ 2 750 ans) ; son centre historique est inscrit au patrimoine mondial de l'UNESCO depuis 2001.",
-          "Margilan est le troisième producteur mondial de soie et le seul endroit où le khan-atlas (soie royale) est encore tissé entièrement à la main selon des techniques vieilles de 2 000 ans.",
+          "Samarcande a environ 2 750 ans ; son centre historique est inscrit au patrimoine mondial de l'UNESCO depuis 2001.",
+          "À Margilan, le khan-atlas (soie royale) est encore tissé entièrement à la main selon des techniques vieilles de 2 000 ans.",
           "Le minaret Kalon de Boukhara (1127) mesure 47,5 mètres et ses fondations descendent à 13 mètres - c'est pour cela qu'il a survécu aux séismes et à l'invasion mongole.",
           "Le bazar Kumtepa de Margilan n'est ouvert que les jeudis et dimanches : planifiez votre arrivée en conséquence."
         ]

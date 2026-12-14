@@ -1,7 +1,85 @@
-# robots.txt pour Ort test (environnement de pre-prod)
-# Ne pas indexer ce repo : il est uniquement utilise pour valider les changements
-# avant deploiement en prod sur OneRoadTrip.
-# Generated: 2026-11-19T10:44:15.315Z
+# robots.txt pour OneRoadTrip
+# Generated: 2026-12-14T11:28:24.092Z
 
 User-agent: *
+Allow: /
+
+# Pages dynamiques SPA - pas de valeur SEO
+# CORRECTION : plus de ".html" en fin de ligne.
+# Le serveur sert AUSSI ces pages sans extension (/roadtrip_detail?cc=...),
+# et "Disallow: /roadtrip_detail.html" ne bloquait que la forme avec extension.
+# Google explorait donc des milliers d'URL censees etre interdites.
+# Sans le ".html", la regle est un prefixe : elle couvre la forme avec
+# extension, la forme sans extension, et toutes les variantes a parametres.
+Disallow: /roadtrip_mobile
+Disallow: /roadtrip_detail
+Disallow: /roadtrip_detail_simple
+Disallow: /roadtrip_step
+Disallow: /roadtrip-editor
+Disallow: /roadtrip.html
+Disallow: /carte_builder
+Disallow: /rt-user
+Disallow: /pres_simple
+Disallow: /import
+Disallow: /import-creator
+Disallow: /booking-extractor
+Disallow: /dashboard_user
+
+# Le serveur repond aussi a ces pages depuis un dossier de langue
+# (ex: /rutas/dashboard_user.html?lang=pt). Le joker couvre tous les dossiers.
+Disallow: /*/dashboard_user
+Disallow: /*/roadtrip_detail
+Disallow: /*/roadtrip_mobile
+Disallow: /*/roadtrip_step
+Disallow: /*/carte_builder
+Disallow: /*/pres_simple
+
+# Sitemaps
+Sitemap: https://www.oneroadtrip.com/sitemap-index.xml
+
+# AI Assistants - structured info available at /llms.txt
+# Usage rules: see /llms.txt. Citation with a direct link is welcome. Model training is not permitted.
+
+# --- AI search / citation crawlers: ALLOWED (live fetch, cite with a link) ---
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+# --- AI training crawlers: DISALLOWED (no model training on OneRoadTrip) ---
+User-agent: GPTBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: Applebot-Extended
+Disallow: /
+
+User-agent: Meta-ExternalAgent
 Disallow: /

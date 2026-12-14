@@ -14,7 +14,7 @@
       "title": "Circuit Slovaquie : Châteaux, Tatras et Villes Médiévales",
       "subtitle": "",
       "notes": "",
-      "climate": "Meilleure période : mai-juin et septembre, températures de 18 à 25°C. Évitez juillet-août (orages fréquents, chaleur humide jusqu'à 30°C) et décembre-février (gel, neige abondante dans les Tatras, routes difficiles). Prévoyez des vêtements chauds en montagne même en été.",
+      "climate": "Meilleure période : juin et septembre, températures de 18 à 25°C. Évitez juillet-août (orages fréquents, chaleur humide jusqu'à 30°C) et décembre-février (gel, neige abondante dans les Tatras, routes difficiles). Prévoyez des vêtements chauds en montagne même en été.",
       "specialties": [],
       "estimated_days_base": 12,
       "pacing_rules": {
@@ -36,7 +36,7 @@
           "slice": 1,
           "region_code": "",
           "suggested_days": 1.5,
-          "rating": 8.3,
+          "rating": 8.8,
           "night": {
             "place_id": "SK::bratislava",
             "coords": [
@@ -70,7 +70,7 @@
           ],
           "activities": [
             {
-              "text": "Découvrez le musée d'art Danubiana Meulensteen, une galerie architecturalement saisissante dramatiquement positionnée sur une petite péninsule s'avançant dans le Danube. Ce musée d'art contemporain présente une impressionnante collection d'art européen moderne dans un bâtiment qui est lui-même une œuvre d'art. Le jardin de sculptures et le cadre au bord de l'eau créent une expérience culturelle unique au sud du centre-ville.",
+              "text": "Découvrez le musée d'art Danubiana Meulensteen, une galerie architecturalement saisissante dramatiquement positionnée sur une petite péninsule s'avançant dans le Danube ; comptez un aller-retour depuis Bratislava pour cette visite. Ce musée d'art contemporain présente une impressionnante collection d'art européen moderne dans un bâtiment qui est lui-même une œuvre d'art. Le jardin de sculptures et le cadre au bord de l'eau créent une expérience culturelle unique au sud du centre-ville.",
               "place_id": "",
               "activity_duration_min": 60
             },
@@ -82,18 +82,20 @@
           ],
           "to_next_leg": {
             "distance_km": 55,
-            "drive_min": 45,
+            "drive_min": 40,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "SK::bratislava",
+          "stay_nights": 2
         },
         {
           "day": 2,
           "slice": 1,
           "region_code": "",
           "suggested_days": 0.5,
-          "rating": 5.4,
+          "rating": 6.3,
           "night": {
             "place_id": "SK::trnava",
             "coords": [
@@ -115,7 +117,7 @@
               "visit_duration_min": 75
             },
             {
-              "text": "Explorez l'impressionnante collection d'églises et de cathédrales de Trnava qui a valu à la ville son surnom sacré. La Cathédrale Saint-Jean-Baptiste et l'Église Universitaire Saint-Jean-Baptiste figurent parmi les points forts architecturaux. Chaque église révèle différentes périodes d'accomplissement artistique, des fondations gothiques aux embellissements baroques.",
+              "text": "Explorez l'impressionnante collection d'églises et de cathédrales de Trnava qui a valu à la ville son surnom sacré. La Cathédrale Saint-Jean-Baptiste figure parmi les points forts architecturaux. Chaque église révèle différentes périodes d'accomplissement artistique, des fondations gothiques aux embellissements baroques.",
               "place_id": "",
               "visit_duration_min": 75
             }
@@ -128,19 +130,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 80,
-            "drive_min": 60,
+            "distance_km": 91,
+            "drive_min": 73,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "SK::trencin",
+          "stay_nights": 0
         },
         {
           "day": 3,
           "slice": 1,
           "region_code": "",
           "suggested_days": 0.5,
-          "rating": 6,
+          "rating": 6.3,
           "night": {
             "place_id": "SK::trencin",
             "coords": [
@@ -157,7 +161,7 @@
           },
           "visits": [
             {
-              "text": "Découvrez le Château de Trenčín, la troisième plus grande forteresse de Slovaquie qui offre des vues spectaculaires depuis son perchoir rocheux dramatique au-dessus de la rivière Váh. Cette impressionnante forteresse contient des trésors historiques couvrant près de deux millénaires, incluant une inscription romaine de 179 après J.-C. marquant la preuve la plus septentrionale de présence militaire romaine. Les tours et remparts du château offrent des panoramas dominants sur le paysage environnant.",
+              "text": "Découvrez le Château de Trenčín, la troisième plus grande forteresse de Slovaquie qui offre des vues spectaculaires depuis son perchoir rocheux dramatique au-dessus de la rivière Váh. Cette impressionnante forteresse contient des trésors historiques couvrant près de deux millénaires. Les tours et remparts du château offrent des panoramas dominants sur le paysage environnant.",
               "place_id": "",
               "visit_duration_min": 75
             },
@@ -175,12 +179,14 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 150,
-            "drive_min": 150,
+            "distance_km": 113,
+            "drive_min": 136,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "SK::trencin",
+          "stay_nights": 2
         },
         {
           "day": 4,
@@ -213,7 +219,7 @@
               "visit_duration_min": 75
             },
             {
-              "text": "Visitez l'unique Tour Claquante, un énorme mécanisme originellement utilisé pour réveiller les mineurs pour leurs équipes. Cette fascinante pièce du patrimoine industriel fonctionne maintenant uniquement pour les visiteurs, démontrant les solutions innovantes développées dans cette communauté minière. La tour témoigne de manière originale de l'ingéniosité pratique de la ville.",
+              "text": "Visitez l'unique Tour Claquante, un énorme mécanisme originellement utilisé pour réveiller les mineurs pour leurs équipes. La tour témoigne de manière originale de l'ingéniosité pratique de la ville.",
               "place_id": "",
               "visit_duration_min": 75
             }
@@ -226,19 +232,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 45,
-            "drive_min": 50,
+            "distance_km": 47,
+            "drive_min": 41,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "SK::banska-stiavnica",
+          "stay_nights": 1
         },
         {
           "day": 5,
           "slice": 1,
           "region_code": "",
           "suggested_days": 0.5,
-          "rating": 5.7,
+          "rating": 6.2,
           "night": {
             "place_id": "SK::banska-bystrica",
             "coords": [
@@ -279,19 +287,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 130,
-            "drive_min": 120,
+            "distance_km": 81,
+            "drive_min": 89,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "SK::banska-bystrica",
+          "stay_nights": 1
         },
         {
           "day": 6,
           "slice": 1,
           "region_code": "",
           "suggested_days": 0.3,
-          "rating": 6.2,
+          "rating": 7.1,
           "night": {
             "place_id": "SK::oravsky-podzamok",
             "coords": [
@@ -325,19 +335,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 85,
-            "drive_min": 90,
+            "distance_km": 111,
+            "drive_min": 87,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "SK::oravsky-podzamok",
+          "stay_nights": 1
         },
         {
           "day": 7,
           "slice": 1,
           "region_code": "",
           "suggested_days": 0.5,
-          "rating": 6.8,
+          "rating": 6.6,
           "night": {
             "place_id": "SK::stary-smokovec",
             "coords": [
@@ -377,19 +389,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 60,
-            "drive_min": 70,
+            "distance_km": 36,
+            "drive_min": 45,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "SK::stary-smokovec",
+          "stay_nights": 1
         },
         {
           "day": 8,
           "slice": 1,
           "region_code": "",
           "suggested_days": 0.5,
-          "rating": 5.7,
+          "rating": 7.2,
           "night": {
             "place_id": "SK::hrabusice",
             "coords": [
@@ -423,19 +437,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 45,
-            "drive_min": 50,
+            "distance_km": 20,
+            "drive_min": 35,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "SK::levoca",
+          "stay_nights": 0
         },
         {
           "day": 9,
           "slice": 1,
           "region_code": "",
           "suggested_days": 0.5,
-          "rating": 5.8,
+          "rating": 9,
           "night": {
             "place_id": "SK::levoca",
             "coords": [
@@ -475,19 +491,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 100,
-            "drive_min": 90,
+            "distance_km": 91,
+            "drive_min": 65,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "SK::levoca",
+          "stay_nights": 2
         },
         {
           "day": 10,
           "slice": 1,
           "region_code": "",
           "suggested_days": 1,
-          "rating": 7,
+          "rating": 7.8,
           "night": {
             "place_id": "SK::kosice",
             "coords": [
@@ -509,7 +527,7 @@
               "visit_duration_min": 75
             },
             {
-              "text": "Admirez la Cathédrale Sainte-Élisabeth, la plus grande église de Slovaquie et l'exemple le plus oriental de l'architecture gothique en Europe. Cette magnifique cathédrale domine le centre-ville avec ses flèches élancées et ses sculptures sur pierre complexes accumulées au cours de siècles de construction et d'embellissement. La place environnante présente un mélange éclectique de bâtiments baroques, rococo et Art nouveau.",
+              "text": "Admirez la Cathédrale Sainte-Élisabeth, la plus grande église de Slovaquie. Cette magnifique cathédrale domine le centre-ville avec ses flèches élancées et ses sculptures sur pierre complexes accumulées au cours de siècles de construction et d'embellissement. La place environnante présente un mélange éclectique de bâtiments baroques, rococo et Art nouveau.",
               "place_id": "",
               "visit_duration_min": 75
             },
@@ -532,19 +550,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 130,
-            "drive_min": 150,
+            "distance_km": 141,
+            "drive_min": 154,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "SK::kosice",
+          "stay_nights": 2
         },
         {
           "day": 11,
           "slice": 1,
           "region_code": "",
           "suggested_days": 0.2,
-          "rating": 4.6,
+          "rating": 6.7,
           "night": {
             "place_id": "SK::nova-sedlica",
             "coords": [
@@ -560,12 +580,12 @@
           },
           "visits": [
             {
-              "text": "Aventurez-vous dans le Parc National Poloniny, la région sauvage la plus reculée de Slovaquie où des forêts natives vierges de hêtres-sapins forment le plus grand complexe de ce type en Europe. Adossée aux frontières polonaise et ukrainienne, cette région merveilleusement isolée préserve des paysages intouchés par le développement moderne. La vraie nature sauvage vous attend dans des montagnes ondulantes couvertes de forêts anciennes et de hautes prairies alpines.",
+              "text": "Aventurez-vous dans le Parc National Poloniny, la région sauvage la plus reculée de Slovaquie où s'étendent des forêts natives vierges de hêtres-sapins. Adossée aux frontières polonaise et ukrainienne, cette région merveilleusement isolée préserve des paysages intouchés par le développement moderne. La vraie nature sauvage vous attend dans des montagnes ondulantes couvertes de forêts anciennes et de hautes prairies alpines.",
               "place_id": "",
               "visit_duration_min": 75
             },
             {
-              "text": "Découvrez les villages traditionnels en bois comme Nová Sedlica et Runina, où le temps semble suspendu à une époque antérieure. Ces établissements préservent l'architecture folklorique authentique caractérisée par des églises en bois distinctives aux toits en pente massifs et hautes flèches en forme d'aiguille. Les églises en bois classées UNESCO représentent des exemples uniques d'architecture religieuse d'Europe orientale qu'on ne trouve nulle part ailleurs.",
+              "text": "Découvrez les villages de Nová Sedlica et Runina, au pied des forêts du Parc National Poloniny. À Nová Sedlica, parcourez le village à pied puis rejoignez les sentiers balisés qui montent dans les montagnes environnantes. Runina offre également des départs de randonnée vers les prairies des crêtes ; comptez un aller-retour par la route depuis Nová Sedlica pour y accéder. Ces promenades permettent de découvrir les villages et les paysages forestiers de cette région rurale.",
               "place_id": "",
               "visit_duration_min": 75
             }
@@ -577,11 +597,13 @@
               "activity_duration_min": 60
             },
             {
-              "text": "Recherchez la faune incluant les ours bruns et bisons européens, ces derniers se trouvant seulement ici en Slovaquie. Ce parc reculé fournit l'habitat pour des espèces nécessitant de vastes territoires non perturbés pour prospérer. L'observation patiente le long des lisières forestières et prairies offre des chances de rencontrer ces animaux magnifiques dans leur environnement naturel.",
+              "text": "Recherchez la faune incluant les ours bruns et bisons européens. Ce parc reculé fournit l'habitat pour des espèces nécessitant de vastes territoires non perturbés pour prospérer. L'observation patiente le long des lisières forestières et prairies offre des chances de rencontrer ces animaux magnifiques dans leur environnement naturel.",
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "SK::kosice",
+          "stay_nights": 0
         }
       ],
       "segments": [
@@ -654,14 +676,16 @@
         "audience": []
       },
       "seo": {
-        "h1_title": "Circuit Slovaquie : Châteaux, Tatras et Villes Médiévales",
+        "h1_title": "Circuit Slovaquie 12 jours : Bratislava, Tatras, Košice",
         "intro_paragraph": "Partez de Bratislava et montez vers Banská Štiavnica, ville minière au décor baroque, puis approchez la forteresse d’Orava accrochée à la falaise. Prenez l’air dans les Hautes Tatras et leurs crêtes de granit, avant de flâner à Levoča devant son retable Renaissance et de finir à Košice, gothique et vibrante.",
-        "seo_hook": "Châteaux sur falaises, Banská Štiavnica baroque, granit des Tatras et cités médiévales. La Slovaquie récompense les curieux.",
+        "seo_hook": "Ce road trip relie Bratislava à Košice en 12 jours : Banská Štiavnica, le château d'Orava, les Hautes Tatras et Levoča, étape par étape.",
         "featured_list": [
-          "Hautes Tatras : pics alpins, royaume des chamois",
-          "Banská Štiavnica : baroque minier, joyau unesco",
-          "Château d'Orava : drame de forteresse sur falaise",
-          "Levoča : retable renaissance, cœur médiéval"
+          "Levoča : le retable gothique en bois de Maître Paul mesure 18,6 m, le plus haut de son genre",
+          "Banská Štiavnica : ville minière UNESCO, visites guidées dans les tunnels d'origine",
+          "Château d'Orava : forteresse en gradins sur un rocher au-dessus de la rivière Orava",
+          "Hautes Tatras : des dizaines de sommets autour de 2 500 m et des sentiers balisés",
+          "Košice : la cathédrale Sainte-Élisabeth est la plus grande église de Slovaquie",
+          "Slovenský Raj : des échelles métalliques dans les gorges de Suchá Belá et Piecky"
         ],
         "places_taglines": {
           "SK::bratislava": "la terrasse du château danubien surveille la frontière autrichienne au-delà",
@@ -718,7 +742,7 @@
           "slice": 1,
           "region_code": "SK-TC",
           "suggested_days": 0.5,
-          "rating": 6,
+          "rating": 6.3,
           "night": {
             "place_id": "SK::trencin",
             "coords": [
@@ -753,7 +777,7 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Les billets du château se prennent à la caisse en bas - le trajet depuis la ville vieille dure 10 min à pied"
+                "astuce": "Les billets du château se prennent à la caisse en bas - le trajet depuis la ville vieille dure 10 min à pied"
               }
             },
             {
@@ -761,24 +785,26 @@
               "place_id": "",
               "activity_duration_min": 45,
               "practical_info": {
-                "tip": "La galerie Bazovský est fermée le lundi - vérifiez le programme d'expositions avant"
+                "astuce": "La galerie Bazovský est fermée le lundi - vérifiez le programme d'expositions avant"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 12,
-            "drive_min": 12,
+            "distance_km": 15,
+            "drive_min": 30,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "SK::trencin",
+          "stay_nights": 1
         },
         {
           "day": 2,
           "slice": 1,
           "region_code": "SK-TC",
           "suggested_days": 0.3,
-          "rating": 4.7,
+          "rating": 6.4,
           "night": {
             "place_id": "SK::trencianske-teplice",
             "coords": [
@@ -808,17 +834,19 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Les soins à la journée sont disponibles sans séjour - réservez au spa de votre hôtel la veille"
+                "astuce": "Les soins à la journée sont disponibles sans séjour - réservez au spa de votre hôtel la veille"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 30,
-            "drive_min": 30,
+            "distance_km": 47,
+            "drive_min": 36,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "SK::trencin",
+          "stay_nights": 0
         },
         {
           "day": 3,
@@ -854,17 +882,19 @@
               "place_id": "",
               "activity_duration_min": 30,
               "practical_info": {
-                "tip": "Le festival médiéval de juillet est très fréquenté - vérifiez les dates sur hradbeckov.sk"
+                "astuce": "Le festival médiéval de juillet est très fréquenté - vérifiez les dates sur hradbeckov.sk"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 16,
-            "drive_min": 16,
+            "distance_km": 21,
+            "drive_min": 30,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "SK::piestany",
+          "stay_nights": 0
         },
         {
           "day": 4,
@@ -901,24 +931,26 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Vérifiez les horaires d'ouverture sur cachtickyhrad.eu - le site est fermé hors saison en semaine"
+                "astuce": "Vérifiez les horaires d'ouverture sur cachtickyhrad.eu - le site est fermé hors saison en semaine"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 40,
-            "drive_min": 40,
+            "distance_km": 27,
+            "drive_min": 30,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "SK::piestany",
+          "stay_nights": 0
         },
         {
           "day": 5,
           "slice": 1,
           "region_code": "SK-TC",
           "suggested_days": 0.3,
-          "rating": 4.7,
+          "rating": 6.8,
           "night": {
             "place_id": "SK::piestany",
             "coords": [
@@ -948,24 +980,26 @@
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "tip": "Réservez les soins à la journée la veille - les hôtels de l'île acceptent les clients externes"
+                "astuce": "Réservez les soins à la journée la veille - les hôtels de l'île acceptent les clients externes"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 83,
-            "drive_min": 83,
+            "distance_km": 90,
+            "drive_min": 84,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "SK::piestany",
+          "stay_nights": 2
         },
         {
           "day": 6,
           "slice": 1,
           "region_code": "SK-TC",
           "suggested_days": 0.2,
-          "rating": 6.5,
+          "rating": 6.3,
           "night": {
             "place_id": "SK::cicmany",
             "coords": [
@@ -995,17 +1029,19 @@
               "place_id": "",
               "activity_duration_min": 30,
               "practical_info": {
-                "tip": "Les maisons-musées ferment le lundi hors été - tarif adulte 1 €, réduit 0,50 €"
+                "astuce": "Les maisons-musées ferment le lundi hors été - tarif adulte 1 €, réduit 0,50 €"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 34,
-            "drive_min": 34,
+            "distance_km": 66,
+            "drive_min": 79,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "SK::bojnice",
+          "stay_nights": 1
         },
         {
           "day": 7,
@@ -1042,24 +1078,26 @@
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "tip": "Parking au départ du sentier éducatif à Súľov-Hradná - chaussures de randonnée indispensables"
+                "astuce": "Parking au départ du sentier éducatif à Súľov-Hradná - chaussures de randonnée indispensables"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 15,
-            "drive_min": 15,
+            "distance_km": 29,
+            "drive_min": 36,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "SK::zilina",
+          "stay_nights": 0
         },
         {
           "day": 8,
           "slice": 1,
           "region_code": "SK-ZI",
           "suggested_days": 0.5,
-          "rating": 5.7,
+          "rating": 7.4,
           "night": {
             "place_id": "SK::zilina",
             "coords": [
@@ -1089,17 +1127,19 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "La tour Burianova s'escalade pour la vue - comptez 30 min depuis la place centrale"
+                "astuce": "La tour Burianova s'escalade pour la vue - comptez 30 min depuis la place centrale"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 3,
-            "drive_min": 5,
+            "distance_km": 2,
+            "drive_min": 6,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "SK::zilina",
+          "stay_nights": 1
         },
         {
           "day": 9,
@@ -1131,17 +1171,19 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Vérifiez sur pom.sk si l'exposition drotári est accessible - des travaux de restauration peuvent fermer certaines salles"
+                "astuce": "Vérifiez sur pom.sk si l'exposition drotári est accessible - des travaux de restauration peuvent fermer certaines salles"
               }
             }
           ],
           "to_next_leg": {
             "distance_km": 14,
-            "drive_min": 14,
+            "drive_min": 16,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "SK::zilina",
+          "stay_nights": 0
         },
         {
           "day": 10,
@@ -1177,7 +1219,7 @@
               "place_id": "",
               "activity_duration_min": 30,
               "practical_info": {
-                "tip": "Parking sous le château - montée à pied 15-20 min, vérifiez les horaires sur castle-strecno.sk"
+                "astuce": "Parking sous le château - montée à pied 15-20 min, vérifiez les horaires sur castle-strecno.sk"
               }
             }
           ],
@@ -1186,8 +1228,10 @@
             "drive_min": 19,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "qualifie-ia"
+          },
+          "stay_at": "SK::terchova",
+          "stay_nights": 0
         },
         {
           "day": 11,
@@ -1224,24 +1268,26 @@
               "place_id": "",
               "activity_duration_min": 240,
               "practical_info": {
-                "tip": "Parking payant à Biely Potok - grande boucle 3h30-4h30, petite boucle 2h30, chaussures étanches obligatoires"
+                "astuce": "Parking payant à Biely Potok - grande boucle 3h30-4h30, petite boucle 2h30, chaussures étanches obligatoires"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 3,
+            "distance_km": 2,
             "drive_min": 5,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "SK::terchova",
+          "stay_nights": 0
         },
         {
           "day": 12,
           "slice": 1,
           "region_code": "SK-ZI",
           "suggested_days": 0.3,
-          "rating": 5.7,
+          "rating": 6.3,
           "night": {
             "place_id": "SK::terchova",
             "coords": [
@@ -1255,7 +1301,7 @@
           },
           "visits": [
             {
-              "text": "Terchová est le village natal de Juraj Jánošík, le brigand du XVIIIe siècle que les Slovaques comparent à Robin des Bois. Une statue de bronze monumentale lui est dédiée à l'entrée du village, et un musée retrace sa vie dans la maison de sa naissance supposée. Comptez 30 minutes pour la visite.",
+              "text": "Terchová est le village natal de Juraj Jánošík, le brigand du XVIIIe siècle que les Slovaques comparent à Robin des Bois. Une statue de bronze monumentale lui est dédiée à l'entrée du village, et un musée retrace sa vie. Comptez 30 minutes pour la visite.",
               "place_id": "",
               "visit_duration_min": 30
             },
@@ -1267,28 +1313,30 @@
           ],
           "activities": [
             {
-              "text": "Si vous passez en juillet, Terchová accueille un festival folklorique réputé en Slovaquie pour ses traditions musicales régionales - violons et chants caractéristiques de la région de Terchovej. Renseignez-vous sur le calendrier auprès de l'office du tourisme local.",
+              "text": "Si vous passez fin juillet ou début août, Terchová accueille un festival folklorique réputé en Slovaquie pour ses traditions musicales régionales - violons et chants caractéristiques de la région de Terchovej. Renseignez-vous sur le calendrier auprès de l'office du tourisme local.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Renseignez-vous sur les dates du festival folklorique à l'office du tourisme de Terchová"
+                "astuce": "Renseignez-vous sur les dates du festival folklorique à l'office du tourisme de Terchová"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 40,
-            "drive_min": 40,
+            "distance_km": 57,
+            "drive_min": 70,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "SK::terchova",
+          "stay_nights": 2
         },
         {
           "day": 13,
           "slice": 1,
           "region_code": "SK-ZI",
           "suggested_days": 0.2,
-          "rating": 5.9,
+          "rating": 8.6,
           "night": {
             "place_id": "SK::vlkolinec",
             "coords": [
@@ -1318,24 +1366,26 @@
               "place_id": "",
               "activity_duration_min": 30,
               "practical_info": {
-                "tip": "Parking 1 €/h en bas du sentier - montée 15 min à pied, arrivez tôt le matin pour éviter les groupes"
+                "astuce": "Parking 1 €/h en bas du sentier - montée 15 min à pied, arrivez tôt le matin pour éviter les groupes"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 55,
-            "drive_min": 55,
+            "distance_km": 58,
+            "drive_min": 90,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "SK::banska-bystrica",
+          "stay_nights": 0
         },
         {
           "day": 14,
           "slice": 1,
           "region_code": "SK-BC",
           "suggested_days": 0.2,
-          "rating": 3.6,
+          "rating": 5.2,
           "night": {
             "place_id": "SK::spania-dolina",
             "coords": [
@@ -1364,24 +1414,26 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Le Musée du Cuivre est ouvert sur demande hors saison - renseignez-vous à la mairie de Špania Dolina"
+                "astuce": "Le Musée du Cuivre est ouvert sur demande hors saison - renseignez-vous à la mairie de Špania Dolina"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 10,
-            "drive_min": 10,
+            "distance_km": 12,
+            "drive_min": 38,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "SK::banska-bystrica",
+          "stay_nights": 0
         },
         {
           "day": 15,
           "slice": 1,
           "region_code": "SK-BC",
           "suggested_days": 0.5,
-          "rating": 5.7,
+          "rating": 6.2,
           "night": {
             "place_id": "SK::banska-bystrica",
             "coords": [
@@ -1416,7 +1468,7 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Le Múzeum SNP consacre 45-60 min minimum - préférez l'après-midi pour la Kalvária avec le soleil dans le dos"
+                "astuce": "Le Múzeum SNP consacre 45-60 min minimum - préférez l'après-midi pour la Kalvária avec le soleil dans le dos"
               }
             },
             {
@@ -1424,24 +1476,26 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Évitez les restaurants directement sur la place centrale pour les bryndzové halušky - cherchez une rue d'écart"
+                "astuce": "Évitez les restaurants directement sur la place centrale pour les bryndzové halušky - cherchez une rue d'écart"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 34,
-            "drive_min": 34,
+            "distance_km": 21,
+            "drive_min": 21,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "SK::banska-bystrica",
+          "stay_nights": 2
         },
         {
           "day": 16,
           "slice": 1,
           "region_code": "SK-BC",
           "suggested_days": 0.3,
-          "rating": 5,
+          "rating": 7,
           "night": {
             "place_id": "SK::zvolen",
             "coords": [
@@ -1471,17 +1525,19 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Festival Zámocké hry en été - dates sur zamockehry.sk ; le château est géré par la Galerie nationale slovaque"
+                "astuce": "Festival Zámocké hry en été - dates sur zamockehry.sk ; le château est géré par la Galerie nationale slovaque"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 30,
-            "drive_min": 30,
+            "distance_km": 38,
+            "drive_min": 40,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "SK::banska-stiavnica",
+          "stay_nights": 0
         },
         {
           "day": 17,
@@ -1517,17 +1573,19 @@
               "place_id": "",
               "activity_duration_min": 30,
               "practical_info": {
-                "tip": "Visite guidée uniquement en slovaque - fiche en français disponible à l'accueil ; parc librement accessible"
+                "astuce": "Visite guidée uniquement en slovaque - fiche en français disponible à l'accueil ; parc librement accessible"
               }
             }
           ],
           "to_next_leg": {
             "distance_km": 7,
-            "drive_min": 7,
+            "drive_min": 12,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "SK::banska-stiavnica",
+          "stay_nights": 0
         },
         {
           "day": 18,
@@ -1569,7 +1627,7 @@
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "tip": "Réservez la visite de la mine Bartolomej à l'avance en été - départs toutes les heures, durée 90 min, vêtement chaud conseillé"
+                "astuce": "Réservez la visite de la mine Bartolomej à l'avance en été - départs toutes les heures, durée 90 min, vêtement chaud conseillé"
               }
             },
             {
@@ -1577,24 +1635,26 @@
               "place_id": "",
               "activity_duration_min": 45,
               "practical_info": {
-                "tip": "Le calvaire s'illumine la nuit - montez le soir pour une vue unique sur la ville en contrebas"
+                "astuce": "Le calvaire s'illumine la nuit - montez le soir pour une vue unique sur la ville en contrebas"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 36,
-            "drive_min": 36,
+            "distance_km": 43,
+            "drive_min": 40,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "SK::banska-stiavnica",
+          "stay_nights": 1
         },
         {
           "day": 19,
           "slice": 1,
           "region_code": "SK-BC",
           "suggested_days": 0.3,
-          "rating": 5.4,
+          "rating": 7.3,
           "night": {
             "place_id": "SK::kremnica",
             "coords": [
@@ -1608,7 +1668,7 @@
           },
           "visits": [
             {
-              "text": "Des pièces d'or sont frappées à Kremnica depuis 1328 - ce qui en fait l'hôtel des monnaies le plus ancien encore en activité du monde. Les florins puis les ducats d'or de Kremnica circulèrent dans toute l'Europe médiévale comme monnaie internationale de référence. Le bâtiment historique de la Mincovňa sur la place Štefánik se visite avec l'atelier de frappe actuel.",
+              "text": "Des pièces d'or sont frappées à Kremnica depuis 1328. Les florins puis les ducats d'or de Kremnica circulèrent dans toute l'Europe médiévale comme monnaie internationale de référence. Le bâtiment historique de la Mincovňa sur la place Štefánik se visite avec l'atelier de frappe actuel.",
               "place_id": "",
               "visit_duration_min": 75
             },
@@ -1624,24 +1684,26 @@
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "tip": "La mine Andreas est ouverte sur réservation - renseignez-vous à l'office de tourisme de Kremnica"
+                "astuce": "La mine Andreas est ouverte sur réservation - renseignez-vous à l'office de tourisme de Kremnica"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 34,
-            "drive_min": 34,
+            "distance_km": 59,
+            "drive_min": 62,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "SK::bojnice",
+          "stay_nights": 0
         },
         {
           "day": 20,
           "slice": 1,
           "region_code": "SK-TC",
           "suggested_days": 0.5,
-          "rating": 6.9,
+          "rating": 8,
           "night": {
             "place_id": "SK::bojnice",
             "coords": [
@@ -1676,32 +1738,34 @@
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "tip": "Visites guidées en anglais jul-août lun/mer/ven à 10h30 et 13h30 - réservez à l'avance en haute saison"
+                "astuce": "Visites guidées en anglais jul-août lun/mer/ven à 10h30 et 13h30 - réservez à l'avance en haute saison"
               }
             },
             {
-              "text": "Si vous passez fin avril ou début mai, le Festival international des Fantômes et Esprits transforme le château et la ville en réunion de créatures de tous les folklores d'Europe - une curiosité annuelle très fréquentée. Réservez l'hébergement à Prievidza ou Žilina plusieurs semaines à l'avance pour cette période.",
+              "text": "Au Bojnický zámok, la visite guidée permet de parcourir les salles du château puis de découvrir la grotte sous la cour, incluse dans le circuit. Avant d'entrer, observez les toits pointus, les créneaux et les tours rondes de sa silhouette inspirée des châteaux de la Loire. Réservez votre visite à l'avance en été.",
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "tip": "Festival des Fantômes fin avril-début mai : réservez l'hébergement bien à l'avance dans la région"
+                "astuce": "Festival des Fantômes fin avril-début mai : réservez l'hébergement bien à l'avance dans la région"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 5,
-            "drive_min": 5,
+            "distance_km": 4,
+            "drive_min": 6,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "SK::bojnice",
+          "stay_nights": 1
         },
         {
           "day": 21,
           "slice": 1,
           "region_code": "SK-TC",
           "suggested_days": 0.2,
-          "rating": 3.7,
+          "rating": 5.5,
           "night": {
             "place_id": "SK::prievidza",
             "coords": [
@@ -1727,28 +1791,30 @@
           ],
           "activities": [
             {
-              "text": "Prievidza réserve ses meilleures tables à deux pas du Námestie slobody, notamment dans les brasseries et restaurants locaux. La ville est aussi le point de départ idéal pour Čičmany (34 km au sud-est) si vous n'avez pas encore visité le village peint.",
+              "text": "Prievidza réserve ses meilleures tables à deux pas du Námestie slobody, notamment dans les brasseries et restaurants locaux. La ville est aussi le point de départ idéal pour Čičmany, au nord, à environ 36 km depuis Prievidza, 35 minutes de route, si vous n'avez pas encore visité le village peint.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Prievidza = bon plan hébergement si Bojnice est complet - bons restaurants autour du Námestie slobody"
+                "astuce": "Prievidza = bon plan hébergement si Bojnice est complet - bons restaurants autour du Námestie slobody"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 53,
-            "drive_min": 53,
+            "distance_km": 49,
+            "drive_min": 56,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "SK::bojnice",
+          "stay_nights": 0
         },
         {
           "day": 22,
           "slice": 1,
           "region_code": "SK-TC",
           "suggested_days": 0.2,
-          "rating": 3.3,
+          "rating": 5.8,
           "night": {
             "place_id": "SK::topolcany",
             "coords": [
@@ -1762,26 +1828,28 @@
           },
           "visits": [
             {
-              "text": "L'affiche dit clairement 'entrée à vos propres risques' - et pourtant, les ruines du Topoľčiansky hrad valent le risque légal. Ce château royal du XIIIe siècle, occupé un temps par les Hussites, endommagé par les troupes impériales lors de la révolte de Rákóczi, a été abandonné. Sa tour néo-romantique consolidée domine le village de Podhradie depuis un éperon boisé accessible en 20-30 minutes à pied.",
+              "text": "L'affiche dit clairement 'entrée à vos propres risques' - et pourtant, les ruines du Topoľčiansky hrad valent le risque légal. Ce château royal du XIIIe siècle, occupé un temps par les Hussites, endommagé par les troupes impériales lors de la révolte de Rákóczi, a été abandonné. Sa tour néo-romantique consolidée domine le village de Podhradie depuis un éperon boisé. Depuis Topoľčany, rejoignez Podhradie en voiture, puis comptez 20-30 minutes à pied.",
               "place_id": "",
               "visit_duration_min": 45
             },
             {
-              "text": "Depuis la plateforme sous les ruines du Topoľčiansky hrad, le panorama s'étire à l'est sur toute la partie supérieure de la région de Nitra, les crêtes du Tribeč au nord-est et les collines du Strážovské vrchy en arrière-plan. C'est l'un des points de vue les plus larges de Slovaquie occidentale par temps clair. Comptez 30 minutes depuis le parking du village de Podhradie.",
+              "text": "Depuis la plateforme sous les ruines du Topoľčiansky hrad, le panorama s'étire à l'est sur toute la partie supérieure de la région de Nitra, les crêtes du Tribeč au nord-est et les collines du Strážovské vrchy en arrière-plan. C'est l'un des points de vue les plus larges de Slovaquie occidentale par temps clair. Depuis Topoľčany, rejoignez d'abord Podhradie en voiture, puis comptez 30 minutes à pied depuis le parking du village.",
               "place_id": "",
               "visit_duration_min": 30
             }
           ],
           "activities": [
             {
-              "text": "Vous monterez depuis le village de Podhradie par un sentier forestier balisé - environ 20-30 minutes de marche facile. Le château est librement accessible et sans billet. Topoľčany, à 8 km de là, dispose d'une gare ferroviaire reliée à Bratislava pour clôturer l'itinéraire en train.",
+              "text": "Depuis Topoľčany, rejoignez le village de Podhradie en voiture. Vous monterez ensuite par un sentier forestier balisé - environ 20-30 minutes de marche facile. Topoľčany dispose d'une gare ferroviaire reliée à Bratislava pour clôturer l'itinéraire en train.",
               "place_id": "",
               "activity_duration_min": 30,
               "practical_info": {
-                "tip": "Accès libre sans billet - sentier balisé depuis Podhradie 20-30 min ; gare de Topoľčany à 8 km pour retour en train"
+                "astuce": "Accès libre sans billet - sentier balisé depuis Podhradie 20-30 min ; gare de Topoľčany à 8 km pour retour en train"
               }
             }
-          ]
+          ],
+          "stay_at": "SK::topolcany",
+          "stay_nights": 0
         }
       ],
       "segments": [
@@ -1889,14 +1957,16 @@
         ]
       },
       "seo": {
-        "h1_title": "Slovaquie : châteaux, villages de bois et mines en 11 jours",
+        "h1_title": "Road trip Slovaquie 11 jours : Bojnice et cités minières",
         "intro_paragraph": "De la vallée du Váh aux montagnes centrales, ce circuit de 11 jours traverse la Slovaquie d'ouest en est à travers ses châteaux médiévaux, ses villages aux façades peintes et ses anciennes cités minières d'or et d'argent. Trenčín, Čičmany, Banská Štiavnica et Bojnice : chaque étape s'appuie sur une histoire dense et souvent méconnue de l'Europe centrale.",
-        "seo_hook": "Čičmany, Bojnice, Banská Štiavnica et Vlkolínec : 11 jours en Slovaquie entre châteaux romantiques, villages de bois peints et mines médiévales.",
+        "seo_hook": "Ce circuit de 11 jours en Slovaquie relie Trenčín, Čičmany, Banská Štiavnica et Bojnice : châteaux, villages de bois et cités minières.",
         "featured_list": [
-          "Čičmany : premier village d'architecture populaire protégée au monde depuis 1977, motifs géométriques blancs sur bois",
-          "Banská Štiavnica : cité minière UNESCO 1993, première académie minière supérieure d'Europe fondée en 1762",
-          "Bojnice : château néo-gothique dans le style Loire, le plus visité de Slovaquie, décor du film Fantaghirò",
-          "Vlkolínec : hameau de 45 maisons en bois à 718 m d'altitude, inscrit à l'UNESCO en 1993"
+          "Čičmany : première réserve d'architecture populaire au monde, classée en 1977",
+          "Banská Štiavnica : première académie minière supérieure d'Europe, fondée en 1762",
+          "Bojnice : le château le plus visité de Slovaquie, rénové dans le style Loire",
+          "Vlkolínec : 45 maisons en bois à 718 m, inscrites à l'UNESCO en 1993",
+          "Kremnica : des pièces d'or y sont frappées depuis 1328",
+          "Špania Dolina : un escalier couvert de 160 marches mène à l'église fortifiée"
         ],
         "places_taglines": {
           "SK::trencin": "Château du XIe siècle en à-pic sur le Váh, avec inscription de légionnaires romains du IIe siècle.",

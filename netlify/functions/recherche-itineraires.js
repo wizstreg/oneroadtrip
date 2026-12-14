@@ -19,9 +19,14 @@ const UA = 'OneRoadTrip/2.0 (https://oneroadtrip.com)';
 
 const GEMINI_KEY = process.env.GEMINI_API_KEY;
 const GEMINI_MODEL = process.env.GEMINI_MODEL || 'gemini-3.5-flash';
+// Plusieurs modeles Gemini : si l'un est epuise ou retire, on tente le suivant.
+const GEMINI_MODELS = [...new Set([GEMINI_MODEL, 'gemini-3.5-flash', 'gemini-3.6-flash', 'gemini-3.5-flash-lite'])];
 const GROQ_KEY = process.env.GROQ_API_KEY;
-const GROQ_MODELS = ['llama-3.3-70b-versatile', 'llama-3.1-8b-instant'];
+// Les modeles Llama de Groq ont ete fermes le 16/08/2026. Remplacants officiels :
+const GROQ_MODELS = ['openai/gpt-oss-120b', 'openai/gpt-oss-20b'];
 const OPENROUTER_KEY = process.env.OPENROUTER_API_KEY;
+// Anciens modeles gratuits OpenRouter supprimes. "openrouter/free" choisit seul un modele gratuit dispo.
+const OPENROUTER_MODELS = ['openrouter/free', 'google/gemma-4-31b-it:free', 'google/gemma-4-26b-a4b-it:free'];
 
 // ===== CACHE CATALOGUE (memoire chaude) =====
 const catCache = new Map(); // lang -> { rows, ts }
@@ -42,6 +47,26 @@ async function loadCatalog(lang, origin) {
   const rows = JSON.parse(txt);
   catCache.set(key, { rows, ts: Date.now() });
   return rows;
+}
+
+// ===== NOMS DE VILLES DANS TOUTES LES LANGUES =====
+// /data/city-aliases.json : { "edimbourg": ["edinburgh"], "londres": ["london"], ... }
+// Lu sur le disque si dispo, sinon telecharge depuis le site. Garde en memoire.
+let aliasCache = null, aliasTs = 0;
+async function loadAliases(origin) {
+  if (aliasCache && Date.now() - aliasTs < CAT_TTL) return aliasCache;
+  let a = null;
+  try { a = JSON.parse(await readFile(join(process.cwd(), 'data', 'city-aliases.json'), 'utf-8')); } catch { /* pas sur le disque */ }
+  if (!a) {
+    try { const r = await fetch(`${origin || SITE}/data/city-aliases.json`); if (r.ok) a = await r.json(); } catch { /* reseau */ }
+  }
+  aliasCache = a || {};
+  aliasTs = Date.now();
+  return aliasCache;
+}
+// Meme nettoyage que la page et que le fichier d'alias : minuscules, sans accents, mots separes par un espace.
+function normMots(s) {
+  return String(s || '').toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 }
 
 // ===== GEO =====
@@ -82,54 +107,76 @@ function parseAiJson(text) {
   return JSON.parse(t.slice(a, b + 1));
 }
 
-async function callGemini(prompt) {
-  const url = `https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent?key=${GEMINI_KEY}`;
-  const res = await fetch(url, {
-    method: 'POST', headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }], generationConfig: { temperature: 0.4, responseMimeType: 'application/json' } })
-  });
-  if (!res.ok) throw new Error('gemini ' + res.status);
-  const data = await res.json();
-  const text = data.candidates?.[0]?.content?.parts?.[0]?.text;
-  if (!text) throw new Error('gemini vide');
-  return parseAiJson(text);
+// Raison courte d'un echec (code + debut du message), sans jamais recopier une cle.
+async function raisonEchec(res) {
+  let txt = '';
+  try { txt = await res.text(); } catch { /* rien */ }
+  let msg = txt;
+  try { const j = JSON.parse(txt); msg = j.error?.message || j.error?.status || j.message || txt; } catch { /* texte brut */ }
+  msg = String(msg || '').replace(/\s+/g, ' ').slice(0, 140);
+  for (const k of [GEMINI_KEY, GROQ_KEY, OPENROUTER_KEY]) { if (k) msg = msg.split(k).join('***'); }
+  return `${res.status} ${msg}`.trim();
 }
-async function callGroq(prompt) {
+
+async function callGemini(prompt, erreurs) {
+  for (const model of GEMINI_MODELS) {
+    try {
+      const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`;
+      const res = await fetch(url, {
+        method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': GEMINI_KEY },
+        body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }], generationConfig: { temperature: 0.4, responseMimeType: 'application/json' } })
+      });
+      if (!res.ok) { erreurs.push(`gemini ${model}: ${await raisonEchec(res)}`); continue; }
+      const data = await res.json();
+      const text = data.candidates?.[0]?.content?.parts?.map(p => p.text || '').join('');
+      if (!text) { erreurs.push(`gemini ${model}: reponse vide`); continue; }
+      return parseAiJson(text);
+    } catch (e) { erreurs.push(`gemini ${model}: ${e.message}`); }
+  }
+  throw new Error('gemini echec');
+}
+async function callGroq(prompt, erreurs) {
   for (const model of GROQ_MODELS) {
     try {
       const res = await fetch('https://api.groq.com/openai/v1/chat/completions', {
         method: 'POST', headers: { 'Authorization': `Bearer ${GROQ_KEY}`, 'Content-Type': 'application/json' },
-        body: JSON.stringify({ model, messages: [{ role: 'user', content: prompt }], temperature: 0.4, max_tokens: 2000, response_format: { type: 'json_object' } })
+        body: JSON.stringify({ model, messages: [{ role: 'user', content: prompt }], temperature: 0.4, max_tokens: 4000 })
       });
-      if (!res.ok) continue;
+      if (!res.ok) { erreurs.push(`groq ${model}: ${await raisonEchec(res)}`); continue; }
       const data = await res.json();
       const text = data.choices?.[0]?.message?.content;
-      if (text) return parseAiJson(text);
-    } catch { /* modele suivant */ }
+      if (!text) { erreurs.push(`groq ${model}: reponse vide`); continue; }
+      return parseAiJson(text);
+    } catch (e) { erreurs.push(`groq ${model}: ${e.message}`); }
   }
   throw new Error('groq echec');
 }
-async function callOpenRouter(prompt) {
-  const models = ['meta-llama/llama-3.1-8b-instruct:free', 'mistralai/mistral-7b-instruct:free', 'google/gemma-2-9b-it:free'];
-  for (const model of models) {
+async function callOpenRouter(prompt, erreurs) {
+  for (const model of OPENROUTER_MODELS) {
     try {
       const res = await fetch('https://openrouter.ai/api/v1/chat/completions', {
         method: 'POST', headers: { 'Authorization': `Bearer ${OPENROUTER_KEY}`, 'Content-Type': 'application/json', 'HTTP-Referer': SITE },
-        body: JSON.stringify({ model, messages: [{ role: 'user', content: prompt }], temperature: 0.4, max_tokens: 2000 })
+        body: JSON.stringify({ model, messages: [{ role: 'user', content: prompt }], temperature: 0.4, max_tokens: 4000 })
       });
-      if (!res.ok) continue;
+      if (!res.ok) { erreurs.push(`openrouter ${model}: ${await raisonEchec(res)}`); continue; }
       const data = await res.json();
       const text = data.choices?.[0]?.message?.content;
-      if (text) return parseAiJson(text);
-    } catch { /* modele suivant */ }
+      if (!text) { erreurs.push(`openrouter ${model}: reponse vide`); continue; }
+      return parseAiJson(text);
+    } catch (e) { erreurs.push(`openrouter ${model}: ${e.message}`); }
   }
   throw new Error('openrouter echec');
 }
 async function askAi(prompt) {
-  if (GEMINI_KEY) { try { return await callGemini(prompt); } catch (e) { console.warn('gemini:', e.message); } }
-  if (GROQ_KEY) { try { return await callGroq(prompt); } catch (e) { console.warn('groq:', e.message); } }
-  if (OPENROUTER_KEY) { try { return await callOpenRouter(prompt); } catch (e) { console.warn('or:', e.message); } }
-  throw new Error('aucune IA disponible');
+  const erreurs = [];
+  if (!GEMINI_KEY) erreurs.push('gemini: cle GEMINI_API_KEY absente');
+  if (!GROQ_KEY) erreurs.push('groq: cle GROQ_API_KEY absente');
+  if (!OPENROUTER_KEY) erreurs.push('openrouter: cle OPENROUTER_API_KEY absente');
+  if (GEMINI_KEY) { try { return await callGemini(prompt, erreurs); } catch { /* suivant */ } }
+  if (GROQ_KEY) { try { return await callGroq(prompt, erreurs); } catch { /* suivant */ } }
+  if (OPENROUTER_KEY) { try { return await callOpenRouter(prompt, erreurs); } catch { /* suivant */ } }
+  console.warn('IA:', erreurs.join(' | '));
+  throw new Error('aucune IA disponible | ' + erreurs.join(' | '));
 }
 
 // ===== ETAGE 1 : phrase -> criteres =====
@@ -138,7 +185,7 @@ function promptParse(query, lang, themesDispo) {
 Format exact : {"depart":"ville ou null","max_heures_vol":nombre ou null,"lieux":[],"mois":[],"soleil":true/false/null,"public":"famille|couple|solo|amis|null","themes":[],"duree_min_jours":nombre ou null,"duree_max_jours":nombre ou null}
 - "depart" : la ville de depart du voyageur (d'ou il part), sinon null.
 - "max_heures_vol" : UNIQUEMENT un temps de trajet/vol en HEURES (ex "moins de 3h", "5 heures de vol"), sinon null.
-- "lieux" : toutes les villes, regions, sites ou monuments PRECIS que la personne veut VOIR ou VISITER. IMPORTANT : pour chaque monument ou site, ajoute AUSSI la ville ou region qui le contient. Ex "Colisee" -> ["Colisee","Rome"] ; "Sagrada Familia" -> ["Sagrada Familia","Barcelone"] ; "Machu Picchu" -> ["Machu Picchu","Cusco"]. Ne mets PAS ici la ville de depart. [] si rien.
+- "lieux" : toutes les villes, regions, sites ou monuments PRECIS que la personne veut VOIR ou VISITER. IMPORTANT : pour chaque monument ou site, ajoute AUSSI la ville ou region qui le contient. Ex "Colisee" -> ["Colisee","Rome"] ; "Sagrada Familia" -> ["Sagrada Familia","Barcelone"] ; "Machu Picchu" -> ["Machu Picchu","Cusco"]. Pour chaque ville, ajoute AUSSI son nom dans la langue du pays ou elle se trouve. Ex "Edimbourg" -> ["Edimbourg","Edinburgh"] ; "Munich" -> ["Munich","München"] ; "Venise" -> ["Venise","Venezia"]. Ne mets PAS ici la ville de depart. [] si rien.
 - "mois" : mois evoques, en minuscules sans accent, dans la langue ${lang}. [] si rien.
 - "soleil" : true si la personne veut du soleil/chaud/se baigner, false si elle veut du froid/neige, null si non precise.
 - "public" : famille, couple, solo ou amis si precise, sinon null.
@@ -150,15 +197,22 @@ Demande : "${query}"`;
 
 // Normalise un texte en ensemble de mots (pour matcher des lieux par mot entier, pas par sous-chaine :
 // evite que "Rome" attrape "Drome").
-function ensembleMots(s) { return new Set(norm(s).split(/[^a-z0-9]+/).filter(Boolean)); }
-// Un lieu est present si tous ses mots significatifs sont des mots de l'itin.
-function lieuPresent(setMots, lieu) {
-  const mots = norm(lieu).split(/[^a-z0-9]+/).filter(w => w.length > 3);
+function ensembleMots(s) { return new Set(normMots(s).split(' ').filter(Boolean)); }
+// Un nom est present si tous ses mots significatifs sont des mots de l'itin.
+function nomPresent(setMots, nom) {
+  const mots = normMots(nom).split(' ').filter(w => w.length > 3);
   return mots.length > 0 && mots.every(m => setMots.has(m));
+}
+// Un lieu est present sous son nom OU sous un de ses noms dans une autre langue
+// ("Edimbourg" -> "edinburgh", "Pekin" -> "beijing").
+function lieuPresent(setMots, lieu, aliases) {
+  if (nomPresent(setMots, lieu)) return true;
+  const autres = (aliases && aliases[normMots(lieu)]) || [];
+  return autres.some(n => nomPresent(setMots, n));
 }
 
 // ===== ETAGE 2 (sans IA) : geo + filtres =====
-function trier(rows, crit, depart) {
+function trier(rows, crit, depart, aliases) {
   const lieux = (crit.lieux || []).filter(Boolean);
   let out = rows.map(r => {
     let heures = null;
@@ -169,7 +223,7 @@ function trier(rows, crit, depart) {
     let nbLieux = 0;
     if (lieux.length) {
       const setMots = ensembleMots([r.title, r.subtitle, (r.cities || []).join(' '), (r.keywords || []).join(' ')].join(' '));
-      nbLieux = lieux.filter(l => lieuPresent(setMots, l)).length;
+      nbLieux = lieux.filter(l => lieuPresent(setMots, l, aliases)).length;
     }
     return { r, heures, nbLieux };
   });
@@ -270,7 +324,8 @@ export default async (request, context) => {
     const depart = crit.depart ? await geocodeVille(crit.depart, lang) : null;
 
     // Etage 2 : tri sans IA (distance + mois + themes)
-    const courte = trier(rows, crit, depart);
+    const aliases = await loadAliases(origin);
+    const courte = trier(rows, crit, depart, aliases);
     if (!courte.length) {
       return new Response(JSON.stringify({ success: true, criteres: crit, depart, results: [], message: 'aucun itineraire dans ces criteres' }), { status: 200, headers });
     }

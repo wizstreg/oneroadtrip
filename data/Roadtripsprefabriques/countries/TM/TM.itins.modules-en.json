@@ -41,7 +41,7 @@
           "slice": 1,
           "region_code": "",
           "suggested_days": 2,
-          "rating": 6.7,
+          "rating": 7.6,
           "night": {
             "place_id": "TM::ashgabat",
             "coords": [
@@ -63,7 +63,7 @@
               "visit_duration_min": 90
             },
             {
-              "text": "Eighteen kilometers west of the city center, the Parthian ruins of Nisa plunge you into the history of the 3rd century BC. As the first capital of the Parthian Empire, the site has been a UNESCO World Heritage Site since 2007. Two distinct fortresses stand here: Old Nisa (residential) and New Nisa (dynastic).",
+              "text": "Eighteen kilometers west of the city center, the Parthian ruins of Nisa plunge you into the history of the 3rd century BC. As the first capital of the Parthian Empire, the site has been a UNESCO World Heritage Site since 2007. Two distinct fortresses stand here: Old Nisa (royal citadel) and New Nisa (residential town).",
               "place_id": "",
               "visit_duration_min": 75
             },
@@ -79,14 +79,16 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "TM::ashgabat",
+          "stay_nights": 1
         },
         {
           "day": 2,
           "slice": 1,
           "region_code": "",
           "suggested_days": 2,
-          "rating": 6.7,
+          "rating": 7.6,
           "night": {
             "place_id": "TM::ashgabat",
             "coords": [
@@ -103,12 +105,12 @@
           },
           "visits": [
             {
-              "text": "The Turkmenbashi Ruhy Mosque in Gypjak, 4 km from the center, is the country's largest: four 91-meter minarets, a 50-meter main dome, and capacity for 10,000 worshippers. It adjoins the mausoleum of Niyazov, Turkmenistan's first president, whose name is inscribed in golden letters.",
+              "text": "The Turkmenbashi Ruhy Mosque in Gypjak is the country's largest: four 91 m minarets, a 50 m main dome and room for 10,000 worshippers. It adjoins the mausoleum of Niyazov, Turkmenistan's first president, whose name is engraved in gold letters.",
               "place_id": "",
               "visit_duration_min": 60
             },
             {
-              "text": "The Carpet Museum houses nearly 2,000 pieces, including a 301 m² specimen that entered the Guinness Book of Records in 2001—the world's largest hand-knotted carpet. The gül patterns specific to each Turkmen tribe function like a visual alphabet that staff members are delighted to decode for you.",
+              "text": "The Carpet Museum holds nearly 2,000 pieces, including a 301 m² carpet entered in the Guinness Book in 2001. The gül motifs specific to each Turkmen tribe form a visual alphabet that the staff will be happy to explain.",
               "place_id": "",
               "visit_duration_min": 60
             },
@@ -126,19 +128,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 100,
-            "drive_min": 90,
+            "distance_km": 106,
+            "drive_min": 93,
             "transport_mode": "car",
-            "road_type": "Road to Baharden (Bäherden) heading northwest",
-            "method": "heuristic"
-          }
+            "road_type": "Road towards Baharden (Bäherden), northwestbound",
+            "method": "osrm"
+          },
+          "stay_at": "TM::ashgabat",
+          "stay_nights": 1
         },
         {
           "day": 3,
           "slice": 1,
           "region_code": "",
           "suggested_days": 0.3,
-          "rating": 4.1,
+          "rating": 6.3,
           "night": {
             "place_id": "TM::kowata",
             "coords": [
@@ -166,19 +170,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 250,
-            "drive_min": 210,
+            "distance_km": 242,
+            "drive_min": 240,
             "transport_mode": "car",
-            "road_type": "M37 heading north then 4x4 desert track",
-            "method": "heuristic"
-          }
+            "road_type": "M37 north then 4x4 desert track",
+            "method": "corrige-audit"
+          },
+          "stay_at": "TM::kowata",
+          "stay_nights": 1
         },
         {
           "day": 4,
           "slice": 1,
           "region_code": "",
           "suggested_days": 0.2,
-          "rating": 3,
+          "rating": 3.7,
           "night": {
             "place_id": "TM::yerbent",
             "coords": [
@@ -206,19 +212,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 90,
-            "drive_min": 90,
+            "distance_km": 112,
+            "drive_min": 143,
             "transport_mode": "car",
-            "road_type": "Sandy 4x4 track to Darvaza",
-            "method": "heuristic"
-          }
+            "road_type": "Sandy 4x4 track towards Darvaza",
+            "method": "osrm"
+          },
+          "stay_at": "TM::yerbent",
+          "stay_nights": 1
         },
         {
           "day": 5,
           "slice": 1,
           "region_code": "",
           "suggested_days": 0.3,
-          "rating": 6.3,
+          "rating": 8.6,
           "night": {
             "place_id": "TM::darvaza",
             "coords": [
@@ -235,37 +243,39 @@
           },
           "visits": [
             {
-              "text": "The Darvaza crater—officially the \"Reflection of Karakum\"—measures 60 to 70 meters in diameter and 30 meters deep. In 1971, Soviet drilling pierced a methane-filled cavern whose roof collapsed; engineers lit the gas to prevent poisoning nearby villagers. In 2025, authorities reduced the flames by two-thirds by drilling capture wells around the crater—but the nocturnal spectacle remains intact.",
+              "text": "The Darvaza crater measures 60 to 70 m across and 30 m deep. In 1971, Soviet drilling punctured a methane cavern whose roof collapsed; engineers set the gas alight to prevent nearby villagers from being poisoned. In 2025, the authorities reduced the flames by two-thirds by drilling gas-capture wells around the crater: the fire is still visible at night, but it is less intense than before.",
               "place_id": "",
               "visit_duration_min": 120
             },
             {
-              "text": "A few kilometers from the fire crater, two other craters merit a detour: one filled with greenish water where gas bubbles rise to the surface, the other with bubbling gray mud. Together, the three form a planetary landscape with no equivalent anywhere.",
+              "text": "In the area around the fire crater, two other craters are worth a detour: one filled with greenish water where gas bubbles rise to the surface, the other with bubbling grey mud. Together, the three form a landscape like no other.",
               "place_id": "",
               "visit_duration_min": 30
             }
           ],
           "activities": [
             {
-              "text": "The night in a yurt camp at the crater's edge is the circuit's highlight. Dinner by barbecue in the absolute silence of the Karakum, then return to the rim after 9 PM: even reduced, the fire cuts through the desert darkness with an orange glow unlike anything else.",
+              "text": "The night in a yurt camp at the crater's edge is the circuit's highlight. A barbecue dinner in the absolute silence of the Karakum, then return to the rim after 9 PM: even reduced, the fire cuts through the desert darkness with an orange glow unlike anything else.",
               "place_id": "",
               "activity_duration_min": 180
             }
           ],
           "to_next_leg": {
-            "distance_km": 330,
-            "drive_min": 240,
+            "distance_km": 390,
+            "drive_min": 480,
             "transport_mode": "car",
-            "road_type": "Desert track then M37 north to Konye-Urgench",
-            "method": "heuristic"
-          }
+            "road_type": "Desert track then M37 north toward Konye-Urgench",
+            "method": "corrige-audit"
+          },
+          "stay_at": "TM::darvaza",
+          "stay_nights": 1
         },
         {
           "day": 6,
           "slice": 1,
           "region_code": "",
           "suggested_days": 0.3,
-          "rating": 5.9,
+          "rating": 7.5,
           "night": {
             "place_id": "TM::koneurgench",
             "coords": [
@@ -292,7 +302,7 @@
               "visit_duration_min": 45
             },
             {
-              "text": "The Sultan Tekesh Mausoleum (12th c.) is recognizable by its 30-meter blue conical dome, visible like a beacon across the plain. Here, in 1333, Ibn Battuta described Konye-Urgench as \"the greatest and most beautiful of Turkic cities.\"",
+              "text": "The Sultan Tekesh Mausoleum (12th c.) is recognizable by its 30-meter blue conical dome, visible like a beacon across the plain. Here, in 1333, Ibn Battuta described Konye-Urgench as “the greatest and most beautiful of Turkic cities.”",
               "place_id": "",
               "visit_duration_min": 30
             }
@@ -305,19 +315,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 50,
-            "drive_min": 50,
+            "distance_km": 93,
+            "drive_min": 69,
             "transport_mode": "car",
-            "road_type": "Road Konye-Urgench → Dashoguz, ~50 km",
-            "method": "heuristic"
-          }
+            "road_type": "Konye-Urgench → Dashoguz road, ~50 km",
+            "method": "osrm"
+          },
+          "stay_at": "TM::dashoguz",
+          "stay_nights": 0
         },
         {
           "day": 7,
           "slice": 1,
           "region_code": "",
           "suggested_days": 0.5,
-          "rating": 3.1,
+          "rating": 5.6,
           "night": {
             "place_id": "TM::dashoguz",
             "coords": [
@@ -339,19 +351,21 @@
           ],
           "activities": [],
           "to_next_leg": {
-            "distance_km": 491,
-            "drive_min": 50,
-            "transport_mode": "car",
-            "road_type": "Domestic flight Dashoguz (TAZ) → Mary (MYP), direct, ~50 min. ⚠️ Only 2 flights/week—confirm connection with your agency",
-            "method": "heuristic"
-          }
+            "distance_km": 498,
+            "drive_min": 223,
+            "transport_mode": "flight",
+            "road_type": "flight",
+            "method": "vol-calcule"
+          },
+          "stay_at": "TM::dashoguz",
+          "stay_nights": 2
         },
         {
           "day": 8,
           "slice": 1,
           "region_code": "",
           "suggested_days": 0.5,
-          "rating": 5.3,
+          "rating": 6.3,
           "night": {
             "place_id": "TM::mary",
             "coords": [
@@ -391,19 +405,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 650,
-            "drive_min": 75,
-            "transport_mode": "car",
-            "road_type": "Flight Mary (MYP) → Turkmenbashi (KRW) via Ashgabat, ~1h15 total",
-            "method": "heuristic"
-          }
+            "distance_km": 815,
+            "drive_min": 250,
+            "transport_mode": "flight",
+            "road_type": "flight. Direct service to be confirmed with the airline before booking: it was announced as suspended in 2025.",
+            "method": "vol-calcule"
+          },
+          "stay_at": "TM::mary",
+          "stay_nights": 1
         },
         {
           "day": 9,
           "slice": 1,
           "region_code": "",
           "suggested_days": 0.5,
-          "rating": 4.6,
+          "rating": 4.2,
           "night": {
             "place_id": "TM::turkmenbashy",
             "coords": [
@@ -419,7 +435,7 @@
           },
           "visits": [
             {
-              "text": "Awaza is the anti-Karakum: 5,000 hectares of seaside resort built from 2007 onward on the eastern shore of the Caspian Sea, 12 km from Turkmenbashi. Eighteen hotels, a 7-km artificial canal, a water park opened in 2018, and a fountain complex with 24-meter jets synchronized to music. Nicknamed \"Turkmen Las Vegas,\" the zone receives roughly 150,000 visitors per year—almost exclusively Turkmen. You'll be among the rare foreigners.",
+              "text": "Awaza is the anti-Karakum: 5,000 hectares of seaside resort built from 2007 onward on the eastern shore of the Caspian Sea, 12 km from Turkmenbashi. Eighteen hotels, a 7-km artificial canal, a water park opened in 2018, and a fountain complex with 24-meter jets synchronized to music. Nicknamed “Turkmen Las Vegas,” the zone receives roughly 150,000 visitors per year—almost exclusively Turkmen. You'll be among the rare foreigners.",
               "place_id": "",
               "visit_duration_min": 90
             }
@@ -432,19 +448,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 600,
-            "drive_min": 75,
-            "transport_mode": "car",
-            "road_type": "Domestic flight Turkmenbashi (KRW) → Ashgabat (ASB), ~1h",
-            "method": "heuristic"
-          }
+            "distance_km": 518,
+            "drive_min": 224,
+            "transport_mode": "flight",
+            "road_type": "flight",
+            "method": "vol-calcule"
+          },
+          "stay_at": "TM::turkmenbashy",
+          "stay_nights": 1
         },
         {
           "day": 10,
           "slice": 1,
           "region_code": "",
           "suggested_days": 2,
-          "rating": 6.7,
+          "rating": 7.6,
           "night": {
             "place_id": "TM::ashgabat",
             "coords": [
@@ -464,7 +482,9 @@
               "place_id": "",
               "activity_duration_min": 180
             }
-          ]
+          ],
+          "stay_at": "TM::ashgabat",
+          "stay_nights": 1
         }
       ],
       "segments": [
@@ -517,14 +537,16 @@
         ]
       },
       "seo": {
-        "h1_title": "Turkmenistan Circuit: Ashgabat, Karakum Desert and the Caspian Sea",
-        "intro_paragraph": "Ashgabat collects Guinness World Records the way other cities collect inhabitants: 543 white marble buildings across 22 km², the world's largest enclosed Ferris wheel, the world's largest hand-knotted carpet. To the north, the Karakum stretches 350,000 km² to the Darvaza crater—60 to 70 meters in diameter, ignited in 1971, still burning. The circuit climbs to Konye-Urgench, where Ibn Battuta saw \"the most beautiful of Turkic cities,\" crosses ancient Merv whose population exceeded 500,000 in the 12th century, then ends on the Caspian coast at Awaza. Turkmenistan resembles nothing else.",
-        "seo_hook": "A crater burning since 1971, a marble capital of white cars, eleventh-century minarets, and the Caspian Sea—Turkmenistan delivers the unexpected.",
+        "h1_title": "Turkmenistan itinerary: 10 days, Ashgabat, Darvaza, Merv",
+        "intro_paragraph": "Ashgabat collects Guinness records as other cities collect inhabitants: 543 white-marble buildings over 22 km², the world's largest indoor Ferris wheel. To the north, the Karakum stretches over 350,000 km² to the Darvaza crater—60 to 70 m in diameter, lit in 1971 and still active. The route continues to Konye-Urgench, which Ibn Battuta called “the most beautiful of the Turkic cities,” crosses ancient Merv, whose population exceeded 500,000 in the 12th century, then ends on the Caspian coast at Awaza. Turkmenistan is unlike anywhere else.",
+        "seo_hook": "This 10-day route covers what to see in Turkmenistan: marble Ashgabat, the Darvaza gas crater, Konye-Urgench, Merv and the Caspian coast.",
         "featured_list": [
-          "Darvaza: methane crater ignited 1971, 60-70 m diameter, still active",
-          "Ashgabat: 543 white marble buildings, Guinness record since 2013",
-          "Merv: UNESCO oasis, ~500,000 inhabitants in 12th c., world's largest city",
-          "Awaza: pharaonic resort on Caspian Sea, 18 hotels, 7-km canal"
+          "Ashgabat: the Carpet Museum displays a 301 m² carpet listed in Guinness",
+          "Kow Ata: swim in an underground thermal lake that stays at 36°C",
+          "Darvaza: the gas crater has burned since a Soviet drilling in 1971",
+          "Konye-Urgench: the Kutlug Timur minaret rises 60 m above the UNESCO site",
+          "Merv: the Sultan Sanjar mausoleum stands 27 m over the ancient oasis",
+          "Awaza: Caspian beach resort nicknamed the Turkmen Las Vegas"
         ],
         "places_taglines": {
           "TM::ashgabat": "Where white marble meets world records—543 buildings across twenty-two square kilometers",

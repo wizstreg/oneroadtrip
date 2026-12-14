@@ -12,8 +12,8 @@
       "dept_code": "RS-19",
       "dept_name": "Western & Southern Serbia",
       "title": "Parcs, Canyons et Monastères du Sud-Ouest de la Serbie",
-      "subtitle": "Un circuit de 11 jours traverse la Serbie profonde, de la Šumadija aux spas de l'est.",
-      "notes": "Certaines routes de montagne vers Tara et Kopaonik peuvent être fermées de novembre à avril. Prévoyez deux nuits à Tara pour explorer les belvédères à votre rythme.",
+      "subtitle": "Un circuit de 12 jours traverse la Serbie profonde, de la Šumadija aux spas de l'est.",
+      "notes": "Les routes de montagne vers Tara et Kopaonik restent ouvertes en hiver, mais l'équipement d'hiver y est obligatoire de novembre à mars. Prévoyez deux nuits à Tara pour explorer les belvédères à votre rythme.",
       "climate": "Meilleure période : mai-juin et septembre-octobre, températures de 20 à 26°C en plaine, plus frais en montagne (Zlatibor, Kopaonik). Évitez juillet-août (chaleur intense jusqu'à 35°C dans les vallées) et décembre-mars (neige et routes difficiles en altitude). Printemps idéal pour les monastères et parcs.",
       "specialties": [
         "Monastères et spiritualité",
@@ -21,7 +21,7 @@
         "Spa et bien-être",
         "Archéologie"
       ],
-      "estimated_days_base": 11,
+      "estimated_days_base": 12,
       "pacing_rules": {
         "factors": {
           "slow": 1.25,
@@ -41,7 +41,7 @@
           "slice": 1,
           "region_code": "RS-19",
           "suggested_days": 0.5,
-          "rating": 7.1,
+          "rating": 7.4,
           "night": {
             "place_id": "RS::topola",
             "coords": [
@@ -76,7 +76,7 @@
               "place_id": "",
               "activity_duration_min": 45,
               "practical_info": {
-                "tip": "La cave Oplenac ouvre généralement le matin. Réservez la dégustation la veille."
+                "astuce": "La cave Oplenac ouvre généralement le matin. Réservez la dégustation la veille."
               }
             },
             {
@@ -84,24 +84,26 @@
               "place_id": "",
               "activity_duration_min": 30,
               "practical_info": {
-                "tip": "Incluse dans le billet combiné du complexe royal."
+                "astuce": "Incluse dans le billet combiné du complexe royal."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 40,
-            "drive_min": 40,
+            "distance_km": 38,
+            "drive_min": 48,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RS::kragujevac",
+          "stay_nights": 0
         },
         {
           "day": 2,
           "slice": 1,
           "region_code": "RS-19",
           "suggested_days": 0.5,
-          "rating": 6.7,
+          "rating": 7.7,
           "night": {
             "place_id": "RS::kragujevac",
             "coords": [
@@ -131,7 +133,7 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Commencez par le musée pour comprendre les sculptures abstraites disséminées dans le parc."
+                "astuce": "Commencez par le musée pour comprendre les sculptures abstraites disséminées dans le parc."
               }
             },
             {
@@ -139,24 +141,26 @@
               "place_id": "",
               "activity_duration_min": 30,
               "practical_info": {
-                "tip": "Prévoir de bonnes chaussures de marche pour les allées du parc."
+                "astuce": "Prévoir de bonnes chaussures de marche pour les allées du parc."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 85,
-            "drive_min": 75,
+            "distance_km": 123,
+            "drive_min": 116,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RS::kragujevac",
+          "stay_nights": 1
         },
         {
           "day": 3,
           "slice": 1,
           "region_code": "RS-19",
           "suggested_days": 0.5,
-          "rating": 6.1,
+          "rating": 7,
           "night": {
             "place_id": "RS::valjevo",
             "coords": [
@@ -186,7 +190,7 @@
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "tip": "Le sentier part directement depuis le centre de Valjevo vers la gorge, en suivant le cours de la Gradac."
+                "astuce": "Le sentier part directement depuis le centre de Valjevo vers la gorge, en suivant le cours de la Gradac."
               }
             },
             {
@@ -194,24 +198,26 @@
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
-                "tip": "Prévoyez de l'eau : il n'y a pas de café sur le sentier."
+                "astuce": "Prévoyez de l'eau : il n'y a pas de café sur le sentier."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 110,
-            "drive_min": 100,
+            "distance_km": 79,
+            "drive_min": 109,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RS::valjevo",
+          "stay_nights": 1
         },
         {
           "day": 4,
           "slice": 1,
           "region_code": "RS-19",
           "suggested_days": 0.3,
-          "rating": 4.7,
+          "rating": 5.5,
           "night": {
             "place_id": "RS::bajina-basta",
             "coords": [
@@ -241,17 +247,19 @@
               "place_id": "",
               "activity_duration_min": 30,
               "practical_info": {
-                "tip": "La maison se voit depuis la route principale à 2 km en amont de Bajina Bašta. Un petit parking est disponible sur la rive."
+                "astuce": "La maison se voit depuis la route principale à 2 km en amont de Bajina Bašta. Un petit parking est disponible sur la rive."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 15,
-            "drive_min": 25,
+            "distance_km": 27,
+            "drive_min": 36,
             "transport_mode": "car",
-            "road_type": "mountain_pass",
-            "method": "heuristic"
-          }
+            "road_type": "col de montagne",
+            "method": "osrm"
+          },
+          "stay_at": "RS::bajina-basta",
+          "stay_nights": 0
         },
         {
           "day": 5,
@@ -284,11 +292,11 @@
           ],
           "activities": [
             {
-              "text": "Réservez une croisière en bateau sur le lac Perućac depuis le port de Bajina Bašta ou depuis Perućac : les méandres du canyon de la Drina se découvrent mieux par l'eau que depuis les belvédères. Les croisières durent environ 2 heures.",
+              "text": "Descendez en voiture depuis Kaluđerske Bare jusqu'à Perućac et réservez une croisière en bateau sur le lac Perućac : les méandres du canyon de la Drina se découvrent mieux par l'eau que depuis les belvédères. Les croisières durent environ 2 heures ; avec la route, comptez une demi-journée.",
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "tip": "Les bateaux partent généralement le matin depuis Bajina Bašta. Réservez la veille en haute saison."
+                "astuce": "Les bateaux partent généralement le matin depuis Bajina Bašta. Réservez la veille en haute saison."
               }
             },
             {
@@ -296,17 +304,19 @@
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "tip": "La route vers Banjska Stena est praticable en voiture standard en été mais étroite. Garez-vous 500 m avant la plateforme."
+                "astuce": "La route vers Banjska Stena est praticable en voiture standard en été mais étroite. Garez-vous 500 m avant la plateforme."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 8,
-            "drive_min": 15,
+            "distance_km": 10,
+            "drive_min": 17,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RS::bajina-basta",
+          "stay_nights": 0
         },
         {
           "day": 6,
@@ -334,28 +344,30 @@
           ],
           "activities": [
             {
-              "text": "Depuis Banjska Stena, le sentier continue vers Bilješka Stena en 45 minutes supplémentaires : ce second belvédère domine la réserve stricte d'épicéas de Serbie, conifère endémique visible nulle part ailleurs. Moins fréquenté que Banjska, l'ambiance y est plus sauvage.",
+              "text": "Depuis Banjska Stena, le sentier continue vers Bilješka Stena en 45 minutes supplémentaires : ce second belvédère domine la réserve stricte d'épicéas de Serbie, conifère endémique de la région de Tara. Moins fréquenté que Banjska, l'ambiance y est plus sauvage.",
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "tip": "Garez-vous 500 m avant Banjska Stena sur le chemin forestier. La plateforme est à 15 min à pied."
+                "astuce": "Garez-vous 500 m avant Banjska Stena sur le chemin forestier. La plateforme est à 15 min à pied."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 35,
-            "drive_min": 45,
+            "distance_km": 26,
+            "drive_min": 72,
             "transport_mode": "car",
-            "road_type": "mountain_pass",
-            "method": "heuristic"
-          }
+            "road_type": "col de montagne",
+            "method": "osrm"
+          },
+          "stay_at": "RS::mokra-gora",
+          "stay_nights": 0
         },
         {
           "day": 7,
           "slice": 1,
           "region_code": "RS-19",
           "suggested_days": 0.5,
-          "rating": 8.1,
+          "rating": 8.4,
           "night": {
             "place_id": "RS::mokra-gora",
             "coords": [
@@ -385,7 +397,7 @@
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "tip": "Le train circule d'avril à fin octobre. Deux à trois départs par jour selon la saison."
+                "astuce": "Le train circule d'avril à fin octobre. Deux à trois départs par jour selon la saison."
               }
             },
             {
@@ -393,17 +405,19 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "L'entrée de Drvengrad est payante. Le restaurant à l'intérieur sert des plats locaux de bonne qualité."
+                "astuce": "L'entrée de Drvengrad est payante. Le restaurant à l'intérieur sert des plats locaux de bonne qualité."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 25,
-            "drive_min": 35,
+            "distance_km": 36,
+            "drive_min": 48,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RS::mokra-gora",
+          "stay_nights": 1
         },
         {
           "day": 8,
@@ -424,12 +438,12 @@
           },
           "visits": [
             {
-              "text": "Pénétrez dans la grotte de Stopića à la fraîcheur : à l'intérieur, la rivière Trnavski a sculpté des vasques calcaires en cascade, remplies d'une eau translucide qui déborde de l'une à l'autre. La grotte mesure 1 691 m de long ; la visite guidée couvre la partie éclairée, soit environ 750 m. Le plus grand porche d'entrée de Serbie impressionne avant même d'entrer.",
+              "text": "Sur la route de Sirogojno, à une petite demi-heure de route depuis Zlatibor, pénétrez dans la grotte de Stopića à la fraîcheur : à l'intérieur, la rivière Trnavski a sculpté des vasques calcaires en cascade, remplies d'une eau translucide qui déborde de l'une à l'autre. La grotte mesure 1 691 m de long ; la visite guidée couvre la partie éclairée, soit environ 750 m. Le plus grand porche d'entrée de Serbie impressionne avant même d'entrer.",
               "place_id": "",
               "visit_duration_min": 60
             },
             {
-              "text": "Simple village de montagne, Sirogojno cache le seul musée en plein air de Serbie. Sur 5 hectares, le musée « Staro Selo » (le Vieux Village) rassemble des maisons en bois déplacées des villages de Zlatibor - authenticité des meubles et des outils garantie. Le musée rouvre chaque matin ; la boutique de laine traditionnelle vend les productions de la coopérative locale.",
+              "text": "Simple village de montagne à une demi-heure de route environ depuis Zlatibor, Sirogojno cache le seul musée en plein air de Serbie. Sur 5 hectares, le musée « Staro Selo » (le Vieux Village) rassemble des maisons en bois déplacées des villages de Zlatibor - authenticité des meubles et des outils garantie. Le musée rouvre chaque matin ; la boutique de laine traditionnelle vend les productions de la coopérative locale.",
               "place_id": "",
               "visit_duration_min": 90
             }
@@ -440,7 +454,7 @@
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "tip": "Le musée Staro Selo est à 26 km du centre de Zlatibor, combinable avec Stopića en une demi-journée."
+                "astuce": "Le musée Staro Selo est à 26 km du centre de Zlatibor, combinable avec Stopića en une demi-journée."
               }
             },
             {
@@ -448,24 +462,26 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Le téléphérique panoramique de Zlatibor part du quartier Ribnica. Files d'attente importantes le week-end."
+                "astuce": "Le téléphérique panoramique de Zlatibor part du quartier Ribnica. Files d'attente importantes le week-end."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 50,
-            "drive_min": 55,
+            "distance_km": 67,
+            "drive_min": 87,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RS::nova-varos",
+          "stay_nights": 0
         },
         {
           "day": 9,
           "slice": 1,
           "region_code": "RS-19",
           "suggested_days": 0.3,
-          "rating": 5.2,
+          "rating": 7.5,
           "night": {
             "place_id": "RS::prijepolje",
             "coords": [
@@ -495,24 +511,26 @@
               "place_id": "",
               "activity_duration_min": 30,
               "practical_info": {
-                "tip": "La photographie à l'intérieur de l'église est interdite. L'entrée est libre."
+                "astuce": "La photographie à l'intérieur de l'église est interdite. L'entrée est libre."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 35,
-            "drive_min": 40,
+            "distance_km": 57,
+            "drive_min": 111,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RS::nova-varos",
+          "stay_nights": 0
         },
         {
           "day": 10,
           "slice": 1,
           "region_code": "RS-19",
           "suggested_days": 0.5,
-          "rating": 7.1,
+          "rating": 7.2,
           "night": {
             "place_id": "RS::nova-varos",
             "coords": [
@@ -538,11 +556,11 @@
           ],
           "activities": [
             {
-              "text": "La croisière en bateau sur les méandres de l'Uvac est l'expérience centrale de cette étape : depuis l'eau, les falaises de calcaire s'élèvent jusqu'à 350 m et les vautours planent à hauteur des yeux. Les excursions partent du barrage de Kokin Brod, durent deux à trois heures et incluent une halte à l'entrée de la grotte de glace.",
+              "text": "La croisière en bateau sur les méandres de l'Uvac est l'expérience centrale de cette étape : depuis l'eau, les falaises de calcaire s'élèvent jusqu'à 350 m et les vautours planent à hauteur des yeux. Les excursions durent deux à trois heures et incluent une halte à l'entrée de la grotte de glace.",
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
-                "tip": "Réservez la croisière en bateau la veille depuis votre hébergement à Nova Varoš. La réserve est accessible uniquement en excursion organisée."
+                "astuce": "Réservez la croisière en bateau la veille depuis votre hébergement à Nova Varoš. La réserve est accessible uniquement en excursion organisée."
               }
             },
             {
@@ -550,24 +568,26 @@
               "place_id": "",
               "activity_duration_min": 30,
               "practical_info": {
-                "tip": "Heure de pointe pour observer les vautours : entre 10h et 15h lorsqu'ils montent en thermique."
+                "astuce": "Heure de pointe pour observer les vautours : entre 10h et 15h lorsqu'ils montent en thermique."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 30,
-            "drive_min": 35,
+            "distance_km": 16,
+            "drive_min": 28,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RS::nova-varos",
+          "stay_nights": 1
         },
         {
           "day": 11,
           "slice": 1,
           "region_code": "RS-19",
           "suggested_days": 0.5,
-          "rating": 5.4,
+          "rating": 5.8,
           "night": {
             "place_id": "RS::sjenica",
             "coords": [
@@ -588,11 +608,11 @@
           ],
           "activities": [
             {
-              "text": "Le vent traverse les herbages du plateau Pešter avec une régularité qui pousse les locaux à plaisanter qu'il souffle même lorsqu'il n'y a pas de vent. Ce plateau inscrit sur la liste Ramsar des zones humides d'importance internationale abrite la râle des genêts, disparue du reste de la Serbie, ainsi que plusieurs espèces de plantes endémiques.",
+              "text": "Le vent traverse les herbages du plateau Pešter avec une régularité qui pousse les locaux à plaisanter qu'il souffle même lorsqu'il n'y a pas de vent. Ce plateau inscrit sur la liste Ramsar des zones humides d'importance internationale abrite la râle des genêts ainsi que plusieurs espèces de plantes endémiques.",
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "tip": "Couvrez-vous même en juillet : l'altitude et le vent donnent une sensation de fraîcheur inattendue."
+                "astuce": "Couvrez-vous même en juillet : l'altitude et le vent donnent une sensation de fraîcheur inattendue."
               }
             },
             {
@@ -600,24 +620,26 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "La meilleure vue sur les méandres de l'Uvac depuis le plateau se prend au belvédère de Molitva, à 45 minutes en voiture."
+                "astuce": "La meilleure vue sur les méandres de l'Uvac depuis le plateau se prend au belvédère de Molitva, à 45 minutes en voiture."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 55,
-            "drive_min": 60,
+            "distance_km": 57,
+            "drive_min": 57,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RS::novi-pazar",
+          "stay_nights": 0
         },
         {
           "day": 12,
           "slice": 1,
           "region_code": "RS-19",
           "suggested_days": 1,
-          "rating": 7.1,
+          "rating": 8.7,
           "night": {
             "place_id": "RS::novi-pazar",
             "coords": [
@@ -647,7 +669,7 @@
               "place_id": "",
               "activity_duration_min": 30,
               "practical_info": {
-                "tip": "L'église Saints Pierre-et-Paul se trouve sur le chemin vers Sopoćani : arrêt facile sans détour."
+                "astuce": "L'église Saints Pierre-et-Paul se trouve sur le chemin vers Sopoćani : arrêt facile sans détour."
               }
             },
             {
@@ -655,24 +677,26 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Meilleures heures pour les marchés : entre 16h et 19h. Goûtez le pite au fromage local."
+                "astuce": "Meilleures heures pour les marchés : entre 16h et 19h. Goûtez le pite au fromage local."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 40,
-            "drive_min": 45,
+            "distance_km": 22,
+            "drive_min": 28,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RS::novi-pazar",
+          "stay_nights": 1
         },
         {
           "day": 13,
           "slice": 1,
           "region_code": "RS-19",
           "suggested_days": 0.3,
-          "rating": 6.6,
+          "rating": 6.7,
           "night": {
             "place_id": "RS::raska",
             "coords": [
@@ -686,7 +710,7 @@
           },
           "visits": [
             {
-              "text": "Les locaux l'appellent « le monastère de la reine française » : Gradac fut fondé entre 1277 et 1282 par Hélène d'Anjou, femme du roi Uroš I et vraisemblablement d'origine française. Ce mélange d'architecture byzantine de l'école de Raška et d'éléments gothiques des portails et des fenêtres est unique dans les monastères serbes. C'est aussi le premier établissement d'enseignement féminin de Serbie médiévale.",
+              "text": "Les locaux l'appellent « le monastère de la reine française » : Gradac fut fondé entre 1277 et 1282 par Hélène d'Anjou, femme du roi Uroš I et vraisemblablement d'origine française. Ce mélange d'architecture byzantine de l'école de Raška et d'éléments gothiques des portails et des fenêtres fait tout le caractère du monastère. C'est aussi le premier établissement d'enseignement féminin de Serbie médiévale. Le monastère se trouve sur les pentes de la Golija : comptez une demi-journée aller-retour depuis Raška.",
               "place_id": "",
               "visit_duration_min": 60
             }
@@ -697,7 +721,7 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Gradac est à 20 km au nord-ouest de Raška par une route sinueuse. Chaussures solides indispensables pour l'accès."
+                "astuce": "Gradac est à 20 km au nord-ouest de Raška par une route sinueuse. Chaussures solides indispensables pour l'accès."
               }
             },
             {
@@ -705,17 +729,19 @@
               "place_id": "",
               "activity_duration_min": 40,
               "practical_info": {
-                "tip": "Le monastère est actif (couvent de soeurs). Tenue correcte exigée."
+                "astuce": "Le monastère est actif (couvent de soeurs). Tenue correcte exigée."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 25,
+            "distance_km": 31,
             "drive_min": 35,
             "transport_mode": "car",
-            "road_type": "mountain_pass",
-            "method": "heuristic"
-          }
+            "road_type": "col de montagne",
+            "method": "osrm"
+          },
+          "stay_at": "RS::novi-pazar",
+          "stay_nights": 0
         },
         {
           "day": 14,
@@ -752,7 +778,7 @@
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "tip": "Le télésiège Pančićev Vrh fonctionne en été. Depuis le sommet, comptez 1h de marche pour descendre à pied."
+                "astuce": "Le télésiège Pančićev Vrh fonctionne en été. Depuis le sommet, comptez 1h de marche pour descendre à pied."
               }
             },
             {
@@ -760,17 +786,19 @@
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
-                "tip": "Les randonnées guidées sont disponibles d'avril à octobre. Le bureau du parc est dans le centre station."
+                "astuce": "Les randonnées guidées sont disponibles d'avril à octobre. Le bureau du parc est dans le centre station."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 15,
-            "drive_min": 20,
+            "distance_km": 107,
+            "drive_min": 129,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RS::kraljevo",
+          "stay_nights": 0
         },
         {
           "day": 15,
@@ -802,24 +830,26 @@
               "place_id": "",
               "activity_duration_min": 45,
               "practical_info": {
-                "tip": "Žiča est à 4 km de Kraljevo sur la route principale - arrêt de 45 minutes sur le trajet depuis Kopaonik."
+                "astuce": "Žiča est à 4 km de Kraljevo sur la route principale - arrêt de 45 minutes sur le trajet depuis Kopaonik."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 55,
-            "drive_min": 55,
+            "distance_km": 7,
+            "drive_min": 15,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RS::kraljevo",
+          "stay_nights": 0
         },
         {
           "day": 16,
           "slice": 1,
           "region_code": "RS-19",
           "suggested_days": 0.5,
-          "rating": 4.5,
+          "rating": 6.5,
           "night": {
             "place_id": "RS::kraljevo",
             "coords": [
@@ -833,7 +863,7 @@
           },
           "visits": [
             {
-              "text": "Studenica mérite le déplacement même sous la pluie : fondée en 1190 par Stefan Nemanja et inscrite à l'UNESCO en 1986, c'est l'un des plus grands et des plus riches monastères orthodoxes de Serbie. L'église de la Vierge, sculptée dans le marbre blanc de Vencac, et l'église du Roi renferment des fresques de Michel et Eutychios, les peintres de Salonique qui ont défini le style byzantin du XIIIe siècle.",
+              "text": "Studenica mérite le déplacement même sous la pluie : fondée en 1190 par Stefan Nemanja et inscrite à l'UNESCO en 1986, c'est l'un des plus grands et des plus riches monastères orthodoxes de Serbie. L'église de la Vierge, sculptée dans le marbre blanc de Vencac, et l'église du Roi renferment des fresques de Michel et Eutychios, les peintres de Salonique qui ont défini le style byzantin du XIIIe siècle. Le monastère se trouve au sud-ouest de Kraljevo : comptez un aller-retour dans la journée.",
               "place_id": "",
               "visit_duration_min": 120
             }
@@ -844,7 +874,7 @@
               "place_id": "",
               "activity_duration_min": 30,
               "practical_info": {
-                "tip": "Studenica est à 57 km de Kraljevo. Départ tôt conseillé pour y être à l'ouverture et éviter les groupes de pèlerins."
+                "astuce": "Studenica est à 57 km de Kraljevo. Départ tôt conseillé pour y être à l'ouverture et éviter les groupes de pèlerins."
               }
             },
             {
@@ -852,24 +882,26 @@
               "place_id": "",
               "activity_duration_min": 45,
               "practical_info": {
-                "tip": "La forteresse de Maglič n'est pas signalée depuis l'autoroute - suivez la D9 le long de l'Ibar."
+                "astuce": "La forteresse de Maglič n'est pas signalée depuis l'autoroute - suivez la D9 le long de l'Ibar."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 40,
-            "drive_min": 40,
+            "distance_km": 24,
+            "drive_min": 31,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RS::kraljevo",
+          "stay_nights": 2
         },
         {
           "day": 17,
           "slice": 1,
           "region_code": "RS-19",
           "suggested_days": 0.5,
-          "rating": 5.2,
+          "rating": 7.2,
           "night": {
             "place_id": "RS::vrnjacka-banja",
             "coords": [
@@ -899,24 +931,26 @@
               "place_id": "",
               "activity_duration_min": 30,
               "practical_info": {
-                "tip": "L'entrée aux bains thermaux des hôtels de Vrnjačka Banja est accessible aux non-résidents sur réservation."
+                "astuce": "L'entrée aux bains thermaux des hôtels de Vrnjačka Banja est accessible aux non-résidents sur réservation."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 25,
-            "drive_min": 25,
+            "distance_km": 12,
+            "drive_min": 16,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RS::vrnjacka-banja",
+          "stay_nights": 0
         },
         {
           "day": 18,
           "slice": 1,
           "region_code": "RS-19",
           "suggested_days": 0.3,
-          "rating": 3.8,
+          "rating": 5.4,
           "night": {
             "place_id": "RS::trstenik",
             "coords": [
@@ -940,24 +974,26 @@
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "tip": "Le monastère est actif. Tenue couverte obligatoire. L'accès est libre."
+                "astuce": "Le monastère est actif. Tenue couverte obligatoire. L'accès est libre."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 30,
-            "drive_min": 30,
+            "distance_km": 33,
+            "drive_min": 26,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RS::vrnjacka-banja",
+          "stay_nights": 0
         },
         {
           "day": 19,
           "slice": 1,
           "region_code": "RS-19",
           "suggested_days": 0.3,
-          "rating": 4.5,
+          "rating": 6.6,
           "night": {
             "place_id": "RS::krusevac",
             "coords": [
@@ -987,24 +1023,26 @@
               "place_id": "",
               "activity_duration_min": 30,
               "practical_info": {
-                "tip": "Kruševac est entourée de huit monastères médiévaux dans un rayon de 20 km - une des concentrations les plus denses de Serbie."
+                "astuce": "Kruševac est entourée de huit monastères médiévaux dans un rayon de 20 km - une des concentrations les plus denses de Serbie."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 60,
-            "drive_min": 50,
+            "distance_km": 63,
+            "drive_min": 46,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RS::nis",
+          "stay_nights": 0
         },
         {
           "day": 20,
           "slice": 1,
           "region_code": "RS-19",
           "suggested_days": 0.3,
-          "rating": 3.3,
+          "rating": 5.2,
           "night": {
             "place_id": "RS::aleksinac",
             "coords": [
@@ -1023,7 +1061,7 @@
               "visit_duration_min": 30
             },
             {
-              "text": "Le site de Hameum, antique cité romaine sur laquelle s'est développé Aleksinac, affleure encore au centre-ville : des fondations et des fragments de mosaïques sont visibles dans le parc municipal de Hameum. La ville porta ce nom romain avant de prendre le toponyme serbe médiéval.",
+              "text": "À quelques kilomètres d'Aleksinac, dans le village de Gornji Adrovac, se dresse l'église de la Sainte-Trinité, que les habitants appellent l'église russe. Elle fut élevée au début du XXe siècle à la mémoire du colonel Nikolaï Raïevski, volontaire russe tombé ici en 1876 pendant la guerre serbo-turque, et qui aurait inspiré le Vronski d'Anna Karénine. Un monument marque l'endroit de sa mort, au milieu des vergers de la vallée de la Morava.",
               "place_id": "",
               "visit_duration_min": 25
             }
@@ -1034,24 +1072,26 @@
               "place_id": "",
               "activity_duration_min": 45,
               "practical_info": {
-                "tip": "Aleksinac est à 30 km de Niš par l'autoroute. Halte courte entre Kruševac et Niš."
+                "astuce": "Aleksinac est à 30 km de Niš par l'autoroute. Halte courte entre Kruševac et Niš."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 30,
-            "drive_min": 25,
+            "distance_km": 55,
+            "drive_min": 47,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RS::nis",
+          "stay_nights": 1
         },
         {
           "day": 21,
           "slice": 1,
           "region_code": "RS-19",
           "suggested_days": 0.3,
-          "rating": 4.8,
+          "rating": 6,
           "night": {
             "place_id": "RS::prokuplje",
             "coords": [
@@ -1081,24 +1121,26 @@
               "place_id": "",
               "activity_duration_min": 45,
               "practical_info": {
-                "tip": "Prokuplje est à 50 km de Niš et 30 km de Đavolja Varoš - étape logique entre les deux."
+                "astuce": "Prokuplje est à 50 km de Niš et 30 km de Đavolja Varoš - étape logique entre les deux."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 50,
-            "drive_min": 45,
+            "distance_km": 60,
+            "drive_min": 79,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RS::nis",
+          "stay_nights": 0
         },
         {
           "day": 22,
           "slice": 1,
           "region_code": "RS-19",
           "suggested_days": 0.5,
-          "rating": 6.4,
+          "rating": 7,
           "night": {
             "place_id": "RS::kursumlija",
             "coords": [
@@ -1112,7 +1154,7 @@
           },
           "visits": [
             {
-              "text": "Deux cents colonnes de terre, chapeautées de roches andésitiques dures qui les protègent de l'érosion : le résultat est une ville fantôme minérale, haute de 2 à 15 m, surgissant des pentes du mont Radan. Đavolja Varoš - la Ville du Diable - fut nominée dans la campagne des nouvelles Sept Merveilles de la Nature. Le site couvre environ 4 300 m² sur la rive droite de la Tuta Reka.",
+              "text": "Aujourd'hui, vous visitez Đavolja Varoš et ses colonnes de terre. Le site se trouve sur la commune de Kuršumlija, où vous dormez le soir. Deux cents colonnes de terre, chapeautées de roches andésitiques dures qui les protègent de l'érosion : le résultat est une ville fantôme minérale, haute de 2 à 15 m, surgissant des pentes du mont Radan. Đavolja Varoš - la Ville du Diable - fut nominée dans la campagne des nouvelles Sept Merveilles de la Nature. Le site couvre environ 4 300 m² sur la rive droite de la Tuta Reka. Il se trouve au sud-est de Kuršumlija : comptez un aller-retour dans la journée depuis la ville.",
               "place_id": "",
               "visit_duration_min": 60
             },
@@ -1124,21 +1166,23 @@
           ],
           "activities": [
             {
-              "text": "Goûtez à l'eau acide de la source Đavolja Voda : une gorgée suffit pour comprendre pourquoi la légende dit que quiconque boit de cette eau reviendra. L'eau est de couleur légèrement jaunâtre, d'un goût minéral très prononcé. Un panneau explicatif en anglais accompagne chaque source.",
+              "text": "Approchez-vous de la source Đavolja Voda sans la boire : très acide et chargée en minéraux, son eau n'est pas potable, malgré la légende qui promet le retour à quiconque y goûte. L'eau est de couleur légèrement jaunâtre. Un panneau explicatif en anglais accompagne chaque source.",
               "place_id": "",
               "activity_duration_min": 20,
               "practical_info": {
-                "tip": "Le parking est gratuit à l'entrée du site. Le chemin principal est pédagogique et accessible à tous, aller-retour 45 minutes."
+                "astuce": "Le parking est gratuit à l'entrée du site. Le chemin principal est pédagogique et accessible à tous, aller-retour 45 minutes."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 55,
-            "drive_min": 55,
+            "distance_km": 39,
+            "drive_min": 96,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RS::kursumlija",
+          "stay_nights": 1
         },
         {
           "day": 23,
@@ -1166,28 +1210,30 @@
           ],
           "activities": [
             {
-              "text": "Venez le matin avec de l'eau : il n'y a ni café ni ombre sur le site. La visite suit un parcours balisé entre l'acropole, la place circulaire et les basiliques. Comptez 1h30 minimum. Le site est ouvert de mars à octobre, 9h-17h.",
+              "text": "Venez le matin avec de l'eau : le site est très peu ombragé. La visite suit un parcours balisé entre l'acropole, la place circulaire et les basiliques. Comptez 1h30 minimum. Le site est ouvert de mars à octobre, 9h-17h.",
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "tip": "Caričin Grad est à 8 km au nord-ouest de Lebane. La route d'accès est asphaltée depuis Lebane."
+                "astuce": "Caričin Grad est à 8 km au nord-ouest de Lebane. La route d'accès est asphaltée depuis Lebane."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 75,
-            "drive_min": 95,
+            "distance_km": 27,
+            "drive_min": 37,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RS::nis",
+          "stay_nights": 0
         },
         {
           "day": 24,
           "slice": 1,
           "region_code": "RS-19",
           "suggested_days": 0.3,
-          "rating": 3.6,
+          "rating": 5.4,
           "night": {
             "place_id": "RS::leskovac",
             "coords": [
@@ -1212,24 +1258,26 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Le musée national de Leskovac est en ville ; le site de Caričin Grad est à 30 km à l'ouest, prévoir une heure de route."
+                "astuce": "Le musée national de Leskovac est en ville ; le site de Caričin Grad est à 30 km à l'ouest, prévoir une heure de route."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 30,
-            "drive_min": 35,
+            "distance_km": 49,
+            "drive_min": 43,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RS::nis",
+          "stay_nights": 0
         },
         {
           "day": 25,
           "slice": 1,
           "region_code": "RS-19",
           "suggested_days": 1,
-          "rating": 7,
+          "rating": 8.8,
           "night": {
             "place_id": "RS::nis",
             "coords": [
@@ -1264,7 +1312,7 @@
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "tip": "L'entrée de la forteresse est gratuite. Evitez le week-end soir quand les concerts envahissent les remparts."
+                "astuce": "L'entrée de la forteresse est gratuite. Evitez le week-end soir quand les concerts envahissent les remparts."
               }
             },
             {
@@ -1272,24 +1320,26 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "La Ćele Kula se trouve à 3 km du centre, facilement en taxi ou à pied depuis le fort."
+                "astuce": "La Ćele Kula se trouve à 3 km du centre, facilement en taxi ou à pied depuis le fort."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 35,
-            "drive_min": 35,
+            "distance_km": 72,
+            "drive_min": 56,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RS::nis",
+          "stay_nights": 2
         },
         {
           "day": 26,
           "slice": 1,
           "region_code": "RS-19",
           "suggested_days": 0.3,
-          "rating": 6.5,
+          "rating": 6.1,
           "night": {
             "place_id": "RS::pirot",
             "coords": [
@@ -1314,17 +1364,19 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Le tapis de Pirot est une production artisanale locale protégée. Le musée Ponišavlje l'expose et en vend des reproductions."
+                "astuce": "Le tapis de Pirot est une production artisanale locale protégée. Le musée Ponišavlje l'expose et en vend des reproductions."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 30,
-            "drive_min": 40,
+            "distance_km": 65,
+            "drive_min": 115,
             "transport_mode": "car",
-            "road_type": "mountain_pass",
-            "method": "heuristic"
-          }
+            "road_type": "col de montagne",
+            "method": "osrm"
+          },
+          "stay_at": "RS::pirot",
+          "stay_nights": 0
         },
         {
           "day": 27,
@@ -1345,7 +1397,7 @@
           },
           "visits": [
             {
-              "text": "Babin Zub est à Stara Planina ce que le Belvédère est aux Alpes suisses : un promontoire à 1 758 m d'où l'on voit, par temps clair, la Bulgarie à l'est et les Prokletije au sud-ouest. Stara Planina est la plus longue chaîne de Serbie, portion des 550 km de chaîne des Balkans qui donne son nom à toute la péninsule. Le pic Midžor, à 2 169 m, en est le point culminant.",
+              "text": "Babin Zub est à Stara Planina ce que le Belvédère est aux Alpes suisses : un promontoire à 1 758 m d'où l'on voit, par temps clair, la Bulgarie à l'est et les Prokletije au sud-ouest. Stara Planina est la plus longue chaîne de Serbie, portion des 550 km de chaîne des Balkans qui donne son nom à toute la péninsule. Le pic Midžor, à 2 169 m, est le point culminant de sa partie serbe.",
               "place_id": "",
               "visit_duration_min": 120
             }
@@ -1356,7 +1408,7 @@
               "place_id": "",
               "activity_duration_min": 240,
               "practical_info": {
-                "tip": "Babin Zub est accessible en voiture depuis Pirot par une route asphaltée. L'hiver, c'est une station de ski."
+                "astuce": "Babin Zub est accessible en voiture depuis Pirot par une route asphaltée. L'hiver, c'est une station de ski."
               }
             },
             {
@@ -1364,24 +1416,26 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Le parc naturel de Stara Planina est traversé par le sentier E4. Les villages sous la montagne proposent des hébergements ruraux simples."
+                "astuce": "Le parc naturel de Stara Planina est traversé par le sentier E4. Les villages sous la montagne proposent des hébergements ruraux simples."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 90,
-            "drive_min": 85,
+            "distance_km": 91,
+            "drive_min": 126,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RS::soko-banja",
+          "stay_nights": 0
         },
         {
           "day": 28,
           "slice": 1,
           "region_code": "RS-19",
           "suggested_days": 0.5,
-          "rating": 7.5,
+          "rating": 6.8,
           "night": {
             "place_id": "RS::soko-banja",
             "coords": [
@@ -1411,10 +1465,12 @@
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "tip": "Soko Banja est à 60 km de Niš et de l'aéroport Konstantin-le-Grand - fin de circuit logique avant un vol retour."
+                "astuce": "Soko Banja est à 60 km de Niš et de l'aéroport Konstantin-le-Grand - fin de circuit logique avant un vol retour."
               }
             }
-          ]
+          ],
+          "stay_at": "RS::soko-banja",
+          "stay_nights": 1
         }
       ],
       "segments": [
@@ -1534,17 +1590,16 @@
         ]
       },
       "seo": {
-        "h1_title": "Parcs, Canyons et Monastères du Sud-Ouest de la Serbie",
-        "intro_paragraph": "Ce circuit de 11 jours traverse la Serbie profonde depuis la Šumadija jusqu'aux spas de l'est, en passant par les canyons de Tara, les méandres de l'Uvac et la concentration de sites UNESCO la plus dense des Balkans. Des fresques byzantines de Mileševa et de Sopoćani aux colonnes géologiques de Đavolja Varoš, chaque étape confronte grand air et patrimoine médiéval.",
-        "seo_hook": "Monastères UNESCO, canyon de l'Uvac avec ses vautours fauves, train Šargan Eight et Đavolja Varoš : la Serbie profonde en 11 jours.",
+        "h1_title": "Visiter la Serbie en 12 jours : monastères, Tara, Uvac",
+        "intro_paragraph": "Ce circuit de 12 jours traverse la Serbie profonde depuis la Šumadija jusqu'aux spas de l'est, en passant par les canyons de Tara, les méandres de l'Uvac et plusieurs monastères inscrits à l'UNESCO. Des fresques byzantines de Mileševa et de Sopoćani aux colonnes géologiques de Đavolja Varoš, chaque étape confronte grand air et patrimoine médiéval.",
+        "seo_hook": "Ce road trip en Serbie suit 28 étapes d'Oplenac à Soko Banja : parc de Tara, méandres de l'Uvac, Studenica et Đavolja Varoš, avec les temps de route.",
         "featured_list": [
-          "Oplenac : l'église Saint-Georges et ses 60 millions de tesselles de mosaïque, crypte royale des Karadjordjevic",
-          "Parc de Tara : belvédère de Banjska Stena sur le lac Perućac émeraude et le canyon de la Drina",
-          "Šargan Eight : 22 tunnels sur une voie ferrée de 15,5 km qui dessine un 8 dans les forêts de Mokra Gora",
-          "Mileševa : le Beli Anđeo, fresque transmise par satellite en 1963 comme symbole de paix",
-          "Uvac : méandres à 270 degrés sur fond de falaises calcaires, colonie de vautours fauves",
-          "Studenica (UNESCO 1986) et Sopoćani (UNESCO 1979) : les deux plus grands chefs-d'oeuvre de la peinture byzantine en Serbie",
-          "Đavolja Varoš : 200 pyramides de terre volcanique à pH 1,5, nominée aux nouvelles Sept Merveilles de la Nature"
+          "Oplenac : l'église Saint-Georges est couverte de 60 millions de tesselles de verre",
+          "Parc de Tara : le belvédère de Banjska Stena domine le lac Perućac et la Drina",
+          "Šargan Eight : cette voie ferrée de 15,5 km dessine un 8 dans les forêts de Mokra Gora",
+          "Mileševa : la fresque du Beli Anđeo a été transmise par satellite en 1963",
+          "Uvac : la rivière dessine des méandres à 270 degrés dans les falaises calcaires",
+          "Đavolja Varoš : ces colonnes de terre atteignent 2 à 15 m de haut"
         ],
         "places_taglines": {
           "RS::topola": "Complexe royal d'Oplenac avec l'église Saint-Georges en marbre blanc et sa crypte mosaïquée.",
@@ -1612,8 +1667,8 @@
       "source_url": "https://en.wikipedia.org/wiki/Belgrade_Fortress, https://novisad.travel/en/sremski-karlovci-vinska-galaksija/, https://novisad.travel/en/novi-sad-petrovaradin-fortress/, https://www.npfruskagora.co.rs/en/monasteries/, https://visit-serbia.info/sombor-picturesque-destination-in-backa/?lang=en, https://www.worldjewishtravel.org/listing/subotica-synagogue/, https://serbia.com/visit-serbia/cities/zrenjanin-the-multicultural-city-of-the-future/, https://www.birdlife.org/landscape-nature-restoration/carska-bara/, https://serbia.com/vrsac-vineyards-drink-serbian-wine-romans-drank/, https://en.wikipedia.org/wiki/Bela_Crkva_lakes, https://en.wikipedia.org/wiki/Smederevo_Fortress, https://en.wikipedia.org/wiki/Viminacium, https://serbia.com/visit-serbia/cultural-attractions/palaces-and-fortresses/golubac-the-guardian-of-the-danube/, https://www.worldhistory.org/Lepenski_Vir/, https://feelserbia.com/attractions/iron-gate/, https://en.wikipedia.org/wiki/Tabula_Traiana, https://en.wikipedia.org/wiki/Rock_sculpture_of_Decebalus, https://serbia.com/kladovo-a-danube-oasis-in-eastern-serbia/, https://serbia.com/rajacke-pivnice-the-homeplace-of-wines/, https://whc.unesco.org/en/list/1253/, https://en.wikipedia.org/wiki/Bor_Lake, https://en.wikipedia.org/wiki/Manasija, https://serbia.com/visit-serbia/cities/pozarevac-the-city-of-peace/, https://www.atlasobscura.com/places/suboticas-art-nouveau-synagogue, https://www.birdingplaces.eu/en/birdingplaces/serbia/carska-bara-nature-reserve, https://en.wikivoyage.org/wiki/Vršac, https://www.serbia.travel/en/bela-crkva-lakes/, https://en.wikipedia.org/wiki/Lepenski_Vir, https://en.wikipedia.org/wiki/Gamzigrad",
       "dept_code": "RS-VO",
       "dept_name": "Voïvodine et Serbie orientale",
-      "title": "Voïvodine et Portes de Fer : roadtrip serbe en 13 jours",
-      "subtitle": "De Belgrade aux gorges du Danube, un circuit de 13 jours entre monastères, vignobles de Voïvodine et forteresses romaines.",
+      "title": "Voïvodine et Portes de Fer : roadtrip serbe en 14 jours",
+      "subtitle": "De Belgrade aux gorges du Danube, un circuit de 14 jours entre monastères, vignobles de Voïvodine et forteresses romaines.",
       "notes": "Route praticable toute l'année, mais certaines croisières sur le Đerdap ne fonctionnent qu'entre avril et octobre.",
       "climate": "Meilleure période : mai-juin et septembre-octobre, températures de 18 à 26°C, luminosité agréable. Évitez juillet-août (chaleur écrasante dans la plaine, jusqu'à 35-40°C) et décembre-février (froid, brouillard dense en Voïvodine). Printemps et automne offrent un climat idéal pour les visites et la navigation le long du Danube.",
       "specialties": [
@@ -1622,7 +1677,7 @@
         "sites romains",
         "nature danubienne"
       ],
-      "estimated_days_base": 13,
+      "estimated_days_base": 14,
       "pacing_rules": {
         "factors": {
           "slow": 1.25,
@@ -1642,7 +1697,7 @@
           "slice": 1,
           "region_code": "RS-00",
           "suggested_days": 2,
-          "rating": 8.6,
+          "rating": 9,
           "night": {
             "place_id": "RS::belgrade",
             "coords": [
@@ -1677,7 +1732,7 @@
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "tip": "Les restaurants ouvrent vers 12h, affluence maximale après 20h."
+                "astuce": "Les restaurants ouvrent vers 12h, affluence maximale après 20h."
               }
             },
             {
@@ -1685,24 +1740,26 @@
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "tip": "Privilégiez le quartier de Savamala, plus accessible à pied depuis le centre."
+                "astuce": "Privilégiez le quartier de Savamala, plus accessible à pied depuis le centre."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 75,
-            "drive_min": 60,
+            "distance_km": 81,
+            "drive_min": 77,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RS::belgrade",
+          "stay_nights": 1
         },
         {
           "day": 2,
           "slice": 1,
           "region_code": "RS-VO",
           "suggested_days": 0.3,
-          "rating": 6,
+          "rating": 6.6,
           "night": {
             "place_id": "RS::sremski-karlovci",
             "coords": [
@@ -1732,24 +1789,26 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Le festival du vin a lieu au printemps, vérifiez les dates exactes."
+                "astuce": "Le festival du vin a lieu au printemps, vérifiez les dates exactes."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 12,
-            "drive_min": 20,
+            "distance_km": 17,
+            "drive_min": 35,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RS::novi-sad",
+          "stay_nights": 0
         },
         {
           "day": 3,
           "slice": 1,
           "region_code": "RS-VO",
           "suggested_days": 1,
-          "rating": 6.9,
+          "rating": 8.7,
           "night": {
             "place_id": "RS::novi-sad",
             "coords": [
@@ -1780,21 +1839,23 @@
           ],
           "activities": [
             {
-              "text": "Chaque juillet, le festival EXIT transforme Petrovaradin en scène géante de musique électronique et rock. En dehors du festival, la forteresse abrite un planétarium, des ateliers d'artistes et le plus grand cercle d'art informel au monde, Likovni Krug. Entrée libre dans la ville haute.",
+              "text": "La forteresse de Petrovaradin abrite un planétarium, des ateliers d'artistes et le plus grand cercle d'art informel au monde, Likovni Krug. Entrée libre dans la ville haute.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "EXIT se tient généralement la deuxième semaine de juillet. Billets à prendre des mois à l'avance."
+                "astuce": "EXIT se tient généralement la deuxième semaine de juillet. Billets à prendre des mois à l'avance."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 20,
-            "drive_min": 30,
+            "distance_km": 27,
+            "drive_min": 43,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RS::novi-sad",
+          "stay_nights": 1
         },
         {
           "day": 4,
@@ -1831,24 +1892,26 @@
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "tip": "La ruine de la tour TV d'Iriški Venac, bombardée en 1999, est visible depuis la route."
+                "astuce": "La ruine de la tour TV d'Iriški Venac, bombardée en 1999, est visible depuis la route."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 95,
-            "drive_min": 85,
+            "distance_km": 112,
+            "drive_min": 140,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RS::novi-sad",
+          "stay_nights": 0
         },
         {
           "day": 5,
           "slice": 1,
           "region_code": "RS-VO",
           "suggested_days": 0.3,
-          "rating": 4.8,
+          "rating": 6.2,
           "night": {
             "place_id": "RS::sombor",
             "coords": [
@@ -1878,24 +1941,26 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "La réserve naturelle Gornje Podunavlje, à 20 km, mérite le détour pour les ornithologues."
+                "astuce": "La réserve naturelle Gornje Podunavlje, à 20 km, mérite le détour pour les ornithologues."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 60,
-            "drive_min": 55,
+            "distance_km": 59,
+            "drive_min": 64,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RS::sombor",
+          "stay_nights": 1
         },
         {
           "day": 6,
           "slice": 1,
           "region_code": "RS-VO",
           "suggested_days": 0.5,
-          "rating": 6.7,
+          "rating": 8,
           "night": {
             "place_id": "RS::subotica",
             "coords": [
@@ -1931,17 +1996,19 @@
               "place_id": "",
               "activity_duration_min": 30,
               "practical_info": {
-                "tip": "La tour ferme à 18h, arrivez avant."
+                "astuce": "La tour ferme à 18h, arrivez avant."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 8,
-            "drive_min": 10,
+            "distance_km": 9,
+            "drive_min": 13,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RS::subotica",
+          "stay_nights": 0
         },
         {
           "day": 7,
@@ -1973,24 +2040,26 @@
               "place_id": "",
               "activity_duration_min": 45,
               "practical_info": {
-                "tip": "Le lac est à 8 km de Subotica, facilement accessible en voiture ou à vélo."
+                "astuce": "Le lac est à 8 km de Subotica, facilement accessible en voiture ou à vélo."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 110,
-            "drive_min": 90,
+            "distance_km": 145,
+            "drive_min": 105,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RS::carska-bara",
+          "stay_nights": 0
         },
         {
           "day": 8,
           "slice": 1,
           "region_code": "RS-VO",
           "suggested_days": 0.3,
-          "rating": 3.3,
+          "rating": 5.7,
           "night": {
             "place_id": "RS::zrenjanin",
             "coords": [
@@ -2020,17 +2089,19 @@
               "place_id": "",
               "activity_duration_min": 45,
               "practical_info": {
-                "tip": "Le spa de Rusanda, à 17 km au nord, propose des soins à la boue curative."
+                "astuce": "Le spa de Rusanda, à 17 km au nord, propose des soins à la boue curative."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 30,
-            "drive_min": 35,
+            "distance_km": 19,
+            "drive_min": 41,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RS::carska-bara",
+          "stay_nights": 0
         },
         {
           "day": 9,
@@ -2061,7 +2132,7 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Jumelles indispensables. Les spatules et les hérons cendrés sont les plus faciles à repérer."
+                "astuce": "Jumelles indispensables. Les spatules et les hérons cendrés sont les plus faciles à repérer."
               }
             },
             {
@@ -2069,24 +2140,26 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Le printemps (avril-mai) est la meilleure période pour la migration."
+                "astuce": "Le printemps (avril-mai) est la meilleure période pour la migration."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 90,
-            "drive_min": 80,
+            "distance_km": 107,
+            "drive_min": 133,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RS::carska-bara",
+          "stay_nights": 2
         },
         {
           "day": 10,
           "slice": 1,
           "region_code": "RS-VO",
           "suggested_days": 0.3,
-          "rating": 5.3,
+          "rating": 7.1,
           "night": {
             "place_id": "RS::vrsac",
             "coords": [
@@ -2116,24 +2189,26 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "La cave Vršački Vinogradi possède l'un des plus grands chais d'Europe, visite sur rendez-vous."
+                "astuce": "La cave Vršački Vinogradi possède l'un des plus grands chais d'Europe, visite sur rendez-vous."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 40,
-            "drive_min": 45,
+            "distance_km": 34,
+            "drive_min": 42,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RS::vrsac",
+          "stay_nights": 0
         },
         {
           "day": 11,
           "slice": 1,
           "region_code": "RS-VO",
           "suggested_days": 0.3,
-          "rating": 4.9,
+          "rating": 5.7,
           "night": {
             "place_id": "RS::bela-crkva",
             "coords": [
@@ -2157,24 +2232,26 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Le Carnaval de Bela Crkva, le plus ancien de Serbie, ouvre la saison fin juin."
+                "astuce": "Le Carnaval de Bela Crkva, le plus ancien de Serbie, ouvre la saison fin juin."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 70,
-            "drive_min": 75,
+            "distance_km": 58,
+            "drive_min": 70,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RS::smederevo",
+          "stay_nights": 0
         },
         {
           "day": 12,
           "slice": 1,
           "region_code": "RS-00",
           "suggested_days": 0.3,
-          "rating": 5.5,
+          "rating": 6.5,
           "night": {
             "place_id": "RS::smederevo",
             "coords": [
@@ -2203,17 +2280,19 @@
               "place_id": "",
               "activity_duration_min": 45,
               "practical_info": {
-                "tip": "Bus réguliers depuis Belgrade, 1h de trajet."
+                "astuce": "Bus réguliers depuis Belgrade, 1h de trajet."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 45,
-            "drive_min": 40,
+            "distance_km": 43,
+            "drive_min": 57,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RS::smederevo",
+          "stay_nights": 1
         },
         {
           "day": 13,
@@ -2249,17 +2328,19 @@
               "place_id": "",
               "activity_duration_min": 45,
               "practical_info": {
-                "tip": "Un camp scientifique pour enfants (8-14 ans) fonctionne chaque été."
+                "astuce": "Un camp scientifique pour enfants (8-14 ans) fonctionne chaque été."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 35,
-            "drive_min": 35,
+            "distance_km": 59,
+            "drive_min": 64,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RS::donji-milanovac",
+          "stay_nights": 0
         },
         {
           "day": 14,
@@ -2290,17 +2371,19 @@
               "place_id": "",
               "activity_duration_min": 45,
               "practical_info": {
-                "tip": "Arrivez tôt, le parking est limité en haute saison. Fermé le lundi."
+                "astuce": "Arrivez tôt, le parking est limité en haute saison. Fermé le lundi."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 55,
-            "drive_min": 50,
+            "distance_km": 35,
+            "drive_min": 42,
             "transport_mode": "car",
-            "road_type": "scenic_road",
-            "method": "heuristic"
-          }
+            "road_type": "route panoramique",
+            "method": "osrm"
+          },
+          "stay_at": "RS::donji-milanovac",
+          "stay_nights": 0
         },
         {
           "day": 15,
@@ -2331,24 +2414,26 @@
               "place_id": "",
               "activity_duration_min": 45,
               "practical_info": {
-                "tip": "Combiné possible avec Golubac sur une même journée."
+                "astuce": "Combiné possible avec Golubac sur une même journée."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 35,
-            "drive_min": 35,
+            "distance_km": 14,
+            "drive_min": 21,
             "transport_mode": "car",
-            "road_type": "scenic_road",
-            "method": "heuristic"
-          }
+            "road_type": "route panoramique",
+            "method": "osrm"
+          },
+          "stay_at": "RS::donji-milanovac",
+          "stay_nights": 0
         },
         {
           "day": 16,
           "slice": 1,
           "region_code": "RS-00",
           "suggested_days": 0.3,
-          "rating": 5.9,
+          "rating": 8.5,
           "night": {
             "place_id": "RS::donji-milanovac",
             "coords": [
@@ -2372,7 +2457,7 @@
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "tip": "Croisières disponibles d'avril à octobre. Comptez environ 2 000 RSD par personne."
+                "astuce": "Croisières disponibles d'avril à octobre. Comptez environ 2 000 RSD par personne."
               }
             },
             {
@@ -2380,24 +2465,26 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Accessible en voiture, parking gratuit. Randonnée vers le Veliki Štrbac possible depuis le parc."
+                "astuce": "Accessible en voiture, parking gratuit. Randonnée vers le Veliki Štrbac possible depuis le parc."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 45,
-            "drive_min": 45,
+            "distance_km": 43,
+            "drive_min": 53,
             "transport_mode": "car",
-            "road_type": "scenic_road",
-            "method": "heuristic"
-          }
+            "road_type": "route panoramique",
+            "method": "osrm"
+          },
+          "stay_at": "RS::donji-milanovac",
+          "stay_nights": 2
         },
         {
           "day": 17,
           "slice": 1,
           "region_code": "RS-00",
           "suggested_days": 0.2,
-          "rating": 5.6,
+          "rating": 7.2,
           "night": {
             "place_id": "RS::tekija",
             "coords": [
@@ -2427,24 +2514,26 @@
               "place_id": "",
               "activity_duration_min": 45,
               "practical_info": {
-                "tip": "La plage de Tekija, sable fin et eau claire, offre une pause agréable entre deux visites."
+                "astuce": "La plage de Tekija, sable fin et eau claire, offre une pause agréable entre deux visites."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 25,
-            "drive_min": 25,
+            "distance_km": 23,
+            "drive_min": 24,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RS::kladovo",
+          "stay_nights": 0
         },
         {
           "day": 18,
           "slice": 1,
           "region_code": "RS-00",
           "suggested_days": 0.3,
-          "rating": 4.4,
+          "rating": 5.9,
           "night": {
             "place_id": "RS::kladovo",
             "coords": [
@@ -2469,24 +2558,26 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "La cascade de Blederija, accessible en randonnée depuis Kladovo, vaut le crochet."
+                "astuce": "La cascade de Blederija, accessible en randonnée depuis Kladovo, vaut le crochet."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 3,
-            "drive_min": 5,
+            "distance_km": 6,
+            "drive_min": 8,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RS::kladovo",
+          "stay_nights": 1
         },
         {
           "day": 19,
           "slice": 1,
           "region_code": "RS-00",
           "suggested_days": 0.2,
-          "rating": 4.8,
+          "rating": 7.7,
           "night": {
             "place_id": "RS::diana",
             "coords": [
@@ -2500,35 +2591,37 @@
           },
           "visits": [
             {
-              "text": "Le castrum Diana, camp romain du Ier siècle, faisait partie du limes danubien. Les vestiges des greniers, tours de guet et quartiers civils couvrent plusieurs hectares en aval de Kladovo. Les piliers du pont de Trajan, achevé en 105, se trouvent à quelques pas. Entrée libre, panneaux en anglais.",
+              "text": "Le castrum Diana, camp romain du Ier siècle, faisait partie du limes danubien. Les vestiges des greniers, tours de guet et quartiers civils couvrent plusieurs hectares. Entrée libre, panneaux en anglais.",
               "place_id": "",
               "visit_duration_min": 45
             }
           ],
           "activities": [
             {
-              "text": "Depuis le site, repérez les piliers du pont de Trajan qui affleurent dans le Danube par temps de basses eaux. Ce pont de 1 135 mètres, conçu par Apollodore de Damas, fut le plus long pont en arc du monde pendant plus d'un millénaire. Un panneau explicatif reconstitue la structure.",
+              "text": "À Kostol, près de Kladovo, observez les vestiges du pont de Trajan sur la rive serbe du Danube. Ce pont de 1 135 mètres, conçu par Apollodore de Damas, fut le plus long pont en arc du monde pendant plus d'un millénaire. Un panneau explicatif reconstitue la structure.",
               "place_id": "",
               "activity_duration_min": 30,
               "practical_info": {
-                "tip": "Le site est à 3 km en aval de Kladovo, accessible par une route goudronnée."
+                "astuce": "Le site est à 3 km en aval de Kladovo, accessible par une route goudronnée."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 55,
-            "drive_min": 50,
+            "distance_km": 61,
+            "drive_min": 63,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RS::kladovo",
+          "stay_nights": 0
         },
         {
           "day": 20,
           "slice": 1,
           "region_code": "RS-00",
           "suggested_days": 0.3,
-          "rating": 5.6,
+          "rating": 5.2,
           "night": {
             "place_id": "RS::negotin",
             "coords": [
@@ -2552,24 +2645,26 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Les caves de Rogljevo, à quelques kilomètres, offrent une ambiance similaire avec moins de visiteurs."
+                "astuce": "Les caves de Rogljevo, à quelques kilomètres, offrent une ambiance similaire avec moins de visiteurs."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 45,
-            "drive_min": 40,
+            "distance_km": 55,
+            "drive_min": 59,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RS::negotin",
+          "stay_nights": 1
         },
         {
           "day": 21,
           "slice": 1,
           "region_code": "RS-00",
           "suggested_days": 0.3,
-          "rating": 4.7,
+          "rating": 6.5,
           "night": {
             "place_id": "RS::zajecar",
             "coords": [
@@ -2582,7 +2677,7 @@
           },
           "visits": [
             {
-              "text": "Felix Romuliana est le palais romain le mieux conservé d'Europe hors d'Italie. Inscrit à l'UNESCO depuis 2007, ce complexe fortifié du IIIe-IVe siècle a été commandé par l'empereur Galère et nommé d'après sa mère Romula. Les mosaïques de Dionysos et Méduse, exposées au musée de Zaječar, justifient à elles seules la visite.",
+              "text": "Felix Romuliana est un palais romain. Inscrit à l'UNESCO depuis 2007, ce complexe fortifié du IIIe-IVe siècle a été commandé par l'empereur Galère et nommé d'après sa mère Romula. Les mosaïques de Dionysos et Méduse, exposées au musée de Zaječar, justifient à elles seules la visite.",
               "place_id": "",
               "visit_duration_min": 90
             }
@@ -2593,24 +2688,26 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Le mont Rtanj, à 40 km, intrigue par sa forme pyramidale et attire les randonneurs."
+                "astuce": "Le mont Rtanj, à 40 km, intrigue par sa forme pyramidale et attire les randonneurs."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 70,
-            "drive_min": 65,
+            "distance_km": 31,
+            "drive_min": 34,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RS::zajecar",
+          "stay_nights": 0
         },
         {
           "day": 22,
           "slice": 1,
           "region_code": "RS-00",
           "suggested_days": 0.2,
-          "rating": 3.1,
+          "rating": 5.7,
           "night": {
             "place_id": "RS::bor",
             "coords": [
@@ -2635,24 +2732,26 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "La route Bor-Žagubica passe par le lac, accès facile en voiture."
+                "astuce": "La route Bor-Žagubica passe par le lac, accès facile en voiture."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 60,
-            "drive_min": 55,
+            "distance_km": 121,
+            "drive_min": 132,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RS::despotovac",
+          "stay_nights": 0
         },
         {
           "day": 23,
           "slice": 1,
           "region_code": "RS-00",
           "suggested_days": 0.3,
-          "rating": 5.2,
+          "rating": 7.1,
           "night": {
             "place_id": "RS::despotovac",
             "coords": [
@@ -2677,17 +2776,19 @@
               "place_id": "",
               "activity_duration_min": 45,
               "practical_info": {
-                "tip": "Le restaurant du monastère sert un déjeuner simple et copieux."
+                "astuce": "Le restaurant du monastère sert un déjeuner simple et copieux."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 20,
+            "distance_km": 11,
             "drive_min": 25,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RS::despotovac",
+          "stay_nights": 2
         },
         {
           "day": 24,
@@ -2718,24 +2819,26 @@
               "place_id": "",
               "activity_duration_min": 30,
               "practical_info": {
-                "tip": "La grotte est à 20 km de Despotovac, route bien signalée."
+                "astuce": "La grotte est à 20 km de Despotovac, route bien signalée."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 50,
-            "drive_min": 45,
+            "distance_km": 103,
+            "drive_min": 109,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RS::despotovac",
+          "stay_nights": 0
         },
         {
           "day": 25,
           "slice": 1,
           "region_code": "RS-00",
           "suggested_days": 0.3,
-          "rating": 3.4,
+          "rating": 5.9,
           "night": {
             "place_id": "RS::pozarevac",
             "coords": [
@@ -2761,28 +2864,30 @@
           ],
           "activities": [
             {
-              "text": "Le quai du Danube à Požarevac, aménagé en promenade, mène jusqu'au parc Čačalica. Les terrasses de la rue Tabačka Čaršija servent une cuisine locale copieuse. Essayez le roštilj accompagné d'un verre de Smederevka, le blanc local. Le marché couvert vaut un passage le matin.",
+              "text": "Les terrasses de la rue Tabačka Čaršija servent une cuisine locale copieuse. Essayez le roštilj accompagné d'un verre de Smederevka, le blanc local. Le marché couvert vaut un passage le matin.",
               "place_id": "",
               "activity_duration_min": 45,
               "practical_info": {
-                "tip": "Le haras de Ljubičevo, à 5 km, a sa propre étape dans ce circuit."
+                "astuce": "Le haras de Ljubičevo, à 5 km, a sa propre étape dans ce circuit."
               }
             }
           ],
           "to_next_leg": {
             "distance_km": 5,
-            "drive_min": 10,
+            "drive_min": 7,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RS::pozarevac",
+          "stay_nights": 1
         },
         {
           "day": 26,
           "slice": 1,
           "region_code": "RS-00",
           "suggested_days": 0.2,
-          "rating": 5.2,
+          "rating": 4.9,
           "night": {
             "place_id": "RS::ljubicevo",
             "coords": [
@@ -2806,24 +2911,26 @@
               "place_id": "",
               "activity_duration_min": 30,
               "practical_info": {
-                "tip": "Le haras est à 5 km de Požarevac, accessible en voiture ou à vélo."
+                "astuce": "Le haras est à 5 km de Požarevac, accessible en voiture ou à vélo."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 80,
-            "drive_min": 65,
+            "distance_km": 81,
+            "drive_min": 62,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RS::pozarevac",
+          "stay_nights": 0
         },
         {
           "day": 27,
           "slice": 1,
           "region_code": "RS-00",
           "suggested_days": 2,
-          "rating": 8.6,
+          "rating": 9,
           "night": {
             "place_id": "RS::belgrade",
             "coords": [
@@ -2847,10 +2954,12 @@
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "tip": "Dorćol est à 10 minutes à pied de Kalemegdan."
+                "astuce": "Dorćol est à 10 minutes à pied de Kalemegdan."
               }
             }
-          ]
+          ],
+          "stay_at": "RS::belgrade",
+          "stay_nights": 1
         }
       ],
       "segments": [
@@ -2969,14 +3078,16 @@
         ]
       },
       "seo": {
-        "h1_title": "Voïvodine et Portes de Fer : roadtrip serbe en 13 jours",
-        "intro_paragraph": "De Belgrade aux gorges du Đerdap, ce circuit de 13 jours traverse la Voïvodine et la Serbie orientale. Monastères fortifiés, synagogue Art Nouveau, palais romain UNESCO, sites préhistoriques et vignobles méconnus s'enchaînent le long du Danube.",
-        "seo_hook": "Forteresses médiévales, vignobles de Voïvodine, palais romain UNESCO et gorges du Đerdap : 13 jours de roadtrip le long du Danube serbe.",
+        "h1_title": "Road trip Serbie en 14 jours : Belgrade, Novi Sad, Golubac",
+        "intro_paragraph": "De Belgrade aux gorges du Đerdap, ce circuit de 14 jours traverse la Voïvodine et la Serbie orientale. Monastères fortifiés, synagogue Art Nouveau, palais romain UNESCO, sites préhistoriques et vignobles méconnus s'enchaînent le long du Danube.",
+        "seo_hook": "De Belgrade aux gorges du Đerdap, vous enchaînez 27 étapes en 14 jours : Novi Sad, Subotica, Felix Romuliana et la forteresse de Golubac.",
         "featured_list": [
           "Petrovaradin : 16 km de galeries souterraines sous la forteresse",
-          "Subotica : synagogue Art Nouveau restaurée, vitraux et dôme central",
-          "Golubac : forteresse aux neuf tours à l'entrée des gorges du Đerdap",
-          "Gamzigrad : palais de l'empereur Galère, inscrit UNESCO depuis 2007"
+          "Subotica : la synagogue Art Nouveau de 1902 et ses vitraux colorés",
+          "Golubac : neuf tours de 20 à 25 m gardent les gorges du Đerdap",
+          "Felix Romuliana : palais de l'empereur Galère, à l'UNESCO depuis 2007",
+          "Lepenski Vir : maisons trapézoïdales et sols vieux de 8 000 ans",
+          "Rajačke Pimnice : village-cave de 270 maisons en pierre près de Negotin"
         ],
         "places_taglines": {
           "RS::belgrade": "Capitale serbe au confluent du Danube et de la Save.",
@@ -3024,7 +3135,7 @@
           "septembre"
         ],
         "highlights": [
-          "Forteresse de Petrovaradin, 16 km de galeries souterraines visitables",
+          "Forteresse de Petrovaradin, 16 km de galeries souterraines",
           "Synagogue Art Nouveau de Subotica, restaurée en 2018",
           "Felix Romuliana, palais romain inscrit UNESCO depuis 2007",
           "Gorges du Đerdap, la plus longue cluse d'Europe sur 130 km"

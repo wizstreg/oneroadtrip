@@ -41,7 +41,7 @@
           "slice": 1,
           "region_code": "MQ",
           "suggested_days": 0.5,
-          "rating": 6.2,
+          "rating": 6.8,
           "night": {
             "place_id": "MQ::fort-de-france",
             "coords": [
@@ -102,19 +102,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 23.4,
-            "drive_min": 47,
+            "distance_km": 29,
+            "drive_min": 42,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "MQ::fort-de-france",
+          "stay_nights": 1
         },
         {
           "day": 2,
           "slice": 1,
           "region_code": "MQ",
           "suggested_days": 0.5,
-          "rating": 6.1,
+          "rating": 7,
           "night": {
             "place_id": "MQ::saint-pierre",
             "coords": [
@@ -164,7 +166,7 @@
               "activity_duration_min": 90,
               "practical_info": {
                 "distance": "2 km",
-                "duration": "~1h30"
+                "durée": "~1h30"
               }
             },
             {
@@ -172,8 +174,8 @@
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "duration": "~2h",
-                "booking": "Réservation conseillée"
+                "durée": "~2h",
+                "réservation": "Réservation conseillée"
               }
             },
             {
@@ -181,14 +183,16 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "MQ::saint-pierre",
+          "stay_nights": 1
         },
         {
           "day": 3,
           "slice": 1,
           "region_code": "MQ",
           "suggested_days": 0.5,
-          "rating": 6.1,
+          "rating": 7,
           "night": {
             "place_id": "MQ::saint-pierre",
             "coords": [
@@ -206,7 +210,7 @@
           },
           "visits": [
             {
-              "text": "La journée commence avant le lever du soleil si vous voulez profiter du sommet. Le sentier de l'Aileron, au départ d'un parking à 824 mètres d'altitude sur la commune de Morne-Rouge, grimpe sur 7,6 km aller-retour avec 650 mètres de dénivelé à travers forêt tropicale, landes d'altitude puis roche nue. Le point culminant - le Chinois, né de l'éruption de 1929 - culmine à 1 397 mètres. Par temps clair, vous apercevez la Dominique au nord. Prévoyez un coupe-vent imperméable même s'il fait 30 °C sur la côte - le sommet peut descendre à 15 °C ressentis. Le parking est souvent plein dès 8h30 : partez entre 5h et 6h.",
+              "text": "La journée commence avant le lever du soleil si vous voulez profiter du sommet. Le sentier de l'Aileron, au départ d'un parking à 824 mètres d'altitude sur la commune de Morne-Rouge, à une trentaine de minutes de route depuis Saint-Pierre, grimpe sur 7,6 km aller-retour avec 650 mètres de dénivelé à travers forêt tropicale, landes d'altitude puis roche nue. Le point culminant - le Chinois, né de l'éruption de 1929 - culmine à 1 397 mètres. Par temps clair, vous apercevez la Dominique au nord. Prévoyez un coupe-vent imperméable même s'il fait 30 °C sur la côte - le sommet peut descendre à 15 °C ressentis. Le parking est souvent plein dès 8h30 : partez entre 5h et 6h.",
               "place_id": "",
               "visit_duration_min": 30
             },
@@ -216,7 +220,7 @@
               "visit_duration_min": 60
             },
             {
-              "text": "L'Anse Céron, plage de sable noir face à l'Îlet de la Perle, est bordée de cocotiers et de raisiniers. À deux pas, l'Habitation Céron est une ancienne sucrerie du XVIIe siècle lovée sous un zamana géant - l'un des plus grands arbres de l'île. Un sentier depuis l'Habitation rejoint l'Anse Couleuvre en 30 minutes : plage de sable noir plus sauvage, accessible uniquement à pied.",
+              "text": "L'Anse Céron, plage de sable noir face à l'Îlet de la Perle, à une vingtaine de minutes de route au nord de Saint-Pierre, est bordée de cocotiers et de raisiniers. À deux pas, l'Habitation Céron est une ancienne sucrerie du XVIIe siècle lovée sous un zamana géant - l'un des plus grands arbres de l'île. Un sentier depuis l'Habitation rejoint l'Anse Couleuvre en 30 minutes : plage de sable noir plus sauvage, accessible uniquement à pied.",
               "place_id": "",
               "visit_duration_min": 45
             }
@@ -228,8 +232,8 @@
               "activity_duration_min": 240,
               "practical_info": {
                 "distance": "7,6 km aller-retour",
-                "duration": "~4h à 5h",
-                "difficulty": "Modéré à difficile - terrain rocheux, quelques passages à mains"
+                "durée": "~4h à 5h",
+                "difficulté": "Modéré à difficile - terrain rocheux, quelques passages à mains"
               }
             },
             {
@@ -244,19 +248,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 35.9,
-            "drive_min": 72,
+            "distance_km": 60,
+            "drive_min": 76,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "MQ::saint-pierre",
+          "stay_nights": 1
         },
         {
           "day": 4,
           "slice": 1,
           "region_code": "MQ",
           "suggested_days": 0.5,
-          "rating": 6.8,
+          "rating": 7.4,
           "night": {
             "place_id": "MQ::les-trois-ilets",
             "coords": [
@@ -299,8 +305,8 @@
               "place_id": "",
               "activity_duration_min": 150,
               "practical_info": {
-                "duration": "~2h30",
-                "difficulty": "Facile"
+                "durée": "~2h30",
+                "difficulté": "Facile"
               }
             },
             {
@@ -313,14 +319,16 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "MQ::les-trois-ilets",
+          "stay_nights": 1
         },
         {
           "day": 5,
           "slice": 1,
           "region_code": "MQ",
           "suggested_days": 0.5,
-          "rating": 6.8,
+          "rating": 7.4,
           "night": {
             "place_id": "MQ::les-trois-ilets",
             "coords": [
@@ -358,8 +366,8 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "duration": "~30 min",
-                "tip": "Inclus dans l'entrée à certaines dates"
+                "durée": "~30 min",
+                "astuce": "Inclus dans l'entrée à certaines dates"
               }
             },
             {
@@ -373,25 +381,27 @@
               "activity_duration_min": 60,
               "practical_info": {
                 "distance": "3 km",
-                "duration": "~1h",
-                "difficulty": "Facile"
+                "durée": "~1h",
+                "difficulté": "Facile"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 26.1,
-            "drive_min": 52,
+            "distance_km": 29,
+            "drive_min": 33,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "MQ::les-trois-ilets",
+          "stay_nights": 1
         },
         {
           "day": 6,
           "slice": 1,
           "region_code": "MQ",
           "suggested_days": 0.5,
-          "rating": 6.1,
+          "rating": 7.3,
           "night": {
             "place_id": "MQ::le-marin",
             "coords": [
@@ -408,7 +418,7 @@
           },
           "visits": [
             {
-              "text": "Bienvenue dans la plus grande marina des Antilles. Créé en 1985 et développé par étapes jusqu'en 2010, le port du Marin compte aujourd'hui 830 postes à quai et 100 bouées, et accueille 55 000 plaisanciers par an. Les pontons s'animent dès 7h au départ des excursions vers les îlets du sud et les Grenadines. Promenez-vous le long des quais pour observer le ballet des voiliers.",
+              "text": "Bienvenue dans la plus grande marina de la Martinique. Créé en 1985 et développé par étapes jusqu'en 2010, le port du Marin compte aujourd'hui 830 postes à quai et 100 bouées, et accueille 55 000 plaisanciers par an. Les pontons s'animent dès 7h au départ des excursions vers les îlets du sud et les Grenadines. Promenez-vous le long des quais pour observer le ballet des voiliers.",
               "place_id": "",
               "visit_duration_min": 45
             },
@@ -418,7 +428,7 @@
               "visit_duration_min": 25
             },
             {
-              "text": "Rejoignez la plage de Pointe Marin, longue bande de sable blanc à l'entrée sud de la baie, face au Rocher du Diamant à l'horizon. Les eaux peu profondes conviennent à la baignade en famille. C'est aussi l'un des spots de kitesurf les plus réputés de l'île.",
+              "text": "Rejoignez la plage de Pointe Marin, longue bande de sable blanc à l'entrée sud de la baie, face au Rocher du Diamant à l'horizon. Les eaux peu profondes conviennent à la baignade en famille.",
               "place_id": "",
               "visit_duration_min": 60
             }
@@ -429,8 +439,8 @@
               "place_id": "",
               "activity_duration_min": 240,
               "practical_info": {
-                "duration": "Demi-journée ou journée",
-                "booking": "Réservation conseillée"
+                "durée": "Demi-journée ou journée",
+                "réservation": "Réservation conseillée"
               }
             },
             {
@@ -438,8 +448,8 @@
               "place_id": "",
               "activity_duration_min": 150,
               "practical_info": {
-                "duration": "~2h30",
-                "booking": "Réservation conseillée"
+                "durée": "~2h30",
+                "réservation": "Réservation conseillée"
               }
             },
             {
@@ -449,19 +459,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 5,
-            "drive_min": 10,
+            "distance_km": 8,
+            "drive_min": 11,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "MQ::le-marin",
+          "stay_nights": 2
         },
         {
           "day": 7,
           "slice": 1,
           "region_code": "MQ",
           "suggested_days": 1,
-          "rating": 6.4,
+          "rating": 6.7,
           "night": {
             "place_id": "MQ::sainte-anne",
             "coords": [
@@ -483,7 +495,7 @@
               "visit_duration_min": 90
             },
             {
-              "text": "Longez l'Étang des Salines, zone humide protégée par le Conservatoire du littoral, via les passerelles d'observation sur pilotis. Hérons, aigrettes et limicoles migrateurs fréquentent le site. Entre mars et juin, des tortues marines s'aventurent sur la plage voisine pour leur ponte.",
+              "text": "Longez l'Étang des Salines, zone humide protégée par le Conservatoire du littoral, via les passerelles d'observation sur pilotis. Hérons, aigrettes et limicoles migrateurs fréquentent le site. Entre mars et octobre, des tortues marines s'aventurent sur la plage voisine pour leur ponte.",
               "place_id": "",
               "visit_duration_min": 40
             },
@@ -499,8 +511,8 @@
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
-                "duration": "Demi-journée",
-                "booking": "Réservation conseillée"
+                "durée": "Demi-journée",
+                "réservation": "Réservation conseillée"
               }
             },
             {
@@ -513,14 +525,16 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "MQ::le-marin",
+          "stay_nights": 0
         },
         {
           "day": 8,
           "slice": 1,
           "region_code": "MQ",
           "suggested_days": 1,
-          "rating": 6.4,
+          "rating": 6.7,
           "night": {
             "place_id": "MQ::sainte-anne",
             "coords": [
@@ -564,8 +578,8 @@
               "activity_duration_min": 150,
               "practical_info": {
                 "distance": "5 km aller-retour",
-                "duration": "~2h30",
-                "difficulty": "Facile - chapeau et 1,5 l d'eau minimum"
+                "durée": "~2h30",
+                "difficulté": "Facile - chapeau et 1,5 l d'eau minimum"
               }
             },
             {
@@ -573,7 +587,7 @@
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
-                "duration": "Demi-journée"
+                "durée": "Demi-journée"
               }
             },
             {
@@ -583,19 +597,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 5,
-            "drive_min": 10,
+            "distance_km": 8,
+            "drive_min": 11,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "MQ::le-marin",
+          "stay_nights": 0
         },
         {
           "day": 9,
           "slice": 1,
           "region_code": "MQ",
           "suggested_days": 0.5,
-          "rating": 6.1,
+          "rating": 7.3,
           "night": {
             "place_id": "MQ::le-marin",
             "coords": [
@@ -612,7 +628,7 @@
           },
           "visits": [
             {
-              "text": "L'Habitation Clément, domaine de 160 hectares au François, est classée monument historique depuis 1996. Homère Clément - premier médecin métis de Martinique - a racheté le domaine de l'Acajou aux enchères en 1887 et y construit sa distillerie en 1917. La maison principale du XVIIIe siècle a été restaurée en 2003 : mobilier créole, galeries ventilées et la case « Bush-Mitterand » - où les présidents Mitterrand et Bush ont tenu leur sommet en septembre 1991.",
+              "text": "L'Habitation Clément, domaine de 160 hectares au François, à une quarantaine de minutes de route depuis Le Marin, est classée monument historique depuis 1996. Homère Clément - premier médecin métis de Martinique - a racheté le domaine de l'Acajou aux enchères en 1887 et y construit sa distillerie en 1917. La maison principale du XVIIIe siècle a été restaurée en 2003 : mobilier créole, galeries ventilées et la case « Bush-Mitterand » - où les présidents Mitterrand et Bush ont tenu leur sommet en septembre 1991.",
               "place_id": "",
               "visit_duration_min": 45
             },
@@ -638,7 +654,7 @@
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
-                "duration": "2h30 à 3h"
+                "durée": "2h30 à 3h"
               }
             },
             {
@@ -646,8 +662,8 @@
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "duration": "~2h",
-                "difficulty": "Facile"
+                "durée": "~2h",
+                "difficulté": "Facile"
               }
             },
             {
@@ -657,19 +673,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 35.8,
-            "drive_min": 72,
+            "distance_km": 43,
+            "drive_min": 43,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "MQ::le-marin",
+          "stay_nights": 2
         },
         {
           "day": 10,
           "slice": 1,
           "region_code": "MQ",
           "suggested_days": 0.5,
-          "rating": 6.2,
+          "rating": 6.8,
           "night": {
             "place_id": "MQ::fort-de-france",
             "coords": [
@@ -717,7 +735,7 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "La plage est à 15 min à pied du terminal des ferries"
+                "astuce": "La plage est à 15 min à pied du terminal des ferries"
               }
             },
             {
@@ -725,7 +743,9 @@
               "place_id": "",
               "activity_duration_min": 45
             }
-          ]
+          ],
+          "stay_at": "MQ::fort-de-france",
+          "stay_nights": 1
         }
       ],
       "segments": [
@@ -765,10 +785,7 @@
       "regions": [
         "MQ"
       ],
-      "nearby_itins": [
-        "GP::archipelago::guadeloupe-lagoons-and-volcano",
-        "RE::island::reunion-cirques-and-lava"
-      ],
+      "nearby_itins": [],
       "merge_suggestions": [],
       "meta": {
         "themes": [
@@ -783,14 +800,15 @@
         ]
       },
       "seo": {
-        "h1_title": "Circuit Martinique : Montagne Pelée et Plages",
+        "h1_title": "Itinéraire Martinique 10 jours : Montagne Pelée, Salines",
         "intro_paragraph": "De Fort-de-France et ses bâtiments métalliques du XIXe siècle aux ruines de Saint-Pierre rasée en 1902 par la nuée ardente de la Montagne Pelée, ce circuit de 10 jours traverse la Martinique du nord au sud. Plantations historiques, ascension du volcan à 1 397 mètres, plages de sable noir et lagunes turquoise du sud se succèdent sur un itinéraire qui ne ressemble à aucun autre dans les Caraïbes françaises.",
-        "seo_hook": "Montagne Pelée, Saint-Pierre rasée en 1902, plages des Salines et rhum AOC : 10 jours pour explorer la Martinique de fond en comble.",
+        "seo_hook": "Ce road trip relie Fort-de-France, Saint-Pierre et Sainte-Anne : 10 jours d'étapes jour par jour, de l'ascension de la Pelée aux fonds blancs du sud.",
         "featured_list": [
-          "Saint-Pierre : ville détruite en 2 minutes par la nuée ardente du 8 mai 1902, aujourd'hui musée à ciel ouvert",
-          "Montagne Pelée : ascension du volcan péléen à 1 397 m par le sentier de l'Aileron, 7,6 km aller-retour",
-          "Trois-Îlets : lieu de naissance de Joséphine de Beauharnais et mémoire de l'esclavage à la Savane des Esclaves",
-          "Salines : 1,2 km de sable blanc bordés de cocotiers, la plage la plus visitée de l'île avec 2 millions de visiteurs par an"
+          "Saint-Pierre : la nuée ardente du 8 mai 1902 a détruit la ville en moins de deux minutes",
+          "Montagne Pelée : le sentier de l'Aileron mène au sommet à 1 397 m, 7,6 km aller-retour",
+          "Plage des Salines : 1,2 km de sable blanc et de cocotiers plantés dans les années 1950",
+          "Savane des Esclaves : Gilbert Larose a reconstitué un village créole aux Trois-Îlets",
+          "Habitation Clément : sa Pinacothèque expose plus de 800 œuvres d'artistes martiniquais"
         ],
         "places_taglines": {
           "MQ::fort-de-france": "Capitale de la Martinique, connue pour ses bâtiments métalliques du XIXe siècle signés Pierre-Henri Picq.",

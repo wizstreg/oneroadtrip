@@ -42,7 +42,7 @@
           "slice": 1,
           "region_code": "BD-13",
           "suggested_days": 1.5,
-          "rating": 7.9,
+          "rating": 8,
           "night": {
             "place_id": "BD::dhaka",
             "coords": [
@@ -58,7 +58,7 @@
           },
           "visits": [
             {
-              "text": "Kawran Bazar, uno dei più grandi mercati all'ingrosso dell'Asia meridionale: fondato nel XVIII secolo da un mercante marwari, oggi rifornisce l'intera capitale di verdure, pesce e frutta. Oltre 2.000 botteghe distribuite su 1 km² gestiscono ogni giorno transazioni per 50 milioni di taka. Di notte, centinaia di camion scaricano le merci mentre i facchini attraversano i vicoli con ceste in equilibrio sulla testa – un'immersione rumorosa e sensoriale nell'economia popolare di Dhaka.",
+              "text": "Kawran Bazar, uno dei più grandi mercati all'ingrosso dell'Asia meridionale: fondato nel XVIII secolo da un mercante marwari, membro di una comunità originaria del Rajasthan, in India,, oggi rifornisce l'intera capitale di verdure, pesce e frutta. Oltre 2.000 botteghe distribuite su 1 km² gestiscono ogni giorno transazioni per 50 milioni di taka. Di notte, centinaia di camion scaricano le merci mentre i facchini attraversano i vicoli con ceste in equilibrio sulla testa – un'immersione rumorosa e sensoriale nell'economia popolare di Dhaka.",
               "place_id": "BD::kawran-bazar",
               "visit_duration_min": 75
             },
@@ -70,35 +70,37 @@
           ],
           "activities": [
             {
-              "text": "Arrivo all'aeroporto internazionale Hazrat Shahjalal (DAC) e formalità per il visto all'arrivo (visa on arrival disponibile per la maggior parte dei cittadini europei, circa 50 USD).",
+              "text": "Arrivate all'aeroporto internazionale Hazrat Shahjalal (DAC) e svolgete sul posto le formalità per il visto: il visto all'arrivo è disponibile per la maggior parte dei cittadini europei e costa circa 50 USD.",
               "place_id": "BD::hazrat-shahjalal-airport",
               "activity_duration_min": 75
             },
             {
-              "text": "Acquisto di una eSIM o SIM locale Grameenphone nella hall Arrivi – rete 4G che copre tutto il paese, indispensabile per mappe e trasporti.",
+              "text": "Potete acquistare una eSIM o una SIM locale Grameenphone nella hall Arrivi; la rete 4G copre tutto il paese ed è indispensabile per le mappe e i trasporti.",
               "place_id": "",
               "activity_duration_min": 20
             },
             {
-              "text": "Transfer in taxi prepagato o Uber verso il centro (Paltan/Tejgaon) – calcolare 45-90 min a seconda del traffico, notoriamente intenso a Dhaka.",
+              "text": "Raggiungete il centro (Paltan/Tejgaon) in taxi prepagato o Uber; calcolate da 45 a 90 minuti a seconda del traffico, notoriamente intenso a Dhaka.",
               "place_id": "",
               "activity_duration_min": 75
             }
           ],
           "to_next_leg": {
-            "distance_km": 8,
-            "drive_min": 25,
+            "distance_km": 14,
+            "drive_min": 15,
             "transport_mode": "car",
             "road_type": "centro città",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "BD::dhaka",
+          "stay_nights": 1
         },
         {
           "day": 2,
           "slice": 1,
           "region_code": "BD-13",
           "suggested_days": 1.5,
-          "rating": 7.9,
+          "rating": 8,
           "night": {
             "place_id": "BD::dhaka",
             "coords": [
@@ -114,47 +116,49 @@
           },
           "visits": [
             {
-              "text": "Baitul Mukarram, la moschea nazionale del Bangladesh: struttura modernista in marmo bianco ispirata alla Ka'ba della Mecca, costruita a partire dal 1960 in stile cubico. La grande sala di preghiera può accogliere fino a 40.000 fedeli. I non musulmani possono visitare fuori dagli orari di preghiera. L'animazione dei mercati di oggetti religiosi che circondano l'edificio è particolarmente vivace.",
+              "text": "Baitul Mukarram, la moschea nazionale del Bangladesh, è una struttura modernista in marmo bianco ispirata alla Ka'ba della Mecca, costruita a partire dal 1960 in stile cubico. La grande sala di preghiera può accogliere fino a 40.000 fedeli. I non musulmani possono visitare fuori dagli orari di preghiera. L'animazione dei mercati di oggetti religiosi che circondano l'edificio è particolarmente vivace.",
               "place_id": "BD::baitul-mukarram",
               "visit_duration_min": 60
             },
             {
-              "text": "Ahsan Manzil, il Palazzo Rosa dei Nawab di Dhaka sulle rive del Buriganga: costruito tra il 1859 e il 1872 in stile indo-saraceno che fonde influenze moghul ed europee, questo palazzo con cupola rosa ospita oggi 23 gallerie che raccontano la vita sfarzosa dell'aristocrazia bengalese sotto il Raj britannico – mobili d'epoca, ritratti e oggetti personali dei Nawab. Gestito dal Museo Nazionale. Chiuso il giovedì. Ingresso a pagamento (500 Tk per stranieri).",
+              "text": "Ahsan Manzil, il Palazzo Rosa dei Nawab di Dhaka sulle rive del Buriganga: costruito tra il 1859 e il 1872 in stile indo-saraceno che fonde influenze moghul ed europee, questo palazzo con cupola rosa ospita oggi 23 gallerie che raccontano la vita sfarzosa dell'aristocrazia bengalese sotto il Raj britannico – mobili d'epoca, ritratti e oggetti personali dei Nawab. È gestito dal Museo Nazionale. Chiuso il giovedì. Ingresso a pagamento (500 Tk per stranieri).",
               "place_id": "BD::ahsan-manzil",
               "visit_duration_min": 90
             },
             {
-              "text": "Forte di Lalbagh, fortezza moghul incompiuta del XVII secolo nella vecchia Dhaka: iniziata nel 1678 dal principe Muhammad Azam, figlio di Aurangzeb, e abbandonata dopo la morte di Pari Bibi, figlia del governatore Shaista Khan. Su 18 acri, il complesso riunisce il mausoleo in marmo e basalto di Pari Bibi, la moschea a tre cupole ancora attiva e il Diwan-i-Aam (sala delle udienze), collegati da giardini alla persiana. Museo di manufatti moghul in loco.",
+              "text": "Il Forte di Lalbagh è una fortezza moghul incompiuta del XVII secolo nella vecchia Dhaka. La sua costruzione fu iniziata nel 1678 dal principe Muhammad Azam, figlio di Aurangzeb, e abbandonata dopo la morte di Pari Bibi, figlia del governatore Shaista Khan. Su 18 acri, il complesso riunisce il mausoleo in marmo e basalto di Pari Bibi, la moschea a tre cupole ancora attiva e il Diwan-i-Aam (sala delle udienze), collegati da giardini alla persiana. Sul posto si trova un museo di manufatti moghul.",
               "place_id": "BD::lalbagh-fort",
               "visit_duration_min": 90
             },
             {
-              "text": "Tempio Dhakeshwari, principale divinità tutelare indù di Dhaka: secondo la tradizione, costruito nel XII secolo sotto la dinastia Sena – è il santuario indù più importante del Bangladesh, il cui nome stesso ha dato origine a quello della città. Recinto animato, profumo d'incenso e atmosfera devota. Accesso libero.",
+              "text": "Il tempio Dhakeshwari è dedicato a Dhakeshwari, la principale divinità tutelare indù di Dhaka. Secondo la tradizione, fu costruito nel XII secolo sotto la dinastia Sena. È il santuario indù più importante del Bangladesh e il suo nome ha dato origine a quello della città. Il recinto è animato, con profumo d'incenso e un'atmosfera devota. Accesso libero.",
               "place_id": "BD::dhakeshwari-temple",
               "visit_duration_min": 60
             }
           ],
           "activities": [
             {
-              "text": "Spostamenti in CNG (tuk-tuk a gas naturale) o rickshaw tra i siti della vecchia Dhaka – mezzo di trasporto emblematico, negoziare la corsa prima di salire.",
+              "text": "Spostatevi tra i siti della vecchia Dhaka in CNG (tuk-tuk a gas naturale) o in rickshaw, mezzi di trasporto emblematici. Negoziate la tariffa prima di salire.",
               "place_id": "",
               "activity_duration_min": 60
             }
           ],
           "to_next_leg": {
-            "distance_km": 320,
-            "drive_min": 45,
-            "transport_mode": "car",
-            "road_type": "volo domestico DAC-ZYL",
-            "method": "heuristic"
-          }
+            "distance_km": 197,
+            "drive_min": 197,
+            "transport_mode": "flight",
+            "road_type": "aereo",
+            "method": "vol-calcule"
+          },
+          "stay_at": "BD::dhaka",
+          "stay_nights": 1
         },
         {
           "day": 3,
           "slice": 1,
           "region_code": "BD-60",
           "suggested_days": 1,
-          "rating": 6.7,
+          "rating": 7.1,
           "night": {
             "place_id": "BD::sylhet",
             "coords": [
@@ -175,7 +179,7 @@
               "visit_duration_min": 75
             },
             {
-              "text": "Malnicherra Tea Estate, la più antica piantagione di tè del subcontinente: fondata nel 1849 da Lord Hudson su 1.500 acri lungo la strada dell'aeroporto di Sylhet, è la prima coltivazione commerciale di tè del Bangladesh. Si può passeggiare tra le file di piante di tè potate, osservare le raccoglitrici al lavoro e attraversare i viali ombreggiati tra le coltivazioni. Aranci e alberi della gomma punteggiano il dominio. Permesso dei gestori privati consigliato prima di entrare.",
+              "text": "Malnicherra Tea Estate, la più antica piantagione di tè del subcontinente: fondata nel 1849 da Lord Hudson su 1.500 acri lungo la strada dell'aeroporto di Sylhet, è la prima coltivazione commerciale di tè del Bangladesh. Si può passeggiare tra le file di piante di tè potate, osservare le raccoglitrici al lavoro e attraversare i viali ombreggiati tra le coltivazioni. Aranci e alberi della gomma punteggiano il dominio. Si consiglia di ottenere il permesso dei gestori privati prima di entrare.",
               "place_id": "BD::malnicherra-tea-estate",
               "visit_duration_min": 90
             }
@@ -187,25 +191,27 @@
               "activity_duration_min": 120
             },
             {
-              "text": "Passeggiata serale nel quartiere commerciale di Zindabazar – l'arteria animata di Sylhet, con le sue bancarelle di spezie, paan (betel) e tessuti locali.",
+              "text": "In serata potete passeggiare nel quartiere commerciale di Zindabazar, l'animata arteria di Sylhet, con le sue bancarelle di spezie, paan (betel) e tessuti locali.",
               "place_id": "BD::zindabazar-sylhet",
               "activity_duration_min": 60
             }
           ],
           "to_next_leg": {
-            "distance_km": 320,
-            "drive_min": 45,
-            "transport_mode": "car",
-            "road_type": "volo domestico ZYL-DAC",
-            "method": "heuristic"
-          }
+            "distance_km": 197,
+            "drive_min": 197,
+            "transport_mode": "flight",
+            "road_type": "aereo",
+            "method": "vol-calcule"
+          },
+          "stay_at": "BD::sylhet",
+          "stay_nights": 1
         },
         {
           "day": 4,
           "slice": 1,
           "region_code": "BD-13",
           "suggested_days": 1.5,
-          "rating": 7.9,
+          "rating": 8,
           "night": {
             "place_id": "BD::dhaka",
             "coords": [
@@ -222,12 +228,12 @@
           },
           "visits": [
             {
-              "text": "Tara Masjid (Moschea delle Stelle), nella vecchia Dhaka: piccola moschea dei primi del Novecento celebre per la facciata e le cupole interamente rivestite di mosaici di porcellana azzurra con stelle e motivi floreali. Parte della decorazione usa frammenti di ceramica giapponese e inglese importata. Una gemma discreta nel cuore dei vicoli mercantili della città vecchia.",
+              "text": "Tara Masjid (Moschea delle Stelle), nella vecchia Dhaka, è una piccola moschea dei primi del Novecento celebre per la facciata e le cupole interamente rivestite di mosaici di porcellana azzurra con stelle e motivi floreali. Parte della decorazione usa frammenti di ceramica giapponese e inglese importata. È una gemma discreta nel cuore dei vicoli mercantili della città vecchia.",
               "place_id": "BD::tara-masjid",
               "visit_duration_min": 45
             },
             {
-              "text": "Chiesa Armena della Santa Resurrezione, nel quartiere di Armanitola: edificata nel 1781, testimonia la comunità di mercanti armeni che prosperò a Dhaka tra il XVIII e il XIX secolo. Cortile lastricato di pietre tombali incise, campanile aggiunto nel 1837 e interno sobrio. Una vestigia rara e tranquilla prima di raggiungere Sadarghat.",
+              "text": "Chiesa Armena della Santa Resurrezione, nel quartiere di Armanitola: edificata nel 1781, testimonia la comunità di mercanti armeni che prosperò a Dhaka tra il XVIII e il XIX secolo. Il cortile è lastricato di pietre tombali incise, il campanile è stato aggiunto nel 1837 e l'interno è sobrio. È una vestigia rara e tranquilla prima di raggiungere Sadarghat.",
               "place_id": "BD::armenian-church-dhaka",
               "visit_duration_min": 45
             }
@@ -239,30 +245,32 @@
               "activity_duration_min": 120
             },
             {
-              "text": "Spostamenti in CNG (tuk-tuk a gas naturale) o rickshaw tra i siti della vecchia Dhaka – mezzo di trasporto emblematico della città, negoziare la corsa prima di salire.",
+              "text": "Spostatevi tra i siti della vecchia Dhaka in CNG (tuk-tuk a gas naturale) o in rickshaw, mezzi di trasporto emblematici della città. Negoziate la tariffa prima di salire.",
               "place_id": "",
               "activity_duration_min": 60
             },
             {
-              "text": "Imbarco a Sadarghat in serata e sistemazione in cabina VIP su un launch notturno verso Barishal. Il terminal fluviale di Sadarghat è il più grande dell'Asia meridionale: ogni sera, decine di imbarcazioni a più ponti imbarcano migliaia di passeggeri diretti al delta. Partenza abituale tra le 19h e le 21h, arrivo all'alba.",
+              "text": "Vi imbarcate a Sadarghat in serata e vi sistemate in una cabina VIP su un'imbarcazione notturna a più ponti diretta a Barishal. Il terminal fluviale di Sadarghat è il più grande dell'Asia meridionale: ogni sera, decine di imbarcazioni a più ponti imbarcano migliaia di passeggeri diretti al delta. Partenza abituale tra le 19 e le 21, arrivo all'alba.",
               "place_id": "BD::sadarghat-launch-terminal",
               "activity_duration_min": 90
             }
           ],
           "to_next_leg": {
-            "distance_km": 180,
-            "drive_min": 480,
+            "distance_km": 169,
+            "drive_min": 127,
             "transport_mode": "car",
-            "road_type": "launch notturno Dhaka-Barishal",
-            "method": "heuristic"
-          }
+            "road_type": "battello notturno Dhaka-Barishal",
+            "method": "osrm"
+          },
+          "stay_at": "BD::dhaka",
+          "stay_nights": 1
         },
         {
           "day": 5,
           "slice": 1,
           "region_code": "BD-06",
           "suggested_days": 0.5,
-          "rating": 7.1,
+          "rating": 7.3,
           "night": {
             "place_id": "BD::barishal",
             "coords": [
@@ -278,12 +286,12 @@
           },
           "visits": [
             {
-              "text": "Moschea Baitul Aman (moschea di Guthia), a 20 km da Barishal nell'upazila di Wazirpur: inaugurato nel 2006, questo complesso privato di 14 acri sulle rive di un canale riunisce 20 cupole e un minareto di 58 metri – il più alto del Bangladesh – circondati da tre laghi le cui acque riflettono l'intero edificio. Architettura ispirata alle grandi moschee ottomane e del Medio Oriente, con iscrizioni coraniche in calligrafia su marmo importato. Giardino e orfanotrofio in loco. Ingresso libero.",
+              "text": "Moschea Baitul Aman (moschea di Guthia), a 20 km da Barishal nell'upazila di Wazirpur, una suddivisione amministrativa: inaugurato nel 2006, questo complesso privato di 14 acri sulle rive di un canale riunisce 20 cupole e un minareto di 58 metri, circondati da tre laghi le cui acque riflettono l'intero edificio. L'architettura si ispira alle grandi moschee ottomane e mediorientali, con iscrizioni coraniche calligrafiche su marmo importato. Sul posto si trovano un giardino e un orfanotrofio. Ingresso gratuito.",
               "place_id": "BD::baitul-aman-mosque-guthia",
               "visit_duration_min": 75
             },
             {
-              "text": "Escursione in piroga sui canali di Swarupkathi (35 km a sud di Barishal): questo borgo del delta è attraversato da una rete di vie d'acqua che gli abitanti percorrono ancora quotidianamente. Swarupkathi è anche noto per i suoi artigiani del legno – ebanisti e scultori che lavorano il jackfruit e il teak locale. In stagione (maggio-agosto), piroghe cariche di angurie scendono i canali dai villaggi a monte, immagine emblematica del delta bengalese.",
+              "text": "Escursione in piroga sui canali di Swarupkathi, raggiungibile su strada da Barishal: questa cittadina del delta è attraversata da una rete di vie d'acqua che gli abitanti usano ancora ogni giorno. Swarupkathi è nota anche per i suoi artigiani del legno, ebanisti e intagliatori che lavorano il legno locale di jackfruit e il teak. In stagione (maggio-agosto), piroghe cariche di angurie scendono lungo i canali dai villaggi a monte, un'immagine emblematica del delta bengalese.",
               "place_id": "BD::swarupkathi",
               "visit_duration_min": 90
             }
@@ -295,25 +303,27 @@
               "activity_duration_min": 30
             },
             {
-              "text": "Strada Barishal → Swarupkathi (35 km, ~45 min) per l'escursione in piroga, poi ritorno a Barishal per la notte.",
+              "text": "Viaggiate su strada da Barishal a Swarupkathi per l'escursione in piroga, poi tornate a Barishal per la notte; prevedete un'escursione di andata e ritorno in giornata da Barishal.",
               "place_id": "",
               "activity_duration_min": 90
             }
           ],
           "to_next_leg": {
-            "distance_km": 350,
-            "drive_min": 55,
-            "transport_mode": "car",
-            "road_type": "volo domestico BZL-CXB",
-            "method": "heuristic"
-          }
+            "distance_km": 221,
+            "drive_min": 199,
+            "transport_mode": "flight",
+            "road_type": "aereo",
+            "method": "vol-calcule"
+          },
+          "stay_at": "BD::barishal",
+          "stay_nights": 1
         },
         {
           "day": 6,
           "slice": 1,
           "region_code": "BD-10",
           "suggested_days": 2,
-          "rating": 5.1,
+          "rating": 7.5,
           "night": {
             "place_id": "BD::cox-s-bazar",
             "coords": [
@@ -330,47 +340,49 @@
           },
           "visits": [
             {
-              "text": "Laboni Point, l'epicentro turistico di Cox's Bazar: primo accesso alla più lunga spiaggia ininterrotta del mondo – 120 km di sabbia dorata lungo il Golfo del Bengala. Venditori di conchiglie e frutti di mare grigliati, cavalieri che propongono passeggiate sulla spiaggia, mercati di souvenir all'ingresso. L'ora migliore è il tramonto, quando le barche da pesca sampan rientrano al porto, sagome nere sul mare arancione.",
+              "text": "Laboni Point, epicentro turistico di Cox's Bazar: primo accesso alla spiaggia, che si estende per 120 km di sabbia dorata lungo il golfo del Bengala. Ci sono venditori di conchiglie e frutti di mare alla griglia e cavalieri che propongono passeggiate sulla spiaggia; all'ingresso si trovano mercati di souvenir. Il momento migliore è il tramonto, quando i pescherecci sampan rientrano in porto come sagome nere sul mare arancione.",
               "place_id": "BD::laboni-beach",
               "visit_duration_min": 90
             },
             {
-              "text": "Inani Beach, a 25 km a sud di Cox's Bazar lungo la Marine Drive: sezione più selvaggia e meno frequentata della spiaggia, caratteristica per le sue formazioni di rocce coralline nere e verdi che affiorano con la bassa marea su 18 km. L'acqua è più trasparente rispetto a Laboni e il paesaggio preservato. L'unica strada costiera tra Cox's Bazar e Inani costeggia il mare per tutta la distanza.",
+              "text": "Inani Beach, a 25 km a sud di Cox's Bazar lungo la Marine Drive, è una sezione più selvaggia e meno frequentata della spiaggia; si distingue per le sue formazioni di rocce coralline nere e verdi che affiorano con la bassa marea su 18 km. L'acqua è più trasparente rispetto a Laboni e il paesaggio preservato. L'unica strada costiera tra Cox's Bazar e Inani costeggia il mare per tutta la distanza.",
               "place_id": "BD::inani-beach",
               "visit_duration_min": 90
             },
             {
-              "text": "Burmese Market di Cox's Bazar: mercato gestito storicamente da commercianti venuti dalla vicina Birmania, dove si trovano sarong, spezie, oggetti in bambù, cosmetici naturali e artigianato locale. Una curiosità culturale vivace dall'atmosfera molto animata, nel cuore del bazar di Cox's Bazar.",
+              "text": "Burmese Market di Cox's Bazar: mercato gestito storicamente da commercianti venuti dalla vicina Birmania, dove si trovano sarong, spezie, oggetti in bambù, cosmetici naturali e artigianato locale. È una curiosità culturale vivace dall'atmosfera molto animata, nel cuore del bazar di Cox's Bazar.",
               "place_id": "BD::burmese-market-coxs-bazar",
               "visit_duration_min": 60
             }
           ],
           "activities": [
             {
-              "text": "Volo domestico da Sylhet (ZYL) a Cox's Bazar (CXB) – circa 1h di volo. Diverse compagnie bangladesi operano questo collegamento.",
+              "text": "Volate da Barishal (BZL) a Cox's Bazar (CXB), con scalo a Dhaka (DAC). Verificate gli orari delle compagnie aeree bangladesi prima di prenotare.",
               "place_id": "BD::coxs-bazar-airport",
               "activity_duration_min": 150
             },
             {
-              "text": "Passeggiata al tramonto sulla spiaggia: foto delle barche da pesca sampan ormeggiate in file, luce radente sul mare e sagome delle reti che si asciugano al vento.",
+              "text": "Al tramonto, passeggiate sulla spiaggia e fotografate le barche da pesca sampan ormeggiate in file, la luce radente sul mare e le sagome delle reti che si asciugano al vento.",
               "place_id": "BD::coxs-bazar",
               "activity_duration_min": 60
             }
           ],
           "to_next_leg": {
-            "distance_km": 150,
-            "drive_min": 180,
+            "distance_km": 137,
+            "drive_min": 112,
             "transport_mode": "car",
-            "road_type": "Cox's Bazar-Chittagong Highway",
-            "method": "heuristic"
-          }
+            "road_type": "Autostrada Cox's Bazar-Chittagong",
+            "method": "osrm"
+          },
+          "stay_at": "BD::cox-s-bazar",
+          "stay_nights": 1
         },
         {
           "day": 7,
           "slice": 1,
           "region_code": "BD-10",
           "suggested_days": 1,
-          "rating": 7.6,
+          "rating": 7.5,
           "night": {
             "place_id": "BD::chattogram",
             "coords": [
@@ -386,29 +398,29 @@
           },
           "visits": [
             {
-              "text": "Ethnological Museum di Agrabad: uno dei rari musei etnografici del Bangladesh, dedicato ai popoli tribali dei Chittagong Hill Tracts – Chakma, Marma, Tripura, Khyang e Bawm. Collezioni di tessuti, gioielli, strumenti musicali e oggetti quotidiani presentati per etnia, che offrono un'introduzione indispensabile prima di qualsiasi visita alle colline.",
+              "text": "L'Ethnological Museum di Agrabad è uno dei rari musei etnografici del Bangladesh. È dedicato ai popoli tribali dei Chittagong Hill Tracts: Chakma, Marma, Tripura, Khyang e Bawm. Le collezioni di tessuti, gioielli, strumenti musicali e oggetti quotidiani sono presentate per etnia e offrono un'introduzione indispensabile prima di qualsiasi visita alle colline.",
               "place_id": "BD::ethnological-museum-chittagong",
               "visit_duration_min": 75
             },
             {
-              "text": "Chandanpura Masjid, moschea del XVIII secolo con facciate ornate di piastrelle di maiolica policrome blu e bianche – una decorazione rarissima nell'architettura religiosa bangladese, che le vale una reputazione tra gli appassionati di architettura islamica. Situata nel vecchio quartiere commerciale di Chittagong.",
+              "text": "Chandanpura Masjid, moschea del XVIII secolo con facciate ornate di piastrelle di maiolica policrome blu e bianche – una decorazione rarissima nell'architettura religiosa bangladese, che le vale una reputazione tra gli appassionati di architettura islamica. Si trova nel vecchio quartiere commerciale di Chittagong.",
               "place_id": "BD::chandanpura-masjid",
               "visit_duration_min": 60
             },
             {
-              "text": "Foy's Lake, lago artificiale creato dagli inglesi nel 1924 scavando la collina per la costruzione della linea ferroviaria Assam-Bengal. Passeggiata lungo le rive boscose, barche a noleggio e vista sulle colline che cingono Chittagong – un polmone verde nella seconda città del paese.",
+              "text": "Foy's Lake è un lago artificiale creato dagli inglesi nel 1924 scavando la collina per la costruzione della linea ferroviaria Assam-Bengal. Passeggiata lungo le rive boscose, barche a noleggio e vista sulle colline che cingono Chittagong – un polmone verde nella seconda città del paese.",
               "place_id": "BD::foys-lake-chittagong",
               "visit_duration_min": 75
             },
             {
-              "text": "Patenga Sea Beach, alla foce del Karnaphuli, di fronte al mare aperto del Golfo del Bengala. Vista sui cargo che entrano nel porto di Chittagong – secondo porto d'esportazione del Bangladesh. Atmosfera di passeggiata popolare al tramonto, frequentata soprattutto dagli abitanti della città.",
+              "text": "Patenga Sea Beach si trova alla foce del Karnaphuli, di fronte al mare aperto del Golfo del Bengala, e offre una vista sui cargo che entrano nel porto di Chittagong, secondo porto d'esportazione del Bangladesh. Al tramonto è un luogo popolare per passeggiare, frequentato soprattutto dagli abitanti della città.",
               "place_id": "BD::patenga-beach",
               "visit_duration_min": 60
             }
           ],
           "activities": [
             {
-              "text": "Strada Cox's Bazar → Chittagong al mattino (150 km, ~2h30 sull'Highway). Partenza anticipata consigliata per approfittare della giornata a Chittagong.",
+              "text": "Viaggiate su strada da Cox's Bazar a Chittagong al mattino. Prevedete una lunga mattinata di viaggio e partite presto per approfittare della giornata a Chittagong.",
               "place_id": "",
               "activity_duration_min": 150
             },
@@ -418,21 +430,16 @@
               "activity_duration_min": 180
             },
             {
-              "text": "Ultimi acquisti al New Market o Bashundhara City Mall – tessuti jamdani (broccato bengalese iscritto al patrimonio immateriale UNESCO), spezie, artigianato in bambù e nakshi kantha (ricami tradizionali). Transfer verso l'aeroporto Hazrat Shahjalal (DAC) la sera o la mattina seguente.",
+              "text": "Potete fare gli ultimi acquisti al New Market o al Bashundhara City Mall: tessuti jamdani (broccato bengalese iscritto al patrimonio immateriale UNESCO), spezie, artigianato in bambù e nakshi kantha (ricami tradizionali). Raggiungete l'aeroporto Hazrat Shahjalal (DAC) la sera o la mattina seguente.",
               "place_id": "BD::hazrat-shahjalal-airport",
               "activity_duration_min": 120,
               "practical_info": {
-                "tip": "Prevedere 3h prima della partenza per i voli lungo raggio. Traffico Dhaka imprevedibile – anticipare."
+                "consiglio": "Prevedere 3h prima della partenza per i voli lungo raggio. Traffico Dhaka imprevedibile – anticipare."
               }
             }
           ],
-          "to_next_leg": {
-            "distance_km": 250,
-            "drive_min": 300,
-            "transport_mode": "car",
-            "road_type": "Chittagong-Dhaka Highway (N1)",
-            "method": "heuristic"
-          }
+          "stay_at": "BD::chattogram",
+          "stay_nights": 1
         }
       ],
       "segments": [
@@ -491,24 +498,25 @@
         ]
       },
       "seo": {
-        "h1_title": "Viaggio in Bangladesh: Delta del Gange, Sylhet e Cox's Bazar",
-        "intro_paragraph": "Immergetevi nell'energia di Dhaka, navigate nel delta del Gange, visitate i giardini di tè di Sylhet e rilassatevi sulla spiaggia più lunga del mondo a Cox's Bazar. Il Bangladesh si scopre sull'acqua.",
-        "seo_hook": "Dal delta del Gange ai giardini di tè di Sylhet fino alla spiaggia più lunga del mondo: il Bangladesh si scopre sull'acqua.",
+        "h1_title": "Itinerario Bangladesh 7 giorni: Dacca, Sylhet, Cox's Bazar",
+        "intro_paragraph": "Immergetevi nell'energia di Dhaka, navigate nel delta del Gange, visitate le piantagioni di tè di Sylhet e rilassatevi sulla spiaggia di Cox's Bazar. Il Bangladesh si scopre seguendo l'acqua.",
+        "seo_hook": "Questo itinerario di 7 giorni collega Dacca, le piantagioni di tè di Sylhet, il delta di Barishal e Cox's Bazar, tappa per tappa con i voli interni.",
         "featured_list": [
-          "Dhaka: Forte di Lalbagh e Palazzo Rosa dei Nawab sul Buriganga",
-          "Delta del Gange: notte in launch sul fiume, canali di Swarupkathi in piroga",
-          "Sylhet: il più antico giardino di tè del subcontinente dal 1849",
-          "Shah Jalal Dargah: il più grande luogo di pellegrinaggio del Bangladesh",
-          "Cox's Bazar: 120 km di sabbia dorata, la spiaggia più lunga del mondo",
-          "Chittagong: popoli tribali, moschea con maioliche colorate e lago coloniale"
+          "Dacca: il parlamento di Louis Kahn ha vinto l'Aga Khan Award nel 1989",
+          "Dacca: il forte di Lalbagh, fortezza mughal iniziata nel 1678 e rimasta incompiuta",
+          "Sylhet: Malnicherra, la più antica piantagione di tè del subcontinente (1849)",
+          "Barishal: la moschea di Guthia unisce 20 cupole e un minareto di 58 metri",
+          "Cox's Bazar: 120 km di sabbia dorata sul golfo del Bengala",
+          "Chittagong: la moschea Chandanpura del Settecento sfoggia maioliche blu e bianche"
         ],
         "places_taglines": {
-          "BD::dhaka": "Dove i palazzi moghul sfidano il caos urbano e il Buriganga scorre carico di storie",
-          "BD::swarupkathi": "Piroghe cariche di angurie scivolano sui canali tra botteghe di legno profumato",
-          "BD::sylhet": "Colline di tè verde smeraldo avvolte nella nebbia da due secoli",
-          "BD::coxs-bazar": "Centoventi chilometri di sabbia dorata dove il Bengala incontra l'infinito",
-          "BD::chattogram": "Porto antico dove le tribù delle colline scendono a vendere tessuti e spezie",
-          "BD::barishal": "La Venezia del Bangladesh, dove mille canali disegnano il cuore pulsante del delta"
+          "BD::barishal": "Il launch notturno attracca a Barishal all'alba.",
+          "BD::chattogram": "Il museo etnografico di Agrabad racconta i popoli delle colline di Chittagong.",
+          "BD::cox-s-bazar": "A Inani Beach affiorano rocce di corallo nero con la bassa marea.",
+          "BD::coxs-bazar": "A Inani Beach affiorano rocce di corallo nero con la bassa marea.",
+          "BD::dhaka": "La Tara Masjid riveste le cupole di mosaici di porcellana blu.",
+          "BD::swarupkathi": "Piroghe cariche di angurie scendono i canali da maggio ad agosto.",
+          "BD::sylhet": "Il dargah di Shah Jalal custodisce due vasche di pesci gatto sacri."
         }
       },
       "seo_keywords": [
@@ -537,7 +545,7 @@
           "Jatiya Sangsad Bhaban: capolavoro di Louis Kahn, Aga Khan Award 1989 – uno dei più grandi edifici del XX secolo",
           "Launch notturno Dhaka-Barishal: traversata in battello a più ponti sul delta del Gange, cabine VIP disponibili",
           "Malnicherra Tea Estate: la più antica piantagione di tè del subcontinente, fondata nel 1849 – a 5 min dall'aeroporto di Sylhet",
-          "Shah Jalal Dargah: sito di pellegrinaggio sufi del XIV secolo, vasche di pesci gatto sacri e atmosfera devota unica",
+          "Shah Jalal Dargah: luogo di pellegrinaggio sufi del XIV secolo, vasche con pesci gatto sacri e atmosfera devota",
           "Cox's Bazar: 120 km di spiaggia ininterrotta, Inani Beach e le sue formazioni di corallo con la bassa marea"
         ],
         "warnings": [
@@ -588,7 +596,7 @@
           "slice": 1,
           "region_code": "BD-13",
           "suggested_days": 1.5,
-          "rating": 7.9,
+          "rating": 8,
           "night": {
             "place_id": "BD::dhaka",
             "coords": [
@@ -614,7 +622,7 @@
               "visit_duration_min": 60
             },
             {
-              "text": "Sadarghat, il più grande terminal fluviale dell'Asia meridionale sulle rive del Buriganga: nel tardo pomeriggio, decine di traghetti a più ponti vi attraccano in un caos organizzato. Scaricatori, venditori ambulanti e passeggeri si incrociano in un'atmosfera fuori dal tempo. La riva stessa, con le sue imbarcazioni di legno colorate e i suoi cantieri navali rudimentali, offre uno degli spettacoli urbani più sorprendenti del Bangladesh.",
+              "text": "Sadarghat, terminal fluviale sulle rive del Buriganga: nel tardo pomeriggio, decine di battelli a più ponti attraccano in un caos organizzato. Scaricatori, venditori ambulanti e passeggeri si incrociano in un'atmosfera senza tempo. La riva stessa, con le sue barche di legno colorate e i suoi cantieri navali rudimentali, offre uno spettacolo urbano suggestivo.",
               "place_id": "BD::sadarghat-launch-terminal",
               "coords": [
                 23.7094,
@@ -667,14 +675,16 @@
             "transport_mode": "car",
             "road_type": "",
             "method": "heuristic"
-          }
+          },
+          "stay_at": "BD::dhaka",
+          "stay_nights": 1
         },
         {
           "day": 2,
           "slice": 1,
           "region_code": "BD-13",
           "suggested_days": 1.5,
-          "rating": 7.9,
+          "rating": 8,
           "night": {
             "place_id": "BD::dhaka",
             "coords": [
@@ -737,24 +747,26 @@
               ],
               "activity_duration_min": 30,
               "practical_info": {
-                "tip": "Chiuso la domenica tutto l'anno. Apertura alle 10 in estate, alle 9 in inverno."
+                "consiglio": "Chiuso la domenica tutto l'anno. Apertura alle 10 in estate, alle 9 in inverno."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 195,
-            "drive_min": 240,
+            "distance_km": 181,
+            "drive_min": 245,
             "transport_mode": "car",
             "road_type": "treno Upaban Express Dhaka-Srimangal (~4h30)",
-            "method": "heuristic"
-          }
+            "method": "qualifie-ia"
+          },
+          "stay_at": "BD::dhaka",
+          "stay_nights": 1
         },
         {
           "day": 3,
           "slice": 1,
           "region_code": "BD-06",
           "suggested_days": 0.5,
-          "rating": 7.1,
+          "rating": 7.3,
           "night": {
             "place_id": "BD::barishal",
             "coords": [
@@ -771,7 +783,7 @@
           },
           "visits": [
             {
-              "text": "Il Rocket Steamer attracca a Barisal all'inizio della mattina. Questi vaporetti a ruote storici solcano il delta dal 1884 - il PS Mahsud, dopo il restauro, ha ripreso servizio nel novembre 2025 sulla rotta Dhaka-Barisal. Una traversata unica nella storia ferroviaria del Bengala.",
+              "text": "Il Rocket Steamer attracca a Barisal al mattino presto. Questi storici piroscafi a ruote solcano il delta dal 1884; il PS Mahsud, dopo il restauro, è tornato in servizio nel novembre 2025 sulla rotta Dhaka-Barisal.",
               "place_id": "BD::barishal",
               "coords": [
                 22.701,
@@ -817,8 +829,8 @@
               ],
               "activity_duration_min": 120,
               "practical_info": {
-                "best_time": "5h00-8h00",
-                "tip": "Arrivare a Banaripara all'alba (1h da Barisal)"
+                "momento migliore": "5h00-8h00",
+                "consiglio": "Arrivare a Banaripara all'alba (1h da Barisal)"
               }
             },
             {
@@ -839,7 +851,7 @@
               ],
               "activity_duration_min": 45,
               "practical_info": {
-                "best_time": "17h30-19h00"
+                "momento migliore": "17h30-19h00"
               }
             }
           ],
@@ -849,14 +861,16 @@
             "transport_mode": "car",
             "road_type": "",
             "method": "heuristic"
-          }
+          },
+          "stay_at": "BD::barishal",
+          "stay_nights": 1
         },
         {
           "day": 4,
           "slice": 1,
           "region_code": "BD-06",
           "suggested_days": 0.5,
-          "rating": 7.1,
+          "rating": 7.3,
           "night": {
             "place_id": "BD::barishal",
             "coords": [
@@ -902,7 +916,7 @@
           ],
           "activities": [
             {
-              "text": "Partite all'alba su una barca a motore noleggiata per la giornata. La rete di canali intorno a Barisal conta tra le più dense del Bangladesh - incrocerete scolari in barca, pescatori che tendono le loro reti e donne che lavano i panni dal loro pontile.",
+              "text": "Partite all'alba su una barca a motore noleggiata per la giornata. Nella rete di canali intorno a Barisal incontrerete scolari in barca, pescatori che stendono le reti e donne che lavano i panni dai pontili.",
               "place_id": "BD::barishal",
               "coords": [
                 22.636,
@@ -910,8 +924,8 @@
               ],
               "activity_duration_min": 180,
               "practical_info": {
-                "duration": "giornata intera",
-                "tip": "Noleggiare una barca con guida dal ghat principale di Barisal"
+                "durata": "giornata intera",
+                "consiglio": "Noleggiare una barca con guida dal ghat principale di Barisal"
               }
             },
             {
@@ -932,24 +946,26 @@
               ],
               "activity_duration_min": 60,
               "practical_info": {
-                "transport": "Traghetto Barisal-Hularhat poi strada verso Khulna"
+                "trasporto": "Traghetto Barisal-Hularhat poi strada verso Khulna"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 110,
-            "drive_min": 135,
+            "distance_km": 114,
+            "drive_min": 92,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "BD::barishal",
+          "stay_nights": 1
         },
         {
           "day": 5,
           "slice": 1,
           "region_code": "BD-04",
           "suggested_days": 1,
-          "rating": 7.3,
+          "rating": 6.8,
           "night": {
             "place_id": "BD::khulna",
             "coords": [
@@ -966,7 +982,7 @@
           },
           "visits": [
             {
-              "text": "Moschea Shat Gombuj (Sessanta Cupole) di Bagerhat, capolavoro del sultanato del Bengala iscritto al Patrimonio mondiale UNESCO nel 1985: costruita tra il 1442 e il 1459 dal generale-santo Khan Jahan Ali, governatore delle Sundarbans. Nonostante il nome, l'edificio conta 77 cupole basse in mattoni sostenute da 60 pilastri di pietra - la più grande moschea del Bangladesh medievale. I suoi 11 archi sulla facciata est, i muri di 2 metri di spessore e i rivestimenti in mattoni di terracotta senza decori riflettono lo stile 'Khan Jahan', unico nella storia dell'architettura islamica. Museo archeologico in loco.",
+              "text": "Moschea Shat Gombuj (Sessanta Cupole) di Bagerhat, capolavoro del sultanato del Bengala iscritto al Patrimonio mondiale dell'UNESCO nel 1985: costruita tra il 1442 e il 1459 dal generale-santo Khan Jahan Ali, governatore dei Sundarbans. Nonostante il nome, l'edificio conta 77 basse cupole in mattoni sostenute da 60 pilastri in pietra: la più grande moschea del Bangladesh medievale. Le 11 arcate della facciata orientale, i muri spessi 2 metri e i rivestimenti in mattoni di terracotta privi di decorazioni riflettono lo stile Khan Jahan. Museo archeologico sul posto.",
               "place_id": "BD::shat-gombuj-mosque",
               "coords": [
                 22.6667,
@@ -1012,7 +1028,7 @@
               ],
               "activity_duration_min": 75,
               "practical_info": {
-                "best_time": "17h30-19h30"
+                "momento migliore": "17h30-19h30"
               }
             }
           ],
@@ -1022,14 +1038,16 @@
             "transport_mode": "car",
             "road_type": "",
             "method": "heuristic"
-          }
+          },
+          "stay_at": "BD::khulna",
+          "stay_nights": 1
         },
         {
           "day": 6,
           "slice": 1,
           "region_code": "BD-04",
           "suggested_days": 1,
-          "rating": 7.3,
+          "rating": 6.8,
           "night": {
             "place_id": "BD::khulna",
             "coords": [
@@ -1074,8 +1092,8 @@
               ],
               "activity_duration_min": 180,
               "practical_info": {
-                "tip": "Permesso obbligatorio al Divisional Forest Office di Khulna. Vaccino colera raccomandato. Partire da Mongla fa risparmiare 4-6h di navigazione.",
-                "warning": "Tenere la guida forestale armata a portata all'interno della foresta."
+                "consiglio": "Permesso obbligatorio al Divisional Forest Office di Khulna. Vaccino colera raccomandato. Partire da Mongla fa risparmiare 4-6h di navigazione.",
+                "avvertenza": "Tenere la guida forestale armata a portata all'interno della foresta."
               }
             },
             {
@@ -1089,12 +1107,14 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 240,
-            "drive_min": 360,
-            "transport_mode": "car",
-            "road_type": "autobus o treno Khulna-Rajshahi via Jessore (~5-6h)",
-            "method": "heuristic"
-          }
+            "distance_km": 120,
+            "drive_min": 480,
+            "transport_mode": "boat",
+            "road_type": "battello",
+            "method": "qualifie-ia"
+          },
+          "stay_at": "BD::khulna",
+          "stay_nights": 1
         },
         {
           "day": 7,
@@ -1118,7 +1138,7 @@
           },
           "visits": [
             {
-              "text": "Kotka, nel cuore delle Sundarbans, è uno dei rari luoghi dove si possono osservare le tigri del Bengala dalle torri di avvistamento. Le guide forestali indicano le tracce fresche nel fango della marea - un'impronta di zampa larga come un piatto.",
+              "text": "Kotka, nel cuore dei Sundarbans, dispone di torri di osservazione della fauna. Le guide forestali cercano nella fanghiglia di marea le tracce recenti delle tigri del Bengala: un'impronta può essere larga quanto un piatto.",
               "place_id": "BD::sundarbans",
               "coords": [
                 21.8667,
@@ -1136,7 +1156,7 @@
               "visit_duration_min": 90
             },
             {
-              "text": "Al Centro di riproduzione dei coccodrilli di Karamjal, centinaia di gaviali del Gange vengono allevati prima di essere rilasciati nei canali. Le piattaforme di osservazione sovrastano le vasche dove si ammassano i rettili.",
+              "text": "Nel Centro di riproduzione dei coccodrilli di Karamjal vengono allevati coccodrilli marini prima di essere rilasciati nei canali dei Sundarbans. Delle piattaforme di osservazione sovrastano le vasche in cui vivono i rettili.",
               "place_id": "BD::sundarbans",
               "coords": [
                 22.015,
@@ -1155,8 +1175,8 @@
               ],
               "activity_duration_min": 120,
               "practical_info": {
-                "best_time": "21h00-23h00",
-                "tip": "Uscita notturna organizzata dalla barca-hotel, lampade vietate"
+                "momento migliore": "21h00-23h00",
+                "consiglio": "Uscita notturna organizzata dalla barca-hotel, lampade vietate"
               }
             },
             {
@@ -1168,9 +1188,9 @@
               ],
               "activity_duration_min": 120,
               "practical_info": {
-                "distance": "3-4 km",
-                "difficulty": "Moderato",
-                "tip": "Guardia forestale obbligatoria, rimanere in gruppo"
+                "distanza": "3-4 km",
+                "difficoltà": "Moderato",
+                "consiglio": "Guardia forestale obbligatoria, rimanere in gruppo"
               }
             },
             {
@@ -1182,24 +1202,26 @@
               ],
               "activity_duration_min": 60,
               "practical_info": {
-                "best_time": "6h00-8h00"
+                "momento migliore": "6h00-8h00"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 160,
-            "drive_min": 192,
+            "distance_km": 229,
+            "drive_min": 223,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "BD::sundarbans-launch-overnight",
+          "stay_nights": 1
         },
         {
           "day": 8,
           "slice": 1,
           "region_code": "BD-55",
           "suggested_days": 0.5,
-          "rating": 4.9,
+          "rating": 6.8,
           "night": {
             "place_id": "BD::kushtia",
             "coords": [
@@ -1253,8 +1275,8 @@
               ],
               "activity_duration_min": 90,
               "practical_info": {
-                "best_time": "18h00-21h00",
-                "tip": "I raduni sono più intensi durante la Lalon Mela (marzo e ottobre)"
+                "momento migliore": "18h00-21h00",
+                "consiglio": "I raduni sono più intensi durante la Lalon Mela (marzo e ottobre)"
               }
             },
             {
@@ -1266,7 +1288,7 @@
               ],
               "activity_duration_min": 60,
               "practical_info": {
-                "best_time": "16h30-18h30"
+                "momento migliore": "16h30-18h30"
               }
             },
             {
@@ -1280,19 +1302,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 97,
-            "drive_min": 117,
+            "distance_km": 108,
+            "drive_min": 112,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "BD::kushtia",
+          "stay_nights": 1
         },
         {
           "day": 9,
           "slice": 1,
           "region_code": "BD-55",
           "suggested_days": 1,
-          "rating": 6.2,
+          "rating": 6.6,
           "night": {
             "place_id": "BD::rajshahi",
             "coords": [
@@ -1348,19 +1372,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 80,
-            "drive_min": 90,
+            "distance_km": 112,
+            "drive_min": 115,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "BD::rajshahi",
+          "stay_nights": 1
         },
         {
           "day": 10,
           "slice": 1,
           "region_code": "BD-55",
           "suggested_days": 1,
-          "rating": 2.9,
+          "rating": 5.3,
           "night": {
             "place_id": "BD::bogura",
             "coords": [
@@ -1423,9 +1449,9 @@
               ],
               "activity_duration_min": 90,
               "practical_info": {
-                "distance": "5 km",
-                "duration": "~2h",
-                "tip": "Guida locale consigliata per localizzare i tumuli non segnalati"
+                "distanza": "5 km",
+                "durata": "~2h",
+                "consiglio": "Guida locale consigliata per localizzare i tumuli non segnalati"
               }
             },
             {
@@ -1446,24 +1472,26 @@
               ],
               "activity_duration_min": 60,
               "practical_info": {
-                "best_time": "19h00-21h00"
+                "momento migliore": "19h00-21h00"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 210,
-            "drive_min": 252,
+            "distance_km": 188,
+            "drive_min": 175,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "BD::bogura",
+          "stay_nights": 1
         },
         {
           "day": 11,
           "slice": 1,
           "region_code": "BD-13",
           "suggested_days": 1.5,
-          "rating": 7.9,
+          "rating": 8,
           "night": {
             "place_id": "BD::dhaka",
             "coords": [
@@ -1480,7 +1508,7 @@
           },
           "visits": [
             {
-              "text": "La Star Mosque (Tara Masjid) nella vecchia Dhaka è coperta di mosaici di maiolica blu incrostati di stelle - artigiani giapponesi hanno partecipato alla sua decorazione nel XIX secolo. Una delle moschee più fotografate del Bangladesh.",
+              "text": "La Star Mosque (Tara Masjid), nella vecchia Dhaka, è ricoperta di mosaici in maiolica blu con stelle incastonate; artigiani giapponesi parteciparono alla sua decorazione nel XIX secolo.",
               "place_id": "BD::dhaka",
               "coords": [
                 23.7252,
@@ -1489,7 +1517,7 @@
               "visit_duration_min": 45
             },
             {
-              "text": "La chiesa armena di San Tommaso, costruita nel 1781, testimonia la presenza di una comunità mercantile armena prospera a Dhaka nei secoli XVII e XVIII. Il suo cimitero adiacente contiene le epigrafi di commercianti arrivati da Isfahan.",
+              "text": "La chiesa armena della Santa Resurrezione, costruita nel 1781, testimonia la presenza di una prospera comunità mercantile armena a Dhaka nei secoli XVII e XVIII. Il cimitero adiacente conserva gli epitaffi di mercanti giunti da Isfahan.",
               "place_id": "BD::dhaka",
               "coords": [
                 23.72,
@@ -1517,25 +1545,27 @@
               ],
               "activity_duration_min": 30,
               "practical_info": {
-                "transport": "Treno Kamalapur→Sylhet, 4-5h",
-                "tip": "Prenotare il treno Parabat Express o Upaban Express in anticipo"
+                "trasporto": "Treno Kamalapur→Sylhet, 4-5h",
+                "consiglio": "Prenotare il treno Parabat Express o Upaban Express in anticipo"
               }
             }
           ],
           "to_next_leg": {
             "distance_km": 240,
-            "drive_min": 300,
+            "drive_min": 174,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "BD::dhaka",
+          "stay_nights": 1
         },
         {
           "day": 12,
           "slice": 1,
           "region_code": "BD-60",
           "suggested_days": 1,
-          "rating": 6.7,
+          "rating": 7.1,
           "night": {
             "place_id": "BD::sylhet",
             "coords": [
@@ -1590,7 +1620,7 @@
           ],
           "activities": [
             {
-              "text": "Navigate in barca a fondo piatto nella foresta paludosa di Ratargul. I remi scivolano tra le radici immerse, martin pescatori si tuffano a pochi centimetri dalla prua. È una delle esperienze più singolari del Bangladesh.",
+              "text": "Navigate su una barca a fondo piatto nella foresta paludosa di Ratargul. I remi scivolano tra le radici sommerse e i martin pescatori si tuffano a pochi centimetri dalla prua.",
               "place_id": "BD::sylhet",
               "coords": [
                 24.966,
@@ -1598,8 +1628,8 @@
               ],
               "activity_duration_min": 90,
               "practical_info": {
-                "duration": "~2h",
-                "tip": "Noleggiare una barca con vogatore da Goain Ghat. Periodo migliore: giugno-ottobre (foresta inondata)"
+                "durata": "~2h",
+                "consiglio": "Noleggiare una barca con vogatore da Goain Ghat. Periodo migliore: giugno-ottobre (foresta inondata)"
               }
             },
             {
@@ -1611,7 +1641,7 @@
               ],
               "activity_duration_min": 60,
               "practical_info": {
-                "best_time": "17h30-20h00"
+                "momento migliore": "17h30-20h00"
               }
             },
             {
@@ -1625,19 +1655,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 55,
-            "drive_min": 66,
+            "distance_km": 79,
+            "drive_min": 57,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "BD::sylhet",
+          "stay_nights": 1
         },
         {
           "day": 13,
           "slice": 1,
           "region_code": "BD-60",
           "suggested_days": 1,
-          "rating": 6.1,
+          "rating": 6.4,
           "night": {
             "place_id": "BD::sreemangal",
             "coords": [
@@ -1682,8 +1714,8 @@
               ],
               "activity_duration_min": 270,
               "practical_info": {
-                "transport": "Autobus diretto Sylhet→Srimangal o CNG condiviso",
-                "duration": "~1h30"
+                "trasporto": "Autobus diretto Sylhet→Srimangal o CNG condiviso",
+                "durata": "~1h30"
               }
             },
             {
@@ -1704,14 +1736,16 @@
               ],
               "activity_duration_min": 90
             }
-          ]
+          ],
+          "stay_at": "BD::sreemangal",
+          "stay_nights": 1
         },
         {
           "day": 14,
           "slice": 1,
           "region_code": "BD-60",
           "suggested_days": 1,
-          "rating": 6.1,
+          "rating": 6.4,
           "night": {
             "place_id": "BD::sreemangal",
             "coords": [
@@ -1737,7 +1771,7 @@
               "visit_duration_min": 120
             },
             {
-              "text": "Villaggio Khasi di Magurchara Punji all'interno di Lawachara: 40 famiglie di una delle rare tribù matriarcali del mondo. I Khasi del Bangladesh vivono della coltivazione di foglie di betel e parlano una lingua austro-asiatica distinta dal bengalese. Sono prevalentemente cristiani in un paese al 90% musulmano.",
+              "text": "Villaggio Khasi di Magurchara Punji, all'interno di Lawachara: 40 famiglie di una comunità matrilineare. I Khasi del Bangladesh vivono della coltivazione delle foglie di betel e parlano una lingua austroasiatica distinta dal bengalese. Sono in maggioranza cristiani in un Paese musulmano al 90%.",
               "place_id": "BD::khasi-village-lawachara",
               "coords": [
                 24.325,
@@ -1765,11 +1799,11 @@
               ],
               "activity_duration_min": 120,
               "practical_info": {
-                "tip": "Partire prima delle 8 per massimizzare le possibilità di osservare i gibboni."
+                "consiglio": "Partire prima delle 8 per massimizzare le possibilità di osservare i gibboni."
               }
             },
             {
-              "text": "Giro in barca sul Baikka Beel nel tardo pomeriggio - la luce radente sulle ninfee e le sagome degli aironi in volo è una delle immagini più serene del Bangladesh.",
+              "text": "Giro in barca sul Baikka Beel nel tardo pomeriggio: la luce radente illumina le ninfee e le sagome degli aironi in volo.",
               "place_id": "BD::baikka-beel-wetland",
               "coords": [
                 24.3583,
@@ -1777,24 +1811,26 @@
               ],
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Portare un binocolo. Stagione migliore novembre-febbraio."
+                "consiglio": "Portare un binocolo. Stagione migliore novembre-febbraio."
               }
             }
           ],
           "to_next_leg": {
             "distance_km": 330,
-            "drive_min": 360,
-            "transport_mode": "car",
-            "road_type": "treno Srimangal-Chittagong (~6h)",
-            "method": "heuristic"
-          }
+            "drive_min": 382,
+            "transport_mode": "train",
+            "road_type": "treno",
+            "method": "qualifie-ia"
+          },
+          "stay_at": "BD::sreemangal",
+          "stay_nights": 1
         },
         {
           "day": 15,
           "slice": 1,
           "region_code": "BD-10",
           "suggested_days": 1,
-          "rating": 7.6,
+          "rating": 7.5,
           "night": {
             "place_id": "BD::chattogram",
             "coords": [
@@ -1810,7 +1846,7 @@
           },
           "visits": [
             {
-              "text": "Chandanpura Masjid nel vecchio quartiere commerciale di Chittagong: moschea del XVIII secolo con facciate ornate di piastrelle di maiolica policrome blu e bianche - un decoro rarissimo nell'architettura religiosa bangladese.",
+              "text": "Chandanpura Masjid, nell'antico quartiere commerciale di Chittagong: moschea del XVIII secolo con facciate ornate da piastrelle in maiolica policroma blu e bianca, una decorazione notevole nell'architettura religiosa bangladese.",
               "place_id": "BD::chandanpura-masjid",
               "coords": [
                 22.3356,
@@ -1819,7 +1855,7 @@
               "visit_duration_min": 60
             },
             {
-              "text": "Patenga Sea Beach alla foce del Karnaphuli, di fronte al Golfo del Bengala. Vista sui cargo in entrata al porto di Chittagong - secondo porto d'esportazione del Bangladesh. Passeggiata popolare al tramonto.",
+              "text": "Patenga Sea Beach, alla foce del Karnaphuli, di fronte al golfo del Bengala. Vista sulle navi cargo che entrano nel principale porto del Bangladesh, a Chittagong. Passeggiata frequentata al tramonto.",
               "place_id": "BD::patenga-beach",
               "coords": [
                 22.2357,
@@ -1840,19 +1876,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 77,
-            "drive_min": 120,
+            "distance_km": 143,
+            "drive_min": 104,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "BD::chattogram",
+          "stay_nights": 1
         },
         {
           "day": 16,
           "slice": 1,
           "region_code": "BD-10",
           "suggested_days": 2,
-          "rating": 5.1,
+          "rating": 7.5,
           "night": {
             "place_id": "BD::cox-s-bazar",
             "coords": [
@@ -1869,7 +1907,7 @@
           },
           "visits": [
             {
-              "text": "La spiaggia di Cox's Bazar si estende per 120 km senza interruzione - la più lunga spiaggia naturale ininterrotta al mondo. Il tratto Laboni, nel cuore della città, è l'epicentro dell'animazione: passeggiatori, venditori di noci di cocco e pescatori che tirano le loro reti sulla sabbia.",
+              "text": "La spiaggia di Cox's Bazar si estende senza interruzioni per 120 km. Il tratto di Laboni, nel cuore della città, è il centro dell'animazione: persone a passeggio, venditori di cocco e pescatori che tirano le reti sulla sabbia.",
               "place_id": "BD::cox-s-bazar",
               "coords": [
                 21.4272,
@@ -1898,7 +1936,7 @@
           ],
           "activities": [
             {
-              "text": "Alzatevi prima dell'alba per l'alba sulla spiaggia. Cox's Bazar è uno dei rari luoghi al mondo dove si vede simultaneamente il sole sorgere sul mare e le colline verdeggianti infiammarsi all'orizzonte.",
+              "text": "Alzatevi prima dell'alba per vedere il mattino distendersi sulla spiaggia. Il sole sorge dietro le colline verdeggianti mentre la luce si riflette sul mare.",
               "place_id": "BD::cox-s-bazar",
               "coords": [
                 21.4272,
@@ -1906,7 +1944,7 @@
               ],
               "activity_duration_min": 60,
               "practical_info": {
-                "best_time": "5h30-7h00"
+                "momento migliore": "5h30-7h00"
               }
             },
             {
@@ -1927,7 +1965,7 @@
               ],
               "activity_duration_min": 75,
               "practical_info": {
-                "best_time": "16h00-18h00"
+                "momento migliore": "16h00-18h00"
               }
             }
           ],
@@ -1937,14 +1975,16 @@
             "transport_mode": "car",
             "road_type": "",
             "method": "heuristic"
-          }
+          },
+          "stay_at": "BD::cox-s-bazar",
+          "stay_nights": 1
         },
         {
           "day": 17,
           "slice": 1,
           "region_code": "BD-10",
           "suggested_days": 2,
-          "rating": 5.1,
+          "rating": 7.5,
           "night": {
             "place_id": "BD::cox-s-bazar",
             "coords": [
@@ -1979,7 +2019,7 @@
               "visit_duration_min": 60
             },
             {
-              "text": "L'isola di Maheshkhali, accessibile in 30 minuti di barca da Cox's Bazar, porta sul suo punto più alto il tempio di Adinath dedicato a Shiva - un luogo di pellegrinaggio indù importante del Bangladesh. La vista sul delta e sul mare dalla cima è senza equivalenti.",
+              "text": "L'isola di Maheshkhali, raggiungibile in 30 minuti di barca da Cox's Bazar, ospita sul punto più alto il tempio di Adinath dedicato a Shiva, importante luogo di pellegrinaggio indù del Bangladesh. Dalla sommità, la vista spazia sul delta e sul mare.",
               "place_id": "BD::cox-s-bazar",
               "coords": [
                 21.6028,
@@ -1998,8 +2038,8 @@
               ],
               "activity_duration_min": 180,
               "practical_info": {
-                "duration": "mezza giornata",
-                "tip": "Partenza presto la mattina dal ghat di Cox's Bazar"
+                "durata": "mezza giornata",
+                "consiglio": "Partenza presto la mattina dal ghat di Cox's Bazar"
               }
             },
             {
@@ -2011,7 +2051,7 @@
               ],
               "activity_duration_min": 90,
               "practical_info": {
-                "tip": "Migliore visibilità dell'acqua in stagione secca (novembre-aprile)"
+                "consiglio": "Migliore visibilità dell'acqua in stagione secca (novembre-aprile)"
               }
             },
             {
@@ -2023,24 +2063,26 @@
               ],
               "activity_duration_min": 60,
               "practical_info": {
-                "best_time": "17h30-18h30"
+                "momento migliore": "17h30-18h30"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 105,
-            "drive_min": 126,
+            "distance_km": 202,
+            "drive_min": 150,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "BD::cox-s-bazar",
+          "stay_nights": 1
         },
         {
           "day": 18,
           "slice": 1,
           "region_code": "BD-10",
           "suggested_days": 0.5,
-          "rating": 4.5,
+          "rating": 5,
           "night": {
             "place_id": "BD::rangamati",
             "coords": [
@@ -2075,7 +2117,7 @@
               "visit_duration_min": 60
             },
             {
-              "text": "Rajban Vihar, il più grande tempio buddista del Bangladesh sulle rive del lago Kaptai a Rangamati: complesso in legno e cemento che ospita una grande statua di Buddha dorata. Centro spirituale della comunità Chakma, principalmente buddista theravada. Atmosfera pacifica, vista diretta sul lago.",
+              "text": "Rajban Vihar, tempio buddista sulle rive del lago Kaptai a Rangamati: complesso in legno e cemento che ospita una grande statua dorata del Buddha. Centro spirituale della comunità Chakma, prevalentemente buddista theravada. Atmosfera tranquilla e vista diretta sul lago.",
               "place_id": "BD::rajban-vihar-rangamati",
               "coords": [
                 22.6319,
@@ -2103,24 +2145,26 @@
               ],
               "activity_duration_min": 180,
               "practical_info": {
-                "tip": "Negoziare il prezzo della barca al ghat di Reserve Bazar. Prevedere la giornata intera."
+                "consiglio": "Negoziare il prezzo della barca al ghat di Reserve Bazar. Prevedere la giornata intera."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 180,
-            "drive_min": 240,
+            "distance_km": 78,
+            "drive_min": 71,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "BD::rangamati",
+          "stay_nights": 1
         },
         {
           "day": 19,
           "slice": 1,
           "region_code": "BD-10",
           "suggested_days": 2,
-          "rating": 3.6,
+          "rating": 5.2,
           "night": {
             "place_id": "BD::bandarban",
             "coords": [
@@ -2146,7 +2190,7 @@
               "visit_duration_min": 75
             },
             {
-              "text": "Nilgiri, a 46 km a sud della città, si eleva a 1.066 metri - uno dei punti più alti del Bangladesh. Le nuvole rotolano sotto la cresta al mattino. Sui versanti vivono i Mro, uno dei popoli tribali più antichi delle Chittagong Hill Tracts.",
+              "text": "Nilgiri, 46 km a sud della città, raggiunge i 1.066 metri. Al mattino, le nuvole scorrono sotto la cresta. Sui versanti vivono i Mro, un antico popolo tribale dei Chittagong Hill Tracts.",
               "place_id": "BD::bandarban",
               "coords": [
                 21.85,
@@ -2155,7 +2199,7 @@
               "visit_duration_min": 120
             },
             {
-              "text": "Chimbuk Hill, terza cima del Bangladesh a 762 metri, si raggiunge tramite una strada sinuosa scavata nella foresta tropicale. I villaggi Marma si aggrappano ai pendii - le loro case in bambù su palafitte sfidano la pendenza.",
+              "text": "Chimbuk Hill, a 762 metri, si raggiunge tramite una strada sinuosa scavata nella foresta tropicale. I villaggi Marma si aggrappano ai pendii, con le loro case di bambù su palafitte che sfidano la pendenza.",
               "place_id": "BD::bandarban",
               "coords": [
                 22.02,
@@ -2174,9 +2218,9 @@
               ],
               "activity_duration_min": 180,
               "practical_info": {
-                "distance": "6-8 km",
-                "difficulty": "Difficile",
-                "tip": "Guida obbligatoria, permesso di trekking richiesto al posto di controllo dell'esercito"
+                "distanza": "6-8 km",
+                "difficoltà": "Difficile",
+                "consiglio": "Guida obbligatoria, permesso di trekking richiesto al posto di controllo dell'esercito"
               }
             },
             {
@@ -2188,7 +2232,7 @@
               ],
               "activity_duration_min": 120,
               "practical_info": {
-                "transport": "Chander Gari (jeep locale) prenotato per la giornata da Bandarban Sadar"
+                "trasporto": "Chander Gari (jeep locale) prenotato per la giornata da Bandarban Sadar"
               }
             },
             {
@@ -2200,24 +2244,26 @@
               ],
               "activity_duration_min": 75,
               "practical_info": {
-                "best_time": "16h00-18h30"
+                "momento migliore": "16h00-18h30"
               }
             }
           ],
           "to_next_leg": {
             "distance_km": 77,
-            "drive_min": 100,
+            "drive_min": 59,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "BD::bandarban",
+          "stay_nights": 1
         },
         {
           "day": 20,
           "slice": 1,
           "region_code": "BD-10",
           "suggested_days": 1,
-          "rating": 7.6,
+          "rating": 7.5,
           "night": {
             "place_id": "BD::chattogram",
             "coords": [
@@ -2262,7 +2308,7 @@
               ],
               "activity_duration_min": 75,
               "practical_info": {
-                "best_time": "18h00-21h00"
+                "momento migliore": "18h00-21h00"
               }
             },
             {
@@ -2276,19 +2322,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 265,
-            "drive_min": 320,
+            "distance_km": 261,
+            "drive_min": 188,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "BD::chattogram",
+          "stay_nights": 1
         },
         {
           "day": 21,
           "slice": 1,
           "region_code": "BD-13",
           "suggested_days": 1.5,
-          "rating": 7.9,
+          "rating": 8,
           "night": {
             "place_id": "BD::dhaka",
             "coords": [
@@ -2305,7 +2353,7 @@
           },
           "visits": [
             {
-              "text": "Jatiya Sangsad Bhaban, il Parlamento nazionale di Dhaka, capolavoro dell'architetto americano Louis I. Kahn progettato tra il 1962 e il 1982: uno degli edifici più importanti del XX secolo secondo la storia dell'architettura. Nove blocchi di cemento geometrici - cerchi, triangoli e trapezi svuotati - si articolano attorno a una grande sala centrale. Vista esterna sorprendente dalle rive del lago artificiale.",
+              "text": "Jatiya Sangsad Bhaban, il Parlamento nazionale di Dhaka, è un capolavoro dell'architetto americano Louis I. Kahn, progettato tra il 1962 e il 1982. Nove blocchi geometrici in cemento, con cerchi, triangoli e trapezi scavati, si articolano intorno a una grande sala centrale. Suggestiva vista esterna dalle rive del lago artificiale.",
               "place_id": "BD::jatiya-sangsad-bhaban",
               "coords": [
                 23.7612,
@@ -2342,8 +2390,8 @@
               ],
               "activity_duration_min": 330,
               "practical_info": {
-                "transport": "Treno Subarna Express o Turna Nishita, Chittagong→Dhaka, ~5-6h",
-                "tip": "Prenotazione anticipata fortemente consigliata"
+                "trasporto": "Treno Subarna Express o Turna Nishita, Chittagong→Dhaka, ~5-6h",
+                "consiglio": "Prenotazione anticipata fortemente consigliata"
               }
             },
             {
@@ -2355,14 +2403,16 @@
               ],
               "activity_duration_min": 90
             }
-          ]
+          ],
+          "stay_at": "BD::dhaka",
+          "stay_nights": 1
         },
         {
           "day": 22,
           "slice": 1,
           "region_code": "BD-13",
           "suggested_days": 1.5,
-          "rating": 7.9,
+          "rating": 8,
           "night": {
             "place_id": "BD::dhaka",
             "coords": [
@@ -2407,7 +2457,9 @@
               ],
               "activity_duration_min": 180
             }
-          ]
+          ],
+          "stay_at": "BD::dhaka",
+          "stay_nights": 0
         }
       ],
       "segments": [
@@ -2517,30 +2569,30 @@
         ]
       },
       "seo": {
-        "h1_title": "Bangladesh integrale: delta, Sundarbans, nord e Chittagong Hill Tracts",
+        "h1_title": "Itinerario Bangladesh 21 giorni: Sundarbans e Cox's Bazar",
         "intro_paragraph": "Da Dhaka pulsante alle mangrovie delle Sundarbans dove si aggirano le tigri, dalle piantagioni di tè di Sylhet alle spiagge di Cox's Bazar e alle vette tribali di Bandarban, questo circuito di 21 giorni attraversa il Bangladesh in tutta la sua diversità: fiumi, foreste, colline e coste.",
-        "seo_hook": "Dalle tigri delle Sundarbans ai 120 km di spiaggia di Cox's Bazar, dai canti baul mistici alle colline tribali: 21 giorni attraverso il Bangladesh.",
+        "seo_hook": "Questo itinerario di 21 giorni collega Dacca, le mangrovie delle Sundarbans, il tè di Srimangal e la spiaggia di Cox's Bazar, tappa per tappa.",
         "featured_list": [
-          "Barisal: Venezia del Bengala e mercati galleggianti di guaiave",
-          "Sundarbans: due notti nel regno delle tigri del Bengala",
-          "Kushtia: pellegrinaggio mistico sulle tracce di Lalon Shah e Tagore",
-          "Mahasthangarh: la più antica città archeologica del Bangladesh",
-          "Cox's Bazar: 120 km di spiaggia, la più lunga al mondo",
-          "Bandarban: colline tribali e tempio dorato buddista"
+          "Bagerhat: la moschea Shat Gombuj, detta delle Sessanta Cupole, è patrimonio UNESCO",
+          "Sundarbans: due notti in barca nella più grande mangrovia del mondo",
+          "Kushtia: la Shilaidaha Kuthibari fu la residenza di Rabindranath Tagore",
+          "Mahasthangarh: la cittadella di Pundranagara risale al III secolo a.C.",
+          "Cox's Bazar: la spiaggia si estende per 120 km senza interruzioni",
+          "Bandarban: il Nilgiri raggiunge 1.066 metri in territorio Mro"
         ],
         "places_taglines": {
-          "BD::dhaka": "Dove i risciò si intrecciano in un balletto perpetuo di campanelli e colori",
-          "BD::khulna": "Porta d'ingresso delle Sundarbans e capitale del delta nel sud-ovest",
-          "BD::sundarbans": "La più grande mangrovia al mondo, dove la tigre del Bengala regna sovrana",
-          "BD::kushtia": "Dove risuonano i canti baul di Lalon Shah, il mistico che abolì le frontiere",
-          "BD::bogura": "Custode di Mahasthangarh, città perduta fondata ventitre secoli fa",
-          "BD::sylhet": "Colline color smeraldo dove il tè cresce all'ombra delle foreste inondate",
-          "BD::chattogram": "Porto millenario dove si incontrano il Bengala e le culture Rakhine",
-          "BD::rangamati": "Lago di smeraldo incastonato tra colline tribali e monasteri buddisti",
-          "BD::bandarban": "Il tetto del Bangladesh, regno dei Marma e del tempio d'oro theravada",
-          "BD::barishal": "La Venezia del Bengala, dove i mercati galleggiano da secoli sui canali",
-          "BD::sreemangal": "Capitale del tè, avvolta nel profumo delle piantagioni e nel canto dei gibboni",
-          "BD::cox-s-bazar": "Dove l'oceano ha disegnato 120 chilometri di sabbia dorata ininterrotta"
+          "BD::dhaka": "I nawab costruirono Ahsan Manzil, il Palazzo Rosa, sul Buriganga.",
+          "BD::khulna": "Le barche da pesca risalgono il Rupsha ogni sera.",
+          "BD::sundarbans": "I delfini dell'Irrawaddy emergono sul Passur al levar del sole.",
+          "BD::kushtia": "I discepoli di Lalon Shah si riuniscono la sera nell'akhara.",
+          "BD::bogura": "Il museo di Mahasthangarh espone monete Maurya e placche in terracotta.",
+          "BD::sylhet": "Il mazar del santo sufi Hazrat Shah Jalal richiama pellegrini.",
+          "BD::chattogram": "Il Museo Etnologico è il solo del suo genere in Bangladesh.",
+          "BD::rangamati": "Il lago Kaptai nacque da una diga idroelettrica nel 1960.",
+          "BD::bandarban": "Il Buddha Dhatu Jadi è il più grande tempio theravada del paese.",
+          "BD::barishal": "Il Rocket Steamer, storico vapore a ruote, attracca qui di prima mattina.",
+          "BD::sreemangal": "Il Nilkantha Tea Cabin serve il celebre tè a sette strati.",
+          "BD::cox-s-bazar": "Il mercato birmano vende tessuti tradizionali della comunità rakhine."
         }
       },
       "seo_keywords": [
@@ -2564,7 +2616,7 @@
         "highlights": [
           "PS Mahsud: traversata notturna su vaporetto centenario Dhaka-Barisal",
           "Sundarbans: due notti in barca-hotel nella mangrovia delle tigri",
-          "Cox's Bazar: 120 km di spiaggia, la più lunga spiaggia naturale al mondo",
+          "Cox's Bazar: 120 km di spiaggia naturale",
           "Mahasthangarh: l'antica città di Pundranagara datata al III secolo a.C.",
           "Bandarban: Nilgiri e le sue nuvole a 1.066 metri in territorio Mro"
         ],

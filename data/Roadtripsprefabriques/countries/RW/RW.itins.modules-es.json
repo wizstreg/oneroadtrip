@@ -14,7 +14,7 @@
       "title": "Ruanda: circuito de 13 días entre gorilas, lagos y volcanes",
       "subtitle": "Este road trip de 13 días atraviesa Ruanda desde el Akagera hasta los volcanes Virunga, pasando por Nyungwe y el lago Kivu.",
       "notes": "Permisos para gorilas se reservan con meses de antelación (1.500 USD/persona). Prevé efectivo en francos ruandeses: las aldeas no siempre aceptan tarjeta.",
-      "climate": "Mejor período: junio-septiembre y diciembre-febrero, temperaturas de 15 a 25°C, ideales para el trekking de gorilas. Evite marzo-mayo (lluvias intensas, senderos embarrados en los bosques de Nyungwe y Volcanes). Las noches son frescas en altitud, traiga ropa de abrigo.",
+      "climate": "Mejor período: junio-septiembre y diciembre-febrero, temperaturas de 15 a 25°C, ideales para el trekking de gorilas. Evita marzo-mayo (lluvias intensas, senderos embarrados en los bosques de Nyungwe y Volcanes). Las noches son frescas en altitud, trae ropa de abrigo.",
       "specialties": [
         "gorilas de montaña",
         "lagos y volcanes",
@@ -40,7 +40,7 @@
           "slice": 1,
           "region_code": "RW-01",
           "suggested_days": 2,
-          "rating": 7.1,
+          "rating": 7.9,
           "night": {
             "place_id": "RW::kigali",
             "coords": [
@@ -82,21 +82,23 @@
           ],
           "activities": [
             {
-              "text": "Sube el monte Kigali a pie para disfrutar de una panorámica sobre la ciudad y sus mil colinas. El sendero sale del barrio de Kiyovu; cuenta 1h30 ida y vuelta. La luz del final de la tarde es ideal para fotos.",
+              "text": "Sube a pie al monte Kigali para contemplar una panorámica de la ciudad y sus mil colinas. Cuenta 1h30 ida y vuelta. La luz del final del día es ideal para las fotos.",
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "tip": "Lleva agua, no hay avituallamiento en ruta. Calzado cerrado recomendado."
+                "consejo": "Lleva agua, no hay avituallamiento en ruta. Calzado cerrado recomendado."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 110,
-            "drive_min": 150,
+            "distance_km": 109,
+            "drive_min": 169,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RW::kigali",
+          "stay_nights": 1
         },
         {
           "day": 2,
@@ -133,7 +135,7 @@
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "tip": "Crucero: 40 USD/persona. Lleva prismáticos y protección solar."
+                "consejo": "Crucero: 40 USD/persona. Lleva prismáticos y protección solar."
               }
             },
             {
@@ -141,17 +143,19 @@
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
-                "tip": "Night drive: 50 USD/persona. Reserva en la oficina del parque nada más llegar."
+                "consejo": "Night drive: 50 USD/persona. Reserva en la oficina del parque nada más llegar."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 140,
-            "drive_min": 160,
+            "distance_km": 130,
+            "drive_min": 180,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RW::akagera",
+          "stay_nights": 1
         },
         {
           "day": 3,
@@ -171,26 +175,28 @@
           },
           "visits": [
             {
-              "text": "La iglesia de Nyamata, a 30 km al sur de Kigali, ha quedado tal cual desde abril de 1994. Más de 10.000 personas se refugiaron allí. La ropa de las víctimas sigue cubriendo los bancos. Es uno de los lugares más estremecedores del país. Entrada gratuita.",
+              "text": "La iglesia de Nyamata permanece intacta desde abril de 1994. Más de 10.000 personas se habían refugiado en ella. La ropa de las víctimas sigue cubriendo los bancos. Es uno de los lugares más estremecedores del país. Entrada gratuita.",
               "place_id": "",
               "visit_duration_min": 60
             }
           ],
           "activities": [],
           "to_next_leg": {
-            "distance_km": 60,
-            "drive_min": 80,
+            "distance_km": 76,
+            "drive_min": 74,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RW::kigali",
+          "stay_nights": 1
         },
         {
           "day": 4,
           "slice": 1,
           "region_code": "RW-05",
           "suggested_days": 0.3,
-          "rating": 5.3,
+          "rating": 7.3,
           "night": {
             "place_id": "RW::nyanza",
             "coords": [
@@ -216,19 +222,21 @@
           ],
           "activities": [],
           "to_next_leg": {
-            "distance_km": 35,
-            "drive_min": 45,
+            "distance_km": 40,
+            "drive_min": 30,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RW::huye",
+          "stay_nights": 0
         },
         {
           "day": 5,
           "slice": 1,
           "region_code": "RW-05",
           "suggested_days": 0.5,
-          "rating": 4.5,
+          "rating": 6.7,
           "night": {
             "place_id": "RW::huye",
             "coords": [
@@ -258,17 +266,19 @@
               "place_id": "",
               "activity_duration_min": 45,
               "practical_info": {
-                "tip": "Pide al museo o a tu lodge que organice la visita; no hay señalización en la carretera."
+                "consejo": "Pide al museo o a tu lodge que organice la visita; no hay señalización en la carretera."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 90,
-            "drive_min": 150,
+            "distance_km": 91,
+            "drive_min": 92,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RW::huye",
+          "stay_nights": 2
         },
         {
           "day": 6,
@@ -289,7 +299,7 @@
           },
           "visits": [
             {
-              "text": "Si nunca has puesto un pie en una selva tropical antigua, Nyungwe será un shock. Este vestigio del gran bosque que cubría África ocupa 970 km², alberga 13 especies de primates, 300 especies de aves y más de 1.000 especies de plantas, sin equivalente en África Oriental.",
+              "text": "Si nunca has pisado un bosque tropical antiguo, Nyungwe te causará un gran impacto. Este vestigio del gran bosque que cubría África se extiende sobre 970 km² y alberga 13 especies de primates, 300 especies de aves y más de 1.000 especies de plantas.",
               "place_id": "",
               "visit_duration_min": 60
             },
@@ -305,7 +315,7 @@
               "place_id": "",
               "activity_duration_min": 240,
               "practical_info": {
-                "tip": "Salida a las 5h de la mañana. Ropa impermeable obligatoria: llueve a menudo incluso en estación seca."
+                "consejo": "Salida a las 5h de la mañana. Ropa impermeable obligatoria: llueve a menudo incluso en estación seca."
               }
             },
             {
@@ -313,7 +323,7 @@
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
-                "tip": "Botas de agua suministradas en la sede del parque. Trae agua y un tentempié."
+                "consejo": "Botas de agua suministradas en la sede del parque. Trae agua y un tentempié."
               }
             },
             {
@@ -321,17 +331,20 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Visita posible sin reserva, pregunta en la entrada de la plantación."
+                "consejo": "Visita posible sin reserva, pregunta en la entrada de la plantación."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 140,
-            "drive_min": 180,
+            "distance_km": 114,
+            "drive_min": 115,
             "transport_mode": "car",
-            "road_type": "scenic_road",
-            "method": "heuristic"
-          }
+            "road_type": "carretera panorámica",
+            "method": "corrige-audit",
+            "justification": "Durée portée à 1 h 55 : la vitesse est limitée à 60 km/h sur les routes du Rwanda, 114 km ne se parcourent pas en 1 h 35."
+          },
+          "stay_at": "RW::nyungwe",
+          "stay_nights": 1
         },
         {
           "day": 7,
@@ -368,7 +381,7 @@
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
-                "tip": "Organizado por los lodges locales. Prevé una chaqueta de abrigo: refresca sobre el agua por la noche."
+                "consejo": "Organizado por los lodges locales. Prevé una chaqueta de abrigo: refresca sobre el agua por la noche."
               }
             },
             {
@@ -376,17 +389,19 @@
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "tip": "Alquiler en los lodges locales, unos 5.000 francos ruandeses por hora."
+                "consejo": "Alquiler en los lodges locales, unos 5.000 francos ruandeses por hora."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 5,
-            "drive_min": 10,
-            "transport_mode": "car",
-            "road_type": "boat",
-            "method": "heuristic"
-          }
+            "distance_km": 2,
+            "drive_min": 130,
+            "transport_mode": "boat",
+            "road_type": "barco",
+            "method": "qualifie-ia"
+          },
+          "stay_at": "RW::kibuye",
+          "stay_nights": 2
         },
         {
           "day": 8,
@@ -413,12 +428,14 @@
           ],
           "activities": [],
           "to_next_leg": {
-            "distance_km": 105,
-            "drive_min": 170,
+            "distance_km": 92,
+            "drive_min": 74,
             "transport_mode": "car",
-            "road_type": "scenic_road",
-            "method": "heuristic"
-          }
+            "road_type": "carretera panorámica",
+            "method": "osrm"
+          },
+          "stay_at": "RW::kibuye",
+          "stay_nights": 0
         },
         {
           "day": 9,
@@ -439,7 +456,7 @@
           },
           "visits": [
             {
-              "text": "Gisenyi (Rubavu) es el balneario de Ruanda: playas de arena, palmeras, agua turquesa del lago Kivu. Al otro lado de la frontera, a pie, está Goma en la RDC. Ambiente relajado, cafés en orilla del lago, familias ruandesas de fin de semana.",
+              "text": "Gisenyi (Rubavu) es el balneario de Ruanda - playas de arena, palmeras, agua turquesa del lago Kivu. Ambiente relajado, cafés a orillas del lago, familias ruandesas de fin de semana.",
               "place_id": "",
               "visit_duration_min": 60
             }
@@ -450,25 +467,27 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Sin socorrista. Quédate en las zonas poco profundas si no nadas bien."
+                "consejo": "Sin socorrista. Quédate en las zonas poco profundas si no nadas bien."
               }
             },
             {
-              "text": "Coge una bici y recorre la orilla norte del lago por la carretera hacia Kigali. Colinas de té, pueblos de pescadores, vistas a los volcanes Virunga al norte. Es el inicio del Congo Nile Trail, 227 km de sendero costero hasta Rusizi.",
+              "text": "Coge una bicicleta y recorre la orilla del lago saliendo de Gisenyi. Colinas de té, pueblos de pescadores, vistas de los volcanes Virunga al norte. Es el comienzo del Congo Nile Trail, 227 km de sendero costero hasta Rusizi.",
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "tip": "Alquiler de BTT posible en los lodges de Gisenyi."
+                "consejo": "Alquiler de BTT posible en los lodges de Gisenyi."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 7,
-            "drive_min": 15,
+            "distance_km": 5,
+            "drive_min": 9,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RW::gisenyi",
+          "stay_nights": 2
         },
         {
           "day": 10,
@@ -495,12 +514,14 @@
           ],
           "activities": [],
           "to_next_leg": {
-            "distance_km": 58,
-            "drive_min": 105,
+            "distance_km": 67,
+            "drive_min": 67,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RW::gisenyi",
+          "stay_nights": 0
         },
         {
           "day": 11,
@@ -537,7 +558,7 @@
               "place_id": "",
               "activity_duration_min": 360,
               "practical_info": {
-                "tip": "Porteadores disponibles a 20 USD. Contrata uno aunque estés en forma: es empinado y embarrado."
+                "consejo": "Porteadores disponibles a 20 USD. Contrata uno aunque estés en forma: es empinado y embarrado."
               }
             },
             {
@@ -545,25 +566,27 @@
               "place_id": "",
               "activity_duration_min": 360,
               "practical_info": {
-                "tip": "Sendero embarrado todo el año. Botas de agua y guantes recomendados."
+                "consejo": "Sendero embarrado todo el año. Botas de agua y guantes recomendados."
               }
             },
             {
-              "text": "Alternativa más ligera: el trek de monos dorados dura 2-3 horas en el bosque de bambú. Estos primates endémicos de los Virunga, de pelaje naranja vivo, viven en grupos de un centenar de individuos. Permiso: 100 USD.",
+              "text": "Alternativa más ligera: el trek de los monos dorados dura 2-3 horas en el bosque de bambú. Estos primates endémicos del Rift Albertino, de pelaje naranja intenso, viven en grupos de un centenar de individuos. Permiso: 100 USD.",
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
-                "tip": "Combinable con el trek de gorilas en dos días."
+                "consejo": "Combinable con el trek de gorilas en dos días."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 12,
-            "drive_min": 20,
+            "distance_km": 9,
+            "drive_min": 12,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RW::volcanoes",
+          "stay_nights": 3
         },
         {
           "day": 12,
@@ -588,19 +611,21 @@
               "visit_duration_min": 90
             },
             {
-              "text": "A la salida de las cuevas, los artesanos locales exponen cestas trenzadas, arcos y joyas. También puedes asistir a un taller de elaboración de cerveza de plátano (ugwegwe). El lugar ofrece una panorámica sobre los volcanes Gahinga, Karisimbi y Muhabura.",
+              "text": "A la salida de las cuevas, los artesanos locales exponen cestos trenzados, arcos y joyas. El lugar ofrece una panorámica de los volcanes Gahinga, Karisimbi y Muhabura.",
               "place_id": "",
               "visit_duration_min": 30
             }
           ],
           "activities": [],
           "to_next_leg": {
-            "distance_km": 25,
+            "distance_km": 28,
             "drive_min": 40,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "RW::volcanoes",
+          "stay_nights": 0
         },
         {
           "day": 13,
@@ -621,7 +646,7 @@
           },
           "visits": [
             {
-              "text": "Los lagos gemelos de Burera y Ruhondo, separados por una lengua de tierra de apenas 1 km, ocupan cráteres formados por las erupciones del monte Sabyinyo. El agua es de un azul profundo, las colinas en terrazas se sumergen directamente en ella. Es la Ruanda de postal, sin un turista.",
+              "text": "Los lagos gemelos de Burera y Ruhondo, separados por una franja de tierra de aproximadamente 1 km, nacieron de una colada de lava de los Virunga que represó un valle. El agua es de un azul profundo y las colinas en terrazas se hunden directamente en ella. Es el Ruanda de postal.",
               "place_id": "",
               "visit_duration_min": 60
             }
@@ -632,7 +657,7 @@
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "tip": "Mejor a final de mañana, cuando se levanta la bruma y aparecen los volcanes."
+                "consejo": "Mejor a final de mañana, cuando se levanta la bruma y aparecen los volcanes."
               }
             },
             {
@@ -640,17 +665,12 @@
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "tip": "Pide a tu lodge que lo organice: los pueblos no están señalizados."
+                "consejo": "Pide a tu lodge que lo organice: los pueblos no están señalizados."
               }
             }
           ],
-          "to_next_leg": {
-            "distance_km": 105,
-            "drive_min": 180,
-            "transport_mode": "car",
-            "road_type": "",
-            "method": "heuristic"
-          }
+          "stay_at": "RW::volcanoes",
+          "stay_nights": 0
         }
       ],
       "segments": [
@@ -724,14 +744,16 @@
         ]
       },
       "seo": {
-        "h1_title": "Ruanda: circuito de 13 días entre gorilas, lagos y volcanes",
+        "h1_title": "Ruanda en 13 días: qué ver de Kigali a los volcanes",
         "intro_paragraph": "De Kigali a los volcanes Virunga, pasando por la sabana del Akagera, el bosque ancestral de Nyungwe y las orillas del lago Kivu, este road trip de 13 días recorre Ruanda de punta a punta. Gorilas de montaña, chimpancés, Cinco Grandes y playas lacustres componen un itinerario completo por el país de las mil colinas.",
-        "seo_hook": "Gorilas de los Virunga, chimpancés de Nyungwe, Cinco Grandes en Akagera y lago Kivu: 13 días de road trip por Ruanda, país de las mil colinas.",
+        "seo_hook": "Este viaje por Ruanda por libre recorre en 13 días Kigali, el safari de Akagera, los chimpancés de Nyungwe, el lago Kivu y los gorilas de los Virunga.",
         "featured_list": [
-          "Parque de los Volcanes: trek entre los últimos 1.060 gorilas de montaña del mundo, permiso 1.500 USD",
-          "Nyungwe: pasarela a 70 m del suelo en uno de los bosques más antiguos de África",
-          "Akagera: único parque de sabana de Ruanda, Cinco Grandes reintroducidos desde 2015",
-          "Lago Kivu: baño seguro, pesca nocturna de sambaza, islas volcánicas"
+          "Parque de los Volcanes: una hora frente a los gorilas, permiso 1.500 USD",
+          "Nyungwe: pasarela colgante a 70 m del suelo y 160 m de largo",
+          "Akagera: único parque de sabana de Ruanda, Cinco Grandes en 1.122 km²",
+          "Lago Kivu: baño en la playa de Gisenyi, sin cocodrilos ni bilharziosis",
+          "Cuevas de Musanze: 2 km de galerías formadas por coladas de lava",
+          "Memorial de Kigali: aquí descansan más de 250.000 víctimas de 1994"
         ],
         "places_taglines": {
           "RW::kigali": "Una de las capitales más limpias de África, con memorial del genocidio y escena artística emergente.",
@@ -743,7 +765,7 @@
           "RW::gisenyi": "Playa de arena en el lago Kivu, aguas termales y vista a los volcanes.",
           "RW::volcanoes-national-park": "Santuario de los gorilas de montaña, cinco volcanes y tumba de Dian Fossey.",
           "RW::musanze-caves": "Cuevas volcánicas de 2 km, catedral de lava y lugar de refugio del genocidio.",
-          "RW::twin-lakes-burera-ruhondo": "Lagos gemelos en cráteres volcánicos, piraguas y vida rural intacta.",
+          "RW::twin-lakes-burera-ruhondo": "Lagos gemelos represados por la lava, piraguas y vida rural intacta.",
           "RW::napoleon-island": "Isla con forma de sombrero sobre el lago Kivu, colonia protegida de murciélagos.",
           "RW::nyamyumba-hot-springs": "Fuentes termales a 70 °C a orillas del lago Kivu, baños rudimentarios y vista volcánica.",
           "RW::nyamata": "Iglesia-memorial del genocidio a 30 km de Kigali, testimonio intacto de 1994."

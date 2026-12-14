@@ -57,7 +57,7 @@
           },
           "visits": [
             {
-              "text": "Iniziate dalla Cinta Costera per vedere le lettere giganti «PANAMA» sul lungomare: dietro di voi lo skyline di grattacieli, davanti l'ingresso del canale. Questo viale costiero collega il quartiere finanziario al Casco Viejo seguendo la baia del Pacifico: una passeggiata di 3 km ideale per cogliere subito il doppio volto della capitale, tra torri di vetro e patrimonio coloniale.",
+              "text": "Iniziate dalla Cinta Costera per vedere le lettere giganti «PANAMA» sul lungomare: dietro di voi lo skyline di grattacieli, davanti l'ingresso del canale. Questo viale costiero collega il quartiere finanziario al Casco Viejo seguendo la baia del Pacifico: una passeggiata di 3 km ideale per cogliere subito il doppio volto della capitale, tra torri di vetro e patrimonio.",
               "place_id": "",
               "visit_duration_min": 60
             },
@@ -85,7 +85,9 @@
             "transport_mode": "car",
             "road_type": "",
             "method": "heuristic"
-          }
+          },
+          "stay_at": "PA::panama-city",
+          "stay_nights": 1
         },
         {
           "day": 2,
@@ -113,7 +115,7 @@
               "visit_duration_min": 75
             },
             {
-              "text": "Panamá Viejo: è qui che tutto è iniziato. Il conquistatore Pedrarias Dávila fonda qui il 15 agosto 1519 il primo insediamento europeo permanente sulla costa pacifica delle Americhe. La città diventa rapidamente uno snodo cruciale per l'oro e l'argento diretti in Spagna, raggiungendo i 10.000 abitanti verso la metà del XVII secolo, prima di essere saccheggiata da Morgan nel 1671. Ciò che vedete oggi: 28 ettari di rovine su 19 siti differenti, tra cui la torre della cattedrale, unica struttura ancora in piedi dopo l'incendio. Salite sulla torre per vedere lo skyline di Panama City dalle macerie coloniali: il contrasto è impressionante. Il museo in loco è ben progettato e vale 1h di visita.",
+              "text": "Panamá Viejo è il luogo dove tutto è cominciato. Il conquistador Pedrarias Dávila vi fonda il 15 agosto 1519 il primo insediamento europeo permanente sulla costa pacifica delle Americhe. La città diventa rapidamente uno snodo per l'oro e l'argento diretti in Spagna, raggiungendo i 10.000 abitanti a metà del XVII secolo - prima di essere saccheggiata da Morgan nel 1671. Ciò che vedete oggi: 28 ettari di rovine distribuite su 19 siti diversi, tra cui la torre della cattedrale. Salite sulla torre per vedere lo skyline di Panama City dalle macerie coloniali - il contrasto è sorprendente. Il museo in loco è ben concepito e merita un'ora di visita.",
               "place_id": "",
               "visit_duration_min": 90
             },
@@ -129,26 +131,28 @@
               "place_id": "",
               "activity_duration_min": 240,
               "practical_info": {
-                "distance": "45 min da Panama City",
-                "duration": "3-4h di sentiero",
-                "difficulty": "Facile a moderato"
+                "distanza": "45 min da Panama City",
+                "durata": "3-4h di sentiero",
+                "difficoltà": "Facile a moderato"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 98,
-            "drive_min": 98,
+            "distance_km": 123,
+            "drive_min": 138,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "PA::panama-city",
+          "stay_nights": 1
         },
         {
           "day": 3,
           "slice": 1,
           "region_code": "pa-cocle-el-valle",
           "suggested_days": 0.5,
-          "rating": 6.2,
+          "rating": 6.8,
           "night": {
             "place_id": "PA::el-valle-de-anton",
             "coords": [
@@ -163,7 +167,7 @@
           },
           "visits": [
             {
-              "text": "Sulla strada Panama City → El Valle, fate una sosta al parco Altos de Campana, il più antico parco nazionale del Panama, creato nel 1966, con panorami sulla costa del Pacifico e la catena di vulcani. La strada poi si tuffa nella caldera: scendete letteralmente nel cratere di un antico stratovulcano addormentato da 13.000 anni, uno dei pochissimi al mondo ad essere abitato in modo continuativo.",
+              "text": "Sulla strada Panama City → El Valle, fate una sosta al parco Altos de Campana - il più antico parco nazionale di Panama, istituito nel 1966, con panorami sulla costa del Pacifico e sulla catena di vulcani. La strada poi si tuffa nella caldera: scendete letteralmente nel cratere di un antico stratovulcano dormiente da 13.000 anni.",
               "place_id": "",
               "visit_duration_min": 60
             },
@@ -179,14 +183,16 @@
               "place_id": "",
               "activity_duration_min": 90
             }
-          ]
+          ],
+          "stay_at": "PA::el-valle-de-anton",
+          "stay_nights": 1
         },
         {
           "day": 4,
           "slice": 1,
           "region_code": "pa-cocle-el-valle",
           "suggested_days": 0.5,
-          "rating": 6.2,
+          "rating": 6.8,
           "night": {
             "place_id": "PA::el-valle-de-anton",
             "coords": [
@@ -231,19 +237,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 201,
-            "drive_min": 150,
+            "distance_km": 230,
+            "drive_min": 250,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "PA::el-valle-de-anton",
+          "stay_nights": 1
         },
         {
           "day": 5,
           "slice": 1,
           "region_code": "pa-veraguas-santa-catalina",
           "suggested_days": 0.5,
-          "rating": 5.2,
+          "rating": 8.6,
           "night": {
             "place_id": "PA::santa-catalina",
             "coords": [
@@ -264,7 +272,7 @@
           ],
           "activities": [
             {
-              "text": "Playa El Estero, a 2 km a est del villaggio, è un'ampia spiaggia di sabbia scura con fondale sabbioso e onde lunghe e regolari: la migliore spiaggia per principianti del Panama secondo la maggioranza degli istruttori locali. Niente scogli, niente correnti insidiose in questo punto, onde di 1-1,5 metri che permettono di restare in piedi a lungo. È qui che vi sistemerete per individuare gli spot, prendere una lezione se siete alle prime armi, o semplicemente osservare le sessioni a fine pomeriggio.",
+              "text": "Playa El Estero, a 2 km a est del villaggio, è un'ampia spiaggia di sabbia scura con fondale sabbioso e onde lunghe e regolari, adatta ai principianti. Niente scogliere né correnti insidiose in questo punto, onde da 1 a 1,5 metri che permettono di restare in piedi a lungo. È qui che vi sistemate per individuare gli spot, prendere una lezione se siete principianti o semplicemente osservare le sessioni di fine pomeriggio.",
               "place_id": "",
               "activity_duration_min": 120
             },
@@ -273,14 +281,16 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "PA::santa-catalina",
+          "stay_nights": 1
         },
         {
           "day": 6,
           "slice": 1,
           "region_code": "pa-veraguas-santa-catalina",
           "suggested_days": 0.5,
-          "rating": 5.2,
+          "rating": 8.6,
           "night": {
             "place_id": "PA::santa-catalina",
             "coords": [
@@ -295,7 +305,7 @@
           },
           "visits": [
             {
-              "text": "Coiba è l'isola più grande dell'America centrale (503 km²) e la sua storia merita attenzione. Dal 1919 al 2004, l'isola ospitava la prigione più temuta del Panama. Sotto le dittature di Torrijos e Noriega, gli oppositori politici venivano inviati qui, torturati ed giustiziati. Gli squali rinomati nelle sue acque scoraggiavano qualsiasi tentativo di fuga. È proprio questo isolamento forzato ad aver protetto le sue foreste: l'80% dell'isola è rimasta intatta. Dichiarata parco nazionale nel 1992 e patrimonio mondiale UNESCO nel 2005, Coiba ospita oggi 760 specie di pesci, 33 specie di squali, 20 specie di cetacei e una barriera corallina di 1.700 ettari, la più grande della costa pacifica americana. Prevedete un'uscita in barca da Santa Catalina (circa 1h di traversata) con un operatore autorizzato.",
+              "text": "Coiba è l'isola più grande dell'America centrale (503 km²) e la sua storia merita attenzione. Dal 1919 al 2004, l'isola ospitava la prigione più temuta del Panama. Sotto le dittature di Torrijos e Noriega, gli oppositori politici venivano inviati qui, torturati e giustiziati. Gli squali rinomati nelle sue acque scoraggiavano qualsiasi tentativo di fuga. È proprio questo isolamento forzato ad aver protetto le sue foreste: l'80% dell'isola è rimasta intatta. Dichiarata parco nazionale nel 1992 e patrimonio mondiale UNESCO nel 2005, Coiba ospita oggi 760 specie di pesci, 33 specie di squali, 20 specie di cetacei e una barriera corallina di 1.700 ettari, la più grande della costa pacifica americana. Prevedete un'uscita in barca da Santa Catalina (circa 1h di traversata) con un operatore autorizzato.",
               "place_id": "",
               "visit_duration_min": 480
             }
@@ -306,14 +316,16 @@
               "place_id": "",
               "activity_duration_min": 300
             }
-          ]
+          ],
+          "stay_at": "PA::santa-catalina",
+          "stay_nights": 1
         },
         {
           "day": 7,
           "slice": 1,
           "region_code": "pa-veraguas-santa-catalina",
           "suggested_days": 0.5,
-          "rating": 5.2,
+          "rating": 8.6,
           "night": {
             "place_id": "PA::santa-catalina",
             "coords": [
@@ -339,8 +351,8 @@
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
-                "duration": "Mezza giornata o giornata intera",
-                "difficulty": "El Estero: principianti / La Punta: esperti"
+                "durata": "Mezza giornata o giornata intera",
+                "difficoltà": "El Estero: principianti / La Punta: esperti"
               }
             },
             {
@@ -350,19 +362,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 227,
-            "drive_min": 170,
+            "distance_km": 248,
+            "drive_min": 258,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "PA::santa-catalina",
+          "stay_nights": 1
         },
         {
           "day": 8,
           "slice": 1,
           "region_code": "pa-chiriqui-boquete",
           "suggested_days": 0.5,
-          "rating": 7,
+          "rating": 7.2,
           "night": {
             "place_id": "PA::boquete",
             "coords": [
@@ -387,14 +401,16 @@
               "place_id": "",
               "activity_duration_min": 90
             }
-          ]
+          ],
+          "stay_at": "PA::boquete",
+          "stay_nights": 1
         },
         {
           "day": 9,
           "slice": 1,
           "region_code": "pa-chiriqui-boquete",
           "suggested_days": 0.5,
-          "rating": 7,
+          "rating": 7.2,
           "night": {
             "place_id": "PA::boquete",
             "coords": [
@@ -420,8 +436,8 @@
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "duration": "1h30",
-                "booking": "Prenotazione consigliata il giorno prima"
+                "durata": "1h30",
+                "prenotazione": "Prenotazione consigliata il giorno prima"
               }
             },
             {
@@ -429,18 +445,20 @@
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
-                "best_season": "Febbraio-maggio",
-                "difficulty": "Facile - sentiero in foresta"
+                "stagione migliore": "Febbraio-maggio",
+                "difficoltà": "Facile - sentiero in foresta"
               }
             }
-          ]
+          ],
+          "stay_at": "PA::boquete",
+          "stay_nights": 1
         },
         {
           "day": 10,
           "slice": 1,
           "region_code": "pa-chiriqui-boquete",
           "suggested_days": 0.5,
-          "rating": 7,
+          "rating": 7.2,
           "night": {
             "place_id": "PA::boquete",
             "coords": [
@@ -466,27 +484,29 @@
               "place_id": "",
               "activity_duration_min": 480,
               "practical_info": {
-                "distance": "13,5 km (andata)",
-                "duration": "5-7h salita",
-                "difficulty": "Difficile - buona condizione fisica richiesta",
-                "tip": "Partenza notturna verso mezzanotte consigliata per l'alba in vetta"
+                "distanza": "13,5 km (andata)",
+                "durata": "5-7h salita",
+                "difficoltà": "Difficile - buona condizione fisica richiesta",
+                "consiglio": "Partenza notturna verso mezzanotte consigliata per l'alba in vetta"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 175,
-            "drive_min": 210,
-            "transport_mode": "car",
-            "road_type": "",
-            "method": "heuristic"
-          }
+            "distance_km": 170,
+            "drive_min": 360,
+            "transport_mode": "boat",
+            "road_type": "battello",
+            "method": "qualifie-ia"
+          },
+          "stay_at": "PA::boquete",
+          "stay_nights": 1
         },
         {
           "day": 11,
           "slice": 1,
           "region_code": "pa-bocas-del-toro",
           "suggested_days": 2,
-          "rating": 7.6,
+          "rating": 8.1,
           "night": {
             "place_id": "PA::bocas-del-toro",
             "coords": [
@@ -512,14 +532,16 @@
               "place_id": "",
               "activity_duration_min": 120
             }
-          ]
+          ],
+          "stay_at": "PA::bocas-del-toro",
+          "stay_nights": 1
         },
         {
           "day": 12,
           "slice": 1,
           "region_code": "pa-bocas-del-toro",
           "suggested_days": 2,
-          "rating": 7.6,
+          "rating": 8.1,
           "night": {
             "place_id": "PA::bocas-del-toro",
             "coords": [
@@ -545,14 +567,16 @@
               "place_id": "",
               "activity_duration_min": 180
             }
-          ]
+          ],
+          "stay_at": "PA::bocas-del-toro",
+          "stay_nights": 1
         },
         {
           "day": 13,
           "slice": 1,
           "region_code": "pa-bocas-del-toro",
           "suggested_days": 2,
-          "rating": 7.6,
+          "rating": 8.1,
           "night": {
             "place_id": "PA::bocas-del-toro",
             "coords": [
@@ -578,19 +602,21 @@
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
-                "transport": "Water-taxi da Bocas Town",
-                "duration": "Giornata",
-                "tip": "Sentiero Old Bank → Wizard Beach → Red Frog più interessante dell'arrivo diretto in barca"
+                "trasporto": "Water-taxi da Bocas Town",
+                "durata": "Giornata",
+                "consiglio": "Sentiero Old Bank → Wizard Beach → Red Frog più interessante dell'arrivo diretto in barca"
               }
             }
-          ]
+          ],
+          "stay_at": "PA::bocas-del-toro",
+          "stay_nights": 1
         },
         {
           "day": 14,
           "slice": 1,
           "region_code": "pa-bocas-del-toro",
           "suggested_days": 2,
-          "rating": 7.6,
+          "rating": 8.1,
           "night": {
             "place_id": "PA::bocas-del-toro",
             "coords": [
@@ -618,19 +644,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 25,
-            "drive_min": 90,
-            "transport_mode": "car",
-            "road_type": "",
-            "method": "heuristic"
-          }
+            "distance_km": 545,
+            "drive_min": 395,
+            "transport_mode": "flight",
+            "road_type": "aereo",
+            "method": "corrige-audit"
+          },
+          "stay_at": "PA::bocas-del-toro",
+          "stay_nights": 1
         },
         {
           "day": 15,
           "slice": 1,
           "region_code": "pa-guna-yala-san-blas",
           "suggested_days": 1,
-          "rating": 6.6,
+          "rating": 6.2,
           "night": {
             "place_id": "PA::guna-yala",
             "coords": [
@@ -658,12 +686,15 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 430,
-            "drive_min": 600,
+            "distance_km": 120,
+            "drive_min": 180,
             "transport_mode": "car",
-            "road_type": "flight",
-            "method": "heuristic"
-          }
+            "road_type": "Pista di Cartí poi strada El Llano e Panamericana fino a Panama.",
+            "method": "corrige-audit",
+            "justification": "L'accès au Guna Yala se fait par la route très pentue d'El Llano à Cartí, lente et sinueuse, avant de rejoindre la Panaméricaine, soit environ trois heures."
+          },
+          "stay_at": "PA::guna-yala",
+          "stay_nights": 1
         },
         {
           "day": 16,
@@ -701,7 +732,9 @@
               "place_id": "",
               "activity_duration_min": 120
             }
-          ]
+          ],
+          "stay_at": "PA::panama-city",
+          "stay_nights": 1
         }
       ],
       "segments": [
@@ -791,14 +824,16 @@
         ]
       },
       "seo": {
-        "h1_title": "Itinerario Panama: Canale, Vulcani e Isole San Blas",
+        "h1_title": "Itinerario Panama 16 giorni: Boquete, Bocas, San Blas",
         "intro_paragraph": "Sedici giorni per attraversare il Panama da un capo all'altro: dal canale dove transitano 14.000 navi ogni anno ai 365 isolotti turchesi di Guna Yala gestiti in autonomia dal popolo Guna, passando per il caffè Geisha di Boquete venduto fino a 1.000 dollari la libbra e il Volcán Barú da cui si vedono entrambi gli oceani. Tra surf sulle scogliere di Santa Catalina, foresta di nuvole, rane rosse e relitti corallini, il Panama dispiega una diversità di ecosistemi e culture rare per un paese così piccolo.",
-        "seo_hook": "16 giorni dal Canale di Panama agli isolotti Guna Yala: vulcano Barú (vista su 2 oceani), barriere Coiba UNESCO e caffè Geisha.",
+        "seo_hook": "L'itinerario attraversa Panama dal Pacifico ai Caraibi in 16 giorni: El Valle, il surf di Santa Catalina, il caffè di Boquete e le isole San Blas.",
         "featured_list": [
-          "Panama City: chiuse di Miraflores e Casco Viejo fondato nel 1673 dopo il saccheggio di Morgan",
-          "Boquete: caffè Geisha coltivato a 1.800 m e Volcán Barú, tetto del Panama a 3.474 m",
-          "Bocas del Toro: arcipelago caraibico con Red Frog Beach, stelle marine e Zapatillas",
-          "San Blas: 365 isolotti gestiti dal popolo Guna in autonomia dal 1925"
+          "Panama City: alle chiuse di Miraflores le navi salgono di 16 metri",
+          "El Valle de Antón: il paese sta dentro una caldera vulcanica di 6 km",
+          "Santa Catalina: barche per Coiba, l'isola più grande dell'America centrale",
+          "Boquete: visita a una piantagione di caffè Geisha con degustazione",
+          "Bocas del Toro: Red Frog Beach prende il nome dalle rane rosse velenose",
+          "Guna Yala: 365 isolotti gestiti in autonomia dal popolo Guna dal 1925"
         ],
         "places_taglines": {
           "PA::panama-city": "Capitale del canale: Casco Viejo coloniale patrimonio UNESCO, chiuse di Miraflores e skyline spettacolare sulla baia del Pacifico",
@@ -835,7 +870,7 @@
         ],
         "highlights": [
           "Canale di Panama: le chiuse di Miraflores sollevano le navi di 26 metri tra Pacifico e Atlantico - una delle opere idrauliche più visitate al mondo",
-          "Volcán Barú (3.474 m): unico luogo al mondo da cui si vedono simultaneamente i due oceani con tempo sereno, dalla vetta del Panama",
+          "Vulcano Barú (3.474 m): uno dei pochi luoghi al mondo da cui, con il cielo sereno, si vedono contemporaneamente i due oceani, dal punto più alto di Panama",
           "Coiba (UNESCO): ex colonia penitenziaria (1919-2004) il cui isolamento ha preservato l'80% della sua foresta primaria e una delle barriere più ricche del Pacifico orientale",
           "San Blas / Guna Yala: 365 isolotti corallini gestiti in autonomia dal popolo Guna dalla loro rivoluzione del 1925, senza catene alberghiere né turismo di massa"
         ]
@@ -850,7 +885,7 @@
       "dept_code": "PA",
       "dept_name": "Panama",
       "title": "Panama Fuori dai Sentieri: Caraibi, Azuero e Isole del Pacifico",
-      "subtitle": "Canale dal lato atlantico, fortezze dei pirati a Portobelo, folklore di Azuero, montagne di Santa Fé e arcipelago delle Perle - il Panama autentico, lontano dai circuiti classici.",
+      "subtitle": "Canale dal lato atlantico, fortezze dei pirati a Portobelo, folklore di Azuero, montagna di Santa Fé e arcipelago delle Perle - il Panama profondo, lontano dai circuiti classici.",
       "notes": "OTTIMIZZAZIONI POSSIBILI: (1) Il G5 può essere accorciato eliminando il pernottamento a Panama City - fare Portobelo → Emberá (Parco Chagres, lungo il percorso) → Chitré direttamente (~5h di strada totali, giornata intensa ma fattibile partendo alle 6:30). Questo fa risparmiare un giorno di transito. (2) El Caño e Natá (attualmente G6) possono essere visitati la mattina partendo da Chitré verso sud, prima di Las Tablas e Pedasí - sono lungo il percorso. (3) Il traghetto per Las Perlas (G11-G12) non opera tutti i giorni in bassa stagione: verificare i giorni di operatività prima di fissare le date. Se il traghetto non è disponibile, l'escursione può essere sostituita con l'isola di Taboga (1h di traghetto, più frequente). (4) Un SUV è consigliato per Santa Fé (montagne, piste sterrate) e alcuni accessi alle spiagge di Azuero. (5) Se passate per Penonomé (tra Panama City e Chitré), è il posto migliore dove acquistare un sombrero pintao, il cappello tradizionale classificato UNESCO.",
       "climate": "Periodo migliore: gennaio-aprile (stagione secca), temperature 27-32°C, mare calmo per le isole. Evitate maggio-novembre: piogge torrenziali quotidiane, umidità opprimente, mare mosso. La costa caraibica (Portobelo) resta umida anche in stagione secca.",
       "specialties": [
@@ -900,7 +935,7 @@
               "visit_duration_min": 120
             },
             {
-              "text": "La diga dell'Amador Causeway è stata costruita con le rocce estratte durante lo scavo del canale - un gesto ingegneristico riciclato in passeggiata panoramica. Collega la città a tre piccole isole per 6 km e offre le migliori vedute sull'ingresso del canale e sullo skyline di Panama City. A fine giornata, fate una passeggiata in bicicletta: ci sono noleggiatori ai piedi della diga, e la luce radente sulle navi portacontainer che scivolano verso le chiuse di Miraflores vale da sola il viaggio.",
+              "text": "La diga dell'Amador Causeway è stata costruita con le rocce estratte durante lo scavo del canale - un gesto ingegneristico riciclato in passeggiata. Collega la città a tre piccole isole per 6 km e offre le migliori vedute sull'ingresso del canale e sullo skyline di Panama City. A fine giornata, fate una passeggiata in bicicletta: ci sono noleggiatori ai piedi della diga, e la luce radente sulle navi portacontainer che scivolano verso le chiuse di Miraflores vale da sola il viaggio.",
               "place_id": "",
               "visit_duration_min": 60
             },
@@ -916,7 +951,9 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "PA::panama-city",
+          "stay_nights": 2
         },
         {
           "day": 2,
@@ -938,41 +975,43 @@
           },
           "visits": [
             {
-              "text": "Le chiuse di Gatún, sul lato atlantico del canale, sono meno frequentate di quelle di Miraflores ma molto più spettacolari: qui le navi attraversano tre bacini consecutivi per salire 26 metri sopra il livello del mare e raggiungere il lago Gatún. Il lago stesso misura 425 km² - alla sua inaugurazione nel 1913 era il lago artificiale più grande del mondo. Potete osservare il passaggio delle navi dalla piattaforma del centro visitatori di Agua Clara, un'installazione recente e ben attrezzata. Arrivate presto al mattino per avere le navi in piena luce.",
+              "text": "Le chiuse di Gatún, sul lato atlantico del canale e a circa 1 ora e 30 di strada da Panama City, sono meno frequentate di quelle di Miraflores ma molto più spettacolari: qui vedete le navi superare tre bacini di fila per salire di 26 metri sul livello del mare e raggiungere il lago Gatún. Il lago stesso misura 425 km² - alla sua apertura nel 1913 era il più grande lago artificiale del mondo. Potete osservare il passaggio delle navi dalla piattaforma del centro visitatori di Agua Clara, una struttura recente e ben attrezzata. Arrivate presto al mattino per avere le navi in piena luce.",
               "place_id": "",
               "visit_duration_min": 90
             },
             {
-              "text": "A 12 km dalle chiuse, su un promontorio roccioso alla foce del Río Chagres, le rovine del Forte San Lorenzo dominano l'orizzonte dal 1590. Gli spagnoli lo costruirono in corallo tagliato - duro quanto il granito, si dice - per proteggere l'accesso al fiume Chagres, via di transito dell'oro peruviano. Francis Drake lo attaccò nel 1596, Henry Morgan lo conquistò nel 1671 prima di risalire il fiume con 1.200 uomini per saccheggiare Panama City. Classificato UNESCO dal 1980, il forte oggi è invaso dalla giungla, i cannoni giacciono in fila tra l'erba. Non perdete la vista sulla foce del fiume dai bastioni.",
+              "text": "A circa 2 ore di strada da Panama City, dopo il ponte dell'Atlantico e l'ex base di Fort Sherman, su un promontorio roccioso alla foce del Río Chagres, le rovine del Forte San Lorenzo scrutano l'orizzonte dal 1590. Gli spagnoli lo costruirono in corallo tagliato - duro come il granito, si dice - per proteggere l'accesso al fiume Chagres, via di transito dell'oro peruviano. Francis Drake lo attaccò nel 1596, Henry Morgan lo conquistò nel 1671 prima di risalire il fiume con 1.200 uomini per saccheggiare Panama City. Patrimonio UNESCO dal 1980, il forte è oggi invaso dalla giungla e i cannoni giacciono in fila tra l'erba. Non perdetevi la vista sulla foce del fiume dai bastioni.",
               "place_id": "",
               "visit_duration_min": 75
             }
           ],
           "activities": [
             {
-              "text": "Navigazione sul lago Gatún: i tour operator propongono escursioni in barca sul lago partendo dalla zona delle chiuse. Qui incrocerete scimmie urlatrici e cappuccini sugli alberi che sovrastano l'acqua, coccodrilli al sole sulle rive ed eventualmente tucani. Il lago ha sommerso un'intera vallata durante il suo riempimento tra il 1907 e il 1913 - campanili di chiese emergono ancora qua e là con la bassa marea.",
+              "text": "Navigazione sul lago Gatún: alcuni operatori propongono escursioni in barca sul lago dalla zona delle chiuse. Incontrerete scimmie urlatrici e cappuccini sugli alberi che sovrastano l'acqua, coccodrilli al sole sulle rive ed eventualmente tucani. Il lago ha sommerso un'intera valle durante il riempimento tra il 1907 e il 1913.",
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "duration": "~2h",
-                "booking": "Prenotazione consigliata presso gli operatori locali"
+                "durata": "~2h",
+                "prenotazione": "Prenotazione consigliata presso gli operatori locali"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 97,
-            "drive_min": 90,
+            "distance_km": 98,
+            "drive_min": 89,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "PA::panama-city",
+          "stay_nights": 1
         },
         {
           "day": 3,
           "slice": 1,
           "region_code": "PA-0",
           "suggested_days": 0.3,
-          "rating": 7.8,
+          "rating": 8.4,
           "night": {
             "place_id": "PA::portobelo",
             "coords": [
@@ -1010,14 +1049,16 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "PA::portobelo",
+          "stay_nights": 1
         },
         {
           "day": 4,
           "slice": 1,
           "region_code": "PA-0",
           "suggested_days": 0.3,
-          "rating": 7.8,
+          "rating": 8.4,
           "night": {
             "place_id": "PA::portobelo",
             "coords": [
@@ -1033,39 +1074,41 @@
           },
           "visits": [
             {
-              "text": "A breve traversata in barca dalla costa a nord di Portobelo, Isla Grande e Isla Mamey vivono al ritmo della pesca e delle palme da cocco. Niente auto, poche famiglie, un'atmosfera caraibica rilassata. Sono fughe di mezza giornata tipiche per gli abitanti di Colón nel fine settimana - le troverete molto più calme in settimana. Portate il pranzo al sacco, le opzioni di ristorazione sul posto sono limitate.",
+              "text": "Isla Grande si raggiunge in pochi minuti di barca da La Guaira, a una trentina di minuti di strada a est di Portobelo, e anche Isla Mamey si raggiunge in barca da questa costa. Le due isole vivono al ritmo della pesca e delle palme da cocco. Niente auto, poche famiglie, un'atmosfera caraibica rilassata. Sono tipiche gite di mezza giornata per gli abitanti di Colón nel fine settimana - le troverete molto più tranquille nei giorni feriali.",
               "place_id": "",
               "visit_duration_min": 180
             },
             {
-              "text": "Il parco nazionale di Portobelo circonda la città di una foresta tropicale densa dove serpeggiano diversi sentieri. La cascata Salto de Tigre si raggiunge a piedi dal villaggio in meno di un'ora. L'acqua è fresca, la piscina naturale sottostante è perfetta per nuotare - prevedete buone scarpe, il sentiero è fangoso nella stagione delle piogge.",
+              "text": "Il parco nazionale di Portobelo circonda la città con una fitta foresta tropicale che scende fino alla baia. Per percorrerlo senza lasciare la storia, attraversate la baia in barca dal villaggio fino al Forte San Fernando, sulla riva nord: un breve sentiero sale nella foresta fino alla batteria alta, da cui si abbraccia tutta la baia, il villaggio e le rovine di Santiago de la Gloria di fronte. Tra gli alberi si sentono spesso scimmie urlatrici e tucani. Portate scarpe buone, il sentiero è fangoso nella stagione delle piogge.",
               "place_id": "",
               "visit_duration_min": 90
             }
           ],
           "activities": [
             {
-              "text": "Immersioni o snorkeling nella baia di Portobelo: le acque ospitano diverse barriere coralline e relitti di galeoni. I fondali sono meno frequentati dei siti turistici classici. Gli operatori locali propongono uscite snorkeling dalla spiaggia.",
+              "text": "Immersioni o snorkeling nella baia di Portobelo: le acque ospitano diverse barriere coralline. I fondali sono meno frequentati dei classici siti turistici. Operatori locali propongono uscite di snorkeling dalla spiaggia.",
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "duration": "~2h",
-                "booking": "Informatevi sul posto"
+                "durata": "~2h",
+                "prenotazione": "Informatevi sul posto"
               }
             },
             {
-              "text": "Escursione in barca nelle mangrovie intorno alla baia di Portobelo. La vegetazione è densa, aironi e garzette abbondano, e se siete fortunati avvisterete lamantini nelle acque calme. Prevedete 1h30.",
+              "text": "Escursione in barca tra le mangrovie intorno alla baia di Portobelo. La vegetazione è fitta e abbondano garzette e aironi. Calcolate 1h30.",
               "place_id": "",
               "activity_duration_min": 90
             }
           ],
           "to_next_leg": {
-            "distance_km": 97,
-            "drive_min": 90,
+            "distance_km": 96,
+            "drive_min": 87,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "PA::portobelo",
+          "stay_nights": 1
         },
         {
           "day": 5,
@@ -1087,7 +1130,7 @@
           },
           "visits": [
             {
-              "text": "Il parco Chagres si trova sulla strada del ritorno verso Panama City - una deviazione di alcuni chilometri dalla Panamericana. Una volta al porto, salite su una piroga motorizzata per risalire il fiume. Il fiume Chagres è anche la fonte d'acqua del lago Gatún e quindi del canale - gli Emberá ne sono i custodi da decenni. Diverse famiglie si sono stabilite sulle rive dagli anni '50, venendo dal Darién. Prevedete 30 minuti di navigazione per raggiungere il villaggio.",
+              "text": "Il parco Chagres si trova sulla strada del ritorno verso Panama City. Una volta al porto, salite su una piroga a motore per risalire il fiume. Il fiume Chagres è anche la fonte d'acqua del lago Gatún e quindi del canale - gli Emberá ne sono i custodi da decenni. Diverse famiglie provenienti dal Darién vivono sulle sue rive dagli anni Cinquanta. Calcolate 30 minuti di navigazione per raggiungere il villaggio.",
               "place_id": "",
               "visit_duration_min": 60
             },
@@ -1105,19 +1148,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 245,
+            "distance_km": 256,
             "drive_min": 240,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "PA::panama-city",
+          "stay_nights": 1
         },
         {
           "day": 6,
           "slice": 1,
           "region_code": "PA-2",
           "suggested_days": 0.5,
-          "rating": 3.5,
+          "rating": 5.9,
           "night": {
             "place_id": "PA::chitre",
             "coords": [
@@ -1156,12 +1201,14 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 76,
-            "drive_min": 75,
+            "distance_km": 73,
+            "drive_min": 79,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "PA::chitre",
+          "stay_nights": 1
         },
         {
           "day": 7,
@@ -1194,7 +1241,7 @@
               "visit_duration_min": 45
             },
             {
-              "text": "Pedasí è un villaggio di pescatori dalle case coloniali colorate - strade pulite, chioschi di gelati, cavalli legati davanti alla chiesa. È la città natale di Mireya Moscoso, prima presidente donna di Panama (1999-2004), che vi ha finanziato parchi e infrastrutture. È anche la base ideale per le escursioni nei dintorni. Prendetevi il tempo di passeggiare prima di cena.",
+              "text": "Pedasí è un villaggio di pescatori dalle case coloniali colorate - strade pulite, chioschi di gelati, cavalli legati davanti alla chiesa. È la città natale di Mireya Moscoso, prima presidente di Panama (1999-2004), che vi ha finanziato parchi e infrastrutture. È anche la base ideale per le escursioni nei dintorni. Prendetevi il tempo di passeggiare prima di cena.",
               "place_id": "",
               "visit_duration_min": 45
             }
@@ -1205,7 +1252,9 @@
               "place_id": "",
               "activity_duration_min": 180
             }
-          ]
+          ],
+          "stay_at": "PA::pedasi",
+          "stay_nights": 1
         },
         {
           "day": 8,
@@ -1233,7 +1282,7 @@
               "visit_duration_min": 180
             },
             {
-              "text": "Il Parco nazionale Sarigua, a un'ora di strada a nord di Pedasí, sorprende sempre: è un paesaggio quasi desertico in un Panama che si immagina interamente tropicale. La deforestazione dall'epoca coloniale ha trasformato quest'area in semi-deserto. Ma è anche il sito precolombiano più antico del paese - vi è stata attestata un'occupazione umana risalente a 11.000 anni fa. Vista mozzafiato su un paesaggio controcorrente rispetto a tutto ciò che avrete visto finora.",
+              "text": "Il Parco nazionale Sarigua, vicino a Parita a nord di Chitré, sorprende sempre: è un paesaggio quasi desertico in un Panama che si immagina interamente tropicale. Calcolate un'andata e ritorno in giornata da Pedasí. La deforestazione dall'epoca coloniale ha trasformato questa zona in un semideserto. Ma è anche un sito precolombiano - vi è stata attestata un'occupazione umana risalente a 11.000 anni fa. Vista mozzafiato su un paesaggio in controtendenza rispetto a tutto ciò che avrete visto fin lì.",
               "place_id": "",
               "visit_duration_min": 60
             }
@@ -1245,30 +1294,32 @@
               "activity_duration_min": 120
             },
             {
-              "text": "Se viaggiate tra luglio e novembre, l'Isla Cañas (1h30 di strada a sud) è uno dei principali siti di nidificazione delle tartarughe marine del Pacifico panamense - cinque specie vi nidificano. Guide comunitarie organizzano tour notturni con luce rossa per non disturbare le tartarughe. Prenotate il giorno prima.",
+              "text": "Se viaggiate tra luglio e novembre, Isla Cañas (1h30 di strada verso sud-ovest fino a Puerto Cañas, poi una decina di minuti in barca attraverso la mangrovia) è uno dei principali siti di deposizione delle tartarughe marine del Pacifico panamense - vi nidificano cinque specie. Guide comunitarie organizzano tour notturni con luce rossa per non disturbare le tartarughe. Prenotate il giorno prima.",
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
-                "duration": "~3h (notte)",
-                "booking": "Prenotazione obbligatoria presso le guide locali",
-                "season": "luglio-novembre"
+                "durata": "~3h (notte)",
+                "prenotazione": "Prenotazione obbligatoria presso le guide locali",
+                "stagione": "luglio-novembre"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 250,
-            "drive_min": 300,
+            "distance_km": 207,
+            "drive_min": 236,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "PA::pedasi",
+          "stay_nights": 1
         },
         {
           "day": 9,
           "slice": 1,
           "region_code": "PA-9",
           "suggested_days": 1,
-          "rating": 3.9,
+          "rating": 6.7,
           "night": {
             "place_id": "PA::santa-fe",
             "coords": [
@@ -1283,7 +1334,7 @@
           },
           "visits": [
             {
-              "text": "La strada Pedasí-Santa Fé richiede 5h via Santiago - una traversata della Panamericana poi una salita sulle colline di Veraguas fino a 500 metri di altitudine. Santa Fé fu fondata nel 1557 dal capitano Francisco Vásquez per supportare le miniere d'oro della costa. Oggi è un angolo di mondo pacifico: poche centinaia di abitanti, fincas di caffè sulle colline, il Río Santa María - terzo fiume del paese - che attraversa il villaggio. Dopo Santiago, la strada è buona fino all'arrivo. Prendetevi il tempo a Santiago per fare il pieno e la spesa.",
+              "text": "Il percorso Pedasí-Santa Fé richiede 5 ore via Santiago - un tratto sulla Panamericana e poi una salita tra le colline di Veraguas fino a 500 metri di altitudine. Santa Fé fu fondata nel 1557 dal capitano Francisco Vásquez per sostenere le miniere d'oro della costa. Oggi è un angolo di mondo tranquillo: qualche centinaio di abitanti, fincas di caffè sulle colline e il Río Santa María che attraversa il villaggio. Dopo Santiago la strada è buona fino all'arrivo. Prendetevi il tempo a Santiago per fare il pieno e la spesa.",
               "place_id": "",
               "visit_duration_min": 60
             },
@@ -1299,14 +1350,16 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "PA::santa-fe",
+          "stay_nights": 1
         },
         {
           "day": 10,
           "slice": 1,
           "region_code": "PA-9",
           "suggested_days": 1,
-          "rating": 3.9,
+          "rating": 6.7,
           "night": {
             "place_id": "PA::santa-fe",
             "coords": [
@@ -1326,7 +1379,7 @@
               "visit_duration_min": 240
             },
             {
-              "text": "Sulle colline intorno a Santa Fé, famiglie della cooperativa locale del caffè accolgono i visitatori nelle loro fincas. Vedrete la trasformazione del caffè dalla ciliegia alla tazza, con degustazione. È uno dei caffè d'altitudine più sconosciuti di Panama, e anche uno dei migliori.",
+              "text": "Sulle colline intorno a Santa Fé, famiglie della cooperativa del caffè locale accolgono i visitatori nelle loro fincas. Vedrete la trasformazione del caffè dalla ciliegia alla tazza, con degustazione. È uno dei caffè d'altura meno conosciuti di Panama.",
               "place_id": "",
               "visit_duration_min": 90
             }
@@ -1337,18 +1390,20 @@
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "duration": "~2h",
-                "booking": "Guida locale consigliata"
+                "durata": "~2h",
+                "prenotazione": "Guida locale consigliata"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 245,
-            "drive_min": 240,
+            "distance_km": 299,
+            "drive_min": 328,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "PA::santa-fe",
+          "stay_nights": 1
         },
         {
           "day": 11,
@@ -1381,12 +1436,14 @@
               "place_id": "",
               "activity_duration_min": 480,
               "practical_info": {
-                "duration": "Giornata completa",
-                "booking": "Prenotazione obbligatoria presso le compagnie di traghetti dall'Amador Causeway",
-                "note": "Verificate gli orari - nessun servizio alcuni giorni della settimana"
+                "durata": "Giornata completa",
+                "prenotazione": "Prenotazione obbligatoria presso le compagnie di traghetti dall'Amador Causeway",
+                "nota": "Verificate gli orari - nessun servizio alcuni giorni della settimana"
               }
             }
-          ]
+          ],
+          "stay_at": "PA::panama-city",
+          "stay_nights": 1
         },
         {
           "day": 12,
@@ -1426,7 +1483,9 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "PA::panama-city",
+          "stay_nights": 1
         }
       ],
       "segments": [
@@ -1503,14 +1562,16 @@
         ]
       },
       "seo": {
-        "h1_title": "Panama Fuori dai Sentieri: Caraibi, Azuero e Isole del Pacifico",
+        "h1_title": "Itinerario Panama 13 giorni fuori rotta: Portobelo, Azuero",
         "intro_paragraph": "Scoprite un Panama che i circuiti classici ignorano: il canale visto dal lato atlantico, le fortezze dei pirati di Portobelo classificate UNESCO dal 1980, la penisola di Azuero e le sue tradizioni folcloristiche secolari (polleras, carnevale di Las Tablas), poi il villaggio di montagna dimenticato di Santa Fé prima di finire sull'arcipelago delle Perle, queste 200 isole del Pacifico che i conquistadores spagnoli sfruttarono per le loro perle nel XVI secolo. Lungo il percorso, una piroga vi porta fino agli Emberá sul Río Chagres e le rovine millenarie di El Caño rivelano gli orafi precolombiani di Coclé.",
-        "seo_hook": "Fortezze di Portobelo, villaggi Emberá, folklore di Azuero, cascate di Santa Fé e arcipelago delle Perle: Panama autentico fuori dai sentieri.",
+        "seo_hook": "Panama fuori dai sentieri battuti in 13 giorni: i forti di Portobelo, gli Emberá sul Chagres, il folklore di Azuero, Santa Fé ed El Caño.",
         "featured_list": [
-          "Portobelo: fortezze spagnole del XVII secolo classificate UNESCO, roccaforte della pirateria caraibica",
-          "El Caño: necropoli precolombiana dell'VIII-XI secolo con sepolture d'élite in oro",
-          "Pedasí e Isla Iguana: riserva naturale marina, surf di Playa Venao e nidificazione delle tartarughe",
-          "Las Perlas: arcipelago di oltre 200 isole del Pacifico, antica fonte di perle spagnole"
+          "Portobelo: i forti spagnoli sono patrimonio UNESCO dal 1980",
+          "Río Chagres: una piroga risale il fiume fino al villaggio emberá",
+          "El Caño: necropoli precolombiana con tombe di capi riportate alla luce",
+          "Isla Iguana: la riserva di 53 ettari ospita la barriera più grande del golfo",
+          "Santa Fé: il parco nazionale protegge 72.636 ettari di foresta tropicale",
+          "Las Perlas: il catamarano dall'Amador Causeway raggiunge Contadora in 1h30"
         ],
         "places_taglines": {
           "PA::panama-city": "Dove il Biomuseo di Gehry racconta la nascita di un istmo che cambiò il mondo",

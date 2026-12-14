@@ -14,7 +14,7 @@
       "title": "Monténégro : Fjords de l'Adriatique, Montagnes et Forteresses Médiévales",
       "subtitle": "",
       "notes": "",
-      "climate": "Meilleure période : mai-juin et septembre-octobre, avec 20-28°C sur la côte et fraîcheur en montagne. Évitez juillet-août (chaleur écrasante jusqu'à 35°C, foules massives) et l'hiver (routes du Durmitor et du canyon de Tara fermées par la neige de novembre à avril). Les montagnes restent fraîches même en été.",
+      "climate": "Meilleure période : mai-juin et septembre-octobre, avec 20-28°C sur la côte et fraîcheur en montagne. Évitez juillet-août (chaleur écrasante jusqu'à 35°C, foules massives) et l'hiver. Les montagnes restent fraîches même en été.",
       "specialties": [],
       "estimated_days_base": 10,
       "pacing_rules": {
@@ -36,7 +36,7 @@
           "slice": 1,
           "region_code": "",
           "suggested_days": 1,
-          "rating": 7.6,
+          "rating": 8.2,
           "night": {
             "place_id": "ME::budva",
             "coords": [
@@ -83,18 +83,20 @@
           ],
           "to_next_leg": {
             "distance_km": 10,
-            "drive_min": 15,
+            "drive_min": 18,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "ME::budva",
+          "stay_nights": 2
         },
         {
           "day": 2,
           "slice": 1,
           "region_code": "",
           "suggested_days": 0.3,
-          "rating": 6.4,
+          "rating": 7.1,
           "night": {
             "place_id": "ME::sveti-stefan",
             "coords": [
@@ -128,19 +130,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 25,
-            "drive_min": 35,
+            "distance_km": 31,
+            "drive_min": 45,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "ME::budva",
+          "stay_nights": 0
         },
         {
           "day": 3,
           "slice": 1,
           "region_code": "",
           "suggested_days": 1,
-          "rating": 9.5,
+          "rating": 9.7,
           "night": {
             "place_id": "ME::kotor",
             "coords": [
@@ -168,7 +172,7 @@
               "visit_duration_min": 75
             },
             {
-              "text": "Empruntez le nouveau téléphérique de Kotor ouvert en 2023, grimpant à 1 316 mètres jusqu'au sommet du Mont Lovćen. Profitez de vues spectaculaires sur la baie de Boka, Kotor et à travers la mer Adriatique jusqu'à l'Italie par temps clair, avec une luge alpine offrant des options de descente palpitantes.",
+              "text": "Empruntez le nouveau téléphérique de Kotor ouvert en 2023. Profitez de vues spectaculaires sur la baie de Boka, Kotor et à travers la mer Adriatique jusqu'à l'Italie par temps clair, avec une luge alpine offrant des options de descente palpitantes.",
               "place_id": "",
               "visit_duration_min": 75
             },
@@ -191,19 +195,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 12,
-            "drive_min": 20,
+            "distance_km": 14,
+            "drive_min": 22,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "ME::kotor",
+          "stay_nights": 2
         },
         {
           "day": 4,
           "slice": 1,
           "region_code": "",
           "suggested_days": 0.3,
-          "rating": 8.2,
+          "rating": 7.9,
           "night": {
             "place_id": "ME::perast",
             "coords": [
@@ -248,12 +254,14 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 15,
-            "drive_min": 25,
+            "distance_km": 26,
+            "drive_min": 40,
             "transport_mode": "car",
-            "road_type": "",
-            "method": "heuristic"
-          }
+            "road_type": "route panoramique",
+            "method": "qualifie-ia"
+          },
+          "stay_at": "ME::kotor",
+          "stay_nights": 0
         },
         {
           "day": 5,
@@ -294,19 +302,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 45,
-            "drive_min": 55,
+            "distance_km": 34,
+            "drive_min": 44,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "ME::kotor",
+          "stay_nights": 0
         },
         {
           "day": 6,
           "slice": 1,
           "region_code": "",
           "suggested_days": 0.5,
-          "rating": 7.3,
+          "rating": 7.4,
           "night": {
             "place_id": "ME::lovcen",
             "coords": [
@@ -340,19 +350,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 15,
-            "drive_min": 25,
+            "distance_km": 19,
+            "drive_min": 32,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "ME::cetinje",
+          "stay_nights": 0
         },
         {
           "day": 7,
           "slice": 1,
           "region_code": "",
           "suggested_days": 0.5,
-          "rating": 4.9,
+          "rating": 5.5,
           "night": {
             "place_id": "ME::cetinje",
             "coords": [
@@ -392,12 +404,14 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 45,
-            "drive_min": 55,
+            "distance_km": 38,
+            "drive_min": 56,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "ME::cetinje",
+          "stay_nights": 3
         },
         {
           "day": 8,
@@ -444,19 +458,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 120,
-            "drive_min": 150,
+            "distance_km": 105,
+            "drive_min": 135,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "ME::cetinje",
+          "stay_nights": 0
         },
         {
           "day": 9,
           "slice": 1,
           "region_code": "",
           "suggested_days": 0.5,
-          "rating": 5.8,
+          "rating": 7.2,
           "night": {
             "place_id": "ME::biogradska-gora",
             "coords": [
@@ -491,24 +507,26 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 50,
-            "drive_min": 70,
+            "distance_km": 95,
+            "drive_min": 169,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "ME::biogradska-gora",
+          "stay_nights": 1
         },
         {
           "day": 10,
           "slice": 1,
           "region_code": "",
           "suggested_days": 0.3,
-          "rating": 4.8,
+          "rating": 6.1,
           "night": {
             "place_id": "ME::meandri-cehotine",
             "coords": [
-              43.1167,
-              19.4667
+              43.2812,
+              19.4257
             ],
             "map_keywords": [
               "Méandres Ćehotina",
@@ -536,12 +554,14 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 40,
-            "drive_min": 55,
+            "distance_km": 38,
+            "drive_min": 44,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "ME::tara-canyon",
+          "stay_nights": 0
         },
         {
           "day": 11,
@@ -564,7 +584,7 @@
           },
           "visits": [
             {
-              "text": "Émerveillez-vous devant le canyon de la Tara, la gorge de montagne la plus profonde d'Europe et la deuxième plus profonde du monde après le Grand Canyon. La rivière Tara, la plus longue et la plus spectaculaire du Monténégro, traverse ce paysage dramatique - les locaux se sentent tellement liés à elle qu'ils donnent son nom à leurs enfants.",
+              "text": "Émerveillez-vous devant le canyon de la Tara. La rivière Tara, la plus longue et la plus spectaculaire du Monténégro, traverse ce paysage dramatique - les locaux se sentent tellement liés à elle qu'ils donnent son nom à leurs enfants.",
               "place_id": "",
               "visit_duration_min": 75
             },
@@ -585,14 +605,23 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "to_next_leg": {
+            "distance_km": 25,
+            "drive_min": 30,
+            "transport_mode": "car",
+            "road_type": "",
+            "method": "corrige-audit"
+          },
+          "stay_at": "ME::tara-canyon",
+          "stay_nights": 1
         },
         {
           "day": 12,
           "slice": 1,
           "region_code": "",
           "suggested_days": 2,
-          "rating": 7.3,
+          "rating": 7.7,
           "night": {
             "place_id": "ME::durmitor",
             "coords": [
@@ -637,13 +666,8 @@
               "activity_duration_min": 60
             }
           ],
-          "to_next_leg": {
-            "distance_km": 25,
-            "drive_min": 35,
-            "transport_mode": "car",
-            "road_type": "",
-            "method": "heuristic"
-          }
+          "stay_at": "ME::durmitor",
+          "stay_nights": 1
         }
       ],
       "segments": [
@@ -701,7 +725,8 @@
         "HR::south-dalmatia::split-to-dubrovnik",
         "HR::south-dalmatia::vis-to-dubrovnik",
         "HR::national-parks::plitvice-to-lastovo",
-        "RS::western-serbia::parcs-monasteres-sud"
+        "RS::western-serbia::parcs-monasteres-sud",
+        "HR::dalmatie::split-dubrovnik-13j"
       ],
       "merge_suggestions": [],
       "meta": {
@@ -712,16 +737,16 @@
         "audience": []
       },
       "seo": {
-        "h1_title": "Monténégro : Fjords de l'Adriatique, Montagnes et Forteresses Médiévales",
+        "h1_title": "Road trip Monténégro en 10 jours : Budva, Kotor, Durmitor",
         "intro_paragraph": "Découvrez le Monténégro, joyau des Balkans où fjords spectaculaires, cités médiévales et montagnes sauvages se côtoient sur un territoire compact. De la romantique baie de Kotor aux sommets vertigineux du Durmitor, ce petit pays offre une diversité de paysages exceptionnelle en seulement 10 jours.",
-        "seo_hook": "Fjords de Kotor UNESCO, canyon de la Tara, sommets du Durmitor : 10 jours entre mer et montagne dans le joyau secret des Balkans.",
+        "seo_hook": "Ce road trip relie Budva, la baie de Kotor et Perast, puis la route de Cetinje au lac Skadar et aux canyons du Durmitor, avec les 12 étapes détaillées.",
         "featured_list": [
-          "La baie de Kotor, fjord spectaculaire classé UNESCO",
-          "Sveti Stefan, l'île-hôtel la plus photographiée de l'Adriatique",
-          "Le canyon de la Tara, le plus profond d'Europe",
-          "Le parc national du Durmitor et ses lacs glaciaires",
-          "Perast et Notre-Dame du Rocher, perles de la baie",
-          "Le mausolée de Njegoš au sommet du mont Lovćen"
+          "Kotor : la vieille ville UNESCO et sa forteresse dressée depuis le IXe siècle",
+          "Perast : un bateau rejoint l'îlot de Notre-Dame du Rocher et son église",
+          "Lovćen : le mausolée de Njegoš, à 1 650 m, est le plus élevé du monde",
+          "Tara : le pont Đurđevića franchit le canyon 170 mètres au-dessus de la rivière",
+          "Durmitor : 48 sommets dépassent 2 000 mètres dans le parc national",
+          "Lac Skadar : le plus grand lac des Balkans, traversé par la frontière albanaise"
         ],
         "places_taglines": {
           "ME::budva": "Cité balnéaire millénaire aux remparts vénitiens sur la Riviera monténégrine",

@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<!-- ort-pwa-injected-v1 -->
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#ffffff">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="OneRoadTrip">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/icons/favicon-16.png">
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('/service-worker.js').catch(() => {});
+    });
+  }
+</script>
+<script src="/pwa-install-button.js" defer></script>
+<!-- /ort-pwa-injected-v1 -->
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>De Romantische Straße in Duitsland in 7 dagen: een sprookjesachtige roadtrip | OneRoadTrip</title>
+<meta name="description" content="Volledige route van 7 dagen over de Romantische Straße: Frankfurt, Würzburg, Rothenburg ob der Tauber, Dinkelsbühl, Nördlingen, Augsburg, Neuschwanstein en Füssen. Tips, etappes en kaart.">
+<link rel="canonical" href="https://www.oneroadtrip.com/blog/nl/road-trip-route-romantique-allemagne-7-jours.html">
+<meta property="og:title" content="De Romantische Straße in Duitsland in 7 dagen: een sprookjesachtige roadtrip">
+<meta property="og:locale" content="nl_NL">
+<meta property="og:description" content="Van Frankfurt naar Füssen: 350 km langs vakwerkhuizen, kastelen en de Beierse Alpen.">
+<meta property="og:type" content="article">
+<link rel="alternate" hreflang="fr" href="https://www.oneroadtrip.com/blog/fr/road-trip-route-romantique-allemagne-7-jours.html">
+<link rel="alternate" hreflang="en" href="https://www.oneroadtrip.com/blog/en/road-trip-romantic-road-germany-7-days.html">
+<link rel="alternate" hreflang="es" href="https://www.oneroadtrip.com/blog/es/road-trip-ruta-romantica-alemania-7-dias.html">
+<link rel="alternate" hreflang="it" href="https://www.oneroadtrip.com/blog/it/road-trip-strada-romantica-germania-7-giorni.html">
+<link rel="alternate" hreflang="pt" href="https://www.oneroadtrip.com/blog/pt/road-trip-estrada-romantica-alemanha-7-dias.html">
+<link rel="alternate" hreflang="nl" href="https://www.oneroadtrip.com/blog/nl/road-trip-route-romantique-allemagne-7-jours.html">
+<link rel="alternate" hreflang="de" href="https://www.oneroadtrip.com/blog/de/road-trip-route-romantique-allemagne-7-jours.html">
+<link rel="alternate" hreflang="x-default" href="https://www.oneroadtrip.com/blog/fr/road-trip-route-romantique-allemagne-7-jours.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#113f7a;--navy-d:#0c2c56;--cream:#faf8f4;--ink:#3a2f22;--text:#4a4030;--muted:#8a7d68;--line:#e3e0d8;--terra:#c1502e;--max:800px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--cream);color:var(--text);font-family:'Archivo',system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.78}
+a{color:var(--navy)}a:hover{color:var(--navy-d)}
+.lang-bar{display:flex;justify-content:center;background:#fff;border-bottom:1px solid var(--line)}.lang-bar a{padding:10px 18px;color:var(--muted);text-decoration:none;font-size:.8rem;font-weight:600;text-transform:uppercase;letter-spacing:.06em}.lang-bar a.active{color:var(--navy);border-bottom:3px solid var(--navy)}
+.hero{position:relative;display:flex;align-items:stretch;min-height:460px;background:var(--navy);overflow:hidden}
+.hero img{order:2;position:static;width:54%;min-height:460px;height:auto;object-fit:cover;opacity:1;transform:none;display:block}
+.hero-overlay{display:none}
+.hero-content{order:1;position:relative;width:46%;max-width:none;margin:0;padding:70px 40px;border:0;background:var(--navy);color:#fff;display:flex;flex-direction:column;justify-content:center}
+.hero-tag{align-self:flex-start;display:inline-block;background:none;color:#fff;font-size:12px;font-weight:600;letter-spacing:2px;text-transform:uppercase;opacity:.85;padding:0;border-radius:0;transform:none;margin:0}
+.hero-content h1{font-family:'Instrument Serif',serif;font-weight:400;font-size:44px;line-height:1.1;letter-spacing:0;margin:12px 0 18px;color:#fff}
+.hero-meta{font-size:14px;line-height:1.6;opacity:.85;font-weight:400;color:#fff}
+.photo-credit{position:absolute;right:12px;bottom:10px;z-index:3;font-size:11px;color:rgba(255,255,255,.8);text-shadow:0 1px 3px rgba(0,0,0,.6)}.photo-credit a{color:#fff}
+article{max-width:var(--max);margin:0 auto;padding:44px 24px 64px}
+article p{font-size:16px;line-height:1.78;color:var(--text);margin:0 0 18px}
+article>p:first-of-type{font-family:'Instrument Serif',serif;font-size:22px;font-style:italic;line-height:1.5;color:var(--ink)}
+article ul,article ol{margin:0 0 18px 22px}article li{font-size:16px;line-height:1.7;color:var(--text);margin-bottom:6px}
+article strong,article b{color:var(--ink)}
+h2{font-family:'Instrument Serif',serif;font-weight:400;font-size:32px;line-height:1.2;color:var(--ink);margin:52px 0 18px;letter-spacing:0}
+h3{font-family:'Archivo',sans-serif;font-weight:700;font-size:19px;line-height:1.35;color:var(--ink);margin:28px 0 10px}
+.toc{display:block;background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 24px;margin:32px 0 40px}
+.toc h2,.toc summary{font-family:'Instrument Serif',serif;font-weight:400;font-size:22px;line-height:1.3;color:var(--navy);margin:0;cursor:pointer;list-style:none}
+.toc summary::-webkit-details-marker{display:none}
+.toc ol{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px 24px;counter-reset:toc}
+.toc li{counter-increment:toc;font-size:14px;line-height:1.5;margin:0}
+.toc a{color:var(--ink);text-decoration:none;border:0}.toc a:hover{color:var(--navy)}
+.toc a::before{content:counter(toc,decimal-leading-zero) " · ";color:var(--navy);font-weight:600}
+figure{margin:32px 0}
+figure img{width:100%;height:400px;object-fit:cover;border-radius:16px;border:0;background:var(--line);display:block}
+figcaption{font-size:13px;color:var(--muted);text-align:center;margin-top:8px;font-style:italic}
+.day-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px 28px;margin:20px 0}
+.day-label{display:block;background:none;color:var(--navy);font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:0;border-radius:0;margin-bottom:6px}
+.day-card h3{font-family:'Instrument Serif',serif;font-weight:400;font-size:26px;line-height:1.2;color:var(--ink);margin:0 0 12px}
+.day-card p{font-size:15px;line-height:1.75;margin-bottom:10px}.day-card p:last-child{margin-bottom:0}
+.day-card ul{margin:0 0 10px 20px}.day-card li{font-size:15px}
+.tip-box{position:relative;background:#fff;border:2px solid var(--navy);border-radius:14px;padding:18px 24px;margin:24px 0}
+.tip-box::before{display:none}
+.tip-title{font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--navy);margin-bottom:6px}
+.tip-box p{font-size:15px;line-height:1.7;margin-bottom:8px}.tip-box p:last-child{margin-bottom:0}
+.tip-box ul{margin:0 0 0 20px}.tip-box li{font-size:15px}
+.info-box{position:relative;background:#fff;border:1px solid var(--line);border-left:4px solid var(--terra);border-radius:12px;padding:16px 22px;margin:24px 0;font-size:15px;line-height:1.7;color:var(--text)}
+.info-box::before{display:none}.info-box strong{color:var(--terra)}
+.cta-box{text-align:left;background:var(--navy);border:0;border-radius:16px;padding:40px 36px;margin:52px 0;color:#fff}
+.cta-box h2{color:#fff;margin:0 0 12px;font-size:30px}
+.cta-box p{color:#fff;opacity:.9;font-size:15px;margin-bottom:22px;max-width:560px}
+.cta-btn{display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--navy);padding:12px 24px;border-radius:999px;text-decoration:none;font-weight:600;font-size:14px}
+a.cta-btn,a.cta-btn:visited{color:var(--navy)}a.cta-btn:hover{background:var(--line);color:var(--navy-d)}
+.faq{margin-top:48px}.faq h2{margin-top:0}
+.faq details{border-bottom:1px solid var(--line);padding:16px 0}
+.faq summary{font-weight:600;font-size:16px;color:var(--ink);cursor:pointer;list-style:none;display:flex;gap:10px;align-items:baseline}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{content:'+';color:var(--navy);font-weight:700;width:14px;flex-shrink:0}
+.faq details[open] summary::before{content:'−'}
+.faq .faq-answer{margin:10px 0 0 24px;font-size:15px;line-height:1.7;color:var(--text)}
+.faq .faq-answer p{margin:0 0 8px}.faq .faq-answer p:last-child{margin-bottom:0}
+.back-home{text-align:center;padding:24px;font-size:14px}.back-home a{color:var(--navy)}
+.floating-cta{position:fixed;bottom:20px;right:20px;z-index:1000;display:flex;align-items:center;gap:8px;background:var(--navy);color:#fff;padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:600;font-size:14px;box-shadow:0 8px 20px -6px rgba(0,0,0,.35);max-width:calc(100vw - 40px)}
+a.floating-cta,a.floating-cta:visited{color:#fff}.floating-cta:hover{background:var(--navy-d);color:#fff}
+.floating-cta svg{width:18px;height:18px;fill:currentColor;flex-shrink:0}
+@media(max-width:760px){
+  .hero{flex-direction:column;min-height:0}
+  .hero-content{width:100%;padding:32px 20px}
+  .hero img{width:100%;height:220px;min-height:0}
+  .hero-content h1{font-size:30px}
+  article{padding:32px 20px 48px}
+  article>p:first-of-type{font-size:19px}
+  h2{font-size:26px;margin-top:40px}
+  .toc ol{grid-template-columns:1fr}
+  figure img{height:240px}
+  .day-card{padding:20px}
+  .day-card h3{font-size:22px}
+  .cta-box{padding:28px 22px}
+}
+@media(max-width:480px){.floating-cta{bottom:14px;right:14px;left:14px;justify-content:center;padding:14px 18px;font-size:13px}}
+</style>
+</head>
+<body>
+<header id="site-header" class="ort-hdr"></header>
+
+
+<header class="hero">
+  <img src="https://images.unsplash.com/photo-1617934276076-ec9239067428?w=1400&q=80&auto=format&fit=crop" alt="Frankfurt am Main bij nacht, met een verlichte skyline en bruggen die in de Main weerspiegelen">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <span class="hero-tag">Duitsland · 7 dagen</span>
+    <h1>De Romantische Straße in 7 dagen: een sprookjesachtige roadtrip</h1>
+    <p class="hero-meta">Bijgewerkt in 2026 · Leestijd: 14 min</p>
+  </div>
+  <span class="photo-credit">Foto: <a href="https://unsplash.com/@stevenwei" target="_blank" rel="noopener">Steven Wei</a> / Unsplash</span>
+</header>
+
+<article>
+
+<p>350 kilometer langs vakwerkhuizen, middeleeuwse stadsmuren en kastelen hoog in de Alpen. De <strong>Romantische Straße</strong>, in de jaren vijftig uitgezet tussen Würzburg en Füssen, is de bekendste roadtrip van Duitsland en waarschijnlijk een van de mooiste van Europa. De route doorkruist Franken, Zwaben en Opper-Beieren en verbindt dorpen waar de tijd in de vijftiende eeuw lijkt te zijn stilgevallen.</p>
+
+<p>Deze route van <strong>7 dagen</strong> brengt je van Frankfurt, de internationale toegangspoort, naar Füssen aan de voet van de Alpen, langs de belangrijkste bezienswaardigheden en enkele minder bekende parels. Frankische wijngaarden, vestingsteden, bier en Schneeballen: welkom op de romantischste route ter wereld.</p>
+
+<details class="toc">
+  <summary>📑 Inhoud</summary>
+  <ol>
+    <li><a href="#frankfurt">Frankfurt</a></li>
+    <li><a href="#wurzburg">Würzburg en het Taubertal</a></li>
+    <li><a href="#rothenburg">Rothenburg ob der Tauber</a></li>
+    <li><a href="#dinkelsbuhl">Dinkelsbühl en Nördlingen</a></li>
+    <li><a href="#augsburg">Augsburg</a></li>
+    <li><a href="#fussen">Neuschwanstein en Füssen</a></li>
+    <li><a href="#munich">München: de grote finale</a></li>
+    <li><a href="#carte">🗺️ Kaart</a></li>
+    <li><a href="#faq">❓ Veelgestelde vragen</a></li>
+  </ol>
+</details>
+
+<div class="tip-box">
+  <div class="tip-title">🗓️ Beste reistijd</div>
+  <p><strong>Mei-juni</strong> en <strong>september-oktober</strong> zijn ideaal: zacht weer, niet te druk en de Frankische wijngaarden op hun mooist. De zomer (juli-augustus) biedt de langste dagen, maar Rothenburg wordt dan overspoeld. <strong>December</strong> is magisch dankzij de kerstmarkten: die van Rothenburg en Dinkelsbühl behoren tot de mooiste van Duitsland.</p>
+</div>
+
+<!-- ========== JOUR 1 : FRANKFURT ========== -->
+<h2 id="frankfurt">Dag 1 — Frankfurt: skyline en Apfelwein</h2>
+
+<figure>
+  <img src="https://images.unsplash.com/photo-1626447637943-4c9d412fa8cf?w=1200&q=80&auto=format&fit=crop" alt="De skyline van Frankfurt bij zonsondergang, met een lange sluitertijd boven de Main">
+  <figcaption>De skyline van ‘Mainhattan’ bij zonsondergang — Foto: Matthias Münning / Unsplash</figcaption>
+</figure>
+
+<p>Frankfurt behoort officieel niet tot de Romantische Straße, maar is het logische vertrekpunt als je met het vliegtuig komt. De stad verrast met een opvallend contrast: glazen wolkenkrabbers omlijsten de herbouwde oude wijk rond de <strong>Römerberg</strong>, met vakwerkgevels en een gotisch stadhuis dat zo uit een andere eeuw lijkt te komen.</p>
+
+<div class="day-card">
+  <span class="day-label">Niet te missen</span>
+  <h3>Römerberg → Eiserner Steg → Sachsenhausen</h3>
+  <p>Steek bij zonsondergang de <strong>Eiserner Steg</strong>, de ijzeren brug, over voor het beroemde uitzicht op de skyline. Op de zuidoever liggen langs de Museumsufer een tiental musea aan de Main. Ga voor het diner naar <strong>Sachsenhausen</strong> en proef Apfelwein (appelcider) in een traditionele herberg zoals Wagner of Dauth-Schneider. Bestel hem in de kleine blauwe aardewerken kan: dat hoort bij het ritueel.</p>
+</div>
+
+<div class="tip-box">
+  <div class="tip-title">🚗 Praktische tip</div>
+  <p>Haal je huurauto de volgende ochtend op in plaats van ’s avonds: zo betaal je geen extra dag en parkeren in Frankfurt is duur. Op luchthaven FRA zijn alle verhuurbedrijven aanwezig. Reken op <strong>1 uur en 15 minuten rijden</strong> naar Würzburg via de A3.</p>
+</div>
+
+<!-- ========== JOURS 2-3 : WÜRZBURG ========== -->
+<h2 id="wurzburg">Dag 2-3 — Würzburg: wijngaarden en barok aan de Main</h2>
+
+<figure>
+  <img src="https://images.unsplash.com/photo-1668964123327-272edc8aad19?w=1200&q=80&auto=format&fit=crop" alt="Een kerktoren in een dorp in het Taubertal, goudgekleurd door de ondergaande zon">
+  <figcaption>Een kerktoren in het gouden licht van het Taubertal — Foto: Meshaal Al Hajali / Unsplash</figcaption>
+</figure>
+
+<p>Würzburg is het echte kilometerpunt nul van de Romantische Straße. Boven de stad ligt de <strong>Festung Marienberg</strong>, een vesting boven wijngaarden die afdalen naar de Main. Toch steelt de <strong>Residentie van Würzburg</strong> (UNESCO) de show: de plafondschildering van Tiepolo boven de eretrap is het grootste fresco ter wereld, 600 m² duizelingwekkende barokke hemel.</p>
+
+<div class="day-card">
+  <span class="day-label">Dag 2</span>
+  <h3>Residentie → Alte Mainbrücke → Wijngaarden</h3>
+  <p>Begin bij de <strong>Residentie</strong> (open vanaf 9 uur, kom vroeg). Wandel daarna naar de <strong>Alte Mainbrücke</strong>, de brug met twaalf barokke beelden die doet denken aan de Karelsbrug in Praag. Aan beide uiteinden verkopen kiosken Frankische wijn in de typische platte flessen (<em>Bocksbeutel</em>). Een glas Silvaner bij zonsondergang, met je voeten boven de Main: de perfecte start van de Romantische Straße.</p>
+</div>
+
+<div class="day-card">
+  <span class="day-label">Dag 3</span>
+  <h3>Winterhausen → Taubertal → Rothenburg</h3>
+  <p>Verlaat Würzburg via de kleine wegen langs de Main. Stop in <strong>Winterhausen</strong>, een slaperig wijndorp met geplaveide straatjes, voor een proeverij bij een familiewijnhuis. Rijd verder door het <strong>Taubertal</strong>: <strong>Weikersheim</strong> met zijn renaissancekasteel en baroktuinen, daarna <strong>Creglingen</strong> en de Herrgottskirche met het altaarstuk van Tilman Riemenschneider, een meesterwerk van vijftiende-eeuws houtsnijwerk. Aankomst in Rothenburg aan het einde van de middag.</p>
+</div>
+
+<div class="tip-box">
+  <div class="tip-title">🍷 Wist je dat?</div>
+  <p>Franken is de enige Duitse wijnregio die de <em>Bocksbeutel</em> gebruikt, een platte, ronde fles waarvan de vorm door een herkomstbenaming wordt beschermd. De belangrijkste druif is hier de <strong>Silvaner</strong>: een droge, minerale witte wijn die perfect past bij de Frankische keuken.</p>
+</div>
+
+<!-- ========== JOURS 3-4 : ROTHENBURG ========== -->
+<h2 id="rothenburg">Dag 3-4 — Rothenburg ob der Tauber: de middeleeuwse parel</h2>
+
+<figure>
+  <img src="https://images.unsplash.com/photo-1623345805780-8f01f714e65f?w=1200&q=80&auto=format&fit=crop" alt="Het Plönlein in Rothenburg ob der Tauber: een geel vakwerkhuis tussen twee middeleeuwse torens en geplaveide straten">
+  <figcaption>Het Plönlein, het meest gefotografeerde beeld van Duitsland — Foto: Tobias Reich / Unsplash</figcaption>
+</figure>
+
+<p><strong>Rothenburg ob der Tauber</strong> is dé ster van de Romantische Straße, en terecht. Deze middeleeuwse vestingstad is een van de vier Duitse steden waarvan de stadsmuren volledig bewaard zijn gebleven. De naam betekent ‘rode vesting boven de Tauber’, en wanneer de ondergaande zon de pannendaken in vuur zet, begrijp je waarom.</p>
+
+<p>In de middeleeuwen, toen Berlijn en München nog dorpen waren, was Rothenburg met 6.000 inwoners de <strong>op een na grootste stad van Duitsland</strong>. Verarmd door de Dertigjarige Oorlog groeide ze daarna niet meer, waardoor haar zeventiende-eeuwse uiterlijk toevallig als een tijdcapsule bewaard bleef.</p>
+
+<div class="day-card">
+  <span class="day-label">Hoogtepunten</span>
+  <h3>Plönlein → Stadsmuren → Nachtwächter</h3>
+  <p>Het <strong>Plönlein</strong>, de splitsing tussen twee torens en een geel vakwerkhuis, is het meest gefotografeerde beeld van Duitsland. Maar Rothenburg verdient meer dan de bekende plaatjes: beklim de <strong>stadsmuren</strong> (4 km gratis weergang met uitzicht op het Taubertal), bezoek het <strong>Kriminalmuseum</strong> (museum over middeleeuws strafrecht, met folterwerktuigen en heksenprocessen) en proef een <strong>Schneeball</strong>, een bol gefrituurd deeg met poedersuiker of chocolade.</p>
+  <p>Volg ’s avonds om 20 uur vanaf de Marktplatz de <strong>Nachtwächter</strong> (nachtwacht) tijdens een theatrale fakkelrondleiding (€ 9, in het Duits of Engels). Wanneer de touringcars vertrokken zijn, toont Rothenburg zijn echte magie: verlaten straatjes, flakkerende lantaarns en de stem van de wachter die vanaf de stadhuistoren het uur omroept.</p>
+</div>
+
+<div class="tip-box">
+  <div class="tip-title">💡 Belangrijke tip</div>
+  <p><strong>Blijf twee nachten in Rothenburg.</strong> De eerste avond voor de wandeling met de Nachtwächter, de tweede om de volgende ochtend vóór 9 uur rustig rond te kijken, wanneer je de stad voor jezelf hebt. De Gasthöfe (herbergen) binnen de muren bieden volop charme voor € 80-110 per nacht. Probeer <strong>Hotel Gasthof zur Linde</strong>: gratis parkeren, wat in Duitsland zeldzaam is.</p>
+</div>
+
+<!-- ========== JOUR 5 : DINKELSBÜHL + NÖRDLINGEN ========== -->
+<h2 id="dinkelsbuhl">Dag 5 — Dinkelsbühl en Nördlingen: de verborgen zustersteden</h2>
+
+<figure>
+  <img src="https://images.unsplash.com/photo-1695377424664-616cba88b887?w=1200&q=80&auto=format&fit=crop" alt="De middeleeuwse stadsmuren en torens van Dinkelsbühl, gezien vanaf de rivier de Wörnitz en omringd door groen">
+  <figcaption>Dinkelsbühl: intacte stadsmuren en middeleeuwse torens aan de Wörnitz — Foto: Dominik Kempf / Unsplash</figcaption>
+</figure>
+
+<p>Ten zuiden van Rothenburg liggen twee minder bekende maar even charmante vestingsteden. <strong>Dinkelsbühl</strong> ontsnapte wonderwel aan de bombardementen van de Tweede Wereldoorlog en is een van de weinige Duitse steden met volledig intacte muren. Pastelkleurige renaissancehuizen staan langs geplaveide straatjes waar je meer katten dan toeristen tegenkomt. Het is Rothenburg zonder de drukte, en veel reizigers geven er de voorkeur aan.</p>
+
+<div class="day-card">
+  <span class="day-label">Ochtend: Dinkelsbühl</span>
+  <h3>Stadsmuren → Münster St. Georg → Marktplatz</h3>
+  <p>Parkeer gratis buiten de stadspoorten en ga binnen via de <strong>Wörnitztor</strong>. Het <strong>Münster St. Georg</strong>, een gotische hallenkerk uit de vijftiende eeuw, maakt indruk door zijn verhoudingen en lichte interieur. Dwaal door de straatjes: het ene vakwerkhuis is nog fotogenieker dan het andere. Neem op de <strong>Marktplatz</strong> plaats op het terras van een Gasthaus voor koffie met een verse Schneeball.</p>
+</div>
+
+<div class="day-card">
+  <span class="day-label">Middag: Nördlingen</span>
+  <h3>Danieltoren → Meteorietkrater → Stadsmuren</h3>
+  <p><strong>Nördlingen</strong> verbergt een fascinerend geologisch geheim: de hele stad is gebouwd in een <strong>meteorietkrater</strong> van 15 miljoen jaar oud en 25 km breed. Astronauten van Apollo 14 en 17 kwamen hier trainen voor hun maanmissies. Beklim de 350 treden van de <strong>Daniel</strong> (90 meter hoog) om de perfecte cirkel van de krater te zien. Bijzonder: de stenen van de kerk bevatten microdiamanten die bij de inslag ontstonden. Nördlingen is de enige stad in Duitsland waar je <strong>helemaal over de stadsmuren kunt rondwandelen</strong> (4 km).</p>
+</div>
+
+<!-- ========== JOUR 6 : AUGSBOURG + ROUTE VERS LES ALPES ========== -->
+<h2 id="augsburg">Dag 6 — Augsburg en de weg naar de Alpen</h2>
+
+<figure>
+  <img src="https://images.unsplash.com/photo-1695377423085-da0fc35d3441?w=1200&q=80&auto=format&fit=crop" alt="Dorp met vakwerkhuizen aan een vijver in het Taubertal, Beieren">
+  <figcaption>Het Beierse platteland tussen Augsburg en de Alpen — Foto: Dominik Kempf / Unsplash</figcaption>
+</figure>
+
+<p><strong>Augsburg</strong>, in 15 v.Chr. gesticht door de Romeinen, is een van de oudste steden van Duitsland en was ooit een belangrijk handelscentrum. Hier stichtte de dynastie van de <strong>Fuggers</strong>, de machtigste bankiers van Europa tijdens de renaissance, in 1521 de <strong>Fuggerei</strong>: het oudste sociale woningbouwcomplex ter wereld, dat nog altijd bewoond is (jaarlijkse huur: € 0,88 plus drie gebeden per dag voor de ziel van Jakob Fugger).</p>
+
+<div class="day-card">
+  <span class="day-label">Ochtend</span>
+  <h3>Fuggerei → Rathaus → Maximilianstraße</h3>
+  <p>Bezoek de <strong>Fuggerei</strong> (entree € 8, met een gereconstrueerde museumwoning). Bewonder vervolgens de <strong>Goldener Saal</strong> in het stadhuis, een van de weelderigste zalen van Duitsland. De <strong>Maximilianstraße</strong>, een brede straat met renaissancepaleizen en fonteinen, leidt naar de romaans-gotische kathedraal.</p>
+</div>
+
+<div class="day-card">
+  <span class="day-label">Middag: richting de Alpen</span>
+  <h3>Landsberg am Lech → Wieskirche → Schwangau</h3>
+  <p>Ten zuiden van Augsburg wordt de route steeds indrukwekkender. Stop in <strong>Landsberg am Lech</strong>, een mooi stadje met intacte stadsmuren aan de Lech. Maak vervolgens zeker een omweg naar de <strong>Wieskirche</strong> (UNESCO), een meesterwerk van Beierse rococo midden in de alpenweiden. ’s Avonds aankomst in <strong>Schwangau</strong> of Füssen, met de Alpen aan de horizon: een opvallend contrast met de Frankische vlaktes aan het begin van de reis.</p>
+</div>
+
+<div class="tip-box">
+  <div class="tip-title">⛪ De Wieskirche</div>
+  <p>Deze afgelegen bedevaartskerk in de weilanden is een juweel. De buitenkant is bescheiden, maar binnen schitteren wit en goud stucwerk, trompe-l’oeilfresco’s en licht. Gratis toegang. Reken op 30 minuten. Het is een van de mooiste barokke interieurs van Europa.</p>
+</div>
+
+<!-- ========== JOUR 7 : NEUSCHWANSTEIN + FÜSSEN ========== -->
+<h2 id="fussen">Dag 7 — Neuschwanstein en Füssen: de grote finale in de Alpen</h2>
+
+<figure>
+  <img src="https://images.unsplash.com/photo-1687711590276-e4793db3c191?w=1200&q=80&auto=format&fit=crop" alt="Kasteel Neuschwanstein vanuit de lucht, omringd door bossen en de Beierse Alpen bij zonsopkomst">
+  <figcaption>Neuschwanstein bij zonsopkomst: de droom van Lodewijk II komt tot leven — Foto: Martin Katler / Unsplash</figcaption>
+</figure>
+
+<p>De grote finale. De Romantische Straße eindigt waar sprookjes werkelijkheid worden: aan de voet van <strong>kasteel Neuschwanstein</strong>, de architectonische droom van koning Lodewijk II van Beieren en de directe inspiratiebron voor Disney’s kasteel van Doornroosje. Op een rotspunt op 965 meter hoogte, tegenover de Alpen, lijkt het haast onwerkelijk.</p>
+
+<div class="day-card">
+  <span class="day-label">Ochtend</span>
+  <h3>Neuschwanstein → Hohenschwangau → Marienbrücke</h3>
+  <p><strong>Reserveer je tickets vooraf</strong> op de officiële website (€ 15, met tijdsloten). Ga te voet omhoog (30 min) of neem een koets. Het kasteel combineert een Byzantijnse troonzaal, een kunstmatige grot en wagneriaanse fresco’s tot een uitbundige romantische droom. Steek de <strong>Marienbrücke</strong> over, een voetbrug boven een 90 meter diepe kloof, voor dé klassieke foto van het kasteel. Iets lager ligt <strong>Hohenschwangau</strong>, het oudere en intiemere kasteel waar Lodewijk II opgroeide.</p>
+</div>
+
+<div class="day-card">
+  <span class="day-label">Middag</span>
+  <h3>Füssen: het einde van de route aan de Lech</h3>
+  <p><strong>Füssen</strong> is een charmant stadje aan de Lech, met een oude binnenstad vol trompe-l’oeilgevels en een kasteel, het Hohes Schloss, boven het centrum. Dit is het officiële eindpunt van de Romantische Straße, zoals een bord trots bevestigt. Wandel langs het ongelooflijk turquoise Alpenwater van de Lech en trakteer jezelf op een laatste Beiers diner: Schweinebraten (varkensgebraad), Knödel en een goed gekoeld Weißbier.</p>
+</div>
+
+<div class="tip-box">
+  <div class="tip-title">🚗 En daarna?</div>
+  <p>Vanuit Füssen is München <strong>1 uur en 40 minuten rijden</strong>. Je kunt er een nacht blijven voordat je de auto inlevert, of verder reizen naar Oostenrijk (Innsbruck op 1 uur en 30 minuten, Salzburg op 2 uur en 45 minuten). Terug naar Frankfurt is het ongeveer 4 uur via de snelweg.</p>
+</div>
+
+<!-- ========== MUNICH BONUS ========== -->
+<h2 id="munich">Extra — München: bier, BMW en Biergarten</h2>
+
+<figure>
+  <img src="https://images.unsplash.com/photo-1577462282244-b58c2816d686?w=1200&q=80&auto=format&fit=crop" alt="Luchtfoto van de Marienplatz in München, met het Neues Rathaus, de Frauenkirche en de kerstmarkt">
+  <figcaption>De Marienplatz en het Neues Rathaus vanuit de lucht, met de kerstmarkt — Foto: Daniel Sessler / Unsplash</figcaption>
+</figure>
+
+<p>Als je een extra dag hebt, is <strong>München</strong> het logische vervolg. De Beierse hoofdstad combineert een compacte binnenstad (Marienplatz, Viktualienmarkt), legendarische Biergärten (Englischer Garten, Augustiner Keller) en musea van wereldklasse (Pinakothek, BMW Welt). Het is ook de beste plek om je huurauto in te leveren en terug te vliegen.</p>
+
+<!-- ========== CTA ========== -->
+<div class="cta-box" id="carte">
+  <h2>Ontdek deze route op de interactieve kaart</h2>
+  <p>We hebben deze roadtrip met alle etappes en aanbevelingen uitgewerkt als een gratis interactieve route.</p>
+  <a href="/roadtrip_detail.html?cc=DE&itin=DE%3A%3Aby-romantische-strasse&lang=nl&days=11" class="cta-btn">Bekijk de volledige route op OneRoadTrip →</a>
+</div>
+
+<!-- ========== INFOS PRATIQUES ========== -->
+<h2>Praktische informatie</h2>
+
+<p><strong>Autorijden in Duitsland</strong>: een auto is onmisbaar om volop van de route te genieten. Huren kan op de luchthaven van Frankfurt (FRA) of München (MUC). Snelwegen zijn gratis, maar de Romantische Straße volgt secundaire wegen met bruine borden ‘Romantische Straße’. Parkeren is eenvoudig in kleine steden (€ 1-5 per dag). Er zijn snelwegtrajecten zonder snelheidslimiet, maar op secundaire wegen geldt maximaal 100 km/u.</p>
+
+<p><strong>Budget</strong>: reken op € 80-120 per dag voor twee personen (overnachting in een Gasthof, maaltijden en benzine). Een halve liter bier kost € 3-4, een Schneeball in Rothenburg ongeveer € 2,50. Entreeprijzen van de belangrijkste bezienswaardigheden: Residentie van Würzburg € 9, Neuschwanstein € 15, Fuggerei € 8.</p>
+
+<p><strong>Zonder auto</strong>: de <strong>Romantic Road Coach</strong> (toeristenbus) verbindt Frankfurt met München via de belangrijkste stops, van april tot oktober, enkele keren per week. Met het Bayern-Ticket van Deutsche Bahn kun je ook voordelig met regionale treinen reizen.</p>
+
+<!-- ========== FAQ ========== -->
+<div class="faq" id="faq">
+  <h2>Veelgestelde vragen</h2>
+  <details><summary>Hoeveel dagen voor de Romantische Straße?</summary><div class="faq-answer"><p>Minimaal 3 dagen voor een snelle versie Würzburg–Rothenburg–Füssen. Wij raden 5 tot 7 dagen aan om rustig te genieten en omwegen naar Dinkelsbühl, Nördlingen en de Wieskirche mee te nemen. Inclusief München en Frankfurt reken je op 7 tot 9 dagen.</p></div></details>
+  <details><summary>Kan de route ook in de winter?</summary><div class="faq-answer"><p>Ja, en in december is het prachtig dankzij de kerstmarkten van Rothenburg, Dinkelsbühl en Nördlingen. In januari en februari is het rustiger en kouder, maar de besneeuwde landschappen met de Alpen op de achtergrond zijn spectaculair. Let op: de wegen kunnen glad zijn.</p></div></details>
+  <details><summary>Romantische Straße of Burgenstraße?</summary><div class="faq-answer"><p>De Romantische Straße (Würzburg–Füssen, noord-zuid) verbindt middeleeuwse steden en eindigt in de Alpen. De Burgenstraße (Mannheim–Praag, west-oost) voert langs Heidelberg, Neurenberg en meer dan 70 burchten. Ze kruisen elkaar in Rothenburg, dus je kunt beide combineren.</p></div></details>
+  <details><summary>Moet je overnachtingen vooraf boeken?</summary><div class="faq-answer"><p>In juli-augustus en tijdens de kerstmarkten absoluut, vooral in Rothenburg en Füssen. In het voorjaar en de herfst kun je vaak een dag van tevoren boeken. Gasthöfe, door families gerunde herbergen, bieden de beste prijs-kwaliteitverhouding.</p></div></details>
+  <details><summary>Is deze roadtrip geschikt voor gezinnen?</summary><div class="faq-answer"><p>Zeker. Stadsmuren beklimmen, het museum over middeleeuws strafrecht, de meteorietkrater in Nördlingen en de sprookjeskastelen: kinderen vinden het geweldig. De etappes zijn kort, met 30-60 minuten rijden tussen de steden, dus er zijn geen lange autoritten.</p></div></details>
+</div>
+
+</article>
+
+
+
+<a href="/roadtrip_detail.html?cc=DE&itin=DE%3A%3Aby-romantische-strasse&lang=nl&days=11" class="floating-cta"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>Deze reis plannen</a>
+
+<div class="back-home"><a href="https://www.oneroadtrip.com/?lang=nl">← OneRoadTrip.com</a></div>
+
+<script type="application/ld+json">
+{"inLanguage":"nl","@context":"https://schema.org","@type":"Article","headline":"De Romantische Straße in Duitsland in 7 dagen: een sprookjesachtige roadtrip","description":"Volledige route van 7 dagen: Frankfurt, Würzburg, Rothenburg ob der Tauber, Dinkelsbühl, Nördlingen, Augsburg, Neuschwanstein en Füssen.","author":{"@type":"Organization","name":"OneRoadTrip","url":"https://www.oneroadtrip.com"},"publisher":{"@type":"Organization","name":"OneRoadTrip"},"datePublished":"2026-03-03","dateModified":"2026-03-03"}
+</script>
+<script type="application/ld+json">
+{"inLanguage":"nl","@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Hoeveel dagen voor de Romantische Straße?","acceptedAnswer":{"@type":"Answer","text":"Minimaal 3 dagen. Wij raden 5 tot 7 dagen aan om zonder haast te genieten."}},{"@type":"Question","name":"Kun je de Romantische Straße in de winter rijden?","acceptedAnswer":{"@type":"Answer","text":"Ja, in december is het prachtig dankzij de kerstmarkten van Rothenburg en Dinkelsbühl."}},{"@type":"Question","name":"Is deze roadtrip geschikt voor gezinnen?","acceptedAnswer":{"@type":"Answer","text":"Zeker. Stadsmuren, het museum over strafrecht, de meteorietkrater en de kastelen: kinderen vinden het geweldig."}}]}
+</script>
+
+<footer id="footer-legal"></footer>
+<script src="/js/ort-config.js"></script>
+<script src="/js/ort-i18n-auth.js"></script>
+<script src="/js/ort-header.js"></script>
+<script src="/js/ort-footer.js"></script>
+
+
+
+<!-- ort-tp-badge-v1 -->
+<script>(function ortTpBadge(){
+  if(!(window.matchMedia&&matchMedia('(min-width:901px)').matches))return;
+  var lang=(document.documentElement.lang||'fr').slice(0,2).toLowerCase();
+  var T={fr:'Noter sur Trustpilot',en:'Rate on Trustpilot',es:'Valorar en Trustpilot',it:'Valuta su Trustpilot',pt:'Avaliar no Trustpilot',de:'Auf Trustpilot bewerten',nl:'Beoordelen op Trustpilot',ar:'قيّمنا على Trustpilot'};
+  var url=lang==='fr'?'https://fr.trustpilot.com/review/oneroadtrip.com':'https://www.trustpilot.com/review/oneroadtrip.com';
+  var calme=!!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches);
+  function add(){
+    if(document.getElementById('ortTp'))return;
+    var st=document.createElement('style');
+    st.textContent='#ortTp{position:fixed;left:16px;bottom:16px;z-index:10048;display:inline-flex;align-items:center;gap:7px;padding:9px 16px;background:#00b67a;color:#fff!important;border:0;border-radius:999px;box-shadow:0 6px 18px rgba(0,80,50,.3);font:700 14px/1.2 Inter,system-ui,sans-serif;text-decoration:none!important}'
+      +'#ortTp:hover{background:#00995f}'
+      +'#ortTp b{color:#fff;font-size:17px;line-height:1}'
+      +'#ortTp.pulse{animation:ortTpPulse 1.1s ease-in-out 2}'
+      +'@keyframes ortTpPulse{0%,100%{transform:scale(1);box-shadow:0 6px 18px rgba(0,80,50,.3)}50%{transform:scale(1.08);box-shadow:0 0 0 9px rgba(0,182,122,.28)}}'
+      +'[dir="rtl"] #ortTp{left:auto;right:16px}'
+      +'#ortTp:focus-visible{outline:3px solid #e49d16;outline-offset:2px}'
+      +'@media print{#ortTp{display:none}}';
+    document.head.appendChild(st);
+    var a=document.createElement('a');a.id='ortTp';a.href=url;a.target='_blank';a.rel='noopener';
+    var s=document.createElement('b');s.setAttribute('aria-hidden','true');s.textContent='★';
+    a.appendChild(s);a.appendChild(document.createTextNode(T[lang]||T.en));
+    document.body.appendChild(a);
+    if(calme)return;
+    var survol=false;
+    a.addEventListener('mouseenter',function(){survol=true;});
+    a.addEventListener('mouseleave',function(){survol=false;});
+    function pulse(){if(survol||document.visibilityState==='hidden')return;a.classList.remove('pulse');void a.offsetWidth;a.classList.add('pulse');}
+    setTimeout(pulse,4000);setInterval(pulse,60000);
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',add);else add();
+})();</script>
+<!-- /ort-tp-badge-v1 -->
+
+
+
+<!-- ort-credits-photos-v1 -->
+<style>#ort-credits{max-width:1100px;margin:24px auto;padding:12px 16px;font:12px/1.5 system-ui,sans-serif;color:#666}#ort-credits h2{font-size:13px;margin:0 0 6px;color:#444}#ort-credits ul{margin:0;padding:0;list-style:none}#ort-credits a{color:#666}.ort-ia-wrap{position:relative}.ort-ia-badge{position:absolute;left:8px;bottom:8px;z-index:5;background:rgba(0,0,0,.65);color:#fff;font:600 11px/1.2 system-ui,sans-serif;padding:3px 7px;border-radius:4px;pointer-events:none}</style>
+<section id="ort-credits" data-lang="nl" hidden><h2>Fotoverantwoording</h2><ul></ul></section>
+<script>
+(function(){try{
+  var T={"titre":"Fotoverantwoording","modif":"bijgesneden en geconverteerd","source":"bron","par":"door","ia":"Voor deze plek is geen mooie rechtenvrije foto beschikbaar. We hebben AI gebruikt om u een beeld te tonen dat zo getrouw mogelijk is aan wat u zult ontdekken. Het is geen foto.","badge":"AI-beeld"},box=document.getElementById("ort-credits");if(!box)return;var ul=box.querySelector("ul");
+  var RE=/photos\.oneroadtrip\.com(?:\/|%2F)([A-Za-z0-9_-]+)(?:\/|%2F)([A-Za-z0-9._~-]+?\.(?:webp|jpe?g|png))/i;
+  var faits={},pays={};
+  [].forEach.call(ul.querySelectorAll("li[data-u]"),function(li){faits[li.getAttribute("data-u")]=1;});
+  function e(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+  var IA={};[].forEach.call(ul.querySelectorAll("li[data-ia]"),function(li){IA[li.getAttribute("data-u")]=1;});
+  function badge(el){try{if(el.getAttribute("data-ia-done"))return;el.setAttribute("data-ia-done","1");var p=el.parentNode;if(!p)return;if(getComputedStyle(p).position==="static")p.classList.add("ort-ia-wrap");var b=document.createElement("span");b.className="ort-ia-badge";b.textContent=T.badge;p.appendChild(b);}catch(x){}}
+  function ajoute(u,c){if(faits[u]||!c)return;faits[u]=1;var li=document.createElement("li");li.setAttribute("data-u",u);
+    if(c.ia){IA[u]=1;li.setAttribute("data-ia","1");li.textContent=u.split("/").pop()+" : "+T.ia;ul.appendChild(li);box.hidden=false;return;}
+    var lic=c.licence_url?'<a href="'+e(c.licence_url)+'" rel="license noopener" target="_blank">'+e(c.licence)+'</a>':e(c.licence);
+    var src=c.page?' · <a href="'+e(c.page)+'" rel="noopener" target="_blank">'+T.source+'</a>':"";
+    li.innerHTML=e(u.split("/").pop())+" : "+T.par+" "+e(c.auteur||"?")+", "+lic+src+" · "+T.modif;ul.appendChild(li);box.hidden=false;}
+  function charge(cc,cb){if(pays[cc]){pays[cc].then(cb);return;}pays[cc]=fetch("/credits-photos/"+cc+".json").then(function(r){return r.ok?r.json():{};}).catch(function(){return {};});pays[cc].then(cb);}
+  function voit(s,el){if(!s)return;var m=RE.exec(s);if(!m)return;var u="https://photos.oneroadtrip.com/"+m[1]+"/"+m[2];
+    if(IA[u]){if(el&&el.tagName==="IMG")badge(el);return;}
+    if(faits[u])return;charge(m[1],function(d){ajoute(u,d[m[2]]);if(IA[u]&&el&&el.tagName==="IMG")badge(el);});}
+  function scan(n){try{(n.querySelectorAll?[n].concat([].slice.call(n.querySelectorAll("img,[style]"))):[]).forEach(function(el){if(el.getAttribute){voit(el.getAttribute("src"),el);voit(el.getAttribute("style"),el);}});}catch(x){}}
+  scan(document.body);
+  if(window.MutationObserver)new MutationObserver(function(ms){ms.forEach(function(m){if(m.type==="attributes")scan(m.target);else [].forEach.call(m.addedNodes,scan);});}).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:["src","style"]});
+}catch(e){}})();
+</script>
+<!-- /ort-credits-photos-v1 -->
+<!-- ort-page-tracking-v1 -->
+<script>
+(function(){try{
+  if(window.__ortTrackStarted)return; window.__ortTrackStarted=true;
+  /* Rien n'est envoye depuis le site local (tests) ni depuis un appareil marque "ne pas me compter"
+     (ouvrir une page avec ?ort_no_stats=1 pour marquer l'appareil, ?ort_no_stats=0 pour annuler). */
+  var LH=location.hostname||"";if(location.protocol==="file:"||LH==="localhost"||LH==="[::1]"||/^127\./.test(LH)||/^192\.168\./.test(LH)||/^10\./.test(LH))return;
+  try{var NQ=new URLSearchParams(location.search).get("ort_no_stats");if(NQ==="1")localStorage.setItem("ort_no_stats","1");if(NQ==="0")localStorage.removeItem("ort_no_stats");if(localStorage.getItem("ort_no_stats")==="1")return;}catch(e){}
+  var openTs=Date.now(),maxScroll=0,sent=false;
+  function device(){try{var w=window.innerWidth||0;return (/Mobi|Android|iPhone|iPad|iPod/i.test(navigator.userAgent)||w<=900)?"mobile":"desktop";}catch(e){return "unknown";}}
+  function campaign(){try{var p=new URLSearchParams(location.search);var c=p.get("utm_campaign")||p.get("utm_source")||p.get("src")||"";return c?String(c).slice(0,80):"(direct)";}catch(e){return "(direct)";}}
+  function referrer(){try{var r=(document&&document.referrer)?document.referrer:"";if(!r||typeof r!=="string")return "(direct)";var h="";try{h=new URL(r).hostname;}catch(e){return "(direct)";}h=h.replace(/^www\./,"");if(!h)return "(direct)";if(h.indexOf("oneroadtrip")!==-1)return "(interne)";return h.slice(0,80);}catch(e){return "(direct)";}}
+  function visitorId(){try{var k="ort_vid";var v=localStorage.getItem(k);if(!v){v="v"+Date.now().toString(36)+Math.random().toString(36).slice(2,10);localStorage.setItem(k,v);}return v;}catch(e){return "(anon)";}}
+  function lang(){try{return (typeof currentLang!=="undefined"&&currentLang)?currentLang:((document&&document.documentElement&&document.documentElement.lang)||"?");}catch(e){return "?";}}
+  window.addEventListener("scroll",function(){try{var el=document.scrollingElement||document.documentElement;if(!el)return;var sc=el.scrollTop/((el.scrollHeight-el.clientHeight)||1)*100;if(sc>maxScroll)maxScroll=Math.min(100,Math.round(sc));}catch(e){}},{passive:true});
+  function send(){
+    if(sent)return; sent=true;
+    try{
+      var dur=Date.now()-openTs;
+      var body={fields:{tpl:{integerValue:0},itin:{stringValue:"__PAGE__"},cc:{stringValue:"__PAGE__"},lang:{stringValue:lang()},device:{stringValue:device()},campaign:{stringValue:campaign()},referrer:{stringValue:referrer()},visitor:{stringValue:visitorId()},durationMs:{integerValue:dur},scrollPct:{integerValue:maxScroll},page:{stringValue:"road-trip-route-romantique-allemagne-7-jours"},ts:{timestampValue:new Date(openTs).toISOString()}}};
+      var url="https://firestore.googleapis.com/v1/projects/oneroadtrip-prod/databases/(default)/documents/template_events";
+      var blob=new Blob([JSON.stringify(body)],{type:"application/json"});
+      if(navigator.sendBeacon){navigator.sendBeacon(url,blob);}else{fetch(url,{method:"POST",body:JSON.stringify(body),keepalive:true});}
+    }catch(e){}
+  }
+  window.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")send();});
+  window.addEventListener("pagehide",send);
+  window.addEventListener("beforeunload",send);
+}catch(e){}})();
+</script>
+<!-- /ort-page-tracking-v1 -->
+</body>
+</html>

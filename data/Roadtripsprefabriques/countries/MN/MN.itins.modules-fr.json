@@ -14,7 +14,7 @@
       "title": "Grand Tour Mongolie : Altaï, Gobi et Steppe Centrale",
       "subtitle": "20 jours de bout en bout - de l'Altaï kazakh aux dunes du Gobi, en passant par les lacs volcaniques et l'ancienne capitale de Gengis Khan",
       "notes": "Vol intérieur UB-Ölgii nécessaire en J2. Circuit nécessitant un véhicule 4x4 avec chauffeur expérimenté sur l'ensemble du parcours, particulièrement dans le Zavkhan (J5) et les pistes transversales (J13).",
-      "climate": "Meilleure période : fin mai-juin et septembre, températures de 15 à 25°C en journée, nuits fraîches. Évitez juillet-août (orages fréquents, Gobi caniculaire à 40°C+) et avril-mai (vents violents, tempêtes de sable). Hiver extrême (-30°C) à éviter absolument pour ce circuit.",
+      "climate": "Meilleure période : juin à septembre, températures de 15 à 25°C en journée, nuits fraîches. Évitez avril-mai (vents violents, tempêtes de sable). Hiver extrême (-30°C) à éviter absolument pour ce circuit.",
       "specialties": [
         "nomadisme",
         "désert",
@@ -41,7 +41,7 @@
           "slice": 1,
           "region_code": "ulaanbaatar",
           "suggested_days": 2,
-          "rating": 7.4,
+          "rating": 7.9,
           "night": {
             "place_id": "MN::ulaanbaatar",
             "coords": [
@@ -57,7 +57,7 @@
           },
           "visits": [
             {
-              "text": "Monastère de Gandantegchinlen - commencez par les cérémonies du matin (entre 9h et 10h) pour voir les moines en prière. Fondé en 1838, c'est le seul monastère qui n'a pas fermé pendant les purges staliniennes de 1937-38. À l'intérieur du temple Mejid Janraiseg se dresse une statue de Megjid-Janraiseg de 26 mètres de haut, inaugurée en 1996 par le Dalaï-lama : 26 tonnes de cuivre recouvertes d'or, ornées de 2 286 pierres précieuses.",
+              "text": "Monastère de Gandantegchinlen - commencez par les cérémonies du matin (entre 9h et 10h) pour voir les moines en prière. Fondé en 1838. À l'intérieur du temple Mejid Janraiseg se dresse une statue de Megjid-Janraiseg de 26 mètres de haut, inaugurée en 1996 par le Dalaï-lama : 26 tonnes de cuivre recouvertes d'or, ornées de 2 286 pierres précieuses.",
               "place_id": "",
               "visit_duration_min": 60
             },
@@ -80,19 +80,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 1300,
-            "drive_min": 150,
-            "transport_mode": "car",
-            "road_type": "flight",
-            "method": "heuristic"
-          }
+            "distance_km": 1251,
+            "drive_min": 287,
+            "transport_mode": "flight",
+            "road_type": "avion",
+            "method": "vol-calcule"
+          },
+          "stay_at": "MN::ulaanbaatar",
+          "stay_nights": 1
         },
         {
           "day": 2,
           "slice": 1,
           "region_code": "bayan-olgii",
           "suggested_days": 1,
-          "rating": 2.8,
+          "rating": 6.3,
           "night": {
             "place_id": "MN::olgii",
             "coords": [
@@ -125,19 +127,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 190,
-            "drive_min": 210,
+            "distance_km": 225,
+            "drive_min": 190,
             "transport_mode": "car",
-            "road_type": "gravel",
-            "method": "heuristic"
-          }
+            "road_type": "",
+            "method": "corrige-audit"
+          },
+          "stay_at": "MN::olgii",
+          "stay_nights": 1
         },
         {
           "day": 3,
           "slice": 1,
           "region_code": "khovd",
           "suggested_days": 1,
-          "rating": 4.8,
+          "rating": 6.4,
           "night": {
             "place_id": "MN::khovd",
             "coords": [
@@ -169,25 +173,27 @@
               "activity_duration_min": 60,
               "practical_info": {
                 "distance": "190 km",
-                "duration": "~3h30",
-                "difficulty": "Facile"
+                "durée": "~3h30",
+                "difficulté": "Facile"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 200,
-            "drive_min": 240,
+            "distance_km": 255,
+            "drive_min": 299,
             "transport_mode": "car",
-            "road_type": "gravel",
-            "method": "heuristic"
-          }
+            "road_type": "piste de gravier",
+            "method": "osrm"
+          },
+          "stay_at": "MN::khovd",
+          "stay_nights": 1
         },
         {
           "day": 4,
           "slice": 1,
           "region_code": "uvs",
           "suggested_days": 0.5,
-          "rating": 4.6,
+          "rating": 7.4,
           "night": {
             "place_id": "MN::khyargas-nuur",
             "coords": [
@@ -214,7 +220,7 @@
               "activity_duration_min": 90,
               "practical_info": {
                 "durée": "2h",
-                "matériel": "Jumelles recommandées"
+                "équipement": "Jumelles recommandées"
               }
             },
             {
@@ -224,19 +230,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 300,
-            "drive_min": 420,
+            "distance_km": 510,
+            "drive_min": 720,
             "transport_mode": "car",
-            "road_type": "4x4_track",
-            "method": "heuristic"
-          }
+            "road_type": "piste 4x4",
+            "method": "corrige-audit"
+          },
+          "stay_at": "MN::khyargas-nuur",
+          "stay_nights": 1
         },
         {
           "day": 5,
           "slice": 1,
           "region_code": "zavkhan",
           "suggested_days": 0.5,
-          "rating": 5.2,
+          "rating": 5,
           "night": {
             "place_id": "MN::uliastai",
             "coords": [
@@ -274,12 +282,14 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 250,
-            "drive_min": 300,
+            "distance_km": 392,
+            "drive_min": 375,
             "transport_mode": "car",
-            "road_type": "4x4_track",
-            "method": "heuristic"
-          }
+            "road_type": "",
+            "method": "corrige-audit"
+          },
+          "stay_at": "MN::uliastai",
+          "stay_nights": 1
         },
         {
           "day": 6,
@@ -317,7 +327,9 @@
                 "difficulté": "Modéré - piste en partie"
               }
             }
-          ]
+          ],
+          "stay_at": "MN::terkhiin-tsagaan-lake",
+          "stay_nights": 1
         },
         {
           "day": 7,
@@ -346,7 +358,7 @@
           ],
           "activities": [
             {
-              "text": "Ascension du volcan Khorgo - comptez environ 3 à 4 heures aller-retour pour atteindre le cratère depuis le camp. La randonnée est relativement facile et suit un sentier sur les flancs couverts de basalte. La descente dans le fond du cratère révèle un petit lac central et une végétation dense qui contraste avec les coulées de lave noire. Une bonne chaussure de marche suffit.",
+              "text": "Ascension du volcan Khorgo - comptez environ 3 à 4 heures aller-retour pour atteindre le cratère depuis le camp. La randonnée est relativement facile et suit un sentier sur les flancs couverts de basalte. Une bonne chaussure de marche suffit.",
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
@@ -362,19 +374,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 180,
-            "drive_min": 210,
+            "distance_km": 177,
+            "drive_min": 158,
             "transport_mode": "car",
-            "road_type": "gravel",
-            "method": "heuristic"
-          }
+            "road_type": "piste de gravier",
+            "method": "osrm"
+          },
+          "stay_at": "MN::terkhiin-tsagaan-lake",
+          "stay_nights": 1
         },
         {
           "day": 8,
           "slice": 1,
           "region_code": "arkhangai",
           "suggested_days": 1,
-          "rating": 3.5,
+          "rating": 6.5,
           "night": {
             "place_id": "MN::tsetserleg",
             "coords": [
@@ -412,12 +426,14 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 180,
-            "drive_min": 210,
+            "distance_km": 118,
+            "drive_min": 154,
             "transport_mode": "car",
-            "road_type": "gravel",
-            "method": "heuristic"
-          }
+            "road_type": "piste de gravier",
+            "method": "osrm"
+          },
+          "stay_at": "MN::tsetserleg",
+          "stay_nights": 1
         },
         {
           "day": 9,
@@ -455,7 +471,9 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "MN::orkhon-valley",
+          "stay_nights": 1
         },
         {
           "day": 10,
@@ -499,19 +517,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 120,
-            "drive_min": 150,
+            "distance_km": 82,
+            "drive_min": 124,
             "transport_mode": "car",
-            "road_type": "gravel",
-            "method": "heuristic"
-          }
+            "road_type": "piste de gravier",
+            "method": "osrm"
+          },
+          "stay_at": "MN::orkhon-valley",
+          "stay_nights": 1
         },
         {
           "day": 11,
           "slice": 1,
           "region_code": "ovorkhangai",
           "suggested_days": 1,
-          "rating": 5.3,
+          "rating": 7.5,
           "night": {
             "place_id": "MN::kharkhorin",
             "coords": [
@@ -544,12 +564,14 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 100,
-            "drive_min": 130,
+            "distance_km": 102,
+            "drive_min": 106,
             "transport_mode": "car",
-            "road_type": "gravel",
-            "method": "heuristic"
-          }
+            "road_type": "piste de gravier",
+            "method": "osrm"
+          },
+          "stay_at": "MN::kharkhorin",
+          "stay_nights": 2
         },
         {
           "day": 12,
@@ -560,13 +582,13 @@
           "night": {
             "place_id": "MN::khogno-khan",
             "coords": [
-              47.445,
-              103.033
+              47.47,
+              103.64
             ],
             "map_keywords": [
-              "Khogno Khan Nature Reserve Mongolia",
-              "Elsen Tasarkhai Dunes Mongolia",
-              "Erdene Khamba Monastery Mongolia"
+              "Хөгнө Хан",
+              "Elsen Tasarkhai",
+              "Эрдэнэ Хамбын Хийд"
             ]
           },
           "visits": [
@@ -593,19 +615,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 280,
-            "drive_min": 360,
+            "distance_km": 278,
+            "drive_min": 510,
             "transport_mode": "car",
-            "road_type": "4x4_track",
-            "method": "heuristic"
-          }
+            "road_type": "piste 4x4",
+            "method": "osrm"
+          },
+          "stay_at": "MN::kharkhorin",
+          "stay_nights": 0
         },
         {
           "day": 13,
           "slice": 1,
           "region_code": "dundgovi",
           "suggested_days": 0.5,
-          "rating": 5.4,
+          "rating": 6.7,
           "night": {
             "place_id": "MN::baga-gazriin-chuluu",
             "coords": [
@@ -643,12 +667,14 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 120,
-            "drive_min": 150,
+            "distance_km": 229,
+            "drive_min": 460,
             "transport_mode": "car",
-            "road_type": "dirt_road",
-            "method": "heuristic"
-          }
+            "road_type": "piste de terre",
+            "method": "osrm"
+          },
+          "stay_at": "MN::baga-gazriin-chuluu",
+          "stay_nights": 1
         },
         {
           "day": 14,
@@ -683,19 +709,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 110,
-            "drive_min": 120,
+            "distance_km": 162,
+            "drive_min": 180,
             "transport_mode": "car",
-            "road_type": "dirt_road",
-            "method": "heuristic"
-          }
+            "road_type": "piste de gravier",
+            "method": "qualifie-ia"
+          },
+          "stay_at": "MN::tsagaan-suvarga",
+          "stay_nights": 1
         },
         {
           "day": 15,
           "slice": 1,
           "region_code": "omnogovi",
           "suggested_days": 0.5,
-          "rating": 5,
+          "rating": 7.6,
           "night": {
             "place_id": "MN::dalanzadgad",
             "coords": [
@@ -710,14 +738,14 @@
           },
           "visits": [
             {
-              "text": "Canyon de Yolyn Am - dans le massif de Zuun Saikhan du parc national de Gobi Gurvansaikhan, ce canyon étroit (au plus deux personnes de front dans les passages les plus resserrés) est célèbre pour son champ de glace pérenne qui persiste même au coeur de l'été. En début de saison (juin-juillet), la glace peut atteindre plusieurs mètres d'épaisseur. Le « yol » qui donne son nom à la gorge est le gypaète barbu, ce grand rapace de montagne qui niche sur les parois. Le contraste entre la chaleur du Gobi et la fraîcheur du canyon est saisissant.",
+              "text": "Canyon de Yolyn Am - dans le massif de Zuun Saikhan du parc national de Gobi Gurvansaikhan, ce canyon étroit (au plus deux personnes de front dans les passages les plus resserrés) est célèbre pour son champ de glace qui persiste au printemps et au début de l'été. En début de saison (mai-juin), la glace peut atteindre plusieurs mètres d'épaisseur. Le « yol » qui donne son nom à la gorge est le gypaète barbu, ce grand rapace de montagne qui niche sur les parois. Le contraste entre la chaleur du Gobi et la fraîcheur du canyon est saisissant. Comptez un aller-retour dans la journée depuis Dalanzadgad jusqu'à l'entrée du canyon, puis poursuivez à pied.",
               "place_id": "",
               "visit_duration_min": 120
             }
           ],
           "activities": [
             {
-              "text": "Randonnée dans le canyon de Yolyn Am - remontez le fond du canyon sur 5 à 8 km depuis l'entrée du parc. La marche est facile et les parois rocheuses resserrées créent une atmosphère particulière. Observez les bouquetins de Sibérie sur les à-pics, et guettez les gypaètes barbus qui planent au-dessus des crêtes. Prévoyez une veste, même en été.",
+              "text": "Randonnée dans le canyon de Yolyn Am - comptez un aller-retour dans la journée depuis Dalanzadgad jusqu'à l'entrée du canyon. À pied, remontez le fond du canyon sur 5 à 8 km depuis l'entrée du parc. La marche est facile et les parois rocheuses resserrées créent une atmosphère particulière. Observez les bouquetins de Sibérie sur les à-pics, et guettez les gypaètes barbus qui planent au-dessus des crêtes. Prévoyez une veste, même en été.",
               "place_id": "",
               "activity_duration_min": 150,
               "practical_info": {
@@ -728,12 +756,14 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 60,
-            "drive_min": 90,
+            "distance_km": 90,
+            "drive_min": 182,
             "transport_mode": "car",
-            "road_type": "dirt_road",
-            "method": "heuristic"
-          }
+            "road_type": "piste de terre",
+            "method": "osrm"
+          },
+          "stay_at": "MN::dalanzadgad",
+          "stay_nights": 1
         },
         {
           "day": 16,
@@ -768,12 +798,14 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 100,
-            "drive_min": 150,
+            "distance_km": 151,
+            "drive_min": 293,
             "transport_mode": "car",
-            "road_type": "dirt_road",
-            "method": "heuristic"
-          }
+            "road_type": "piste de terre",
+            "method": "osrm"
+          },
+          "stay_at": "MN::bayanzag",
+          "stay_nights": 1
         },
         {
           "day": 17,
@@ -795,7 +827,7 @@
           },
           "visits": [
             {
-              "text": "Dunes chantantes de Khongoryn Els - les plus grandes dunes de Mongolie s'étendent sur 180 km de long et jusqu'à 27 km de large, avec des sommets atteignant 300 mètres. C'est l'une des zones sableuses les plus spectaculaires d'Asie. Les habitants les surnomment « dunes chantantes » : sous l'effet du vent, le sable déplacé produit un son sourd et mélodieux. Au pied des dunes, la rivière Khongoriin Gol trace une oasis de verdure qui contraste avec la sécheresse ambiante.",
+              "text": "Dunes chantantes de Khongoryn Els - les dunes s'étendent sur 180 km de long et jusqu'à 27 km de large, avec des sommets atteignant 300 mètres. Les habitants les surnomment « dunes chantantes » : sous l'effet du vent, le sable déplacé produit un son sourd et mélodieux. Au pied des dunes, la rivière Khongoriin Gol trace une oasis de verdure qui contraste avec la sécheresse ambiante.",
               "place_id": "",
               "visit_duration_min": 60
             }
@@ -811,7 +843,9 @@
                 "conseil": "Évitez les heures chaudes - avant 10h ou après 17h"
               }
             }
-          ]
+          ],
+          "stay_at": "MN::khongoryn-els",
+          "stay_nights": 1
         },
         {
           "day": 18,
@@ -851,19 +885,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 180,
-            "drive_min": 210,
+            "distance_km": 311,
+            "drive_min": 530,
             "transport_mode": "car",
-            "road_type": "dirt_road",
-            "method": "heuristic"
-          }
+            "road_type": "piste de terre",
+            "method": "osrm"
+          },
+          "stay_at": "MN::khongoryn-els",
+          "stay_nights": 1
         },
         {
           "day": 19,
           "slice": 1,
           "region_code": "dundgovi",
           "suggested_days": 0.3,
-          "rating": 4.1,
+          "rating": 7.7,
           "night": {
             "place_id": "MN::ongiin-khiid",
             "coords": [
@@ -896,19 +932,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 430,
-            "drive_min": 480,
+            "distance_km": 507,
+            "drive_min": 521,
             "transport_mode": "car",
-            "road_type": "gravel",
-            "method": "heuristic"
-          }
+            "road_type": "piste de gravier",
+            "method": "osrm"
+          },
+          "stay_at": "MN::ongiin-khiid",
+          "stay_nights": 1
         },
         {
           "day": 20,
           "slice": 1,
           "region_code": "ulaanbaatar",
           "suggested_days": 2,
-          "rating": 7.4,
+          "rating": 7.9,
           "night": {
             "place_id": "MN::ulaanbaatar",
             "coords": [
@@ -934,7 +972,9 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "MN::ulaanbaatar",
+          "stay_nights": 1
         }
       ],
       "segments": [
@@ -1030,15 +1070,16 @@
         ]
       },
       "seo": {
-        "h1_title": "Grand Tour Mongolie : Altaï, Gobi et Steppe Centrale",
+        "h1_title": "Itinéraire Mongolie 20 jours : Altaï, Orkhon et Gobi",
         "intro_paragraph": "Ce grand tour de 20 jours couvre la Mongolie d'ouest en est : du Bayan-Ölgii kazakh et ses aigliers de l'Altaï jusqu'aux dunes chantantes de Khongoryn Els et aux falaises de dinosaures de Bayanzag, en passant par le lac volcanique de Terkhiin Tsagaan Nuur, la vallée de l'Orkhon classée UNESCO et l'ancienne capitale de Gengis Khan. Le circuit traverse des régions parmi les plus sauvages du pays - notamment le Zavkhan quasi-vierge de tourisme - et garantit des paysages radicalement différents chaque jour, de la montagne glaciaire au désert de sable. Un véhicule 4x4 avec chauffeur expérimenté est indispensable sur l'ensemble du parcours.",
-        "seo_hook": "20 jours à travers la Mongolie : de l'Altaï kazakh aux dunes du Gobi, via les lacs volcaniques et l'ancienne capitale de Gengis Khan.",
+        "seo_hook": "Ce road trip en 4x4 part d'Oulan-Bator et y revient par Ölgii et les dunes de Khongoryn Els : 20 étapes jour par jour et les temps de route.",
         "featured_list": [
-          "Lac Terkhiin Tsagaan Nuur : lac volcanique à 2 060 m formé il y a 8 000 ans, dans le parc Khorgo-Terkhiin",
-          "Bayanzag (Flaming Cliffs) : site paléontologique mondial où Roy Andrews découvrit les premiers oeufs de dinosaures en 1922",
-          "Khongoryn Els : dunes atteignant 300 m de hauteur sur 180 km de long, classées parmi les plus grandes d'Asie",
-          "Erdene Zuu : monastère bouddhiste de 1585, premier à structure fixe en Mongolie, entouré de 108 stupas blancs",
-          "Vallée de l'Orkhon : patrimoine mondial de l'UNESCO depuis 2004, berceau du nomadisme mongol sur 1 220 km²"
+          "Ölgii : capitale de la province de Bayan-Ölgii, face aux sommets de l'Altaï de plus de 4 000 m",
+          "Volcan Khorgo : son cratère de 200 m s'atteint en 3 à 4 heures aller-retour",
+          "Vallée de l'Orkhon : inscrite au patrimoine mondial de l'UNESCO en 2004",
+          "Erdene Zuu : plus ancien monastère bouddhiste de structure fixe de Mongolie, fondé en 1585",
+          "Bayanzag : les premiers œufs de dinosaures au monde y ont été trouvés en 1922",
+          "Khongoryn Els : des dunes qui culminent à 300 m et « chantent » sous le vent"
         ],
         "places_taglines": {
           "MN::ulaanbaatar": "Capitale mongole où cohabitent yourtes nomades, monastères bouddhistes et architecture soviétique.",
@@ -1099,7 +1140,7 @@
       "title": "Circuit Mongolie : Gobi, Orkhon et Lac Khövsgöl",
       "subtitle": "19 jours à travers le désert de Gobi, la steppe centrale et le grand lac du nord, entièrement en 4x4 sans vol intérieur.",
       "notes": "Circuit entièrement par la route, sans vol intérieur. Véhicule 4x4 avec chauffeur indispensable. Pour les voyageurs souhaitant rencontrer les Tsaatan (éleveurs de rennes) dans leur campement de taïga au nord du lac Khövsgöl, prévoir un rallongement de 4 jours minimum à partir de Khatgal (trek à cheval ou en véhicule jusqu'à Tsagaan Nuur, puis marche vers les campements). Ce détour transforme le circuit en 23 jours.",
-      "climate": "Meilleure période : juin à septembre, températures de 15 à 25°C en journée. Évitez absolument novembre-mars (températures de -20 à -40°C, routes impraticables). Le désert de Gobi connaît des écarts extrêmes jour/nuit ; le lac Khövsgöl reste gelé jusqu'en mai.",
+      "climate": "Meilleure période : juin à septembre, températures de 15 à 25°C en journée. Évitez absolument novembre-mars (températures de -20 à -40°C, routes impraticables). Le désert de Gobi connaît des écarts extrêmes jour/nuit ; le lac Khövsgöl reste gelé jusqu'en juin.",
       "specialties": [
         "désert",
         "nomadisme",
@@ -1126,7 +1167,7 @@
           "slice": 1,
           "region_code": "UB",
           "suggested_days": 2,
-          "rating": 7.4,
+          "rating": 7.9,
           "night": {
             "place_id": "MN::ulaanbaatar",
             "coords": [
@@ -1175,19 +1216,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 270,
-            "drive_min": 300,
+            "distance_km": 276,
+            "drive_min": 299,
             "transport_mode": "car",
-            "road_type": "dirt_road",
-            "method": "heuristic"
-          }
+            "road_type": "piste de terre",
+            "method": "osrm"
+          },
+          "stay_at": "MN::ulaanbaatar",
+          "stay_nights": 1
         },
         {
           "day": 2,
           "slice": 1,
           "region_code": "Dundgovi",
           "suggested_days": 0.5,
-          "rating": 5.4,
+          "rating": 6.7,
           "night": {
             "place_id": "MN::baga-gazriin-chuluu",
             "coords": [
@@ -1223,8 +1266,8 @@
               "activity_duration_min": 120,
               "practical_info": {
                 "distance": "3-5 km",
-                "duration": "~2h",
-                "difficulty": "Facile à modéré"
+                "durée": "~2h",
+                "difficulté": "Facile à modéré"
               }
             },
             {
@@ -1234,12 +1277,14 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 200,
-            "drive_min": 270,
+            "distance_km": 229,
+            "drive_min": 460,
             "transport_mode": "car",
-            "road_type": "dirt_road",
-            "method": "heuristic"
-          }
+            "road_type": "piste de terre",
+            "method": "osrm"
+          },
+          "stay_at": "MN::baga-gazriin-chuluu",
+          "stay_nights": 1
         },
         {
           "day": 3,
@@ -1277,8 +1322,8 @@
               "activity_duration_min": 60,
               "practical_info": {
                 "distance": "~3 km aller-retour",
-                "duration": "~1h",
-                "difficulty": "Facile"
+                "durée": "~1h",
+                "difficulté": "Facile"
               }
             },
             {
@@ -1288,19 +1333,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 300,
-            "drive_min": 360,
+            "distance_km": 162,
+            "drive_min": 180,
             "transport_mode": "car",
-            "road_type": "4x4_track",
-            "method": "heuristic"
-          }
+            "road_type": "piste de gravier",
+            "method": "qualifie-ia"
+          },
+          "stay_at": "MN::tsagaan-suvarga",
+          "stay_nights": 1
         },
         {
           "day": 4,
           "slice": 1,
           "region_code": "Ömnögovi",
           "suggested_days": 0.5,
-          "rating": 5,
+          "rating": 7.6,
           "night": {
             "place_id": "MN::dalanzadgad",
             "coords": [
@@ -1332,8 +1379,8 @@
               "activity_duration_min": 180,
               "practical_info": {
                 "distance": "7 km aller-retour",
-                "duration": "~3h",
-                "difficulty": "Facile"
+                "durée": "~3h",
+                "difficulté": "Facile"
               }
             },
             {
@@ -1343,12 +1390,14 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 100,
-            "drive_min": 120,
+            "distance_km": 90,
+            "drive_min": 182,
             "transport_mode": "car",
-            "road_type": "dirt_road",
-            "method": "heuristic"
-          }
+            "road_type": "piste de terre",
+            "method": "osrm"
+          },
+          "stay_at": "MN::dalanzadgad",
+          "stay_nights": 1
         },
         {
           "day": 5,
@@ -1381,8 +1430,8 @@
               "activity_duration_min": 90,
               "practical_info": {
                 "distance": "2-3 km",
-                "duration": "~1h",
-                "difficulty": "Facile"
+                "durée": "~1h",
+                "difficulté": "Facile"
               }
             },
             {
@@ -1392,12 +1441,14 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 180,
-            "drive_min": 240,
+            "distance_km": 138,
+            "drive_min": 273,
             "transport_mode": "car",
-            "road_type": "4x4_track",
-            "method": "heuristic"
-          }
+            "road_type": "piste 4x4",
+            "method": "osrm"
+          },
+          "stay_at": "MN::bayanzag",
+          "stay_nights": 1
         },
         {
           "day": 6,
@@ -1435,8 +1486,8 @@
               "activity_duration_min": 120,
               "practical_info": {
                 "distance": "variable",
-                "duration": "45-90 min de montée",
-                "difficulty": "Modéré à difficile"
+                "durée": "45-90 min de montée",
+                "difficulté": "Modéré à difficile"
               }
             },
             {
@@ -1444,7 +1495,9 @@
               "place_id": "",
               "activity_duration_min": 90
             }
-          ]
+          ],
+          "stay_at": "MN::khongoryn-els",
+          "stay_nights": 1
         },
         {
           "day": 7,
@@ -1483,19 +1536,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 250,
-            "drive_min": 300,
+            "distance_km": 320,
+            "drive_min": 575,
             "transport_mode": "car",
-            "road_type": "dirt_road",
-            "method": "heuristic"
-          }
+            "road_type": "piste de terre",
+            "method": "osrm"
+          },
+          "stay_at": "MN::khongoryn-els",
+          "stay_nights": 1
         },
         {
           "day": 8,
           "slice": 1,
           "region_code": "Dundgovi",
           "suggested_days": 0.3,
-          "rating": 4.1,
+          "rating": 7.7,
           "night": {
             "place_id": "MN::ongiin-khiid",
             "coords": [
@@ -1526,8 +1581,8 @@
               "activity_duration_min": 60,
               "practical_info": {
                 "distance": "2-3 km",
-                "duration": "~1h",
-                "difficulty": "Facile"
+                "durée": "~1h",
+                "difficulté": "Facile"
               }
             },
             {
@@ -1537,19 +1592,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 300,
-            "drive_min": 360,
+            "distance_km": 266,
+            "drive_min": 394,
             "transport_mode": "car",
-            "road_type": "dirt_road",
-            "method": "heuristic"
-          }
+            "road_type": "piste de terre",
+            "method": "osrm"
+          },
+          "stay_at": "MN::ongiin-khiid",
+          "stay_nights": 1
         },
         {
           "day": 9,
           "slice": 1,
           "region_code": "Övörkhangai",
           "suggested_days": 1,
-          "rating": 5.3,
+          "rating": 7.5,
           "night": {
             "place_id": "MN::kharkhorin",
             "coords": [
@@ -1587,12 +1644,14 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 70,
-            "drive_min": 120,
+            "distance_km": 90,
+            "drive_min": 138,
             "transport_mode": "car",
-            "road_type": "dirt_road",
-            "method": "heuristic"
-          }
+            "road_type": "piste de terre",
+            "method": "osrm"
+          },
+          "stay_at": "MN::kharkhorin",
+          "stay_nights": 1
         },
         {
           "day": 10,
@@ -1631,8 +1690,8 @@
               "activity_duration_min": 90,
               "practical_info": {
                 "distance": "~1 km aller-retour",
-                "duration": "~1h",
-                "difficulty": "Modéré"
+                "durée": "~1h",
+                "difficulté": "Modéré"
               }
             },
             {
@@ -1640,7 +1699,9 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "MN::orkhon-valley",
+          "stay_nights": 1
         },
         {
           "day": 11,
@@ -1672,8 +1733,8 @@
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
-                "duration": "2-4h",
-                "difficulty": "Facile à modéré, débutants acceptés"
+                "durée": "2-4h",
+                "difficulté": "Facile à modéré, débutants acceptés"
               }
             },
             {
@@ -1683,12 +1744,14 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 270,
-            "drive_min": 360,
+            "distance_km": 302,
+            "drive_min": 323,
             "transport_mode": "car",
-            "road_type": "dirt_road",
-            "method": "heuristic"
-          }
+            "road_type": "piste de terre",
+            "method": "osrm"
+          },
+          "stay_at": "MN::orkhon-valley",
+          "stay_nights": 1
         },
         {
           "day": 12,
@@ -1715,7 +1778,7 @@
               "visit_duration_min": 60
             },
             {
-              "text": "Lac Terkhiin Tsagaan Nuur (le Lac Blanc) - à 2060 mètres d'altitude dans les monts Khangaï, ce lac est né il y a environ 8000 ans de l'éruption du volcan Khorgo, dont la coulée de lave a barré le cours de la rivière Suman. Il s'étend sur 16 km de long et jusqu'à 10 km de large (61 km²), avec une profondeur moyenne de 20 mètres. Ses eaux sont si pures qu'on peut les boire directement. Inscrit au site Ramsar en 1998. Les rives sont entourées de prairies, de formations basaltiques et des cratères d'autres volcans éteints.",
+              "text": "Lac Terkhiin Tsagaan Nuur (le Lac Blanc) - à 2060 mètres d'altitude dans les monts Khangaï, ce lac est né il y a environ 8000 ans de l'éruption du volcan Khorgo, dont la coulée de lave a barré le cours de la rivière Suman. Il s'étend sur 16 km de long et jusqu'à 10 km de large (61 km²), avec une profondeur moyenne de 20 mètres. Inscrit au site Ramsar en 1998. Les rives sont entourées de prairies, de formations basaltiques et des cratères d'autres volcans éteints.",
               "place_id": "",
               "visit_duration_min": 60
             }
@@ -1731,7 +1794,9 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "MN::terkhiin-tsagaan-lake",
+          "stay_nights": 1
         },
         {
           "day": 13,
@@ -1769,8 +1834,8 @@
               "activity_duration_min": 150,
               "practical_info": {
                 "distance": "~5 km aller-retour",
-                "duration": "~2-3h",
-                "difficulty": "Modéré"
+                "durée": "~2-3h",
+                "difficulté": "Modéré"
               }
             },
             {
@@ -1780,19 +1845,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 360,
-            "drive_min": 450,
+            "distance_km": 481,
+            "drive_min": 525,
             "transport_mode": "car",
-            "road_type": "dirt_road",
-            "method": "heuristic"
-          }
+            "road_type": "piste de terre",
+            "method": "osrm"
+          },
+          "stay_at": "MN::terkhiin-tsagaan-lake",
+          "stay_nights": 1
         },
         {
           "day": 14,
           "slice": 1,
           "region_code": "Khövsgöl",
           "suggested_days": 0.5,
-          "rating": 5.3,
+          "rating": 5,
           "night": {
             "place_id": "MN::moron",
             "coords": [
@@ -1824,19 +1891,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 100,
-            "drive_min": 120,
+            "distance_km": 99,
+            "drive_min": 92,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "MN::moron",
+          "stay_nights": 1
         },
         {
           "day": 15,
           "slice": 1,
           "region_code": "Khövsgöl",
           "suggested_days": 1,
-          "rating": 3.8,
+          "rating": 6.8,
           "night": {
             "place_id": "MN::khatgal",
             "coords": [
@@ -1850,7 +1919,7 @@
           },
           "visits": [
             {
-              "text": "Lac Khövsgöl - 'la perle bleue de Mongolie'. 136 km de long, 36 km de large, 267 mètres de profondeur : le Khövsgöl contient à lui seul 2 % des réserves mondiales d'eau douce. Il s'est formé par les mêmes forces tectoniques que le lac Baïkal, situé 195 km plus au nord - les deux lacs sont reliés par un réseau de rivières. Ses eaux, d'une transparence exceptionnelle, peuvent se boire directement. La rive sud, depuis Khatgal, donne sur les collines boisées de pins qui entourent le lac et les premiers sommets à plus de 2000 mètres. Le lac gèle de janvier à avril.",
+              "text": "Lac Khövsgöl - 'la perle bleue de Mongolie'. 136 km de long, 36 km de large, 267 mètres de profondeur : le Khövsgöl contient à lui seul 2 % des réserves mondiales d'eau douce. Il s'est formé par les mêmes forces tectoniques que le lac Baïkal, situé 195 km plus au nord - les deux lacs sont reliés par un réseau de rivières. La rive sud, depuis Khatgal, donne sur les collines boisées de pins qui entourent le lac et les premiers sommets à plus de 2000 mètres. Le lac gèle de novembre à juin.",
               "place_id": "",
               "visit_duration_min": 60
             },
@@ -1867,17 +1936,19 @@
               "activity_duration_min": 120,
               "practical_info": {
                 "distance": "variable",
-                "difficulty": "Facile"
+                "difficulté": "Facile"
               }
             }
-          ]
+          ],
+          "stay_at": "MN::khatgal",
+          "stay_nights": 1
         },
         {
           "day": 16,
           "slice": 1,
           "region_code": "Khövsgöl",
           "suggested_days": 1,
-          "rating": 3.8,
+          "rating": 6.8,
           "night": {
             "place_id": "MN::khatgal",
             "coords": [
@@ -1902,8 +1973,8 @@
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
-                "duration": "2-4h",
-                "difficulty": "Facile"
+                "durée": "2-4h",
+                "difficulté": "Facile"
               }
             },
             {
@@ -1911,25 +1982,27 @@
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "duration": "2-3h",
-                "difficulty": "Modéré"
+                "durée": "2-3h",
+                "difficulté": "Modéré"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 200,
-            "drive_min": 270,
+            "distance_km": 495,
+            "drive_min": 401,
             "transport_mode": "car",
-            "road_type": "dirt_road",
-            "method": "heuristic"
-          }
+            "road_type": "piste de terre",
+            "method": "osrm"
+          },
+          "stay_at": "MN::khatgal",
+          "stay_nights": 1
         },
         {
           "day": 17,
           "slice": 1,
           "region_code": "Orkhon",
           "suggested_days": 0.5,
-          "rating": 3.9,
+          "rating": 6.7,
           "night": {
             "place_id": "MN::erdenet",
             "coords": [
@@ -1943,7 +2016,7 @@
           },
           "visits": [
             {
-              "text": "Erdenet - la deuxième ville de Mongolie (environ 90 000 habitants) surgit du néant en 1973 : une expédition conjointe soviéto-mongole avait finalisé en 1972 les plans d'exploitation d'un immense gisement de cuivre découvert dans les années 1950. La mine est aujourd'hui la quatrième plus grande mine de cuivre au monde : 22 millions de tonnes de minerai en sont extraites chaque année, dont 126 700 tonnes de cuivre. Au milieu des années 1980, plus de la moitié des habitants étaient des Russes ; après 1990, la plupart sont repartis. On ressent encore leur influence dans l'architecture : immeubles soviétiques en béton, larges avenues. La ville est entourée de collines vertes et a une atmosphère fonctionnelle mais agréable, très différente du reste du circuit.",
+              "text": "Erdenet - la deuxième ville de Mongolie (environ 90 000 habitants) surgit du néant en 1973 : une expédition conjointe soviéto-mongole avait finalisé en 1972 les plans d'exploitation d'un immense gisement de cuivre découvert dans les années 1950. Chaque année, 22 millions de tonnes de minerai sont extraites de la mine, dont 126 700 tonnes de cuivre. Au milieu des années 1980, plus de la moitié des habitants étaient des Russes ; après 1990, la plupart sont repartis. On ressent encore leur influence dans l'architecture : immeubles soviétiques en béton, larges avenues. La ville est entourée de collines vertes et a une atmosphère fonctionnelle mais agréable, très différente du reste du circuit.",
               "place_id": "",
               "visit_duration_min": 45
             },
@@ -1966,12 +2039,14 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 80,
-            "drive_min": 120,
+            "distance_km": 119,
+            "drive_min": 130,
             "transport_mode": "car",
-            "road_type": "dirt_road",
-            "method": "heuristic"
-          }
+            "road_type": "piste de terre",
+            "method": "osrm"
+          },
+          "stay_at": "MN::erdenet",
+          "stay_nights": 1
         },
         {
           "day": 18,
@@ -2014,25 +2089,27 @@
               "activity_duration_min": 60,
               "practical_info": {
                 "distance": "~2 km",
-                "duration": "~45 min",
-                "difficulty": "Facile à modéré"
+                "durée": "~45 min",
+                "difficulté": "Facile à modéré"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 340,
-            "drive_min": 360,
+            "distance_km": 316,
+            "drive_min": 363,
             "transport_mode": "car",
-            "road_type": "dirt_road",
-            "method": "heuristic"
-          }
+            "road_type": "piste de terre",
+            "method": "osrm"
+          },
+          "stay_at": "MN::amarbayasgalant",
+          "stay_nights": 1
         },
         {
           "day": 19,
           "slice": 1,
           "region_code": "UB",
           "suggested_days": 2,
-          "rating": 7.4,
+          "rating": 7.9,
           "night": {
             "place_id": "MN::ulaanbaatar",
             "coords": [
@@ -2063,7 +2140,9 @@
               "place_id": "",
               "activity_duration_min": 90
             }
-          ]
+          ],
+          "stay_at": "MN::ulaanbaatar",
+          "stay_nights": 1
         }
       ],
       "segments": [
@@ -2157,15 +2236,16 @@
         ]
       },
       "seo": {
-        "h1_title": "Circuit Mongolie : Gobi, Orkhon et Lac Khövsgöl",
-        "intro_paragraph": "De la steppe désertique du Gobi aux rivages du lac Khövsgöl, ce circuit de 19 jours en 4x4 traverse la Mongolie du sud au nord sans prendre un seul avion. Vous marcherez sur la glace d'un canyon en plein désert à Yolyn Am, monterez sur les crêtes des dunes chantantes de 300 mètres, explorerez les ruines de Karakorum et vous arrêterez dans la vallée de l'Orkhon classée UNESCO - avant d'atteindre le lac Khövsgöl, dont l'eau transparente représente 2 % des réserves mondiales d'eau douce.",
-        "seo_hook": "19 jours en 4x4 à travers le Gobi, la steppe centrale et le grand lac du nord - sans vol intérieur, avec dunes géantes, monastères millénaires et familles nomades.",
+        "h1_title": "Itinéraire Mongolie 19 jours en 4x4 : Gobi et Khövsgöl",
+        "intro_paragraph": "De la steppe désertique du Gobi aux rivages du lac Khövsgöl, ce circuit de 19 jours en 4x4 traverse la Mongolie du sud au nord sans prendre un seul avion. Vous marcherez dans un canyon en plein désert à Yolyn Am, monterez sur les crêtes des dunes chantantes de 300 mètres, explorerez les ruines de Karakorum et vous arrêterez dans la vallée de l'Orkhon classée UNESCO - avant d'atteindre le lac Khövsgöl, dont l'eau transparente représente 2 % des réserves mondiales d'eau douce.",
+        "seo_hook": "Ce road trip en 4x4 remonte la Mongolie du Gobi au lac Khövsgöl sans vol intérieur : étapes jour par jour, dunes de Khongoryn Els et Karakorum.",
         "featured_list": [
-          "Bayanzag (Flaming Cliffs) : premier site au monde où furent découverts des oeufs de dinosaures, en 1923",
-          "Khongoryn Els : dunes chantantes jusqu'à 300 m de haut sur 180 km, les plus grandes de Mongolie",
-          "Lac Khövsgöl : 267 m de profondeur, 2 % des réserves d'eau douce mondiales, eaux potables directement",
-          "Amarbayasgalant Khiid : monastère de 1727-1736, l'un des seuls à avoir partiellement survécu aux purges soviétiques",
-          "Vallée de l'Orkhon : site UNESCO, berceau des grands empires nomades, chutes volcaniques à 20 m de haut"
+          "Khongoryn Els : ces dunes chantantes atteignent 300 m de haut",
+          "Bayanzag : des œufs de dinosaures y ont été découverts en 1923",
+          "Lac Khövsgöl : ce lac contient 2 % des réserves mondiales d'eau douce",
+          "Vallée de l'Orkhon : inscrite au patrimoine mondial UNESCO depuis 2004",
+          "Erdene Zuu : ce monastère de 1585 est bâti avec les pierres de Karakorum",
+          "Amarbayasgalant : ce monastère a en partie survécu aux purges soviétiques"
         ],
         "places_taglines": {
           "MN::ulaanbaatar": "Capitale mongole mêlant monastères bouddhistes du XIXe siècle et immeubles soviétiques.",
@@ -2206,9 +2286,9 @@
           "septembre"
         ],
         "highlights": [
-          "Bayanzag (Flaming Cliffs) : site paléontologique majeur où Roy Chapman Andrews découvrit les premiers oeufs de dinosaures en 1923",
+          "Bayanzag (Flaming Cliffs) : site paléontologique majeur où Roy Chapman Andrews découvrit des oeufs de dinosaures en 1923",
           "Khongoryn Els : plus grande zone de dunes de Mongolie, jusqu'à 300 m de haut, 180 km de long, avec leur oasis fluviale",
-          "Lac Khövsgöl : 2 % des réserves mondiales d'eau douce, 267 m de profondeur, eaux potables directement",
+          "Lac Khövsgöl : 2 % des réserves mondiales d'eau douce, 267 m de profondeur",
           "Amarbayasgalant Khiid : l'un des rares monastères à avoir partiellement survécu aux purges soviétiques de 1937, construit entre 1727 et 1736"
         ]
       }

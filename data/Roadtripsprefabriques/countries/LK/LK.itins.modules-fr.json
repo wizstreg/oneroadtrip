@@ -41,7 +41,7 @@
           "slice": 1,
           "region_code": "WP",
           "suggested_days": 1,
-          "rating": 7,
+          "rating": 7.3,
           "night": {
             "place_id": "LK::colombo",
             "coords": [
@@ -83,14 +83,16 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "LK::colombo",
+          "stay_nights": 1
         },
         {
           "day": 2,
           "slice": 1,
           "region_code": "WP",
           "suggested_days": 1,
-          "rating": 7,
+          "rating": 7.3,
           "night": {
             "place_id": "LK::colombo",
             "coords": [
@@ -134,19 +136,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 120,
-            "drive_min": 150,
+            "distance_km": 134,
+            "drive_min": 139,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "LK::colombo",
+          "stay_nights": 1
         },
         {
           "day": 3,
           "slice": 1,
           "region_code": "WP",
           "suggested_days": 0.2,
-          "rating": 3.9,
+          "rating": 7.2,
           "night": {
             "place_id": "LK::puttalam",
             "coords": [
@@ -167,12 +171,12 @@
               "visit_duration_min": 90
             },
             {
-              "text": "À Kalpitiya, le fort hollandais du XVIIe siècle est le plus ancien fort conservé du Sri Lanka. Son entrée en briques jaunes se cache derrière une grande statue de Bouddha en plein centre-ville. À l'intérieur, deux tunnels et deux puits témoignent de l'organisation militaire de l'époque. Aujourd'hui occupé par la marine, l'accès se fait sur présentation d'un passeport - venez de préférence le matin.",
+              "text": "À Kalpitiya, le fort hollandais du XVIIe siècle se trouve en plein centre-ville. Son entrée en briques jaunes se cache derrière une grande statue de Bouddha. À l'intérieur, deux tunnels et deux puits témoignent de l'organisation militaire de l'époque. Aujourd'hui occupé par la marine, l'accès se fait sur présentation d'un passeport - venez de préférence le matin. Comptez un aller-retour depuis Puttalam.",
               "place_id": "",
               "visit_duration_min": 60
             },
             {
-              "text": "Le village de Kalpitiya, posé à l'extrémité d'une péninsule entre océan Indien et lagon, concentre une vie de pêcheurs quasi inchangée depuis des décennies. Les bateaux colorés rentrent tôt le matin, les filets sèchent au soleil, et personne ne vous attend avec un menu touristique.",
+              "text": "Le village de Kalpitiya, posé à l'extrémité d'une péninsule entre océan Indien et lagon, concentre une vie de pêcheurs quasi inchangée depuis des décennies. Les bateaux colorés rentrent tôt le matin, les filets sèchent au soleil, et personne ne vous attend avec un menu touristique. Comptez un aller-retour depuis Puttalam.",
               "place_id": "",
               "visit_duration_min": 60
             }
@@ -183,27 +187,30 @@
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "duration": "~2h",
-                "booking": "À organiser la veille auprès d'un prestataire local"
+                "durée": "~2h",
+                "réservation": "À organiser la veille auprès d'un prestataire local"
               }
             },
             {
-              "text": "Entre novembre et avril, des centaines de dauphins spinners remontent régulièrement au large de Kalpitiya - c'est l'un des meilleurs spots d'observation de dauphins du Sri Lanka. Des sorties en bateau sont proposées par des prestataires locaux depuis la plage.",
+              "text": "Entre novembre et avril, des centaines de dauphins spinners remontent régulièrement au large de Kalpitiya - c'est l'un des meilleurs spots d'observation de dauphins du Sri Lanka. Des sorties en bateau sont proposées par des prestataires locaux depuis la plage. Comptez un aller-retour depuis Puttalam.",
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "duration": "~2h",
-                "best_period": "novembre à avril"
+                "durée": "~2h",
+                "meilleure période": "novembre à avril"
               }
             }
           ],
           "to_next_leg": {
             "distance_km": 95,
-            "drive_min": 81,
+            "drive_min": 150,
             "transport_mode": "car",
-            "road_type": "",
-            "method": "heuristic"
-          }
+            "road_type": "Route A12 vers l'est puis pistes du parc de Wilpattu.",
+            "method": "corrige-audit",
+            "justification": "Le point d'arrivée est à l'intérieur du parc, on rejoint l'entrée de Hunuwilagama par la route puis on progresse lentement sur des pistes non revêtues, ce qui explique une vitesse moyenne faible."
+          },
+          "stay_at": "LK::puttalam",
+          "stay_nights": 1
         },
         {
           "day": 4,
@@ -236,9 +243,9 @@
               "place_id": "",
               "activity_duration_min": 240,
               "practical_info": {
-                "duration": "4h minimum",
-                "difficulty": "Facile (en véhicule)",
-                "booking": "Réserver guide et jeep la veille"
+                "durée": "4h minimum",
+                "difficulté": "Facile (en véhicule)",
+                "réservation": "Réserver guide et jeep la veille"
               }
             },
             {
@@ -248,19 +255,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 65,
-            "drive_min": 60,
+            "distance_km": 117,
+            "drive_min": 200,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "LK::anuradhapura",
+          "stay_nights": 0
         },
         {
           "day": 5,
           "slice": 1,
           "region_code": "NCP",
           "suggested_days": 1,
-          "rating": 8.4,
+          "rating": 8.7,
           "night": {
             "place_id": "LK::anuradhapura",
             "coords": [
@@ -287,7 +296,7 @@
               "visit_duration_min": 60
             },
             {
-              "text": "Le dagoba Jetavanaramaya est une folie des grandeurs : 93 millions de briques, 122 mètres de haut à l'origine - le troisième plus grand bâtiment en brique du monde derrière les pyramides d'Égypte, construit au IIIe siècle par le roi Mahasena. Aujourd'hui il culmine à 70 mètres après des siècles d'érosion. Au pied, le musée Jetavana est le point d'achat des billets d'entrée du site.",
+              "text": "Le dagoba Jetavanaramaya est une folie des grandeurs : 93 millions de briques, 122 mètres de haut à l'origine, construit au IIIe siècle par le roi Mahasena. Aujourd'hui il culmine à 70 mètres après des siècles d'érosion. Au pied, le musée Jetavana est le point d'achat des billets d'entrée du site.",
               "place_id": "",
               "visit_duration_min": 60
             },
@@ -303,8 +312,8 @@
               "place_id": "",
               "activity_duration_min": 240,
               "practical_info": {
-                "duration": "journée complète",
-                "difficulty": "Facile"
+                "durée": "journée complète",
+                "difficulté": "Facile"
               }
             },
             {
@@ -314,19 +323,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 54,
-            "drive_min": 46,
+            "distance_km": 50,
+            "drive_min": 65,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "LK::anuradhapura",
+          "stay_nights": 2
         },
         {
           "day": 6,
           "slice": 1,
           "region_code": "NCP",
           "suggested_days": 0.3,
-          "rating": 4.6,
+          "rating": 6.8,
           "night": {
             "place_id": "LK::ritigala",
             "coords": [
@@ -358,25 +369,27 @@
               "activity_duration_min": 150,
               "practical_info": {
                 "distance": "~3 km aller-retour",
-                "duration": "2h30",
-                "difficulty": "Modérée"
+                "durée": "2h30",
+                "difficulté": "Modérée"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 54,
-            "drive_min": 46,
+            "distance_km": 57,
+            "drive_min": 73,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "LK::medirigiriya",
+          "stay_nights": 0
         },
         {
           "day": 7,
           "slice": 1,
           "region_code": "NCP",
           "suggested_days": 0.2,
-          "rating": 6.7,
+          "rating": 7,
           "night": {
             "place_id": "LK::medirigiriya",
             "coords": [
@@ -419,19 +432,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 135,
-            "drive_min": 115,
+            "distance_km": 99,
+            "drive_min": 119,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "LK::medirigiriya",
+          "stay_nights": 2
         },
         {
           "day": 8,
           "slice": 1,
           "region_code": "EP",
           "suggested_days": 1,
-          "rating": 4.3,
+          "rating": 5.7,
           "night": {
             "place_id": "LK::batticaloa",
             "coords": [
@@ -475,19 +490,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 95,
-            "drive_min": 81,
+            "distance_km": 114,
+            "drive_min": 130,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "LK::batticaloa",
+          "stay_nights": 1
         },
         {
           "day": 9,
           "slice": 1,
           "region_code": "EP",
           "suggested_days": 1.5,
-          "rating": 6,
+          "rating": 7,
           "night": {
             "place_id": "LK::arugam-bay",
             "coords": [
@@ -519,8 +536,8 @@
               "place_id": "",
               "activity_duration_min": 150,
               "practical_info": {
-                "best_period": "avril à octobre",
-                "difficulty": "Tous niveaux"
+                "meilleure période": "avril à octobre",
+                "difficulté": "Tous niveaux"
               }
             },
             {
@@ -528,25 +545,27 @@
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "duration": "~2h",
-                "booking": "À organiser la veille auprès d'un prestataire local"
+                "durée": "~2h",
+                "réservation": "À organiser la veille auprès d'un prestataire local"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 54,
-            "drive_min": 46,
+            "distance_km": 11,
+            "drive_min": 18,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "LK::arugam-bay",
+          "stay_nights": 1
         },
         {
           "day": 10,
           "slice": 1,
           "region_code": "EP",
           "suggested_days": 0.2,
-          "rating": 4.9,
+          "rating": 6.6,
           "night": {
             "place_id": "LK::panama",
             "coords": [
@@ -562,7 +581,7 @@
           },
           "visits": [
             {
-              "text": "La plage de Panama, à 9 km au sud d'Arugam Bay, s'atteint par une piste en terre à travers une forêt de pins. Elle se termine sur une crique de sable foncé, quasiment déserte, avec les vestiges d'un hôtel inachevé à moitié avalé par la végétation. Pas de boutique, pas de chaise longue. Juste le bruit des vagues et des palmiers. C'est exactement pour ça qu'on vient.",
+              "text": "La plage de Panama s'atteint par une piste en terre à travers une forêt de pins. Elle se termine sur une crique de sable foncé, quasiment déserte, avec les vestiges d'un hôtel inachevé à moitié avalé par la végétation. Pas de boutique, pas de chaise longue. Juste le bruit des vagues et des palmiers. C'est exactement pour ça qu'on vient.",
               "place_id": "",
               "visit_duration_min": 90
             },
@@ -572,7 +591,7 @@
               "visit_duration_min": 60
             },
             {
-              "text": "À quelques kilomètres de Panama, le monastère de Kudumbigala est perché sur des rochers au milieu de la jungle, avec une vue panoramique sur la forêt et le littoral. Des moines y vivent encore dans des grottes naturelles. Le site est rarement mentionné dans les guides - c'est un lieu de méditation actif, pas un site touristique.",
+              "text": "À quelques kilomètres de Panama, le monastère de Kudumbigala est perché sur des rochers au milieu de la jungle, avec une vue panoramique sur la forêt et le littoral. Des moines y vivent encore dans des grottes naturelles. Le site est rarement mentionné dans les guides - c'est un lieu de méditation actif, pas un site touristique. Comptez un aller-retour depuis Panama.",
               "place_id": "",
               "visit_duration_min": 75
             }
@@ -584,8 +603,8 @@
               "activity_duration_min": 120,
               "practical_info": {
                 "distance": "~5 km",
-                "duration": "~2h",
-                "difficulty": "Facile"
+                "durée": "~2h",
+                "difficulté": "Facile"
               }
             },
             {
@@ -595,19 +614,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 81,
-            "drive_min": 69,
+            "distance_km": 146,
+            "drive_min": 163,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "LK::tissamaharama",
+          "stay_nights": 0
         },
         {
           "day": 11,
           "slice": 1,
           "region_code": "SP",
           "suggested_days": 0.5,
-          "rating": 5.1,
+          "rating": 6.2,
           "night": {
             "place_id": "LK::kataragama",
             "coords": [
@@ -623,7 +644,7 @@
           },
           "visits": [
             {
-              "text": "Kataragama est l'un des rares lieux de culte au monde où bouddhistes, hindous, musulmans et Veddas - les peuples autochtones du Sri Lanka - vénèrent le même dieu sous des noms différents. Le sanctuaire principal, le Maha Devale, est dédié à Skanda (Murugan pour les hindous, Kataragama deviyo pour les bouddhistes). Aucune image du dieu n'est visible à l'intérieur - seulement un yantra, symbole sacré, caché derrière sept rideaux. Les prêtres, appelés Kapuralas, se couvrent la bouche d'un tissu blanc pendant les cérémonies pour ne pas souiller l'espace sacré de leur souffle.",
+              "text": "Le sanctuaire principal, le Maha Devale, est dédié à Skanda (Murugan pour les hindous, Kataragama deviyo pour les bouddhistes). Aucune image du dieu n'est visible à l'intérieur - seulement un yantra, symbole sacré, caché derrière sept rideaux. Les prêtres, appelés Kapuralas, se couvrent la bouche d'un tissu blanc pendant les cérémonies pour ne pas souiller l'espace sacré de leur souffle.",
               "place_id": "",
               "visit_duration_min": 75
             },
@@ -633,7 +654,7 @@
               "visit_duration_min": 45
             },
             {
-              "text": "La rivière Menik Ganga borde le complexe religieux. Les pèlerins s'y baignent rituellement avant d'entrer au temple pour se purifier. En juillet-août, lors du festival Esala, des marcheurs sur braises traversent un lit de charbons rougeoyants après avoir jeûné et prié plusieurs jours - un spectacle que seul Kataragama offre au Sri Lanka.",
+              "text": "La rivière Menik Ganga borde le complexe religieux. Les pèlerins s'y baignent rituellement avant d'entrer au temple pour se purifier. En juillet-août, lors du festival Esala, des marcheurs sur braises traversent un lit de charbons rougeoyants après avoir jeûné et prié plusieurs jours.",
               "place_id": "",
               "visit_duration_min": 45
             }
@@ -651,19 +672,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 69,
-            "drive_min": 59,
+            "distance_km": 18,
+            "drive_min": 19,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "LK::tissamaharama",
+          "stay_nights": 0
         },
         {
           "day": 12,
           "slice": 1,
           "region_code": "SP",
           "suggested_days": 1,
-          "rating": 5.9,
+          "rating": 6.3,
           "night": {
             "place_id": "LK::tissamaharama",
             "coords": [
@@ -700,9 +723,9 @@
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
-                "duration": "3h",
-                "booking": "Réserver la veille",
-                "best_period": "décembre à mars pour les flamants"
+                "durée": "3h",
+                "réservation": "Réserver la veille",
+                "meilleure période": "décembre à mars pour les flamants"
               }
             },
             {
@@ -712,19 +735,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 135,
-            "drive_min": 115,
+            "distance_km": 70,
+            "drive_min": 68,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "LK::tissamaharama",
+          "stay_nights": 3
         },
         {
           "day": 13,
           "slice": 1,
           "region_code": "SP",
           "suggested_days": 0.5,
-          "rating": 4.1,
+          "rating": 7,
           "night": {
             "place_id": "LK::rekawa",
             "coords": [
@@ -755,9 +780,9 @@
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
-                "duration": "Variable (2-4h)",
-                "best_period": "janvier à avril",
-                "booking": "À organiser sur place avec le Turtle Conservation Project"
+                "durée": "Variable (2-4h)",
+                "meilleure période": "janvier à avril",
+                "réservation": "À organiser sur place avec le Turtle Conservation Project"
               }
             },
             {
@@ -765,25 +790,27 @@
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "duration": "~1h30",
-                "booking": "À organiser auprès d'un prestataire local"
+                "durée": "~1h30",
+                "réservation": "À organiser auprès d'un prestataire local"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 108,
-            "drive_min": 92,
+            "distance_km": 43,
+            "drive_min": 50,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "LK::rekawa",
+          "stay_nights": 1
         },
         {
           "day": 14,
           "slice": 1,
           "region_code": "SP",
           "suggested_days": 0.2,
-          "rating": 5.6,
+          "rating": 6.4,
           "night": {
             "place_id": "LK::dondra",
             "coords": [
@@ -799,7 +826,7 @@
           },
           "visits": [
             {
-              "text": "Dondra Head, c'est le point le plus méridional du Sri Lanka - et du sous-continent indien. Le phare, construit en 1889, s'élève à 49 mètres en brique blanche. Il était l'un des plus importants de l'océan Indien à l'époque coloniale, guidant les navires entre Suez et Singapour. Depuis le cap, les deux océans - le golfe du Bengale à l'est et la mer d'Arabie à l'ouest - se rejoignent sous vos pieds.",
+              "text": "Dondra Head, c'est le point le plus méridional du Sri Lanka. Le phare, construit en 1889, s'élève à 49 mètres en brique blanche. Il était l'un des plus importants de l'océan Indien à l'époque coloniale, guidant les navires entre Suez et Singapour. Depuis le cap, les deux océans - le golfe du Bengale à l'est et la mer d'Arabie à l'ouest - se rejoignent sous vos pieds.",
               "place_id": "",
               "visit_duration_min": 60
             },
@@ -816,29 +843,31 @@
               "activity_duration_min": 120
             },
             {
-              "text": "Entre novembre et avril, des sorties en bateau depuis Mirissa (à 15 km) permettent d'observer des baleines bleues dans les eaux profondes au large de Dondra. La zone est réputée comme l'un des endroits du monde où la densité de baleines bleues est la plus forte en saison. Organisez la sortie la veille auprès de prestataires locaux.",
+              "text": "Entre novembre et avril, des sorties en bateau depuis Mirissa permettent d'observer des baleines bleues dans les eaux profondes au large de Dondra. La zone est réputée comme l'un des endroits du monde où la densité de baleines bleues est la plus forte en saison. Organisez la sortie la veille auprès de prestataires locaux. Comptez un aller-retour depuis Dondra.",
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
-                "duration": "~3h en mer",
-                "best_period": "novembre à avril"
+                "durée": "~3h en mer",
+                "meilleure période": "novembre à avril"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 69,
-            "drive_min": 59,
+            "distance_km": 32,
+            "drive_min": 40,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "LK::ahangama",
+          "stay_nights": 0
         },
         {
           "day": 15,
           "slice": 1,
           "region_code": "SP",
           "suggested_days": 0.5,
-          "rating": 7,
+          "rating": 5.9,
           "night": {
             "place_id": "LK::ahangama",
             "coords": [
@@ -877,19 +906,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 140,
-            "drive_min": 180,
+            "distance_km": 138,
+            "drive_min": 121,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "LK::ahangama",
+          "stay_nights": 2
         },
         {
           "day": 16,
           "slice": 1,
           "region_code": "WP",
           "suggested_days": 1,
-          "rating": 7,
+          "rating": 7.3,
           "night": {
             "place_id": "LK::colombo",
             "coords": [
@@ -926,7 +957,9 @@
               "place_id": "",
               "activity_duration_min": 75
             }
-          ]
+          ],
+          "stay_at": "LK::colombo",
+          "stay_nights": 1
         }
       ],
       "segments": [
@@ -1015,14 +1048,16 @@
         ]
       },
       "seo": {
-        "h1_title": "Sri Lanka Hors des Sentiers Battus",
+        "h1_title": "Itinéraire Sri Lanka insolite 16 jours : Wilpattu, Rekawa",
         "intro_paragraph": "De Colombo aux temples oubliés dans la jungle, des villus de Wilpattu aux plages désertes de la côte est - ce circuit de 16 jours suit un Sri Lanka que les circuits classiques ne montrent jamais. Monastère forestier de Ritigala redécouvert en 1872, vatadage de Medirigiriya caché dans les rizières, lagune aux poissons chanteurs de Batticaloa, puja nocturne à Kataragama et tortues sur la plage de Rekawa : chaque étape est une surprise.",
-        "seo_hook": "Temples engloutis par la jungle, léopards des villus de Wilpattu, surf sauvage à Arugam Bay, marche sur braises à Kataragama. Le vrai Sri Lanka.",
+        "seo_hook": "Ce road trip de 16 jours relie Colombo, les léopards de Wilpattu, le monastère oublié de Ritigala et les tortues de Rekawa, étape par étape.",
         "featured_list": [
-          "Wilpattu : le plus grand parc du Sri Lanka, 144 léopards recensés, presque vide",
-          "Ritigala : monastère de moines ascètes aux robes de chiffons, redécouvert en 1872",
-          "Batticaloa : fort colonial des trois puissances et mystérieux poissons chanteurs",
-          "Kataragama : sanctuaire multireligieux où bouddhistes et hindous vénèrent le même dieu"
+          "Wilpattu : 144 léopards recensés dans le plus grand parc national du Sri Lanka",
+          "Ritigala : monastère forestier du IXe siècle redécouvert en 1872, presque sans visiteurs",
+          "Medirigiriya : un des rares sanctuaires circulaires bouddhistes bien conservés",
+          "Batticaloa : lagune de 56 km où la légende place des poissons chanteurs",
+          "Rekawa : cinq des sept espèces mondiales de tortues marines viennent y pondre",
+          "Anuradhapura : le dagoba Ruwanwelisaya mesure 103 mètres de haut"
         ],
         "places_taglines": {
           "LK::colombo": "Capitale aux mille visages, de Pettah au modernisme tropical de Geoffrey Bawa.",
@@ -1086,9 +1121,9 @@
       "title": "Road Trip Sri Lanka : Triangle Culturel, Montagnes et Plages",
       "subtitle": "",
       "notes": "",
-      "climate": "Meilleure période : janvier à mars, sec sur toute l'île, 27-30°C en côte, 18-24°C en montagne (Ella, Haputale). Évitez mai-septembre : mousson du sud-ouest frappe Galle et Tangalle avec pluies intenses quotidiennes. Décembre et avril acceptables mais risque de précipitations.",
+      "climate": "Meilleure période : janvier à mars, 27-30°C en côte, 18-24°C en montagne (Ella, Haputale). Évitez mai-septembre : mousson du sud-ouest frappe Galle et Tangalle avec pluies intenses quotidiennes. Décembre et avril acceptables mais risque de précipitations.",
       "specialties": [],
-      "estimated_days_base": 14,
+      "estimated_days_base": 15,
       "pacing_rules": {
         "factors": {
           "slow": 1.25,
@@ -1108,7 +1143,7 @@
           "slice": 1,
           "region_code": "",
           "suggested_days": 1,
-          "rating": 7,
+          "rating": 7.3,
           "night": {
             "place_id": "LK::colombo",
             "coords": [
@@ -1131,14 +1166,29 @@
             ]
           },
           "visits": [],
-          "activities": []
+          "activities": [
+            {
+              "text": "Colombo n’est ici qu’un point d’arrivée : le circuit part directement de l’aéroport international Bandaranaike vers Anuradhapura. Si vous avez du temps à l’arrivée ou en fin de voyage, profitez-en pour visiter la ville.",
+              "place_id": "",
+              "activity_duration_min": 20
+            }
+          ],
+          "to_next_leg": {
+            "distance_km": 208,
+            "drive_min": 221,
+            "transport_mode": "car",
+            "road_type": "",
+            "method": "osrm"
+          },
+          "stay_at": "LK::colombo",
+          "stay_nights": 1
         },
         {
           "day": 2,
           "slice": 1,
           "region_code": "",
           "suggested_days": 1,
-          "rating": 8.4,
+          "rating": 8.7,
           "night": {
             "place_id": "LK::anuradhapura",
             "coords": [
@@ -1166,14 +1216,16 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "LK::anuradhapura",
+          "stay_nights": 1
         },
         {
           "day": 3,
           "slice": 1,
           "region_code": "",
           "suggested_days": 1,
-          "rating": 8.4,
+          "rating": 8.7,
           "night": {
             "place_id": "LK::anuradhapura",
             "coords": [
@@ -1218,19 +1270,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 75,
-            "drive_min": 100,
+            "distance_km": 68,
+            "drive_min": 89,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "LK::anuradhapura",
+          "stay_nights": 1
         },
         {
           "day": 4,
           "slice": 1,
           "region_code": "",
           "suggested_days": 0.3,
-          "rating": 9.4,
+          "rating": 9.7,
           "night": {
             "place_id": "LK::sigiriya",
             "coords": [
@@ -1248,7 +1302,7 @@
           },
           "visits": [
             {
-              "text": "En route vers Sigiriya, arrêtez-vous au temple d'or de Dambulla, un ensemble de cinq grottes creusées dans la roche et ornées de plus de 150 statues de Bouddha et de fresques murales extraordinaires datant du Ier siècle avant J.-C. Ce site UNESCO vous transporte dans un monde de spiritualité et d'art bouddhique d'une beauté saisissante.",
+              "text": "En route vers Sigiriya, arrêtez-vous au temple d'or de Dambulla, un ensemble de cinq grottes creusées dans la roche et ornées de plus de 150 statues de Bouddha et de fresques murales extraordinaires datant du Ier siècle avant J.-C. Ce site UNESCO vous transporte dans un monde de spiritualité et d'art bouddhique d'une beauté saisissante. Pour une visite depuis Sigiriya, prévoyez un aller-retour par la route.",
               "place_id": "",
               "visit_duration_min": 75
             },
@@ -1264,14 +1318,16 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "LK::sigiriya",
+          "stay_nights": 1
         },
         {
           "day": 5,
           "slice": 1,
           "region_code": "",
           "suggested_days": 0.3,
-          "rating": 9.4,
+          "rating": 9.7,
           "night": {
             "place_id": "LK::sigiriya",
             "coords": [
@@ -1294,32 +1350,34 @@
               "visit_duration_min": 75
             },
             {
-              "text": "Explorez l'ancienne cité royale de Polonnaruwa, seconde capitale médiévale du Sri Lanka, où d'impressionnantes ruines témoignent de la splendeur du royaume cinghalais aux XIe et XIIe siècles. Le Gal Vihara, avec ses quatre bouddhas monumentaux sculptés dans le granit, constitue un chef-d'oeuvre de l'art bouddhique mondial.",
+              "text": "Explorez l'ancienne cité royale de Polonnaruwa, seconde capitale médiévale du Sri Lanka, où d'impressionnantes ruines témoignent de la splendeur du royaume cinghalais aux XIe et XIIe siècles. Le Gal Vihara, avec ses quatre bouddhas monumentaux sculptés dans le granit, constitue un chef-d'oeuvre de l'art bouddhique mondial. Comptez un aller-retour par la route dans la journée depuis Sigiriya.",
               "place_id": "",
               "visit_duration_min": 75
             }
           ],
           "activities": [
             {
-              "text": "Partez en safari au parc national de Minneriya en fin d'après-midi pour observer le célèbre « Gathering », le plus grand rassemblement d'éléphants d'Asie. De juin à septembre, jusqu'à 300 pachydermes se réunissent autour du réservoir ancestral, offrant un spectacle naturel inoubliable.",
+              "text": "Partez en safari au parc national de Minneriya en fin d'après-midi pour observer le célèbre « Gathering », le plus grand rassemblement d'éléphants d'Asie. De juin à septembre, jusqu'à 300 pachydermes se réunissent autour du réservoir ancestral, offrant un spectacle naturel inoubliable. Prévoyez un aller-retour par la route depuis Sigiriya, en plus du safari.",
               "place_id": "",
               "activity_duration_min": 60
             }
           ],
           "to_next_leg": {
             "distance_km": 90,
-            "drive_min": 150,
+            "drive_min": 108,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "LK::sigiriya",
+          "stay_nights": 1
         },
         {
           "day": 6,
           "slice": 1,
           "region_code": "",
           "suggested_days": 1,
-          "rating": 9.7,
+          "rating": 10,
           "night": {
             "place_id": "LK::kandy",
             "coords": [
@@ -1351,14 +1409,16 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "LK::kandy",
+          "stay_nights": 1
         },
         {
           "day": 7,
           "slice": 1,
           "region_code": "",
           "suggested_days": 1,
-          "rating": 9.7,
+          "rating": 10,
           "night": {
             "place_id": "LK::kandy",
             "coords": [
@@ -1392,19 +1452,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 95,
-            "drive_min": 180,
+            "distance_km": 119,
+            "drive_min": 148,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "LK::kandy",
+          "stay_nights": 1
         },
         {
           "day": 8,
           "slice": 1,
           "region_code": "",
           "suggested_days": 1,
-          "rating": 6.6,
+          "rating": 8.9,
           "night": {
             "place_id": "LK::haputale",
             "coords": [
@@ -1443,19 +1505,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 30,
-            "drive_min": 60,
+            "distance_km": 23,
+            "drive_min": 28,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "LK::haputale",
+          "stay_nights": 1
         },
         {
           "day": 9,
           "slice": 1,
           "region_code": "",
           "suggested_days": 1.5,
-          "rating": 7.5,
+          "rating": 8.2,
           "night": {
             "place_id": "LK::ella",
             "coords": [
@@ -1494,14 +1558,16 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "LK::ella",
+          "stay_nights": 1
         },
         {
           "day": 10,
           "slice": 1,
           "region_code": "",
           "suggested_days": 1.5,
-          "rating": 7.5,
+          "rating": 8.2,
           "night": {
             "place_id": "LK::ella",
             "coords": [
@@ -1531,7 +1597,7 @@
           ],
           "activities": [
             {
-              "text": "Baignez-vous dans les bassins naturels des Diyaluma Falls ou des Ravana Falls, rafraîchissement bienvenu après les randonnées dans les collines verdoyantes du pays du thé.",
+              "text": "Baignez-vous dans les bassins naturels des Diyaluma Falls ou des Ravana Falls, rafraîchissement bienvenu après les randonnées dans les collines verdoyantes du pays du thé. Pour les Diyaluma Falls, comptez un aller-retour par la route dans la journée depuis Ella, puis une marche pour rejoindre les bassins.",
               "place_id": "",
               "activity_duration_min": 60
             },
@@ -1542,19 +1608,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 170,
-            "drive_min": 240,
+            "distance_km": 139,
+            "drive_min": 147,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "LK::ella",
+          "stay_nights": 1
         },
         {
           "day": 11,
           "slice": 1,
           "region_code": "",
           "suggested_days": 2,
-          "rating": 5.5,
+          "rating": 7.2,
           "night": {
             "place_id": "LK::tangalle",
             "coords": [
@@ -1571,14 +1639,14 @@
           },
           "visits": [
             {
-              "text": "Route vers la côte sud avec safari au parc national de Yala, le plus célèbre du Sri Lanka et l'un des meilleurs endroits au monde pour observer les léopards. Ce sanctuaire de 979 km² abrite la plus forte densité de léopards au monde, ainsi qu'éléphants, crocodiles, ours paresseux et une avifaune exceptionnelle.",
+              "text": "Route vers la côte sud avec safari au parc national de Yala, le plus célèbre du Sri Lanka et l'un des meilleurs endroits au monde pour observer les léopards. Ce sanctuaire de 979 km² abrite la plus forte densité de léopards au monde, ainsi qu'éléphants, crocodiles, ours paresseux et une avifaune exceptionnelle. Pour une visite depuis Tangalle, prévoyez un aller-retour par la route, en plus du safari.",
               "place_id": "",
               "visit_duration_min": 75
             }
           ],
           "activities": [
             {
-              "text": "Safari en 4x4 dans le parc de Yala à la recherche du léopard du Sri Lanka, sous-espèce endémique de l'île. Les guides expérimentés vous conduisent à travers savanes, lagunes et forêts sèches où se cachent ces félins majestueux et de nombreuses autres espèces sauvages.",
+              "text": "Safari en 4x4 dans le parc de Yala à la recherche du léopard du Sri Lanka, sous-espèce endémique de l'île. Les guides expérimentés vous conduisent à travers savanes, lagunes et forêts sèches où se cachent ces félins majestueux et de nombreuses autres espèces sauvages. Depuis Tangalle, prévoyez un aller-retour par la route pour rejoindre le parc, distinct du safari en 4x4.",
               "place_id": "",
               "activity_duration_min": 60
             },
@@ -1587,14 +1655,16 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "LK::tangalle",
+          "stay_nights": 1
         },
         {
           "day": 12,
           "slice": 1,
           "region_code": "",
           "suggested_days": 2,
-          "rating": 5.5,
+          "rating": 7.2,
           "night": {
             "place_id": "LK::tangalle",
             "coords": [
@@ -1618,7 +1688,7 @@
           ],
           "activities": [
             {
-              "text": "Excursion en tuk-tuk à la découverte des plages secrètes de la région : Hiriketiya Bay pour le surf, Silent Beach pour la tranquillité absolue, et Rekawa Beach célèbre pour l'observation nocturne des tortues marines venues pondre sur le sable.",
+              "text": "Excursion en tuk-tuk à la découverte des plages secrètes de la région : Hiriketiya Bay pour le surf, Silent Beach pour la tranquillité absolue, et Rekawa Beach célèbre pour l'observation nocturne des tortues marines venues pondre sur le sable. Pour Hiriketiya Bay, prévoyez un aller-retour par la route depuis Tangalle.",
               "place_id": "",
               "activity_duration_min": 60
             },
@@ -1629,19 +1699,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 75,
-            "drive_min": 90,
+            "distance_km": 74,
+            "drive_min": 64,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "LK::tangalle",
+          "stay_nights": 1
         },
         {
           "day": 13,
           "slice": 1,
           "region_code": "",
           "suggested_days": 0.5,
-          "rating": 8.8,
+          "rating": 8.7,
           "night": {
             "place_id": "LK::galle",
             "coords": [
@@ -1680,14 +1752,16 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "LK::galle",
+          "stay_nights": 1
         },
         {
           "day": 14,
           "slice": 1,
           "region_code": "",
           "suggested_days": 0.5,
-          "rating": 8.8,
+          "rating": 8.7,
           "night": {
             "place_id": "LK::galle",
             "coords": [
@@ -1712,30 +1786,32 @@
           ],
           "activities": [
             {
-              "text": "Explorez les plages voisines de Jungle Beach, crique secrète accessible uniquement à pied, ou Mirissa pour observer les dauphins et les baleines bleues lors d'une excursion en mer (en saison de décembre à avril).",
+              "text": "Explorez les plages voisines de Jungle Beach, crique secrète accessible uniquement à pied, ou Mirissa pour observer les dauphins et les baleines bleues lors d'une excursion en mer (en saison de décembre à avril). Pour Mirissa, prévoyez un aller-retour par la route depuis Galle, en plus de la sortie en mer.",
               "place_id": "",
               "activity_duration_min": 60
             },
             {
-              "text": "Pratiquez le surf sur les vagues d'Unawatuna ou de Weligama, spots réputés pour les débutants comme pour les surfeurs confirmés, avec de nombreuses écoles proposant des cours et la location de planches.",
+              "text": "Pratiquez le surf sur les vagues d'Unawatuna ou de Weligama, spots réputés pour les débutants comme pour les surfeurs confirmés, avec de nombreuses écoles proposant des cours et la location de planches. Pour Weligama, prévoyez un aller-retour par la route depuis Galle.",
               "place_id": "",
               "activity_duration_min": 60
             }
           ],
           "to_next_leg": {
-            "distance_km": 150,
-            "drive_min": 180,
+            "distance_km": 156,
+            "drive_min": 126,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "LK::galle",
+          "stay_nights": 1
         },
         {
           "day": 15,
           "slice": 1,
           "region_code": "",
           "suggested_days": 0.5,
-          "rating": 5,
+          "rating": 5.8,
           "night": {
             "place_id": "LK::negombo",
             "coords": [
@@ -1780,14 +1856,16 @@
             "transport_mode": "car",
             "road_type": "",
             "method": "heuristic"
-          }
+          },
+          "stay_at": "LK::negombo",
+          "stay_nights": 1
         },
         {
           "day": 16,
           "slice": 1,
           "region_code": "",
           "suggested_days": 0.5,
-          "rating": 5,
+          "rating": 5.8,
           "night": {
             "place_id": "LK::negombo",
             "coords": [
@@ -1815,7 +1893,9 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "LK::negombo",
+          "stay_nights": 0
         }
       ],
       "segments": [
@@ -1883,7 +1963,9 @@
         }
       ],
       "regions": [],
-      "nearby_itins": [],
+      "nearby_itins": [
+        "LK::nord::jaffna-mannar-trincomalee-pasikudah-8j"
+      ],
       "merge_suggestions": [],
       "meta": {
         "themes": [
@@ -1894,14 +1976,1955 @@
         "audience": []
       },
       "seo": {
-        "h1_title": "Road Trip Sri Lanka : Triangle Culturel, Montagnes et Plages",
+        "h1_title": "Itinéraire Sri Lanka 15 jours : Sigiriya, Ella, Galle",
         "intro_paragraph": "Ce road trip au Sri Lanka combine le triangle culturel avec ses sites archéologiques classés UNESCO, les plantations de thé des montagnes centrales et les plages paradisiaques de la côte sud. Un voyage complet et équilibré.",
-        "seo_hook": "Triangle culturel UNESCO, plantations de thé et plages paradisiaques : découvrez tous les trésors du Sri Lanka en un seul voyage complet.",
-        "featured_list": [],
+        "seo_hook": "Ce circuit de 15 jours part de l'aéroport vers Anuradhapura, puis rejoint Negombo par Sigiriya, les plantations de thé, Yala et les plages du sud.",
+        "featured_list": [
+          "Anuradhapura : le Sri Maha Bodhi est l'arbre sacré le plus ancien documenté au monde",
+          "Dambulla : cinq grottes creusées dans la roche abritent plus de 150 statues de Bouddha",
+          "Sigiriya : 1200 marches mènent au sommet de la forteresse du roi Kashyapa",
+          "Kandy : le temple de la Dent abrite la relique de la dent de Bouddha",
+          "Ella : le Nine Arch Bridge est bâti en briques et pierres, sans armature métallique",
+          "Yala : ce parc concentre la plus forte densité de léopards au monde"
+        ],
         "places_taglines": {}
       },
       "seo_keywords": [],
       "practical_context": null
+    },
+    {
+      "itin_id": "LK::nord::jaffna-mannar-trincomalee-pasikudah-8j",
+      "id": "LK::nord::jaffna-mannar-trincomalee-pasikudah-8j",
+      "language": "fr",
+      "created_at": "2026-11-15T12:00:00Z",
+      "source_url": "https://www.diplomatie.gouv.fr/files/files/pdf/cav/Sri%20Lanka%20-%20Minist%C3%A8re%20de%20l%27Europe%20et%20des%20Affaires%20%C3%A9trang%C3%A8res.pdf, https://en.wikipedia.org/wiki/Jaffna_Fort, https://en.wikipedia.org/wiki/Nallur_Kandaswamy_Kovil, https://en.wikipedia.org/wiki/Jaffna_Public_Library, https://en.wikivoyage.org/wiki/Jaffna, https://www.newsfirst.lk/2026/05/11/yal-devi-resumes-services-to-jaffna-today, https://en.wikipedia.org/wiki/Jaffna_International_Airport, https://en.wikipedia.org/wiki/Delft_Island, https://www.sundaytimes.lk/260816/news/adrift-on-delft-ferry-and-water-woes-stall-homegrown-tourism-652508.html, https://thecommonwanderer.com/blog/guide-to-delft-island-jaffna, https://en.wikipedia.org/wiki/Nainativu, https://ceylonexpeditions.com/nagapooshani-amman-temple-nainativu-sri-lanka, https://en.wikipedia.org/wiki/Nagadeepa_Purana_Vihara, https://en.wikipedia.org/wiki/Casuarina_Beach, https://en.wikipedia.org/wiki/Point_Pedro, https://en.wikipedia.org/wiki/List_of_lighthouses_in_Sri_Lanka, https://www.experiencetravelgroup.com/destinations/sri-lanka/experiences/jaffna-peninsula-day-tour, https://en.wikipedia.org/wiki/Keerimalai_Springs, https://en.wikipedia.org/wiki/Sangupiddy_Bridge, https://en.wikipedia.org/wiki/Ketheeswaram_temple, https://en.wikipedia.org/wiki/Mannar,_Sri_Lanka, https://en.wikipedia.org/wiki/Mannar_Fort, https://amazinglanka.com/wp/baobab-tree-at-mannar/, https://mihipedia.lk/a-fort-a-temple-and-a-church-spending-the-day-in-the-gulf-of-mannar/, https://en.wikipedia.org/wiki/Vankalai_Sanctuary, https://www.geonames.org/search.html?q=mannar&country=LK, https://www.geonames.org/search.html?q=delft&country=LK, https://en.wikipedia.org/wiki/Shrine_of_Our_Lady_of_Madhu, https://en.wikipedia.org/wiki/Madhu,_Sri_Lanka, https://en.wikipedia.org/wiki/Kanniya_Hot_Springs, https://en.wikipedia.org/wiki/Nilaveli, https://en.wikipedia.org/wiki/Pigeon_Island_National_Park, https://www.hidmc.com/fr/blog-posts/snorkeling-diving-in-pigeon-island-national-park, https://en.wikipedia.org/wiki/Fort_Fredrick, https://en.wikipedia.org/wiki/Koneswaram_Temple, https://en.wikipedia.org/wiki/Pasikudah, https://www.climatestotravel.com/climate/sri-lanka",
+      "imported_at": "2026-11-15T13:31:53.351Z",
+      "dept_code": "LK-4",
+      "dept_name": "Province du Nord",
+      "title": "Nord du Sri Lanka en 8 jours : Jaffna, Mannar et Trincomalee",
+      "subtitle": "En 8 jours, reliez les temples et les îles de Jaffna aux baobabs de Mannar et aux plages de Trincomalee.",
+      "notes": "Le bac de Delft embarque d'abord les habitants, et les visiteurs seulement s'il reste de la place : gardez une journée de marge à Jaffna. Des zones non déminées subsistent dans le Nord et l'Est : restez sur les routes et les chemins fréquentés, et respectez les panneaux.",
+      "climate": "Meilleure période : d'avril à septembre, quand le Nord et la côte orientale sont secs et que la mer y est souvent calme, surtout de juin à août. Il fait chaud : environ 34 °C l'après-midi à Jaffna en avril, et jusqu'à 35 °C à Trincomalee de mai à septembre. Évitez octobre à décembre, quand la mousson du nord-est apporte l'essentiel des pluies et que les cyclones sont les plus fréquents.",
+      "specialties": [
+        "Temples hindous et bouddhistes",
+        "Forts portugais et hollandais",
+        "Îles et bacs",
+        "Récifs et plages"
+      ],
+      "estimated_days_base": 8,
+      "pacing_rules": {
+        "factors": {
+          "slow": 1.25,
+          "standard": 1,
+          "fast": 0.75
+        },
+        "day_budgets_min": {
+          "soft": 300,
+          "standard": 420,
+          "fast": 540
+        },
+        "merge_threshold": 0.85
+      },
+      "days_plan": [
+        {
+          "day": 1,
+          "slice": 1,
+          "region_code": "LK-4",
+          "suggested_days": 1,
+          "rating": 8.2,
+          "night": {
+            "place_id": "LK::jaffna",
+            "coords": [
+              9.6621,
+              80.0118
+            ],
+            "map_keywords": [
+              "Jaffna Fort",
+              "Jaffna Public Library",
+              "Nallur Kandaswamy Kovil Jaffna"
+            ]
+          },
+          "visits": [
+            {
+              "text": "Abîmé par la guerre civile, le fort de Jaffna se visite pourtant, en partie restauré avec l'aide des Pays-Bas. Les Portugais l'ont élevé en 1618 avec des blocs de granit. Les Hollandais l'ont pris en 1658, puis agrandi. De 1985 à 1995, la guérilla des Tigres tamouls l'a occupé. L'armée sri-lankaise l'a repris après un siège de 50 jours. Montez sur les remparts en fin d'après-midi, quand la chaleur retombe. Une garnison y stationne encore : suivez les panneaux, certaines zones sont réservées aux militaires.",
+              "place_id": "",
+              "visit_duration_min": 90
+            },
+            {
+              "text": "En 1981, une foule a volontairement incendié la bibliothèque publique de Jaffna. Ouverte en 1933, elle réunissait au début des années 1980 plus de 97 000 livres et manuscrits. La rénovation du bâtiment s'est achevée en 2001. Les ouvrages anciens, eux, n'ont jamais pu être remplacés. C'est une bibliothèque en activité : entrez en silence et demandez la permission avant de photographier les salles.",
+              "place_id": "",
+              "visit_duration_min": 45
+            },
+            {
+              "text": "Pieds nus, dans l'odeur de l'encens, on franchit la porte du Nallur Kandaswamy Kovil, le grand temple hindou de Jaffna. Il est dédié à Murugan, divinité très vénérée des Tamouls. Dans le sanctuaire, le dieu est représenté par une lance sacrée, le vel. Le temple actuel date de 1734. Les Portugais avaient rasé le précédent en 1624, à l'endroit où se trouve aujourd'hui l'église Saint-Jacques de Nallur. Sa fête annuelle dure vingt-cinq jours. Venez en tenue couvrante et demandez à l'entrée l'heure de la prochaine puja, la cérémonie d'offrandes.",
+              "place_id": "",
+              "visit_duration_min": 90
+            }
+          ],
+          "activities": [
+            {
+              "text": "Notre conseil pour le dîner : goûtez le kool, le plat le plus connu de Jaffna. Cette soupe épaisse aux produits de la mer est très épicée. Pour l'accompagner, la région produit du toddy, un vin de palme tiré ici du palmier palmyre, un grand palmier aux feuilles en éventail. Ce toddy est plus doux que celui du cocotier, mais il contient de l'alcool. Si vous supportez mal le piment, demandez au restaurant une version moins relevée.",
+              "place_id": "",
+              "activity_duration_min": 60
+            },
+            {
+              "text": "Vous arriverez à Jaffna par le train ou par l'avion. Le Yal Devi, train express parti de la gare de Colombo Fort, dessert de nouveau Jaffna et Kankesanthurai depuis le 11 mai 2026. Quatre compartiments de première classe y sont climatisés. L'aéroport international de Jaffna se trouve à Palaly, à 13 km au nord de la ville. La compagnie IndiGo y assure des vols depuis Chennai et Tiruchirappalli, dans le sud de l'Inde. Réservez le train à l'avance sur le site des chemins de fer sri-lankais, et vérifiez les vols du moment.",
+              "place_id": "",
+              "activity_duration_min": 30
+            }
+          ],
+          "to_next_leg": {
+            "distance_km": 45,
+            "drive_min": 230,
+            "transport_mode": "ferry",
+            "road_type": "Route par les chaussées des îles jusqu'à Kurikadduwan, puis bac d'environ 1 h jusqu'à Delft",
+            "method": "corrige-audit",
+            "multimodal": true,
+            "justification": "Deux segments : environ 35 km de route de Jaffna à la jetée de Kurikadduwan par les chaussées des îles (50 minutes), puis le bac vers Delft (environ 10 km, 1 heure) ; l'attente, souvent longue car les habitants passent en priorité, est ajoutée par le programme."
+          },
+          "stay_at": "LK::jaffna",
+          "stay_nights": 4
+        },
+        {
+          "day": 2,
+          "slice": 1,
+          "region_code": "LK-4",
+          "suggested_days": 0.5,
+          "rating": 7.5,
+          "night": {
+            "place_id": "LK::delft",
+            "coords": [
+              9.5103,
+              79.6875
+            ],
+            "map_keywords": [
+              "Delft Island Jaffna",
+              "Delft Baobab Tree",
+              "Delft Dutch Fort"
+            ]
+          },
+          "visits": [
+            {
+              "text": "Des chevaux à demi sauvages broutent sur l'île plate de Delft. Ils descendent des montures amenées par les Portugais, puis par les Hollandais et les Britanniques. En 2013, on en comptait environ un millier. Ces chevaux ne sont pas apprivoisés. Observez-les à distance et ne leur donnez pas à manger.",
+              "place_id": "",
+              "visit_duration_min": 60
+            },
+            {
+              "text": "À notre avis, le baobab de Delft est la surprise de l'île. Cette espèce d'arbre vient d'Afrique de l'Est, à des milliers de kilomètres. Des marins arabes l'auraient apportée jusqu'ici. Admirez-le sans monter dessus : comme celui de Mannar, il fait partie des rares baobabs du Sri Lanka.",
+              "place_id": "",
+              "visit_duration_min": 25
+            },
+            {
+              "text": "Avant les Hollandais, les Portugais auraient déjà fortifié l'île de Delft. Sur la côte ouest, on voit aujourd'hui les ruines d'un fort de l'époque hollandaise. Il n'en reste que des pans de murs, à l'ombre des palmiers. L'entrée est libre : profitez de cette halte à l'ombre entre deux arrêts en plein soleil.",
+              "place_id": "",
+              "visit_duration_min": 30
+            },
+            {
+              "text": "Le pigeonnier colonial de Delft se trouve dans le jardin de l'ancien hôpital hollandais. Cette construction abritait des pigeons voyageurs, utilisés pour porter des messages. Dans la partie de l'hôpital appelée The Courts, un emblème britannique orne encore un mur. Plus loin, les anciennes écuries hollandaises tiennent sur 64 piliers encore visibles. Demandez à votre chauffeur de les inclure : ces arrêts font partie du tour classique de l'île.",
+              "place_id": "",
+              "visit_duration_min": 40
+            },
+            {
+              "text": "« L'empreinte d'Hanuman » : c'est le nom que les habitants donnent à un pied géant marqué dans la roche de l'île de Delft. Hanuman est le dieu-singe des récits hindous. D'autres rattachent cette empreinte à Adam ou à Shiva. Autre curiosité de l'île : le Growing Rock, ou rocher qui pousse. On l'appelle ainsi parce qu'on observe qu'il grossit peu à peu. Ces deux arrêts sont rapides : gardez du temps pour le bateau de l'après-midi, souvent vers 14 h 30.",
+              "place_id": "",
+              "visit_duration_min": 30
+            },
+            {
+              "text": "Aucun mortier, et pourtant les murets de corail de Delft tiennent depuis plus de deux siècles. Ils datent du début du XIXe siècle, quand l'officier britannique Nolan administrait l'île, de 1811 à 1824. Ces murs bas sont faits de blocs de corail empilés à sec. Ils dessinent encore le paysage de l'île. Regardez les blocs de près : la texture du corail se voit à l'œil nu.",
+              "place_id": "",
+              "visit_duration_min": 25
+            }
+          ],
+          "activities": [
+            {
+              "text": "Si vous voulez être sûr de monter à bord, arrivez tôt à la jetée de Kurikadduwan. Le bac pour l'île de Delft part le matin et la traversée dure environ une heure. En août 2026, le Sunday Times sri-lankais rapportait que les habitants embarquent en priorité. Les visiteurs ne montent que s'il reste de la place. La location d'un bateau privé coûte environ 40 000 roupies. Sur l'île, un tuk-tuk, triporteur à moteur qui sert de taxi, fait le tour des sites en quatre à cinq heures. Emportez deux litres d'eau et votre repas.",
+              "place_id": "",
+              "activity_duration_min": 20
+            }
+          ],
+          "to_next_leg": {
+            "distance_km": 80,
+            "drive_min": 195,
+            "transport_mode": "ferry",
+            "road_type": "Bac vers Kurikadduwan, nuit à Jaffna, bac de 15 min",
+            "method": "direct"
+          },
+          "stay_at": "LK::jaffna",
+          "stay_nights": 0
+        },
+        {
+          "day": 3,
+          "slice": 1,
+          "region_code": "LK-4",
+          "suggested_days": 0.3,
+          "rating": 7.5,
+          "night": {
+            "place_id": "LK::nainativu",
+            "coords": [
+              9.6128,
+              79.774
+            ],
+            "map_keywords": [
+              "Nagapooshani Amman Kovil Nainativu",
+              "Nagadeepa Purana Viharaya Nainativu"
+            ]
+          },
+          "visits": [
+            {
+              "text": "Quatre gopurams, ces tours d'entrée sculptées des temples tamouls, encadrent le Nagapooshani Amman Kovil de Nainativu. La plus haute atteint 108 pieds, soit environ 33 m. Les Portugais avaient détruit le premier sanctuaire vers 1620. L'ensemble actuel a été bâti entre 1720 et 1790. Le temple ouvre de 6 h 30 à 12 h 30, puis de 16 h 30 à 19 h 30. Couvrez épaules et genoux. Les hommes doivent retirer leur chemise et entrer torse nu.",
+              "place_id": "",
+              "visit_duration_min": 75
+            },
+            {
+              "text": "Pour les bouddhistes sri-lankais, le Nagadeepa Purana Viharaya rappelle une histoire de réconciliation. D'après les chroniques anciennes, le Bouddha serait venu ici cinq ans après son Éveil. Il aurait apaisé la querelle de deux rois nagas, Chulodara et Mahodara, qui se disputaient un trône serti de pierres précieuses. Dans ces récits, les nagas sont des êtres liés aux serpents. Le temple a souffert des violences entre communautés, puis de la guerre civile. Visitez-le en premier : le bateau s'arrête d'abord à son quai.",
+              "place_id": "",
+              "visit_duration_min": 45
+            }
+          ],
+          "activities": [
+            {
+              "text": "Vous rejoindrez Nainativu en petit bateau depuis la jetée de Kurikadduwan, en 15 minutes environ. Le bateau fait d'abord escale au quai du temple bouddhiste de Nagadeepa, puis à celui du temple hindou. Le billet coûte environ 50 roupies l'aller. Gardez de la monnaie sur vous, et demandez dès l'arrivée l'heure des derniers bateaux vers Kurikadduwan.",
+              "place_id": "",
+              "activity_duration_min": 15
+            }
+          ],
+          "to_next_leg": {
+            "distance_km": 55,
+            "drive_min": 95,
+            "transport_mode": "car",
+            "road_type": "Bac de 15 à 20 min jusqu'à Kurikadduwan, puis route par Jaffna jusqu'à Karainagar",
+            "method": "corrige-audit",
+            "multimodal": true,
+            "justification": "Deux segments : le bac de Nainativu à Kurikadduwan (environ 3 km, 20 minutes), puis environ 52 km de route par Jaffna (75 minutes) ; la voiture est le mode principal, car le forfait d'attente de deux heures d'un ferry ne correspond pas à ce bac court."
+          },
+          "stay_at": "LK::jaffna",
+          "stay_nights": 0
+        },
+        {
+          "day": 4,
+          "slice": 1,
+          "region_code": "LK-4",
+          "suggested_days": 0.3,
+          "rating": 8,
+          "night": {
+            "place_id": "LK::karainagar",
+            "coords": [
+              9.759,
+              79.883
+            ],
+            "map_keywords": [
+              "Casuarina Beach Karainagar"
+            ]
+          },
+          "visits": [],
+          "activities": [
+            {
+              "text": "Après une matinée de temples, la plage de Casuarina, à Karainagar, est à notre avis la meilleure pause de la péninsule de Jaffna. Ce ruban de sable blanc long de 1,5 km se trouve à environ 20 km de Jaffna. Il doit son nom aux casuarinas, ou filaos, des arbres aux rameaux fins comme des aiguilles qui poussent le long du rivage. Prévoyez de l'eau et un chapeau, et venez de préférence en fin d'après-midi, quand le soleil tape moins.",
+              "place_id": "",
+              "activity_duration_min": 120
+            }
+          ],
+          "to_next_leg": {
+            "distance_km": 49,
+            "drive_min": 63,
+            "transport_mode": "car",
+            "road_type": "",
+            "method": "osrm"
+          },
+          "stay_at": "LK::jaffna",
+          "stay_nights": 0
+        },
+        {
+          "day": 5,
+          "slice": 1,
+          "region_code": "LK-4",
+          "suggested_days": 0.5,
+          "rating": 5.6,
+          "night": {
+            "place_id": "LK::point-pedro",
+            "coords": [
+              9.8269,
+              80.2498
+            ],
+            "map_keywords": [
+              "Point Pedro Lighthouse",
+              "Manalkadu Sand Dunes",
+              "Keerimalai Springs"
+            ]
+          },
+          "visits": [
+            {
+              "text": "Une cinquantaine de petits stupas se serrent sur le site archéologique de Kantarodai. Un stupa est un monument bouddhiste en forme de dôme, bâti pour abriter des reliques. Ceux de Kantarodai sont miniatures. Le site compte aussi des reliquaires, de petites constructions où l'on gardait des objets sacrés. Prévoyez une excursion par la route depuis Point Pedro pour visiter Kantarodai. Arrêtez-vous en début de matinée, sur la route de la côte nord : une demi-heure suffit sur place.",
+              "place_id": "",
+              "visit_duration_min": 30
+            },
+            {
+              "text": "Une légende hindoue est attachée au temple de Naguleswaram, à Keerimalai. Un sage qui méditait dans une grotte voisine aurait fini, avec l'âge, par avoir un visage de mangouste. Il aurait retrouvé ses traits en se baignant dans la source toute proche. Le temple, dédié à Shiva, se trouve au nord de Jaffna, près de Kankesanthurai. Prévoyez un aller-retour par la route depuis Point Pedro. Entrez pieds nus et en tenue couvrante.",
+              "place_id": "",
+              "visit_duration_min": 30
+            },
+            {
+              "text": "Point Pedro est la ville la plus au nord du Sri Lanka. Son nom vient du portugais Ponta das Pedras, « la pointe des pierres », à cause de son cap rocheux. Le phare, construit en 1916, porte son feu à 31 m au-dessus de la mer. Le tsunami de 2004 a détruit une partie de la ville et inondé certains quartiers. Allez jusqu'aux rochers de la pointe, près du phare.",
+              "place_id": "",
+              "visit_duration_min": 45
+            },
+            {
+              "text": "Du sable clair à perte de vue : à Manalkadu, la côte prend l'allure d'un petit désert. Sur la côte orientale de la péninsule, les dunes montent jusqu'à une trentaine de mètres en direction de Thalayady. Les ruines de l'église Saint-Antoine y sont à moitié ensevelies sous le sable. Venez en fin d'après-midi, quand le sable chauffe moins. Restez sur les pistes et respectez les panneaux : des zones non déminées subsistent dans le Nord.",
+              "place_id": "",
+              "visit_duration_min": 75
+            }
+          ],
+          "activities": [
+            {
+              "text": "Vous pourrez vous baigner aux sources de Keerimalai, juste à côté du temple de Naguleswaram, en prévoyant un aller-retour par la route depuis Point Pedro. Les hindous prêtent à cette eau minérale des vertus de guérison. Le jour d'Aadi Amavasai, nouvelle lune du mois tamoul d'Aadi, une foule vient y accomplir des rites pour les ancêtres disparus. Ces rites sont surtout faits par des hommes. Prévoyez une serviette et une tenue de bain couvrante, et restez discret près des fidèles.",
+              "place_id": "",
+              "activity_duration_min": 45
+            }
+          ],
+          "to_next_leg": {
+            "distance_km": 119,
+            "drive_min": 133,
+            "transport_mode": "car",
+            "road_type": "A32 par le pont de Sangupiddy",
+            "method": "osrm"
+          },
+          "stay_at": "LK::jaffna",
+          "stay_nights": 0
+        },
+        {
+          "day": 6,
+          "slice": 1,
+          "region_code": "LK-4",
+          "suggested_days": 0.2,
+          "rating": 7.3,
+          "night": {
+            "place_id": "LK::manthai",
+            "coords": [
+              8.9579,
+              79.963
+            ],
+            "map_keywords": [
+              "Thiruketheeswaram Temple Mannar"
+            ]
+          },
+          "visits": [
+            {
+              "text": "Seuls deux temples du Sri Lanka sont chantés dans le Tevaram, recueil d'hymnes tamouls dédiés à Shiva. Le premier est le Ketheeswaram de Manthai, près de Mannar. L'autre, Koneswaram, vous attend à Trincomalee. Les Portugais ont en grande partie détruit le Ketheeswaram en 1575. Il a été reconstruit au début du XXe siècle. Son bassin sacré, le Palavi, a été restauré en 1949. Déchaussez-vous à l'entrée et prévoyez une tenue couvrante.",
+              "place_id": "",
+              "visit_duration_min": 60
+            }
+          ],
+          "activities": [],
+          "to_next_leg": {
+            "distance_km": 14,
+            "drive_min": 20,
+            "transport_mode": "car",
+            "road_type": "",
+            "method": "osrm"
+          },
+          "stay_at": "LK::mannar",
+          "stay_nights": 0
+        },
+        {
+          "day": 7,
+          "slice": 1,
+          "region_code": "LK-4",
+          "suggested_days": 0.5,
+          "rating": 6.9,
+          "night": {
+            "place_id": "LK::mannar",
+            "coords": [
+              8.9894,
+              79.8784
+            ],
+            "map_keywords": [
+              "Mannar Fort",
+              "Baobab Tree Pallimunai Mannar",
+              "Talaimannar Lighthouse"
+            ]
+          },
+          "visits": [
+            {
+              "text": "Remparts intacts, intérieur en ruine : le fort de Mannar montre deux visages. Les Portugais l'ont bâti en 1560 et l'ont nommé São Jorge. Les Hollandais l'ont pris en 1658, puis reconstruit en 1696. C'est un carré flanqué de quatre bastions, ces avancées en pointe qui permettaient de tirer le long des murs. Le fort se trouve juste à côté du pont qui relie l'île à la terre ferme : arrêtez-vous en arrivant.",
+              "place_id": "",
+              "visit_duration_min": 40
+            },
+            {
+              "text": "À notre avis, c'est l'arbre le plus étrange du voyage : le baobab de Pallimunai, à environ 1 km de la ville de Mannar. Son tronc mesure 19,5 m de tour pour seulement 7,5 m de haut. Il faudrait une douzaine d'adultes, bras écartés, pour l'encercler. Cette espèce africaine aurait été apportée par des marchands arabes. Sans feuilles, ses branches ressemblent à des racines, comme si l'arbre était planté à l'envers. Il est protégé : admirez-le sans grimper.",
+              "place_id": "",
+              "visit_duration_min": 30
+            },
+            {
+              "text": "Si vous aimez les bouts de terre, roulez jusqu'à Talaimannar, à la pointe ouest de l'île de Mannar. Les Britanniques y ont construit un phare en 1915. Au-delà commence le pont d'Adam, une chaîne de hauts-fonds calcaires, c'est-à-dire de bancs presque à fleur d'eau, qui file vers l'île indienne de Rameswaram. D'après le Ramayana, grande épopée hindoue, Rama et le dieu-singe Hanuman l'auraient bâti pour aller délivrer Sita. Comptez deux heures aller-retour, arrêt compris.",
+              "place_id": "",
+              "visit_duration_min": 100
+            }
+          ],
+          "activities": [
+            {
+              "text": "Au lever du jour, les lagunes de Vankalai s'animent de cris d'oiseaux. Ce sanctuaire de 4 839 hectares, sur la terre ferme au sud de l'île de Mannar, est classé site Ramsar depuis 2010. Ce label désigne une zone humide d'importance internationale. Plus de 150 espèces d'oiseaux y ont été recensées, dont le flamant rose. Venez à l'aube avec des jumelles : en milieu de journée, le soleil tape fort sur ces étendues sans ombre.",
+              "place_id": "",
+              "activity_duration_min": 90
+            }
+          ],
+          "to_next_leg": {
+            "distance_km": 43,
+            "drive_min": 65,
+            "transport_mode": "car",
+            "road_type": "",
+            "method": "osrm"
+          },
+          "stay_at": "LK::mannar",
+          "stay_nights": 1
+        },
+        {
+          "day": 8,
+          "slice": 1,
+          "region_code": "LK-4",
+          "suggested_days": 0.2,
+          "rating": 7.7,
+          "night": {
+            "place_id": "LK::madhu",
+            "coords": [
+              8.85,
+              80.2
+            ],
+            "map_keywords": [
+              "Our Lady of Madhu Church"
+            ]
+          },
+          "visits": [
+            {
+              "text": "En 1670, fuyant les persécutions des Hollandais contre les catholiques, vingt familles quittent Manthai avec une statue de la Vierge. Elles l'installent à Madhu, où naît le sanctuaire Notre-Dame de Madhu. L'église actuelle a été commencée en 1872. Tamouls et Cinghalais, les deux grands peuples de l'île, y viennent en pèlerinage, surtout pour la grande fête d'août. Hors fête, le lieu est calme : comptez une heure, en tenue couvrante.",
+              "place_id": "",
+              "visit_duration_min": 60
+            }
+          ],
+          "activities": [],
+          "to_next_leg": {
+            "distance_km": 130,
+            "drive_min": 167,
+            "transport_mode": "car",
+            "road_type": "Par Vavuniya",
+            "method": "osrm"
+          },
+          "stay_at": "LK::nilaveli",
+          "stay_nights": 0
+        },
+        {
+          "day": 9,
+          "slice": 1,
+          "region_code": "LK-5",
+          "suggested_days": 0.1,
+          "rating": 6.1,
+          "night": {
+            "place_id": "LK::kanniya",
+            "coords": [
+              8.6045,
+              81.1713
+            ],
+            "map_keywords": [
+              "Kanniya Hot Springs Trincomalee"
+            ]
+          },
+          "visits": [
+            {
+              "text": "D'un puits à l'autre, l'eau n'a pas tout à fait la même chaleur : c'est la curiosité des sources chaudes de Kanniya. Les sept puits forment un carré. La légende dit que Ravana, roi-démon du Ramayana, a frappé le sol de son épée après la mort de sa mère. L'eau chaude aurait jailli à ces endroits. On puise l'eau au seau. Un puits se vide après 10 à 15 seaux : patientez, il se remplit de nouveau.",
+              "place_id": "",
+              "visit_duration_min": 45
+            }
+          ],
+          "activities": [],
+          "to_next_leg": {
+            "distance_km": 14,
+            "drive_min": 21,
+            "transport_mode": "car",
+            "road_type": "",
+            "method": "osrm"
+          },
+          "stay_at": "LK::nilaveli",
+          "stay_nights": 0
+        },
+        {
+          "day": 10,
+          "slice": 1,
+          "region_code": "LK-5",
+          "suggested_days": 0.5,
+          "rating": 9,
+          "night": {
+            "place_id": "LK::nilaveli",
+            "coords": [
+              8.6927,
+              81.1885
+            ],
+            "map_keywords": [
+              "Pigeon Island National Park Nilaveli",
+              "Nilaveli Beach"
+            ]
+          },
+          "visits": [
+            {
+              "text": "Délaissée après le tsunami de 2004 et la guerre civile, la plage de Nilaveli attire de nouveau les voyageurs depuis 2010. Elle se trouve à 16 km de Trincomalee, face à Pigeon Island. Les bateaux pour le parc marin partent de ce rivage. France Diplomatie déconseille la baignade sur la côte est de décembre à mars : gardez la plage pour la saison sèche.",
+              "place_id": "",
+              "visit_duration_min": 75
+            }
+          ],
+          "activities": [
+            {
+              "text": "Vous rejoindrez Pigeon Island en 15 minutes de bateau depuis la plage de Nilaveli. L'île, à 1 km du rivage, est un parc national depuis 2003. Elle doit son nom au pigeon biset, qui vient y nicher. Autour, le récif abrite des requins de récif à pointes noires et des tortues vertes. Le parc ouvre de 7 h à 17 h : payez l'entrée à la jetée de Nilaveli et partez tôt. Ne touchez ni le corail ni les animaux, car le tourisme a déjà abîmé le récif.",
+              "place_id": "",
+              "activity_duration_min": 180
+            }
+          ],
+          "to_next_leg": {
+            "distance_km": 16,
+            "drive_min": 22,
+            "transport_mode": "car",
+            "road_type": "",
+            "method": "osrm"
+          },
+          "stay_at": "LK::nilaveli",
+          "stay_nights": 1
+        },
+        {
+          "day": 11,
+          "slice": 1,
+          "region_code": "LK-5",
+          "suggested_days": 1,
+          "rating": 7.6,
+          "night": {
+            "place_id": "LK::trincomalee",
+            "coords": [
+              8.5825,
+              81.2456
+            ],
+            "map_keywords": [
+              "Fort Frederick Trincomalee",
+              "Koneswaram Temple Trincomalee"
+            ]
+          },
+          "visits": [
+            {
+              "text": "Le fort Frederick occupe l'isthme, cette étroite bande de terre qui relie la presqu'île de Trincomalee au reste de la ville. Les Portugais l'ont achevé en 1624 avec les pierres du temple de Koneswaram, qu'ils venaient de détruire. Les Hollandais l'ont pris en 1639, puis reconstruit en 1665. Les Britanniques s'en sont emparés en 1795. Le futur duc de Wellington, Arthur Wellesley, y a séjourné. Une garnison l'occupe toujours : traversez-le pour monter au temple, sans photographier les militaires.",
+              "place_id": "",
+              "visit_duration_min": 75
+            },
+            {
+              "text": "Le vide impressionne au rocher Swami : la falaise tombe d'environ 120 m dans l'océan. À son sommet, le temple de Koneswaram est dédié à Shiva. Les Portugais l'ont rasé en 1622. Le sanctuaire actuel a été reconstruit au XXe siècle. En 1956, l'écrivain britannique de science-fiction Arthur C. Clarke a découvert en plongée, sous la falaise, des vestiges de l'ancien temple. Laissez vos chaussures à l'entrée, et venez en fin de journée pour la lumière sur la mer.",
+              "place_id": "",
+              "visit_duration_min": 105
+            },
+            {
+              "text": "« Lover's Leap », le saut des amants : c'est ainsi qu'on surnomme la faille ouverte dans le rocher Swami, près du temple de Koneswaram. La légende raconte qu'une Hollandaise, Francina van Reede, s'y serait jetée. Les archives racontent une autre fin : elle se serait remariée en 1694. La faille porte aussi le nom de Fente de Ravana, car la tradition l'attribue à la force de ce roi-démon. Restez prudent au bord de la falaise.",
+              "place_id": "",
+              "visit_duration_min": 30
+            }
+          ],
+          "activities": [],
+          "to_next_leg": {
+            "distance_km": 108,
+            "drive_min": 145,
+            "transport_mode": "car",
+            "road_type": "",
+            "method": "osrm"
+          },
+          "stay_at": "LK::trincomalee",
+          "stay_nights": 1
+        },
+        {
+          "day": 12,
+          "slice": 1,
+          "region_code": "LK-5",
+          "suggested_days": 0.5,
+          "rating": 7.5,
+          "night": {
+            "place_id": "LK::pasikudah",
+            "coords": [
+              7.9283,
+              81.5617
+            ],
+            "map_keywords": [
+              "Pasikudah Beach"
+            ]
+          },
+          "visits": [],
+          "activities": [
+            {
+              "text": "Si vous voyagez avec des enfants, Pasikudah est la plage la plus facile du circuit. Devant le rivage s'étend un long récif peu profond. L'eau reste basse sur une grande distance et le courant est faible. On peut ainsi marcher très loin dans la mer. Ravagée par le tsunami de 2004 puis par la guerre, la station s'est développée après 2009. France Diplomatie déconseille la baignade sur la côte est de décembre à mars : venez plutôt d'avril à septembre.",
+              "place_id": "",
+              "activity_duration_min": 150
+            }
+          ],
+          "stay_at": "LK::pasikudah",
+          "stay_nights": 1
+        }
+      ],
+      "segments": [
+        {
+          "n": 1,
+          "range": [
+            1,
+            5
+          ],
+          "label": "Segment 1 — J1–J5",
+          "from_day": 1,
+          "to_day": 5
+        },
+        {
+          "n": 2,
+          "range": [
+            6,
+            10
+          ],
+          "label": "Segment 2 — J6–J10",
+          "from_day": 6,
+          "to_day": 10
+        },
+        {
+          "n": 3,
+          "range": [
+            11,
+            12
+          ],
+          "label": "Segment 3 — J11–J12",
+          "from_day": 11,
+          "to_day": 12
+        }
+      ],
+      "variants": [
+        {
+          "from_day": 1,
+          "to_day": 5,
+          "label": "Var 5j"
+        },
+        {
+          "from_day": 1,
+          "to_day": 10,
+          "label": "Var 10j"
+        },
+        {
+          "from_day": 1,
+          "to_day": 12,
+          "label": "Var 12j"
+        }
+      ],
+      "regions": [
+        "LK-4",
+        "LK-5"
+      ],
+      "nearby_itins": [
+        "LK::sri-lanka::triangle-culturel-plages"
+      ],
+      "merge_suggestions": [],
+      "meta": {
+        "themes": [
+          "Spiritualité & Religion",
+          "Mer & Côtes"
+        ],
+        "audience": [
+          "couples",
+          "solo",
+          "culture",
+          "histoire"
+        ]
+      },
+      "seo": {
+        "h1_title": "Itinéraire nord Sri Lanka en 8 jours : Jaffna, Trincomalee",
+        "intro_paragraph": "Ce circuit de 8 jours commence à Jaffna, grande ville tamoule du Nord, où l'on arrive en train depuis Colombo ou en avion depuis le sud de l'Inde. Il rejoint en bateau les îles de Delft et de Nainativu, longe la côte nord jusqu'à Point Pedro, puis traverse Mannar et ses baobabs. Il se termine sur la côte est, entre les temples de Trincomalee, le récif de Pigeon Island et la mer peu profonde de Pasikudah.",
+        "seo_hook": "Ce road trip de 8 jours relie Jaffna à Pasikudah en 12 étapes, via les îles de Delft et Nainativu, le baobab de Mannar et les temples de Trincomalee.",
+        "featured_list": [
+          "Jaffna : la bibliothèque publique, incendiée en 1981, a été rénovée en 2001",
+          "Île de Delft : des chevaux à demi sauvages broutent sur l'île plate",
+          "Mannar : le tronc du baobab de Pallimunai mesure 19,5 m de tour",
+          "Trincomalee : le temple de Koneswaram domine une falaise d'environ 120 m",
+          "Nilaveli : des bateaux rejoignent Pigeon Island en 15 minutes",
+          "Pasikudah : un récif peu profond permet de marcher loin dans la mer"
+        ],
+        "places_taglines": {
+          "LK::jaffna": "Fort de 1618, bibliothèque reconstruite et grand temple de Murugan.",
+          "LK::delft": "Île aux chevaux à demi sauvages, baobab et murets de corail.",
+          "LK::nainativu": "Petite île où se visitent un temple hindou et un temple bouddhiste.",
+          "LK::karainagar": "Plage de Casuarina, 1,5 km de sable bordé de filaos.",
+          "LK::point-pedro": "Ville la plus au nord du pays, phare de 1916 et dunes.",
+          "LK::manthai": "Temple de Shiva chanté dans les hymnes tamouls du Tevaram.",
+          "LK::mannar": "Fort portugais, baobab géant et oiseaux de la lagune de Vankalai.",
+          "LK::madhu": "Sanctuaire marial né de la fuite de familles catholiques en 1670.",
+          "LK::kanniya": "Sept puits d'eau chaude liés à la légende de Ravana.",
+          "LK::nilaveli": "Plage d'où partent les bateaux pour le récif de Pigeon Island.",
+          "LK::trincomalee": "Fort Frederick et temple de Koneswaram au sommet d'une falaise.",
+          "LK::pasikudah": "Plage au récif peu profond où l'on marche loin dans la mer."
+        }
+      },
+      "seo_keywords": [
+        "nord sri lanka 8 jours",
+        "jaffna",
+        "île de delft",
+        "nainativu",
+        "baobab mannar",
+        "trincomalee koneswaram",
+        "pigeon island snorkeling",
+        "pasikudah"
+      ],
+      "practical_context": {
+        "best_months": [
+          "avril",
+          "mai",
+          "juin",
+          "juillet",
+          "août",
+          "septembre"
+        ],
+        "highlights": [
+          "Bibliothèque publique de Jaffna : incendiée en 1981, rénovée en 2001",
+          "Île de Delft : environ un millier de chevaux à demi sauvages en 2013",
+          "Baobab de Pallimunai à Mannar : 19,5 m de tour pour 7,5 m de haut",
+          "Koneswaram : temple de Shiva au sommet d'une falaise d'environ 120 m",
+          "Pigeon Island : récif à requins à pointes noires, à 1 km de Nilaveli"
+        ]
+      }
+    },
+    {
+      "itin_id": "LK::creator::sri-lanka-18-day-tuk-tuk-route",
+      "id": "LK::creator::sri-lanka-18-day-tuk-tuk-route",
+      "language": "fr",
+      "created_at": "2026-12-01T17:28:00.364Z",
+      "source_url": "https://loes-reist-rond.nl/",
+      "dept_code": "",
+      "dept_name": "",
+      "title": "Le Sri Lanka en 18 jours en tuk-tuk : l’itinéraire de Loes Reist Rond",
+      "subtitle": "Un itinéraire de 18 jours à travers deux parcs de safari, les plages de la côte est, les plantations de thé autour d’Ella et le vieux fort de Galle, parcouru au volant de son tuk-tuk par Marloes, de Loes Reist Rond.",
+      "notes": "Note de OneRoadTrip : voici l’itinéraire suivi par Marloes, de Loes Reist Rond, pendant l’été 2025, en grande partie à bord d’un tuk-tuk de location. Elle a passé 17 nuits en chemin et a rejoint l’aéroport depuis Galle.\n\nLe Sri Lanka paraît petit, mais les distances sont plus longues qu’on ne le pense. Visitez donc les destinations une par une et regroupez les lieux proches les uns des autres. Cet itinéraire commence dans le nord-ouest et se termine sur la côte sud, mais vous pouvez aussi le parcourir en sens inverse.\n\nTransports. Le bus et le train permettent de voyager à moindre coût. Les bus sont parfois bondés et il n’existe pas toujours de ligne directe : prévoyez donc des correspondances et voyagez de préférence en dehors des heures de pointe. Avec votre propre tuk-tuk, vous êtes plus libre : Marloes a loué le sien auprès de TukTuk Rental, en réservant l’assurance et les instructions de conduite à l’avance. Si vous préférez ne pas conduire, prenez un taxi pour chaque trajet en passant par votre hébergement ou par une application comme PickMe, qui ne fonctionne pas partout. Un chauffeur attitré pour tout le voyage offre plus de confort, mais vous payez aussi les jours où vous n’avez pas besoin de lui.\n\nAttention (novembre 2026) : depuis le passage du cyclone Ditwah en novembre 2025, aucun train ne circule entre Kandy et Nanu Oya. La plus belle portion, de Nanu Oya à Ella, a rouvert le 20 juin 2026. Vérifiez avant votre départ si l’ensemble de la ligne a rouvert.",
+      "climate": "",
+      "specialties": [],
+      "estimated_days_base": 18,
+      "pacing_rules": {
+        "factors": {
+          "slow": 1.25,
+          "standard": 1,
+          "fast": 0.75
+        },
+        "day_budgets_min": {
+          "soft": 300,
+          "standard": 420,
+          "fast": 540
+        },
+        "merge_threshold": 0.85
+      },
+      "days_plan": [
+        {
+          "day": 1,
+          "slice": 1,
+          "region_code": "WP",
+          "suggested_days": 0.5,
+          "rating": 5.8,
+          "night": {
+            "place_id": "LK::negombo",
+            "coords": [
+              7.2083,
+              79.8358
+            ],
+            "map_keywords": [
+              "Negombo"
+            ]
+          },
+          "visits": [
+            {
+              "text": "Après le long vol, la plage de Negombo est l’endroit le plus facile d’accès pour se détendre. Vous pouvez vous y baigner, marcher un moment au bord de l’eau ou attendre le coucher du soleil.",
+              "place_id": "",
+              "visit_duration_min": 90
+            },
+            {
+              "text": "Le matin, les pêcheurs de Negombo apportent leur prise au marché aux poissons. Une visite s’intègre bien à votre première matinée, avant de reprendre la route.",
+              "place_id": "",
+              "visit_duration_min": 60
+            },
+            {
+              "text": "Negombo possède encore des canaux datant de l’époque coloniale néerlandaise. Une balade en bateau sur une partie de ces canaux permet de découvrir la ville depuis l’eau.",
+              "place_id": "",
+              "visit_duration_min": 90
+            }
+          ],
+          "activities": [
+            {
+              "text": "Dans l’un des petits restaurants, commandez votre premier riz au curry, un plat que vous retrouverez partout tout au long du voyage.",
+              "place_id": "",
+              "activity_duration_min": 60
+            },
+            {
+              "text": "Si vous louez un tuk-tuk, vous le récupérerez à Negombo, où vous recevrez également votre leçon de conduite. Marloes a tout organisé à l’avance auprès de <a href=\"https://tuktukrental.com/?ref=nzu4ndz\" target=\"_blank\" rel=\"sponsored noopener\">TukTuk Rental</a>, avec une assurance et des instructions claires. Les premiers jours, la circulation paraît dense et désordonnée, mais après quelques jours, vous y conduirez avec plus d’aisance.",
+              "place_id": "",
+              "activity_duration_min": 120
+            },
+            {
+              "text": "Retrouvez d’autres conseils et informations pratiques dans l’article de Marloes : <a href=\"https://loes-reist-rond.nl/tuktuk-huren/\" target=\"_blank\" rel=\"noopener\">Louer un tuk-tuk au Sri Lanka</a>.",
+              "place_id": "",
+              "activity_duration_min": 0
+            }
+          ],
+          "to_next_leg": {
+            "distance_km": 262,
+            "drive_min": 358,
+            "transport_mode": "car",
+            "road_type": "A3 le long de la côte jusqu’à Puttalam, puis A12",
+            "method": "osrm"
+          },
+          "stay_at": "LK::negombo",
+          "stay_nights": 1,
+          "hotels": [
+            {
+              "name": "The Nature Villa and Cabanas",
+              "affiliate_url": "https://www.anrdoezrs.net/click-101838121-13397436?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Flk%2Fthe-nature-villa-cabanas.nl.html%3Faid%3D2369661%26label%3Dmsn-MVT_lB4NYcIBXQAnLddIeA-80745572501667%253Atikwd-80745747560961%253Aloc-129%253Aneo%253Amte%253Alp144824%253Adec%253Acid518941180%253Aagid1291927462224381%253Aclkid7328d1d31c5a1465dff0bb384e01b904%26sid%3D858b7b7f3baf90ec383446c222214825%26all_sr_blocks%3D446398716_380776297_2_34_0%26checkin%3D2027-05-06%26checkout%3D2027-05-07%26dest_id%3D-2230513%26dest_type%3Dcity%26dist%3D0%26group_adults%3D2%26group_children%3D0%26hapos%3D22%26highlighted_blocks%3D446398716_380776297_2_34_0%26hpos%3D2%26matching_block_id%3D446398716_380776297_2_34_0%26nflt%3Ddistance%253D1000%253Bdistance%253D3000%26no_rooms%3D1%26req_adults%3D2%26req_children%3D0%26room1%3DA%252CA%26sb_price_type%3Dtotal%26sr_order%3Dpopularity%26sr_pri_blocks%3D446398716_380776297_2_34_0__3600%26srepoch%3D1793807120%26srpvid%3D6f686e9d854d021a%26type%3Dtotal%26ucfs%3D1%26",
+              "price": "",
+              "image_url": "",
+              "images": [],
+              "text": "Une adresse paisible au milieu des plantes tropicales, avec une piscine. La plage et les restaurants sont tout proches, et chaque chambre dispose de la climatisation et d’un espace extérieur.",
+              "kind": "hotel"
+            },
+            {
+              "name": "Hotel Sico",
+              "affiliate_url": "https://www.kqzyfj.com/click-101838121-13397436?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Flk%2Fsico.nl.html%3Faid%3D2369661%26label%3Dmsn-MVT_lB4NYcIBXQAnLddIeA-80745572501667%253Atikwd-80745747560961%253Aloc-129%253Aneo%253Amte%253Alp144824%253Adec%253Acid518941180%253Aagid1291927462224381%253Aclkid7328d1d31c5a1465dff0bb384e01b904%26sid%3D858b7b7f3baf90ec383446c222214825%26all_sr_blocks%3D331834808_414493958_2_42_0%26checkin%3D2027-05-06%26checkout%3D2027-05-07%26dest_id%3D-2230513%26dest_type%3Dcity%26dist%3D0%26group_adults%3D2%26group_children%3D0%26hapos%3D4%26highlighted_blocks%3D331834808_414493958_2_42_0%26hpos%3D4%26matching_block_id%3D331834808_414493958_2_42_0%26nflt%3Ddistance%253D1000%253Bdistance%253D3000%26no_rooms%3D1%26req_adults%3D2%26req_children%3D0%26room1%3DA%252CA%26sb_price_type%3Dtotal%26sr_order%3Dpopularity%26sr_pri_blocks%3D331834808_414493958_2_42_0__2835%26srepoch%3D1793807159%26srpvid%3D6f686e9d854d021a%26type%3Dtotal%26ucfs%3D1%26",
+              "price": "",
+              "image_url": "",
+              "images": [],
+              "text": "À quelques minutes à pied de la plage, avec une piscine extérieure et un restaurant sur place. Les chambres sont spacieuses et disposent de la climatisation et d’un balcon.",
+              "kind": "hotel"
+            },
+            {
+              "name": "Découvrez tous les hébergements préférés de Marloes au Sri Lanka",
+              "affiliate_url": "https://loes-reist-rond.nl/accomodaties-sri-lanka/",
+              "price": "",
+              "image_url": "",
+              "images": [],
+              "text": "",
+              "kind": "selection"
+            }
+          ],
+          "photos": [],
+          "restaurants": [],
+          "place_tips": "[Louer un tuk-tuk au Sri Lanka](https://loes-reist-rond.nl/tuktuk-huren/) · [Mes hébergements préférés au Sri Lanka](https://loes-reist-rond.nl/accomodaties-sri-lanka/)",
+          "intro": "Depuis l’aéroport, vous rejoignez Negombo en une trentaine de minutes : un début de voyage plus paisible qu’à Colombo. Vous êtes ici au bord de la mer et pouvez donc vous remettre tout de suite du vol. Selon Marloes, une nuit suffit, car les plus beaux endroits de l’île se trouvent plus loin."
+        },
+        {
+          "day": 2,
+          "slice": 1,
+          "region_code": "NWP",
+          "suggested_days": 1,
+          "rating": 8.8,
+          "night": {
+            "place_id": "LK::wilpattu",
+            "coords": [
+              8.432778,
+              80.008889
+            ],
+            "map_keywords": [
+              "Parc national de Wilpattu"
+            ]
+          },
+          "visits": [
+            {
+              "text": "Wilpattu se compose d’une jungle dense, de pistes de sable et de plus d’une centaine de petits lacs naturels où les animaux viennent boire. C’est l’un des meilleurs endroits du pays pour observer les léopards, mais vous y croiserez aussi des éléphants, des ours, des cerfs, des crocodiles et de nombreux oiseaux. Le parc n’autorise pas plus de cent jeeps par jour, ce qui lui permet de rester calme. Marloes a choisi d’y passer une journée entière, du lever au coucher du soleil, et a aperçu après le déjeuner une femelle léopard avec son petit.",
+              "place_id": "",
+              "visit_duration_min": 720
+            }
+          ],
+          "activities": [
+            {
+              "text": "Un safari d’une demi-journée à Wilpattu dure de 4 à 5 h ; comptez environ 12 h pour une journée entière, avec un déjeuner au cœur du parc. Marloes a réservé auprès de Lahiru Safari : la jeep, un chauffeur expérimenté, l’entrée et l’eau sont compris, ainsi que le déjeuner pour une journée entière. Emportez de la crème solaire, une casquette, de l’eau, des jumelles, un appareil photo avec un objectif zoom et un pull pour la fraîcheur du matin. Pendant la pause déjeuner, gardez votre sac fermé : les singes curieux s’emparent de tout ce qui traîne. La meilleure période va de mars à septembre ; d’octobre à janvier, les pistes peuvent être boueuses.",
+              "place_id": "",
+              "activity_duration_min": 0
+            },
+            {
+              "text": "Retrouvez d’autres conseils et informations pratiques dans l’article de Marloes : <a href=\"https://loes-reist-rond.nl/wilpattu-national-park/\" target=\"_blank\" rel=\"noopener\">Conseils pratiques pour un safari à Wilpattu</a>.",
+              "place_id": "",
+              "activity_duration_min": 0
+            }
+          ],
+          "to_next_leg": {
+            "distance_km": 217,
+            "drive_min": 309,
+            "transport_mode": "car",
+            "road_type": "A12 via Anuradhapura",
+            "method": "osrm"
+          },
+          "stay_at": "LK::wilpattu",
+          "stay_nights": 2,
+          "hotels": [
+            {
+              "name": "Life of Leisure Wilpattu",
+              "affiliate_url": "https://www.jdoqocy.com/click-101838121-13397436?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Flk%2Flife-of-leisure.nl.html%3Faid%3D2369661%26label%3Dmsn-MVT_lB4NYcIBXQAnLddIeA-80745572501667%253Atikwd-80745747560961%253Aloc-129%253Aneo%253Amte%253Alp144824%253Adec%253Acid518941180%253Aagid1291927462224381%253Aclkid7328d1d31c5a1465dff0bb384e01b904%26sid%3D858b7b7f3baf90ec383446c222214825%26all_sr_blocks%3D929405003_444324078_2_41_0%26checkin%3D2027-09-17%26checkout%3D2027-09-18%26dest_id%3D15324%26dest_type%3Dregion%26dist%3D0%26group_adults%3D2%26group_children%3D0%26hapos%3D1%26highlighted_blocks%3D929405003_444324078_2_41_0%26hpos%3D1%26matching_block_id%3D929405003_444324078_2_41_0%26no_rooms%3D1%26req_adults%3D2%26req_children%3D0%26room1%3DA%252CA%26sb_price_type%3Dtotal%26sr_order%3Dpopularity%26sr_pri_blocks%3D929405003_444324078_2_41_0__5594%26srepoch%3D1793872322%26srpvid%3D99b5455f79fb06f4%26type%3Dtotal%26ucfs%3D1%26",
+              "price": "",
+              "image_url": "",
+              "images": [],
+              "text": "Au cœur de la verdure, tout près du parc. Vous avez le choix entre une villa avec piscine privée et une chambre classique ; l’établissement possède un restaurant et organise souvent des barbecues.",
+              "kind": "hotel"
+            },
+            {
+              "name": "Big Game",
+              "affiliate_url": "https://www.jdoqocy.com/click-101838121-13397436?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Flk%2Fbig-game-camp-willpattu.nl.html%3Faid%3D818285%26label%3Daffnetcj-13397436_pub-7767890_site-101838121_pname-Loes%2520Reist%2520Rond_clkid-_cjevent-a2a0cc74d9d311f182ca022f0a19818e%26sid%3D858b7b7f3baf90ec383446c222214825%26all_sr_blocks%3D57196308_373635042_3_42_0%26checkin%3D2027-06-11%26checkout%3D2027-06-13%26dest_id%3D571963%26dest_type%3Dhotel%26dist%3D0%26group_adults%3D2%26group_children%3D0%26hapos%3D1%26highlighted_blocks%3D57196308_373635042_3_42_0%26hpos%3D1%26matching_block_id%3D57196308_373635042_3_42_0%26no_rooms%3D1%26req_adults%3D2%26req_children%3D0%26room1%3DA%252CA%26sb_price_type%3Dtotal%26sr_order%3Dpopularity%26sr_pri_blocks%3D57196308_373635042_3_42_0__6480%26srepoch%3D1793963873%26srpvid%3Dc4554f6fded9023b%26type%3Dtotal%26ucfs%3D1%26%23hotelTmpl",
+              "price": "",
+              "image_url": "",
+              "images": [],
+              "text": "Des tentes de safari avec salle de bains privative dans un cadre verdoyant. Le soir, vous pouvez vous installer près du feu de camp et profiter des barbecues souvent organisés sous les étoiles.",
+              "kind": "hotel"
+            },
+            {
+              "name": "Découvrez tous les hébergements préférés de Marloes au Sri Lanka",
+              "affiliate_url": "https://loes-reist-rond.nl/accomodaties-sri-lanka/",
+              "price": "",
+              "image_url": "",
+              "images": [],
+              "text": "",
+              "kind": "selection"
+            }
+          ],
+          "photos": [
+            "https://photos.oneroadtrip.com/creators/lk/lk-creator-sri-lanka-18-day-tuk-tuk-route/1.webp",
+            "https://photos.oneroadtrip.com/creators/lk/lk-creator-sri-lanka-18-day-tuk-tuk-route/2.webp"
+          ],
+          "restaurants": [],
+          "place_tips": "[Conseils pratiques pour un safari à Wilpattu](https://loes-reist-rond.nl/wilpattu-national-park/) · [Mes hébergements préférés au Sri Lanka](https://loes-reist-rond.nl/accomodaties-sri-lanka/)",
+          "intro": "Wilpattu est le plus grand parc national du Sri Lanka. Il reçoit bien moins de visiteurs que Yala : vous traversez donc souvent la jungle presque seul. Vous dormez près du parc pour être à l’entrée de bonne heure."
+        },
+        {
+          "day": 3,
+          "slice": 1,
+          "region_code": "EP",
+          "suggested_days": 1,
+          "rating": 7.6,
+          "night": {
+            "place_id": "LK::trincomalee",
+            "coords": [
+              8.5825,
+              81.2456
+            ],
+            "map_keywords": [
+              "Trincomalee",
+              "Uppuveli",
+              "Nilaveli"
+            ]
+          },
+          "visits": [
+            {
+              "text": "Nilaveli Beach est la plage la plus connue, avec une large étendue de sable blanc et une mer calme. Uppuveli Beach est plus petite, avec des bars et des restaurants au bord du sable. Marble Beach est la plus tranquille et ses eaux limpides se prêtent à la baignade et au snorkeling.",
+              "place_id": "",
+              "visit_duration_min": 180
+            },
+            {
+              "text": "Sri Pathrakali Amman Kovil, un temple hindou situé en plein centre-ville, est couvert de statues aux couleurs vives, à l’intérieur comme à l’extérieur. Il fait partie du complexe historique de Koneswaram et remonte au moins au XIe siècle. L’entrée est gratuite. Marloes a relevé les horaires d’ouverture suivants : de 6 h 30 à 12 h et de 16 h à 18 h 30.",
+              "place_id": "",
+              "visit_duration_min": 45
+            },
+            {
+              "text": "Fort Frederick est un petit fort de l’époque coloniale, avec d’anciens murs et des canons. Vous pouvez vous promener sur les remparts avec vue sur la mer et la baie de Trincomalee. Tout près se trouve le temple de Koneswaram, un temple hindou perché sur une falaise où les habitants viennent toujours prier.",
+              "place_id": "",
+              "visit_duration_min": 90
+            },
+            {
+              "text": "Le Fernando’s Bar, apprécié des voyageurs sac au dos, se trouve sur Uppuveli Beach. D’autres bars et restaurants l’entourent, vous aurez donc le choix pour boire un verre ou manger un morceau en regardant le soleil se coucher.",
+              "place_id": "",
+              "visit_duration_min": 90
+            }
+          ],
+          "activities": [
+            {
+              "text": "De mai à octobre inclus, des bateaux partent chaque jour de Trincomalee à la recherche de dauphins et de baleines. En août 2025, Marloes a vu beaucoup de dauphins, mais selon les habitants, aucune baleine n’avait été aperçue depuis un certain temps. La plupart des bateaux partent vers 6 h. Marloes a pris un bateau à 8 h 30 et a ainsi eu la mer presque pour elle seule.",
+              "place_id": "",
+              "activity_duration_min": 180
+            },
+            {
+              "text": "Pigeon Island se trouve à dix minutes en bateau de Nilaveli. L’eau est limpide et vous nagez avec masque et tuba au-dessus des coraux, parmi les poissons tropicaux et les tortues marines, parfois même avec des requins de récif. Partez tôt pour devancer la foule.",
+              "place_id": "",
+              "activity_duration_min": 180
+            },
+            {
+              "text": "Les adresses de Marloes : Brothers Bakers & Restaurant, une boulangerie locale où elle recommande la paratha accompagnée de sauces au curry ; Thambi Italian Restaurant, difficile à trouver mais qui propose des plats italiens frais sans frais de service ; Howdy Y’all pour un jus frais ou un cocktail ; et Cafe on the 18, près de Fernando’s Beach Market, pour des sushis, un peu plus chers que dans le reste du quartier.",
+              "place_id": "",
+              "activity_duration_min": 0
+            },
+            {
+              "text": "Retrouvez d’autres conseils et informations pratiques dans l’article de Marloes : <a href=\"https://loes-reist-rond.nl/trincomalee/\" target=\"_blank\" rel=\"noopener\">6 des meilleures choses à faire à Trincomalee</a>.",
+              "place_id": "",
+              "activity_duration_min": 0
+            }
+          ],
+          "to_next_leg": {
+            "distance_km": 99,
+            "drive_min": 121,
+            "transport_mode": "car",
+            "road_type": "A6, puis une route locale jusqu’à Sigiriya",
+            "method": "osrm"
+          },
+          "stay_at": "LK::trincomalee",
+          "stay_nights": 2,
+          "hotels": [
+            {
+              "name": "Sasvi Cabana",
+              "affiliate_url": "https://www.jdoqocy.com/click-101838121-13397436?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Flk%2Fsasvi-cabana.nl.html%3Faid%3D2369661%26label%3Dmsn-MVT_lB4NYcIBXQAnLddIeA-80745572501667%253Atikwd-80745747560961%253Aloc-129%253Aneo%253Amte%253Alp144824%253Adec%253Acid518941180%253Aagid1291927462224381%253Aclkid7328d1d31c5a1465dff0bb384e01b904%26sid%3D858b7b7f3baf90ec383446c222214825%26all_sr_blocks%3D312268701_118598615_0_2_0%26checkin%3D2027-09-11%26checkout%3D2027-09-12%26dest_id%3D-2237624%26dest_type%3Dcity%26dist%3D0%26group_adults%3D2%26group_children%3D0%26hapos%3D48%26highlighted_blocks%3D312268701_118598615_0_2_0%26hpos%3D8%26matching_block_id%3D312268701_118598615_0_2_0%26nflt%3Dprice%253DEUR-min-80-1%253Breview_score%253D80%26no_rooms%3D1%26req_adults%3D2%26req_children%3D0%26room1%3DA%252CA%26sb_price_type%3Dtotal%26sr_order%3Dbayesian_review_score%26sr_pri_blocks%3D312268701_118598615_0_2_0__5850%26srepoch%3D1793875181%26srpvid%3D95e74abf89d00068%26type%3Dtotal%26ucfs%3D1%26%23tab-main",
+              "price": "",
+              "image_url": "",
+              "images": [],
+              "text": "De petites cabanes au milieu d’une végétation luxuriante. Uppuveli Beach et quelques bons restaurants se trouvent tout près.",
+              "kind": "hotel"
+            },
+            {
+              "name": "Anantamaa",
+              "affiliate_url": "https://www.anrdoezrs.net/click-101838121-13397436?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Flk%2Fanantamaa.nl.html%3Faid%3D1250492%26label%3D6493__415__31__Trincomalee__Sri%2520Lanka%26sid%3D858b7b7f3baf90ec383446c222214825%26all_sr_blocks%3D114844501_201777768_2_1_0%26checkin%3D2027-06-10%26checkout%3D2027-06-11%26dest_id%3D-2237624%26dest_type%3Dcity%26dist%3D0%26group_adults%3D2%26group_children%3D0%26hapos%3D1%26highlighted_blocks%3D114844501_201777768_2_1_0%26hpos%3D1%26matching_block_id%3D114844501_201777768_2_1_0%26no_rooms%3D1%26req_adults%3D2%26req_children%3D0%26room1%3DA%252CA%26sb_price_type%3Dtotal%26sr_order%3Dpopularity%26sr_pri_blocks%3D114844501_201777768_2_1_0__12100%26srepoch%3D1793876140%26srpvid%3D43524ccb09d30412%26type%3Dtotal%26ucfs%3D1%26%23hotelTmpl",
+              "price": "",
+              "image_url": "",
+              "images": [],
+              "text": "Pour un budget plus confortable : jardin tropical avec grande piscine et bar au bord de l’eau, chambres spacieuses avec terrasse et plage à une minute à pied.",
+              "kind": "hotel"
+            },
+            {
+              "name": "Découvrez tous les hébergements préférés de Marloes au Sri Lanka",
+              "affiliate_url": "https://loes-reist-rond.nl/accomodaties-sri-lanka/",
+              "price": "",
+              "image_url": "",
+              "images": [],
+              "text": "",
+              "kind": "selection"
+            }
+          ],
+          "photos": [
+            "https://photos.oneroadtrip.com/creators/lk/lk-creator-sri-lanka-18-day-tuk-tuk-route/3.webp",
+            "https://photos.oneroadtrip.com/creators/lk/lk-creator-sri-lanka-18-day-tuk-tuk-route/4.webp"
+          ],
+          "restaurants": [
+            {
+              "name": "Brothers Bakers & Restaurant",
+              "meal": "petit-déjeuner",
+              "affiliate_url": "",
+              "text": "Une boulangerie locale pour un petit-déjeuner rapide. Marloes recommande la paratha accompagnée de sauces au curry."
+            },
+            {
+              "name": "Thambi Italian Restaurant",
+              "meal": "dîner",
+              "affiliate_url": "",
+              "text": "Le restaurant passe presque inaperçu et n’est pas facile à trouver, mais la cuisine italienne est préparée avec des produits frais et aucun supplément pour le service n’est ajouté à l’addition."
+            },
+            {
+              "name": "Howdy Y'all",
+              "meal": "dîner",
+              "affiliate_url": "",
+              "text": "Un endroit convivial pour boire un jus de fruits frais ou un cocktail."
+            },
+            {
+              "name": "Cafe on the 18",
+              "meal": "dîner",
+              "affiliate_url": "",
+              "text": "Des sushis au Fernando's Beach Market, un peu plus chers que dans le reste du quartier."
+            }
+          ],
+          "place_tips": "[6 activités incontournables à Trincomalee](https://loes-reist-rond.nl/trincomalee/) · [Mes hébergements préférés au Sri Lanka](https://loes-reist-rond.nl/accomodaties-sri-lanka/)",
+          "intro": "Sur la côte nord-est, Trincomalee est bien moins tournée vers le tourisme que d’autres stations balnéaires. Vous y trouverez de longues plages, des temples hindous colorés et des petits restaurants simples. Séjournez de préférence à Uppuveli ou à Nilaveli. Marloes a dormi dans le centre et ne referait pas ce choix : il y a peu de bons restaurants et peu de choses à faire."
+        },
+        {
+          "day": 4,
+          "slice": 1,
+          "region_code": "CP",
+          "suggested_days": 0.3,
+          "rating": 9.7,
+          "night": {
+            "place_id": "LK::sigiriya",
+            "coords": [
+              7.957,
+              80.7597
+            ],
+            "map_keywords": [
+              "Sigiriya",
+              "Lion Rock",
+              "Pidurangala Rock"
+            ]
+          },
+          "visits": [
+            {
+              "text": "Lion Rock est inscrit au patrimoine mondial de l’UNESCO. Au Ve siècle, le roi Kassapa fit construire un palais au sommet du rocher ; ses vestiges, ses jardins et ses douves sont encore visibles. L’ascension compte plus de 1 200 marches et passe devant les célèbres fresques et les immenses pattes de lion. L’entrée est chère et le site peut être très fréquenté : venez de préférence dès l’ouverture ou en fin d’après-midi, lorsqu’il fait aussi plus frais.",
+              "place_id": "",
+              "visit_duration_min": 180
+            },
+            {
+              "text": "L’ascension jusqu’au sommet de Pidurangala Rock dure de 20 à 30 min et reste accessible avec une condition physique normale. Sur la dernière partie, vous devrez escalader quelques gros rochers. Au sommet, vous profiterez d’une vue sur Lion Rock, particulièrement belle au lever ou au coucher du soleil, et le prix d’entrée est bien moins élevé. Faites-vous déposer et reprendre en tuk-tuk, car la route traverse la jungle et vous pourriez y croiser des éléphants sauvages dans l’obscurité.",
+              "place_id": "",
+              "visit_duration_min": 120
+            },
+            {
+              "text": "Le temple rupestre de Dambulla est également inscrit au patrimoine mondial de l’UNESCO. Dans une série de grottes creusées à flanc de rocher se trouvent plus de 150 statues de Bouddha, parmi des peintures murales et des décorations colorées. Depuis le rocher, vous profitez d’une vue sur les environs. Vous pouvez aussi admirer de l’extérieur le Golden Temple, situé juste à côté.",
+              "place_id": "",
+              "visit_duration_min": 120
+            },
+            {
+              "text": "Polonnaruwa a succédé à Anuradhapura comme capitale et l’est restée pendant plus de cinq siècles. Les ruines sont proches les unes des autres, mais trop éloignées pour être parcourues à pied : louez donc un vélo sur le site. Ne manquez pas le palais royal, le Vatadage, un temple circulaire orné de reliefs en pierre, et Gal Vihara, avec ses statues de Bouddha sculptées dans la roche. Le site se trouve à environ 1 h 30 min de route de Sigiriya et ouvre de 7 h à 17 h ; Marloes a payé son billet environ 35 euros. Vous devrez retirer vos chaussures dans chaque temple et le sol devient très chaud : emportez donc des chaussettes épaisses et couvrez-vous les épaules et les genoux.",
+              "place_id": "",
+              "visit_duration_min": 300
+            }
+          ],
+          "activities": [
+            {
+              "text": "Autour de Sigiriya se trouvent trois parcs nationaux où les éléphants vivent en liberté, et leur emplacement varie d’un jour à l’autre. Marloes a organisé son safari auprès de Lion Safari Habarana. L’équipe choisit le parc et l’horaire et garde ses distances avec les animaux. Sa sortie l’a menée au parc national de Minneriya pendant le Gathering, la période où des dizaines d’éléphants se réunissent au bord du lac pour boire et se baigner.",
+              "place_id": "",
+              "activity_duration_min": 240
+            },
+            {
+              "text": "Les adresses de Marloes : Rastarant, un restaurant à l’ambiance décontractée sur fond de reggae ; Soul Food, pour le petit-déjeuner ou le déjeuner avec vue sur Lion Rock ; et Ahinsa Restaurant, une petite adresse conviviale pour le petit-déjeuner, le déjeuner et le dîner.",
+              "place_id": "",
+              "activity_duration_min": 0
+            },
+            {
+              "text": "Retrouvez d’autres conseils et informations pratiques dans l’article de Marloes : <a href=\"https://loes-reist-rond.nl/sigiriya/\" target=\"_blank\" rel=\"noopener\">5 choses à ne pas manquer à Sigiriya</a>.",
+              "place_id": "",
+              "activity_duration_min": 0
+            }
+          ],
+          "to_next_leg": {
+            "distance_km": 90,
+            "drive_min": 108,
+            "transport_mode": "car",
+            "road_type": "A9 via Dambulla et Matale",
+            "method": "osrm"
+          },
+          "stay_at": "LK::sigiriya",
+          "stay_nights": 2,
+          "hotels": [
+            {
+              "name": "Lankapura Homestay",
+              "affiliate_url": "https://www.anrdoezrs.net/click-101838121-13397436?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Flk%2Flankapura-homestay-dambulla.nl.html%3Faid%3D2369661%26label%3Dmsn-MVT_lB4NYcIBXQAnLddIeA-80745572501667%253Atikwd-80745747560961%253Aloc-129%253Aneo%253Amte%253Alp144824%253Adec%253Acid518941180%253Aagid1291927462224381%253Aclkid7328d1d31c5a1465dff0bb384e01b904%26sid%3D858b7b7f3baf90ec383446c222214825%26all_sr_blocks%3D321482009_432727271_0_1_0%26checkin%3D2027-06-10%26checkout%3D2027-06-11%26dest_id%3D-2235832%26dest_type%3Dcity%26dist%3D0%26group_adults%3D2%26group_children%3D0%26hapos%3D1%26highlighted_blocks%3D321482009_432727271_0_1_0%26hpos%3D1%26matching_block_id%3D321482009_432727271_0_1_0%26no_rooms%3D1%26req_adults%3D2%26req_children%3D0%26room1%3DA%252CA%26sb_price_type%3Dtotal%26sr_order%3Dpopularity%26sr_pri_blocks%3D321482009_432727271_0_1_0__4675%26srepoch%3D1793876579%26srpvid%3De9474dabbbef0831%26type%3Dtotal%26ucfs%3D1%26",
+              "price": "",
+              "image_url": "",
+              "images": [],
+              "text": "La piscine offre une vue dégagée sur Lion Rock, particulièrement belle au lever du soleil. Il n’y a que cinq chambres, alors réservez à l’avance.",
+              "kind": "hotel"
+            },
+            {
+              "name": "Sigiri Water Cottage",
+              "affiliate_url": "https://www.anrdoezrs.net/click-101838121-13397436?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Flk%2Fsigiri-water-cottage.nl.html%3Faid%3D2369661%26label%3Dmsn-MVT_lB4NYcIBXQAnLddIeA-80745572501667%253Atikwd-80745747560961%253Aloc-129%253Aneo%253Amte%253Alp144824%253Adec%253Acid518941180%253Aagid1291927462224381%253Aclkid7328d1d31c5a1465dff0bb384e01b904%26sid%3D858b7b7f3baf90ec383446c222214825%26all_sr_blocks%3D172844106_101296190_2_34_0_432806%26checkin%3D2027-06-10%26checkout%3D2027-06-11%26dest_id%3D-2235832%26dest_type%3Dcity%26dist%3D0%26group_adults%3D2%26group_children%3D0%26hapos%3D7%26highlighted_blocks%3D172844106_101296190_2_34_0_432806%26hpos%3D7%26matching_block_id%3D172844106_101296190_2_34_0_432806%26no_rooms%3D1%26req_adults%3D2%26req_children%3D0%26room1%3DA%252CA%26sb_price_type%3Dtotal%26sr_order%3Dpopularity%26sr_pri_blocks%3D172844106_101296190_2_34_0_432806_4374%26srepoch%3D1793876672%26srpvid%3De9474dabbbef0831%26type%3Dtotal%26ucfs%3D1%26",
+              "price": "",
+              "image_url": "",
+              "images": [],
+              "text": "Des cottages avec terrasse privée au bord de l’eau, dans un jardin verdoyant avec piscine et restaurant. Lion Rock se trouve à 3,4 km.",
+              "kind": "hotel"
+            },
+            {
+              "name": "Palmyra Nature Resort",
+              "affiliate_url": "https://www.tkqlhce.com/click-101838121-13397436?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Flk%2Fpalmyra-nature-resort-sigiriya.nl.html%3Faid%3D2369661%26label%3Dmsn-MVT_lB4NYcIBXQAnLddIeA-80745572501667%253Atikwd-80745747560961%253Aloc-129%253Aneo%253Amte%253Alp144824%253Adec%253Acid518941180%253Aagid1291927462224381%253Aclkid7328d1d31c5a1465dff0bb384e01b904%26sid%3D858b7b7f3baf90ec383446c222214825%26all_sr_blocks%3D406059105_238279358_0_34_0_433058%26checkin%3D2027-06-10%26checkout%3D2027-06-11%26dest_id%3D-2235832%26dest_type%3Dcity%26dist%3D0%26group_adults%3D2%26group_children%3D0%26hapos%3D3%26highlighted_blocks%3D406059105_238279358_0_34_0_433058%26hpos%3D3%26matching_block_id%3D406059105_238279358_0_34_0_433058%26no_rooms%3D1%26req_adults%3D2%26req_children%3D0%26room1%3DA%252CA%26sb_price_type%3Dtotal%26sr_order%3Dpopularity%26sr_pri_blocks%3D406059105_238279358_0_34_0_433058_5168%26srepoch%3D1793876668%26srpvid%3De9474dabbbef0831%26type%3Dtotal%26ucfs%3D1%26",
+              "price": "",
+              "image_url": "",
+              "images": [],
+              "text": "Des chambres spacieuses sont réparties dans un jardin tropical. Le complexe dispose de trois piscines, dont une à débordement, ainsi que d’un bar, d’un restaurant et d’un spa.",
+              "kind": "hotel"
+            },
+            {
+              "name": "Découvrez tous les hébergements préférés de Marloes au Sri Lanka",
+              "affiliate_url": "https://loes-reist-rond.nl/accomodaties-sri-lanka/",
+              "price": "",
+              "image_url": "",
+              "images": [],
+              "text": "",
+              "kind": "selection"
+            }
+          ],
+          "photos": [
+            "https://photos.oneroadtrip.com/creators/lk/lk-creator-sri-lanka-18-day-tuk-tuk-route/5.webp",
+            "https://photos.oneroadtrip.com/creators/lk/lk-creator-sri-lanka-18-day-tuk-tuk-route/6.webp"
+          ],
+          "restaurants": [
+            {
+              "name": "Rastarant",
+              "meal": "dinner",
+              "affiliate_url": "",
+              "text": "Un restaurant à l’ambiance décontractée sur fond de reggae, pour le déjeuner, le dîner ou un verre."
+            },
+            {
+              "name": "Soul Food",
+              "meal": "petit-déjeuner",
+              "affiliate_url": "",
+              "text": "Petit-déjeuner ou déjeuner avec vue sur Lion Rock, avec notamment des tartines à l’avocat et des smoothie bowls."
+            },
+            {
+              "name": "Ahinsa Restaurant",
+              "meal": "dîner",
+              "affiliate_url": "",
+              "text": "Une adresse petite et conviviale pour le petit-déjeuner, le déjeuner et le dîner."
+            }
+          ],
+          "place_tips": "[5 choses à ne pas manquer à Sigiriya](https://loes-reist-rond.nl/sigiriya/) · [Mes hébergements préférés au Sri Lanka](https://loes-reist-rond.nl/accomodaties-sri-lanka/)",
+          "intro": "Sigiriya est surtout connue pour Lion Rock, le rocher qui domine la plaine. Dans les environs se trouvent aussi des temples, une ancienne cité royale et trois parcs où vous pourrez observer des éléphants sauvages."
+        },
+        {
+          "day": 5,
+          "slice": 1,
+          "region_code": "CP",
+          "suggested_days": 1,
+          "rating": 10,
+          "night": {
+            "place_id": "LK::kandy",
+            "coords": [
+              7.2906,
+              80.6336
+            ],
+            "map_keywords": [
+              "Kandy"
+            ]
+          },
+          "visits": [
+            {
+              "text": "Le temple de la Dent, le lac et le centre-ville sont proches les uns des autres et se visitent à pied. Le temple abrite une dent de Bouddha et constitue le sanctuaire le plus important de la ville. Une promenade autour du lac et dans le centre vous permettra de découvrir l’atmosphère de Kandy en une journée.",
+              "place_id": "",
+              "visit_duration_min": 180
+            }
+          ],
+          "activities": [
+            {
+              "text": "Marloes se trouvait par hasard à Kandy pendant l’Esala Perahera, une fête bouddhiste vieille de plusieurs siècles et l’une des plus importantes du pays. Elle rend hommage à la dent sacrée de Bouddha. Le soir, des cortèges parcourent les rues avec des danseurs, des musiciens, des cracheurs de feu et des éléphants décorés. La fête a généralement lieu en juillet ou en août. Si vous êtes à Kandy à cette période, allez absolument y assister un soir.",
+              "place_id": "",
+              "activity_duration_min": 180
+            },
+            {
+              "text": "Le trajet de Kandy à Ella est souvent cité parmi les plus beaux voyages en train au monde. Marloes a passé environ 7 h dans le train. Vous longez des plantations de thé, des montagnes et des cascades, et les fenêtres et les portes peuvent s’ouvrir dans la plupart des voitures. Les places réservées sont mises en vente environ 30 jours à l’avance et partent vite : pensez donc à les réserver bien à l’avance. Attention : depuis le cyclone Ditwah, en novembre 2025, aucun train ne circule entre Kandy et Nanu Oya. En novembre 2026, vous effectuez ce tronçon par la route, puis prenez le train à Nanu Oya pour rejoindre Ella. Ce tronçon est de nouveau desservi depuis le 20 juin 2026.",
+              "place_id": "",
+              "activity_duration_min": 0
+            },
+            {
+              "text": "Retrouvez d’autres conseils et informations pratiques dans l’article de Marloes : <a href=\"https://loes-reist-rond.nl/treinreis-kandy-ella/\" target=\"_blank\" rel=\"noopener\">Tout savoir sur le voyage en train de Kandy à Ella</a>.",
+              "place_id": "",
+              "activity_duration_min": 0
+            }
+          ],
+          "to_next_leg": {
+            "distance_km": 134,
+            "drive_min": 160,
+            "transport_mode": "car",
+            "road_type": "via Mahiyangana et Badulla (B492 et B36)",
+            "method": "osrm"
+          },
+          "stay_at": "LK::kandy",
+          "stay_nights": 1,
+          "hotels": [
+            {
+              "name": "SWP Eco Lodge",
+              "affiliate_url": "https://www.kqzyfj.com/click-101838121-13397436?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Flk%2Fswp-eco-lodge.nl.html%3Faid%3D818285%26label%3Daffnetcj-13397436_pub-7767890_site-101838121_pname-Loes%2520Reist%2520Rond_clkid-_cjevent-515e6de1d91811f182d401fc0a1981f9%26sid%3D858b7b7f3baf90ec383446c222214825%26all_sr_blocks%3D427808001_439618218_2_41_0%26checkin%3D2027-06-10%26checkout%3D2027-06-11%26dest_id%3D-2222251%26dest_type%3Dcity%26dist%3D0%26group_adults%3D2%26group_children%3D0%26hapos%3D3%26highlighted_blocks%3D427808001_439618218_2_41_0%26hpos%3D3%26matching_block_id%3D427808001_439618218_2_41_0%26nflt%3Dreview_score%253D80%253Bdistance%253D3000%26no_rooms%3D1%26req_adults%3D2%26req_children%3D0%26room1%3DA%252CA%26sb_price_type%3Dtotal%26sr_order%3Dpopularity%26sr_pri_blocks%3D427808001_439618218_2_41_0__9875%26srepoch%3D1793888892%26srpvid%3D5a1f65aede460ffd%26type%3Dtotal%26ucfs%3D1%26",
+              "price": "",
+              "image_url": "",
+              "images": [],
+              "text": "Sur les rives du lac de Kandy. Certaines chambres offrent une vue sur le lac et les montagnes à l’arrière-plan ; le temple et le centre-ville sont accessibles à pied.",
+              "kind": "hotel"
+            },
+            {
+              "name": "King of Kandy",
+              "affiliate_url": "https://www.dpbolvw.net/click-101838121-13397436?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Flk%2Fking-of-kandy-kandy.nl.html%3Faid%3D818285%26label%3Daffnetcj-13397436_pub-7767890_site-101838121_pname-Loes%2520Reist%2520Rond_clkid-_cjevent-515e6de1d91811f182d401fc0a1981f9%26sid%3D858b7b7f3baf90ec383446c222214825%26all_sr_blocks%3D163457004_277260345_2_41_0%26checkin%3D2027-06-10%26checkout%3D2027-06-11%26dest_id%3D1634570%26dest_type%3Dhotel%26dist%3D0%26group_adults%3D2%26group_children%3D0%26hapos%3D1%26highlighted_blocks%3D163457004_277260345_2_41_0%26hpos%3D1%26matching_block_id%3D163457004_277260345_2_41_0%26no_rooms%3D1%26req_adults%3D2%26req_children%3D0%26room1%3DA%252CA%26sb_price_type%3Dtotal%26sr_order%3Dpopularity%26sr_pri_blocks%3D163457004_277260345_2_41_0__3078%26srepoch%3D1793891271%26srpvid%3Dc90b6a61f1230a8c%26type%3Dtotal%26ucfs%3D1%26%23hotelTmpl",
+              "price": "",
+              "image_url": "",
+              "images": [],
+              "text": "Un hôtel abordable doté d’une terrasse sur le toit avec vue sur la ville. Le lac et le temple sont accessibles à pied.",
+              "kind": "hotel"
+            },
+            {
+              "name": "Kandy Myst by Cinnamon",
+              "affiliate_url": "https://www.dpbolvw.net/click-101838121-11891544?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Flk%2Fkandy-myst-by-cinnamon.nl.html%3Faid%3D818285%26label%3Daffnetcj-13397436_pub-7767890_site-101838121_pname-Loes%2520Reist%2520Rond_clkid-_cjevent-515e6de1d91811f182d401fc0a1981f9%26sid%3D858b7b7f3baf90ec383446c222214825%26all_sr_blocks%3D1274479802_423750741_2_1_0_1153696%26checkin%3D2027-06-10%26checkout%3D2027-06-11%26dest_id%3D-2222251%26dest_type%3Dcity%26dist%3D0%26group_adults%3D2%26group_children%3D0%26hapos%3D2%26highlighted_blocks%3D1274479802_423750741_2_1_0_1153696%26hpos%3D2%26matching_block_id%3D1274479802_423750741_2_1_0_1153696%26nflt%3Dreview_score%253D80%253Bdistance%253D3000%26no_rooms%3D1%26req_adults%3D2%26req_children%3D0%26room1%3DA%252CA%26sb_price_type%3Dtotal%26sr_order%3Dpopularity%26sr_pri_blocks%3D1274479802_423750741_2_1_0_1153696_8342%26srepoch%3D1793891212%26srpvid%3D5aa865ce36750046%26type%3Dtotal%26ucfs%3D1%26",
+              "price": "",
+              "image_url": "",
+              "images": [],
+              "text": "Sur le toit se trouvent une piscine avec vue sur la ville et un bar panoramique. Chambres modernes, dont certaines avec vue sur les collines, et grand petit-déjeuner buffet.",
+              "kind": "hotel"
+            },
+            {
+              "name": "Découvrez tous les hébergements préférés de Marloes au Sri Lanka",
+              "affiliate_url": "https://loes-reist-rond.nl/accomodaties-sri-lanka/",
+              "price": "",
+              "image_url": "",
+              "images": [],
+              "text": "",
+              "kind": "selection"
+            }
+          ],
+          "photos": [
+            "https://photos.oneroadtrip.com/creators/lk/lk-creator-sri-lanka-18-day-tuk-tuk-route/cover.webp"
+          ],
+          "restaurants": [],
+          "place_tips": "[Tout savoir sur le trajet en train de Kandy à Ella](https://loes-reist-rond.nl/treinreis-kandy-ella/) · [Mes hébergements préférés au Sri Lanka](https://loes-reist-rond.nl/accomodaties-sri-lanka/)",
+          "intro": "Kandy, située dans les collines de l’intérieur des terres, est considérée comme le cœur culturel du pays. C’est une ville animée où les voitures circulent toute la journée. Marloes y a fait escale et estime qu’une journée complète suffit."
+        },
+        {
+          "day": 6,
+          "slice": 1,
+          "region_code": "UP",
+          "suggested_days": 1.5,
+          "rating": 8.2,
+          "night": {
+            "place_id": "LK::ella",
+            "coords": [
+              6.8756,
+              81.0463
+            ],
+            "map_keywords": [
+              "Ella",
+              "Nine Arches Bridge",
+              "Little Adam's Peak"
+            ]
+          },
+          "visits": [
+            {
+              "text": "Le Nine Arches Bridge est un pont ferroviaire datant de l’époque coloniale britannique, situé entre des collines verdoyantes et des champs de thé. Il a été construit en pierre et en ciment, sans acier. Lorsqu’un train le traverse, vous obtenez l’image la plus emblématique d’Ella. Descendez au premier parking, montez jusqu’à la voie ferrée, puis traversez un court tunnel pour rejoindre le point de vue.",
+              "place_id": "",
+              "visit_duration_min": 90
+            },
+            {
+              "text": "La randonnée jusqu’à Little Adam's Peak est facile et dure de 45 min à 1 h. Elle traverse des plantations de thé jusqu’à un sommet offrant une vue sur la vallée et les montagnes. La lumière est particulièrement belle tôt le matin ou pendant la dernière heure précédant le coucher du soleil.",
+              "place_id": "",
+              "visit_duration_min": 120
+            },
+            {
+              "text": "La randonnée jusqu’à Ella Rock est plus difficile que celle de Little Adam's Peak. Vous longez d’abord la voie ferrée, puis grimpez sur des rochers et des sentiers escarpés, en passant par quelques points de vue. Au sommet, vous découvrez Ella et les collines environnantes. En chemin, des habitants proposent leurs services de guide : acceptez seulement si vous le souhaitez et convenez du prix à l’avance, ou suivez l’itinéraire sur Maps.me.",
+              "place_id": "",
+              "visit_duration_min": 240
+            },
+            {
+              "text": "Ella se trouve au cœur de la région productrice de thé du Sri Lanka. Dans les plantations, vous pouvez choisir entre une visite guidée de l’usine, où vous découvrez comment les feuilles sont transformées en thé, et une promenade dans les champs de thé. À la fin, vous dégustez différentes variétés de thé frais.",
+              "place_id": "",
+              "visit_duration_min": 120
+            },
+            {
+              "text": "Ravana Falls descend en plusieurs paliers entre des rochers verdoyants ; la baignade et l’escalade y sont déconseillées. Bambarakanda Falls est la plus haute cascade du Sri Lanka et la route qui y mène traverse des plantations de thé. Diyaluma Falls, la deuxième plus haute, se trouve plus loin et possède des bassins naturels dans lesquels vous pouvez patauger par temps sec.",
+              "place_id": "",
+              "visit_duration_min": 240
+            }
+          ],
+          "activities": [
+            {
+              "text": "Les adresses de Marloes : AK Ristoro, son restaurant préféré à Ella, pour ses pizzas et ses cocktails, mais aussi ses sushis, ses tapas et d’autres plats italiens ; The Clay Pot Ella pour des plats locaux à prix doux ; The Barn pour ses pizzas ; et Asanka Cafe pour ses smoothies frais avec vue sur le Nine Arches Bridge.",
+              "place_id": "",
+              "activity_duration_min": 0
+            },
+            {
+              "text": "Retrouvez d’autres conseils et informations pratiques dans l’article de Marloes : <a href=\"https://loes-reist-rond.nl/ella/\" target=\"_blank\" rel=\"noopener\">Les 6 meilleures activités à Ella</a>.",
+              "place_id": "",
+              "activity_duration_min": 0
+            }
+          ],
+          "to_next_leg": {
+            "distance_km": 55,
+            "drive_min": 88,
+            "transport_mode": "car",
+            "road_type": "A23 jusqu’à Wellawaya, puis A2 ; le lodge assure le dernier trajet en jeep",
+            "method": "osrm"
+          },
+          "stay_at": "LK::ella",
+          "stay_nights": 3,
+          "hotels": [
+            {
+              "name": "Hotel Levon Ella",
+              "affiliate_url": "https://www.tkqlhce.com/click-101838121-11891544?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Flk%2Flevon-ella.nl.html%3Faid%3D818285%26label%3Daffnetcj-13397436_pub-7767890_site-101838121_pname-Loes%2520Reist%2520Rond_clkid-_cjevent-515e6de1d91811f182d401fc0a1981f9%26sid%3D858b7b7f3baf90ec383446c222214825%26all_sr_blocks%3D425951702_437276630_2_1_0%26checkin%3D2027-06-10%26checkout%3D2027-06-11%26dist%3D0%26group_adults%3D2%26group_children%3D0%26hapos%3D39%26highlighted_blocks%3D425951702_437276630_2_1_0%26hpos%3D19%26matching_block_id%3D425951702_437276630_2_1_0%26nflt%3Dreview_score%253D80%26no_rooms%3D1%26req_adults%3D2%26req_children%3D0%26room1%3DA%252CA%26sb_price_type%3Dtotal%26sr_order%3Dpopularity%26sr_pri_blocks%3D425951702_437276630_2_1_0__10567%26srepoch%3D1793914494%26srpvid%3D2cc997a8349802dc%26type%3Dtotal%26ucfs%3D1%26",
+              "price": "",
+              "image_url": "",
+              "images": [],
+              "text": "Hôtel à taille humaine situé juste au bord de la voie ferrée, un peu à l’écart du centre. Depuis votre balcon, vous voyez les montagnes et le train passer.",
+              "kind": "hotel"
+            },
+            {
+              "name": "Ella Mc Queen Homestay",
+              "affiliate_url": "https://www.anrdoezrs.net/click-101838121-13397436?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Flk%2Fella-mc-queen-homestay.nl.html%3Faid%3D818285%26label%3Daffnetcj-13397436_pub-7767890_site-101838121_pname-Loes%2520Reist%2520Rond_clkid-_cjevent-4aea0a57d9d311f1802c022f0a1981e3%26sid%3D858b7b7f3baf90ec383446c222214825%26checkin%3D2027-10-06%26checkout%3D2027-10-07%26dest_id%3D15150074%26dest_type%3Dhotel%26dist%3D0%26group_adults%3D2%26group_children%3D0%26hapos%3D1%26hpos%3D1%26no_rooms%3D1%26req_adults%3D2%26req_children%3D0%26room1%3DA%252CA%26sb_price_type%3Dtotal%26soh%3D1%26sr_order%3Dpopularity%26srepoch%3D1793964049%26srpvid%3Dc70c4fc6716b028d%26type%3Dtotal%26ucfs%3D1%26%23no_availability_msg",
+              "price": "",
+              "image_url": "",
+              "images": [],
+              "text": "Chambres chez l’habitant ou cottage dans une ambiance familiale, avec petit-déjeuner. Le centre se trouve à dix minutes à pied. Marloes a elle-même séjourné dans un cottage.",
+              "kind": "hotel"
+            },
+            {
+              "name": "Découvrez tous les hébergements préférés de Marloes au Sri Lanka",
+              "affiliate_url": "https://loes-reist-rond.nl/accomodaties-sri-lanka/",
+              "price": "",
+              "image_url": "",
+              "images": [],
+              "text": "",
+              "kind": "selection"
+            }
+          ],
+          "photos": [
+            "https://photos.oneroadtrip.com/creators/lk/lk-creator-sri-lanka-18-day-tuk-tuk-route/8.webp",
+            "https://photos.oneroadtrip.com/creators/lk/lk-creator-sri-lanka-18-day-tuk-tuk-route/9.webp"
+          ],
+          "restaurants": [
+            {
+              "name": "AK Ristoro",
+              "meal": "dîner",
+              "affiliate_url": "",
+              "text": "Le restaurant préféré de Marloes à Ella : pizzas et cocktails, mais aussi sushis, tapas et autres plats italiens."
+            },
+            {
+              "name": "The Clay Pot Ella",
+              "meal": "déjeuner",
+              "affiliate_url": "",
+              "text": "Des plats locaux à prix doux."
+            },
+            {
+              "name": "The Barn",
+              "meal": "dîner",
+              "affiliate_url": "",
+              "text": "Une adresse pour manger une pizza."
+            },
+            {
+              "name": "Asanka Cafe",
+              "meal": "déjeuner",
+              "affiliate_url": "",
+              "text": "Des smoothies frais et des plats avec vue sur le Nine Arches Bridge."
+            }
+          ],
+          "place_tips": "[6 activités incontournables à Ella](https://loes-reist-rond.nl/ella/) · [Mes hébergements préférés au Sri Lanka](https://loes-reist-rond.nl/accomodaties-sri-lanka/)",
+          "intro": "Ella est un petit village des hautes terres verdoyantes, entouré de champs de thé, de sommets et de cascades. Grâce à l’altitude, il y fait plus frais que sur la côte. C’est l’un des endroits préférés de Marloes : les boutiques et les restaurants sont proches les uns des autres et vous pouvez y randonner pendant des jours."
+        },
+        {
+          "day": 7,
+          "slice": 1,
+          "region_code": "UP",
+          "suggested_days": 1,
+          "rating": 9.3,
+          "night": {
+            "place_id": "LK::kingdom-eco-lodge",
+            "coords": [
+              6.5766,
+              81.194
+            ],
+            "map_keywords": [
+              "The Kingdom Eco Lodge And Farm"
+            ]
+          },
+          "visits": [],
+          "activities": [
+            {
+              "text": "Pour rejoindre Kingdom Eco Lodge, vous laissez votre véhicule sur le parking du point de rendez-vous. L’équipe du lodge vient vous y chercher en jeep. Le lieu de rendez-vous et toutes les informations pratiques figurent dans le catalogue WhatsApp de Dim.",
+              "place_id": "",
+              "activity_duration_min": 0
+            },
+            {
+              "text": "Par beau temps, le safari se fait à pied avec les guides ; par mauvais temps, une jeep accompagne le groupe. Marloes l’a fait à pied, ce qui est particulier car les safaris au Sri Lanka se font presque toujours en jeep. À distance respectable, elle a observé des éléphants, des buffles et des oiseaux en train de se nourrir, jusqu’au coucher du soleil. Pour deux nuits sur place, vous faites deux safaris.",
+              "place_id": "",
+              "activity_duration_min": 180
+            },
+            {
+              "text": "Pour faire du kayak au lever du soleil, Marloes a pris l’eau à 5 h 45 et a vu le soleil se lever au-dessus du lac. En chemin, vous croisez des buffles d’eau, parfois un crocodile et, avec un peu de chance, un troupeau d’éléphants qui traverse le lac à la nage. Au retour, un copieux petit déjeuner sri-lankais vous attend.",
+              "place_id": "",
+              "activity_duration_min": 120
+            },
+            {
+              "text": "Pendant la visite de la ferme, vous parcourez le domaine et cueillez vous-même des légumes et des herbes dans le potager. Lors de l’atelier de cuisine, le cuisinier vous montre ensuite comment préparer différents currys, que vous dégustez au déjeuner.",
+              "place_id": "",
+              "activity_duration_min": 180
+            },
+            {
+              "text": "Lors de cette activité de pêche traditionnelle, vous essayez d’attraper un poisson dans le lac avec une longue canne munie d’une ligne. Marloes n’a rien attrapé, mais elle a trouvé l’expérience amusante.",
+              "place_id": "",
+              "activity_duration_min": 90
+            },
+            {
+              "text": "Le soir, vous dînez avec tous les hôtes autour d’une longue table. Un soir, un barbecue de poisson et de poulet est organisé. Il arrive que le personnel vous appelle près de la clôture pour voir des éléphants traverser le lac, mais cela dépend de la météo, de la saison et de la chance.",
+              "place_id": "",
+              "activity_duration_min": 90
+            },
+            {
+              "text": "Réservez Kingdom Eco Lodge bien à l’avance : en décembre 2024, le lodge affichait déjà complet pour juillet et août 2025. Il n’y a presque pas de réseau et pas de Wi-Fi. Emportez un répulsif antimoustique contenant du DEET, de la crème solaire et une gourde. Rangez votre nourriture dans le coffre en bois de votre chambre ; Marloes avait laissé des biscuits dans son sac et a retrouvé ensuite son sac et ses vêtements troués. Elle a dormi dans la Treehouse, qui offre une intimité totale, une douche chaude et une vue sur le lac.",
+              "place_id": "",
+              "activity_duration_min": 0
+            },
+            {
+              "text": "Retrouvez d’autres conseils et informations pratiques dans l’article de Marloes : <a href=\"https://loes-reist-rond.nl/kingdom-eco-lodge/\" target=\"_blank\" rel=\"noopener\">Une expérience unique au contact de la faune sauvage au Kingdom Eco Lodge</a>.",
+              "place_id": "",
+              "activity_duration_min": 0
+            }
+          ],
+          "to_next_leg": {
+            "distance_km": 120,
+            "drive_min": 138,
+            "transport_mode": "car",
+            "road_type": "A4 par Monaragala et Pottuvil",
+            "method": "osrm"
+          },
+          "stay_at": "LK::kingdom-eco-lodge",
+          "stay_nights": 2,
+          "hotels": [
+            {
+              "name": "Tout savoir sur les hébergements et le programme de Kingdom Eco Lodge",
+              "affiliate_url": "https://loes-reist-rond.nl/kingdom-eco-lodge/",
+              "price": "",
+              "image_url": "",
+              "images": [],
+              "text": "",
+              "kind": "selection"
+            }
+          ],
+          "photos": [
+            "https://photos.oneroadtrip.com/creators/lk/lk-creator-sri-lanka-18-day-tuk-tuk-route/10.webp",
+            "https://photos.oneroadtrip.com/creators/lk/lk-creator-sri-lanka-18-day-tuk-tuk-route/11.webp"
+          ],
+          "restaurants": [],
+          "place_tips": "[Une expérience unique au contact de la faune sauvage au Kingdom Eco Lodge](https://loes-reist-rond.nl/kingdom-eco-lodge/)",
+          "intro": "Kingdom Eco Lodge se trouve au bord d’un lac, à l’intérieur des terres, au sud-est de Wellawaya, loin des circuits touristiques. Son propriétaire, Dim, gère ce lodge simple avec une petite équipe et accueille une vingtaine de personnes à la fois. De nombreux animaux sauvages vivent autour du lodge et vous êtes presque certain d’y voir des éléphants."
+        },
+        {
+          "day": 8,
+          "slice": 1,
+          "region_code": "EP",
+          "suggested_days": 1.5,
+          "rating": 7,
+          "night": {
+            "place_id": "LK::arugam-bay",
+            "coords": [
+              6.838889,
+              81.838333
+            ],
+            "map_keywords": [
+              "Arugam Bay"
+            ]
+          },
+          "visits": [
+            {
+              "text": "Elephant Rock, un rocher situé juste à l’extérieur du village, se gravit en quelques minutes. Depuis le sommet, vous voyez la mer, la plage et la végétation environnante, un panorama particulièrement beau au coucher du soleil. Redescendez avant la tombée de la nuit, car des crocodiles et des éléphants vivent dans les environs. À marée haute, l’accès au rocher est parfois impossible : demandez donc à votre hébergement quel est le meilleur moment pour vous y rendre.",
+              "place_id": "",
+              "visit_duration_min": 90
+            },
+            {
+              "text": "Une courte ascension vous mène à Crocodile Rock, un point de vue sur la baie et la côte. Il arrive que vous aperceviez en contrebas des éléphants sauvages ou des crocodiles.",
+              "place_id": "",
+              "visit_duration_min": 90
+            },
+            {
+              "text": "Muhudu Maha Viharaya est un temple bouddhiste situé près de la côte, entre dunes de sable et palmiers. La visite ne prend pas beaucoup de temps, mais c’est une halte agréable lorsque vous explorez les environs.",
+              "place_id": "",
+              "visit_duration_min": 30
+            },
+            {
+              "text": "Le monastère de Kudumbigala, un ancien monastère bouddhiste rupestre, se trouve à environ 1 h de route à l’intérieur des terres. Depuis le monastère, vous rejoignez le sommet du rocher à pied en 10 min. De là-haut, vous embrassez toute la région du regard et découvrez d’anciens temples rupestres ornés d’inscriptions. Il n’y a ni commerces ni stations-service en chemin : emportez donc suffisamment d’eau, de nourriture et de carburant.",
+              "place_id": "",
+              "visit_duration_min": 180
+            },
+            {
+              "text": "Sur les longues plages de sable d’Arugam Bay, vous pouvez prendre le soleil, lire ou jouer au beach-volley. La baignade n’est pas possible partout lorsque les vagues sont hautes. Tout à droite de la baie, l’eau est généralement plus calme.",
+              "place_id": "",
+              "visit_duration_min": 180
+            }
+          ],
+          "activities": [
+            {
+              "text": "À Arugam Bay, vous trouverez des écoles de surf pour débutants et surfeurs confirmés. Si vous avez déjà de l’expérience, il vous suffit de louer une planche. Les spots les plus connus sont Main Point, Whiskey Point, Peanut Farm et Elephant Point.",
+              "place_id": "",
+              "activity_duration_min": 180
+            },
+            {
+              "text": "Sur la lagune de Pottuvil, juste à l’extérieur d’Arugam Bay, vous naviguez en bateau à travers les mangroves. En chemin, vous apercevez des crocodiles, de nombreux oiseaux et parfois des éléphants, tandis que le guide vous parle de la région.",
+              "place_id": "",
+              "activity_duration_min": 150
+            },
+            {
+              "text": "À Kumana, vous verrez surtout des éléphants, mais aussi des crocodiles, des cerfs et de nombreuses espèces d’oiseaux, et avec un peu de chance, un léopard. Le safari dure environ 6 h, trajet aller-retour compris, et vous choisissez une heure de départ entre 5 h et 14 h.",
+              "place_id": "",
+              "activity_duration_min": 360
+            },
+            {
+              "text": "Les adresses de Marloes : Tom & Jerry, un café réputé pour le petit-déjeuner, le déjeuner ou un café ; One Love, sur la plage et particulièrement agréable le soir ; Swell Café pour son café sri-lankais et ses smoothie bowls ; Moon Garden Restaurant, qui sert selon elle la meilleure cuisine locale du village ; et The Beach Lovers, un restaurant de plage proposant du poisson du jour, des salades et des cocktails.",
+              "place_id": "",
+              "activity_duration_min": 0
+            },
+            {
+              "text": "Retrouvez d’autres conseils et informations pratiques dans l’article de Marloes : <a href=\"https://loes-reist-rond.nl/arugam-bay/\" target=\"_blank\" rel=\"noopener\">8 activités incontournables à Arugam Bay</a>.",
+              "place_id": "",
+              "activity_duration_min": 0
+            }
+          ],
+          "to_next_leg": {
+            "distance_km": 279,
+            "drive_min": 269,
+            "transport_mode": "car",
+            "road_type": "A4 et A2 jusqu’à la côte sud, puis autoroute E01. Les tuk-tuks ne sont pas autorisés sur l’autoroute et restent sur l’A2",
+            "method": "osrm"
+          },
+          "stay_at": "LK::arugam-bay",
+          "stay_nights": 3,
+          "hotels": [
+            {
+              "name": "Arugambay PodBay",
+              "affiliate_url": "https://www.tkqlhce.com/click-101838121-13397436?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Flk%2Farugambay-podbay.nl.html%3Faid%3D304142%26label%3Dmkt123sc-fdb0644e-fb2f-4498-a7f7-8d73015b0f6c%26sid%3D858b7b7f3baf90ec383446c222214825%26all_sr_blocks%3D405131710_443041393_2_0_0%26checkin%3D2027-09-10%26checkout%3D2027-09-11%26dest_id%3D900050039%26dest_type%3Dcity%26dist%3D0%26group_adults%3D2%26group_children%3D0%26hapos%3D19%26highlighted_blocks%3D405131710_443041393_2_0_0%26hpos%3D19%26matching_block_id%3D405131710_443041393_2_0_0%26nflt%3Dprice%253DEUR-min-90-1%253Breview_score%253D80%253Bdistance%253D3000%26no_rooms%3D1%26req_adults%3D2%26req_children%3D0%26room1%3DA%252CA%26sb_price_type%3Dtotal%26sr_order%3Dpopularity%26sr_pri_blocks%3D405131710_443041393_2_0_0__4770%26srepoch%3D1793956760%26srpvid%3D3d7e4133efac0559%26type%3Dtotal%26ucfs%3D1%26",
+              "price": "",
+              "image_url": "",
+              "images": [],
+              "text": "Des cottages aux couleurs joyeuses et des cabanes en bois autour d’une grande piscine. La plage et la rue principale sont accessibles à pied.",
+              "kind": "hotel"
+            },
+            {
+              "name": "Surf Arugam",
+              "affiliate_url": "https://www.jdoqocy.com/click-101838121-13397436?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Flk%2Fsurf-arugam.nl.html%3Faid%3D304142%26label%3Dmkt123sc-fdb0644e-fb2f-4498-a7f7-8d73015b0f6c%26sid%3D858b7b7f3baf90ec383446c222214825%26all_sr_blocks%3D1637479803_434090649_2_1_0%26checkin%3D2027-09-10%26checkout%3D2027-09-11%26dest_id%3D900050039%26dest_type%3Dcity%26dist%3D0%26group_adults%3D2%26group_children%3D0%26hapos%3D15%26highlighted_blocks%3D1637479803_434090649_2_1_0%26hpos%3D15%26matching_block_id%3D1637479803_434090649_2_1_0%26nflt%3Dprice%253DEUR-min-90-1%253Breview_score%253D80%253Bdistance%253D3000%26no_rooms%3D1%26req_adults%3D2%26req_children%3D0%26room1%3DA%252CA%26sb_price_type%3Dtotal%26sr_order%3Dpopularity%26sr_pri_blocks%3D1637479803_434090649_2_1_0__8411%26srepoch%3D1793956754%26srpvid%3D3d7e4133efac0559%26type%3Dtotal%26ucfs%3D1%26%23tab-main",
+              "price": "",
+              "image_url": "",
+              "images": [],
+              "text": "Des chambres modernes climatisées et une piscine avec jacuzzi. L’établissement se trouve dans un endroit calme, à quelques minutes à pied de la plage et du centre.",
+              "kind": "hotel"
+            },
+            {
+              "name": "Amwaj Blue Cabana Arugambay",
+              "affiliate_url": "https://www.anrdoezrs.net/click-101838121-13397436?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Flk%2Famwaj-blue-cabana.nl.html%3Faid%3D304142%26label%3Dmkt123sc-fdb0644e-fb2f-4498-a7f7-8d73015b0f6c%26sid%3D858b7b7f3baf90ec383446c222214825%26all_sr_blocks%3D1249141101_397263865_2_1_0%26checkin%3D2027-09-10%26checkout%3D2027-09-11%26dest_id%3D900050039%26dest_type%3Dcity%26dist%3D0%26group_adults%3D2%26group_children%3D0%26hapos%3D44%26highlighted_blocks%3D1249141101_397263865_2_1_0%26hpos%3D5%26matching_block_id%3D1249141101_397263865_2_1_0%26nflt%3Dprice%253DEUR-min-90-1%253Breview_score%253D80%253Bdistance%253D3000%26no_rooms%3D1%26req_adults%3D2%26req_children%3D0%26room1%3DA%252CA%26sb_price_type%3Dtotal%26sr_order%3Dpopularity%26sr_pri_blocks%3D1249141101_397263865_2_1_0__2498%26srepoch%3D1793956770%26srpvid%3D3d7e4133efac0559%26type%3Dtotal%26ucfs%3D1%26",
+              "price": "",
+              "image_url": "",
+              "images": [],
+              "text": "Un hébergement simple et abordable, situé directement sur Pasarichenai Beach, mais plus éloigné du centre. Certaines chambres disposent d’un balcon ou d’une salle de bains en plein air.",
+              "kind": "hotel"
+            },
+            {
+              "name": "Découvrez tous les hébergements préférés de Marloes au Sri Lanka",
+              "affiliate_url": "https://loes-reist-rond.nl/accomodaties-sri-lanka/",
+              "price": "",
+              "image_url": "",
+              "images": [],
+              "text": "",
+              "kind": "selection"
+            }
+          ],
+          "photos": [
+            "https://photos.oneroadtrip.com/creators/lk/lk-creator-sri-lanka-18-day-tuk-tuk-route/12.webp",
+            "https://photos.oneroadtrip.com/creators/lk/lk-creator-sri-lanka-18-day-tuk-tuk-route/13.webp"
+          ],
+          "restaurants": [
+            {
+              "name": "Tom & Jerry",
+              "meal": "petit-déjeuner",
+              "affiliate_url": "",
+              "text": "Café réputé pour le petit-déjeuner, le déjeuner ou une tasse de café."
+            },
+            {
+              "name": "One Love",
+              "meal": "dîner",
+              "affiliate_url": "",
+              "text": "Restaurant en bord de plage, particulièrement agréable pour dîner le soir."
+            },
+            {
+              "name": "Swell Café",
+              "meal": "petit-déjeuner",
+              "affiliate_url": "",
+              "text": "Café sri-lankais, smoothie bowls et autres plats sains."
+            },
+            {
+              "name": "Moon Garden Restaurant",
+              "meal": "dîner",
+              "affiliate_url": "",
+              "text": "Selon Marloes, on y déguste la meilleure cuisine locale d’Arugam Bay."
+            },
+            {
+              "name": "The Beach Lovers",
+              "meal": "déjeuner",
+              "affiliate_url": "",
+              "text": "Restaurant de plage pour le déjeuner ou le dîner, avec du poisson du jour, des salades et des cocktails."
+            }
+          ],
+          "place_tips": "[Les 8 meilleures choses à faire à Arugam Bay](https://loes-reist-rond.nl/arugam-bay/) · [Mes hébergements préférés au Sri Lanka](https://loes-reist-rond.nl/accomodaties-sri-lanka/)",
+          "intro": "Arugam Bay est un village de surf de la côte est et l’un des spots de surf les plus connus du Sri Lanka. Même sans planche de surf, vous pouvez facilement y passer quelques jours pour profiter de ses longues plages, de ses cafés de plage et de son ambiance détendue. La meilleure période s’étend de mai à septembre inclus. En dehors de cette période, certains restaurants peuvent être fermés et la mer est souvent plus agitée."
+        },
+        {
+          "day": 9,
+          "slice": 1,
+          "region_code": "SP",
+          "suggested_days": 0.5,
+          "rating": 8.7,
+          "night": {
+            "place_id": "LK::galle",
+            "coords": [
+              6.0338,
+              80.217
+            ],
+            "map_keywords": [
+              "Fort de Galle"
+            ]
+          },
+          "visits": [
+            {
+              "text": "La tour de l’horloge marque l’entrée du fort de Galle. Derrière se trouvent la Groote Kerk, construite dans le style de l’époque coloniale néerlandaise, la colorée All Saints’ Church et ses vitraux, ainsi que l’Old Dutch Hospital. Ce dernier compte parmi les plus anciens bâtiments du fort et abrite aujourd’hui des cafés et des boutiques. Dans les ruelles, vous trouverez partout des boutiques de bijoux, de vêtements, d’art et de souvenirs.",
+              "place_id": "",
+              "visit_duration_min": 180
+            },
+            {
+              "text": "Sur les anciens remparts, vous longez des bastions et des canons, avec l’océan d’un côté et les maisons du fort de l’autre. Le phare de Galle se dresse au bout des remparts. Vous pouvez aussi y regarder le soleil se coucher sur la mer.",
+              "place_id": "",
+              "visit_duration_min": 90
+            },
+            {
+              "text": "En tuk-tuk, vous rejoignez Unawatuna en 15 min. Vous pouvez y nager avec les tortues, surfer lorsqu’il y a des vagues ou vous allonger sur la plage. À proximité, la célèbre balançoire en corde est suspendue à un palmier. Jungle Beach est une petite plage entourée de verdure, plus calme et dont l’eau est souvent claire et paisible.",
+              "place_id": "",
+              "visit_duration_min": 240
+            }
+          ],
+          "activities": [
+            {
+              "text": "Si vous avez plus de temps, Ahangama est une station balnéaire tranquille de la côte sud, avec des spots de surf, des maisons d’hôtes et des adresses branchées où manger. Pour des conseils, Marloes renvoie à l’article de <a href=\"https://reisplaatje.nl/tips-wat-te-doen-ahangama\" target=\"_blank\" rel=\"noopener\">Reisplaatje sur Ahangama</a>.",
+              "place_id": "",
+              "activity_duration_min": 0
+            },
+            {
+              "text": "Les adresses de Marloes : Pedlar's Corner Café, pour son grand choix et sa vue sur la mer ; Pedlar's Inn Café, pour ses pizzas, ses plats sri-lankais, ses fruits de mer et ses steaks ; Coffee & Brunch Galle Fort, caché derrière la galerie d’art de Tomas Clausen, pour ses smoothie bowls, ses pancakes et son pain frais ; et The Pasta Factory, pour ses pâtes fraîches, ses raviolis et ses lasagnes.",
+              "place_id": "",
+              "activity_duration_min": 0
+            },
+            {
+              "text": "Retrouvez d’autres conseils et informations pratiques dans l’article de Marloes : <a href=\"https://loes-reist-rond.nl/galle/\" target=\"_blank\" rel=\"noopener\">Découvrez la ville historique de Galle</a>.",
+              "place_id": "",
+              "activity_duration_min": 0
+            }
+          ],
+          "to_next_leg": {
+            "distance_km": 156,
+            "drive_min": 126,
+            "transport_mode": "car",
+            "road_type": "autoroutes E01, E02 et E03 vers l’aéroport. En tuk-tuk, prenez l’A2 qui longe la côte",
+            "method": "osrm"
+          },
+          "stay_at": "LK::galle",
+          "stay_nights": 1,
+          "hotels": [
+            {
+              "name": "Olinda Galle",
+              "affiliate_url": "https://www.tkqlhce.com/click-101838121-13397436?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Flk%2Folinda-galle.nl.html%3Faid%3D304142%26label%3Dmkt123sc-43a28f6e-8479-438b-8df8-bdc55fe47000%26sid%3D858b7b7f3baf90ec383446c222214825%26all_sr_blocks%3D1343458901_406725113_2_1_0%26checkin%3D2027-09-10%26checkout%3D2027-09-11%26dist%3D0%26group_adults%3D2%26group_children%3D0%26hapos%3D3%26highlighted_blocks%3D1343458901_406725113_2_1_0%26hpos%3D3%26matching_block_id%3D1343458901_406725113_2_1_0%26nflt%3Dprice%253DEUR-min-95-1%253Breview_score%253D80%253Bdistance%253D3000%26no_rooms%3D1%26req_adults%3D2%26req_children%3D0%26room1%3DA%252CA%26sb_price_type%3Dtotal%26sr_order%3Dpopularity%26sr_pri_blocks%3D1343458901_406725113_2_1_0__7956%26srepoch%3D1793958998%26srpvid%3D06c345d279d805c4%26type%3Dtotal%26ucfs%3D1%26%23map_closed",
+              "price": "",
+              "image_url": "",
+              "images": [],
+              "text": "Hôtel de charme avec piscine et ambiance paisible, à quelques minutes à pied de la plage et à cinq minutes en voiture du fort.",
+              "kind": "hotel"
+            },
+            {
+              "name": "Dutch Wall Fort",
+              "affiliate_url": "https://www.kqzyfj.com/click-101838121-13397436?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Flk%2Fdutch-wall-fort.nl.html%3Flabel%3Daffnetcj-13397436_pub-7767890_site-101838121_pname-Loes%2BReist%2BRond_clkid-_cjevent-4aea0a57d9d311f1802c022f0a1981e3%26sid%3Ddf5d3166a5246f7b9482a9fc588a7e9c%26utm_source%3Daffnetcj%26utm_medium%3Dbannerindex%26utm_term%3Dindex-13397436%26utm_campaign%3Dnl%26aid%3D818285%26ucfs%3D1%26arphpl%3D1%26checkin%3D2027-10-06%26checkout%3D2027-10-07%26adplat%3Dwww-homescreen-recently_viewed_carousel-stays-n_a-n_a",
+              "price": "",
+              "image_url": "",
+              "images": [],
+              "text": "Installé dans un bâtiment ancien au cœur du fort, cet établissement dispose d’une terrasse et d’un jardin. Certaines chambres offrent une vue sur la mer et un petit-déjeuner sri-lankais est proposé.",
+              "kind": "hotel"
+            },
+            {
+              "name": "Prince of Galle",
+              "affiliate_url": "https://www.kqzyfj.com/click-101838121-13397436?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Flk%2Fprince-of-galle.nl.html%3Faid%3D304142%26label%3Dmkt123sc-43a28f6e-8479-438b-8df8-bdc55fe47000%26sid%3D858b7b7f3baf90ec383446c222214825%26all_sr_blocks%3D209493820_417319851_0_41_0%26checkin%3D2027-09-10%26checkout%3D2027-09-11%26dist%3D0%26group_adults%3D2%26group_children%3D0%26hapos%3D6%26highlighted_blocks%3D209493820_417319851_0_41_0%26hpos%3D6%26matching_block_id%3D209493820_417319851_0_41_0%26nflt%3Dprice%253DEUR-min-100-1%253Breview_score%253D80%253Bdi%253D16673%253Bdistance%253D1000%26no_rooms%3D1%26req_adults%3D2%26req_children%3D0%26room1%3DA%252CA%26sb_price_type%3Dtotal%26sr_order%3Dpopularity%26sr_pri_blocks%3D209493820_417319851_0_41_0__9483%26srepoch%3D1793960261%26srpvid%3D06c345d279d805c4%26type%3Dtotal%26ucfs%3D1%26",
+              "price": "",
+              "image_url": "",
+              "images": [],
+              "text": "Pour un budget plus élevé : un bâtiment historique restauré à l’intérieur des remparts, avec des terrasses, une petite piscine et parfois de la musique live.",
+              "kind": "hotel"
+            },
+            {
+              "name": "Yara Galle Fort",
+              "affiliate_url": "https://www.tkqlhce.com/click-101838121-13397436?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Flk%2Fyara-galle-frot-galle.nl.html%3Faid%3D304142%26label%3Dmkt123sc-43a28f6e-8479-438b-8df8-bdc55fe47000%26sid%3D858b7b7f3baf90ec383446c222214825%26all_sr_blocks%3D346690304_362567595_2_2_0_367155%26checkin%3D2027-09-10%26checkout%3D2027-09-11%26dist%3D0%26group_adults%3D2%26group_children%3D0%26hapos%3D4%26highlighted_blocks%3D346690304_362567595_2_2_0_367155%26hpos%3D4%26matching_block_id%3D346690304_362567595_2_2_0_367155%26nflt%3Dprice%253DEUR-min-100-1%253Breview_score%253D80%253Bdi%253D16673%253Bdistance%253D1000%26no_rooms%3D1%26req_adults%3D2%26req_children%3D0%26room1%3DA%252CA%26sb_price_type%3Dtotal%26sr_order%3Dpopularity%26sr_pri_blocks%3D346690304_362567595_2_2_0_367155_11107%26srepoch%3D1793960236%26srpvid%3D06c345d279d805c4%26type%3Dtotal%26ucfs%3D1%26",
+              "price": "",
+              "image_url": "",
+              "images": [],
+              "text": "Hôtel de charme élégant au cœur du fort, avec des chambres à la décoration moderne, un jardin et un restaurant.",
+              "kind": "hotel"
+            },
+            {
+              "name": "Canaya Boutique Villa",
+              "affiliate_url": "https://www.tkqlhce.com/click-101838121-13397436?url=https%3A%2F%2Fwww.booking.com%2Fhotel%2Flk%2Fvilla-canaya.nl.html%3Faid%3D304142%26label%3Dmkt123sc-43a28f6e-8479-438b-8df8-bdc55fe47000%26sid%3D858b7b7f3baf90ec383446c222214825%26all_sr_blocks%3D214908705_96909796_2_0_0%26checkin%3D2027-09-10%26checkout%3D2027-09-11%26dist%3D0%26group_adults%3D2%26group_children%3D0%26hapos%3D33%26highlighted_blocks%3D214908705_96909796_2_0_0%26hpos%3D13%26matching_block_id%3D214908705_96909796_2_0_0%26nflt%3Dprice%253DEUR-min-95-1%253Breview_score%253D80%253Bdistance%253D3000%26no_rooms%3D1%26req_adults%3D2%26req_children%3D0%26room1%3DA%252CA%26sb_price_type%3Dtotal%26sr_order%3Dpopularity%26sr_pri_blocks%3D214908705_96909796_2_0_0__2778%26srepoch%3D1793959005%26srpvid%3D06c345d279d805c4%26type%3Dtotal%26ucfs%3D1%26",
+              "price": "",
+              "image_url": "",
+              "images": [],
+              "text": "Une adresse moins chère, juste à l’extérieur du fort, dans un cadre verdoyant avec piscine et jardin tropical.",
+              "kind": "hotel"
+            },
+            {
+              "name": "Découvrez tous les hébergements préférés de Marloes au Sri Lanka",
+              "affiliate_url": "https://loes-reist-rond.nl/accomodaties-sri-lanka/",
+              "price": "",
+              "image_url": "",
+              "images": [],
+              "text": "",
+              "kind": "selection"
+            }
+          ],
+          "photos": [
+            "https://photos.oneroadtrip.com/creators/lk/lk-creator-sri-lanka-18-day-tuk-tuk-route/14.webp",
+            "https://photos.oneroadtrip.com/creators/lk/lk-creator-sri-lanka-18-day-tuk-tuk-route/15.webp"
+          ],
+          "restaurants": [
+            {
+              "name": "Pedlar's Corner Café",
+              "meal": "déjeuner",
+              "affiliate_url": "",
+              "text": "Un grand choix à la carte et une vue sur la mer."
+            },
+            {
+              "name": "Pedlar's Inn Café",
+              "meal": "dîner",
+              "affiliate_url": "",
+              "text": "Pizzas, plats sri-lankais, fruits de mer et steaks, pour le déjeuner ou le dîner."
+            },
+            {
+              "name": "Coffee & Brunch Galle Fort",
+              "meal": "petit-déjeuner",
+              "affiliate_url": "",
+              "text": "Caché derrière la galerie d’art de Tomas Clausen, cet établissement propose des bols de smoothie, des pancakes et du pain frais."
+            },
+            {
+              "name": "The Pasta Factory",
+              "meal": "dîner",
+              "affiliate_url": "",
+              "text": "Pâtes italiennes fraîches, raviolis et lasagnes."
+            }
+          ],
+          "place_tips": "[Découvrez la ville historique de Galle](https://loes-reist-rond.nl/galle/) · [Mes hébergements préférés au Sri Lanka](https://loes-reist-rond.nl/accomodaties-sri-lanka/)",
+          "intro": "Sur la côte sud, Galle s’articule autour de son vieux fort, que les Hollandais ont renforcé au XVIIe siècle. À l’intérieur des remparts, des ruelles étroites bordées de maisons coloniales abritent des églises, des boutiques et des cafés. C’est la dernière étape avant de prendre la route de l’aéroport."
+        },
+        {
+          "day": 10,
+          "slice": 1,
+          "region_code": "WP",
+          "suggested_days": 0.5,
+          "rating": 5.8,
+          "night": {
+            "place_id": "LK::negombo",
+            "coords": [
+              7.2083,
+              79.8358
+            ],
+            "map_keywords": [
+              "Aéroport international Bandaranaike, Katunayake"
+            ]
+          },
+          "visits": [],
+          "activities": [
+            {
+              "text": "Depuis Galle, rejoignez l’aéroport international Bandaranaike à Katunayake, près de Negombo. En voiture, le trajet par les autoroutes dure environ deux heures. Les tuk-tuks ne sont pas autorisés sur les autoroutes et mettent donc plus de temps. Vous pouvez réserver un taxi auprès de votre hébergement ou avec une application comme PickMe.",
+              "place_id": "",
+              "activity_duration_min": 0
+            }
+          ],
+          "stay_at": "LK::negombo",
+          "stay_nights": 0,
+          "hotels": [],
+          "photos": [],
+          "restaurants": [],
+          "place_tips": ""
+        }
+      ],
+      "segments": [
+        {
+          "n": 1,
+          "range": [
+            1,
+            5
+          ],
+          "label": "Segment 1 — J1–J5",
+          "from_day": 1,
+          "to_day": 5
+        },
+        {
+          "n": 2,
+          "range": [
+            6,
+            10
+          ],
+          "label": "Segment 2 — J6–J10",
+          "from_day": 6,
+          "to_day": 10
+        }
+      ],
+      "variants": [
+        {
+          "from_day": 1,
+          "to_day": 5,
+          "label": "Var 5j"
+        },
+        {
+          "from_day": 1,
+          "to_day": 10,
+          "label": "Var 10j"
+        }
+      ],
+      "regions": [
+        "WP",
+        "NWP",
+        "EP",
+        "CP",
+        "UP",
+        "SP"
+      ],
+      "nearby_itins": [],
+      "merge_suggestions": [],
+      "meta": {
+        "themes": [
+          "Faune & Vie sauvage",
+          "Mer & Côtes",
+          "Route & Exploration",
+          "Itinéraires de créateurs"
+        ],
+        "audience": [
+          "couples",
+          "solo",
+          "nature",
+          "aventure"
+        ]
+      },
+      "seo": {
+        "h1_title": "Le Sri Lanka en 18 jours en tuk-tuk : l’itinéraire de Loes Reist Rond",
+        "intro_paragraph": "Ce circuit de 18 jours au Sri Lanka suit l’itinéraire parcouru par Marloes, de Loes Reist Rond, principalement à bord d’un tuk-tuk de location. Après une nuit à Negombo, vous partez en safari à Wilpattu et vous vous baignez sur les plages de Trincomalee. Vous gravissez ensuite les rochers de Sigiriya, randonnez autour d’Ella et faites du kayak au lever du soleil parmi les éléphants près de Kingdom Eco Lodge. Le voyage se termine par du surf à Arugam Bay et une promenade sur les remparts du fort de Galle.",
+        "seo_hook": "En 18 jours, vous voyagez des terres des léopards de Wilpattu aux plages de surf d’Arugam Bay et au fort de Galle.",
+        "featured_list": [
+          "Une journée entière de safari dans le parc national de Wilpattu",
+          "Lion Rock et Pidurangala Rock près de Sigiriya",
+          "Kayak au lever du soleil près de Kingdom Eco Lodge",
+          "Surf et couchers de soleil à Arugam Bay"
+        ],
+        "places_taglines": {
+          "LK::negombo": "Ville balnéaire avec un marché aux poissons, à une demi-heure de l’aéroport.",
+          "LK::wilpattu": "Le plus grand parc national du Sri Lanka, connu pour ses léopards.",
+          "LK::trincomalee": "Plages de sable blanc, temples hindous et dauphins sur la côte nord-est.",
+          "LK::sigiriya": "Lion Rock, Pidurangala Rock et des éléphants dans les parcs alentour.",
+          "LK::kandy": "Capitale culturelle avec son lac et le temple de la Dent.",
+          "LK::ella": "Village de montagne au milieu des plantations de thé, avec des randonnées vers Little Adam's Peak.",
+          "LK::kingdom-eco-lodge": "Lodge simple au bord d’un lac, avec des éléphants et des excursions en kayak.",
+          "LK::arugam-bay": "Village de surf sur la côte est, avec de longues plages et une lagune.",
+          "LK::galle": "Ancien fort avec remparts, phare et ruelles coloniales."
+        }
+      },
+      "seo_keywords": [
+        "circuit Sri Lanka 18 jours",
+        "Sri Lanka en tuk-tuk",
+        "itinéraire Sri Lanka 3 semaines",
+        "itinéraire Wilpattu Trincomalee Ella Arugam Bay",
+        "circuit côte est Sri Lanka"
+      ],
+      "practical_context": {
+        "best_months": [
+          "mai",
+          "juin",
+          "juillet",
+          "août",
+          "septembre"
+        ],
+        "highlights": [
+          "Une journée entière de safari à Wilpattu, l’un des meilleurs parcs pour observer les léopards",
+          "Les éléphants du parc national de Minneriya, près de Sigiriya",
+          "Des randonnées jusqu’à Little Adam’s Peak et Ella Rock",
+          "Une sortie en kayak parmi les éléphants près de Kingdom Eco Lodge"
+        ]
+      },
+      "template": "T3",
+      "source": "creator",
+      "creator": {
+        "name": "Marloes de Loes Reist Rond",
+        "email": "",
+        "bio": "Marloes est graphiste et photographe. Depuis son premier grand circuit en Thaïlande en 2024, elle partage sur Loes Reist Rond des itinéraires de voyage, des conseils pratiques et ses propres photos.",
+        "website": "https://loes-reist-rond.nl/",
+        "photo": "https://photos.oneroadtrip.com/creators/images/marloes-van-loes-reist-rond.webp",
+        "socials": {
+          "instagram": "https://www.instagram.com/loes.reist.rond/",
+          "tiktok": "https://www.tiktok.com/@loes.reist.rond",
+          "facebook": "https://www.facebook.com/profile.php?id=61586895809080"
+        }
+      },
+      "theme_colors": {
+        "primary": "#666B33",
+        "secondary": "#9A9A60"
+      },
+      "article_url": "https://loes-reist-rond.nl/rondreis-sri-lanka/",
+      "cover_photo": "https://photos.oneroadtrip.com/creators/lk/lk-creator-sri-lanka-18-day-tuk-tuk-route/cover.webp",
+      "partner_links": {
+        "flight": "",
+        "car": "",
+        "van": "",
+        "extra1": "",
+        "extra2": ""
+      },
+      "country": "LK",
+      "source_lang": "nl"
     }
   ]
 }

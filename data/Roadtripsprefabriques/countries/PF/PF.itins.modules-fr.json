@@ -36,7 +36,7 @@
           "slice": 1,
           "region_code": "tahiti",
           "suggested_days": 1,
-          "rating": 7.2,
+          "rating": 7.8,
           "night": {
             "place_id": "PF::papeete",
             "coords": [
@@ -85,8 +85,8 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "best_time": "18h-21h",
-                "tip": "Arrivez tôt pour avoir le choix des tables"
+                "meilleur moment": "18h-21h",
+                "astuce": "Arrivez tôt pour avoir le choix des tables"
               }
             },
             {
@@ -94,14 +94,16 @@
               "place_id": "",
               "activity_duration_min": 45
             }
-          ]
+          ],
+          "stay_at": "PF::papeete",
+          "stay_nights": 2
         },
         {
           "day": 2,
           "slice": 1,
           "region_code": "tahiti",
           "suggested_days": 1,
-          "rating": 7.2,
+          "rating": 7.8,
           "night": {
             "place_id": "PF::papeete",
             "coords": [
@@ -156,19 +158,23 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 17,
-            "drive_min": 30,
-            "transport_mode": "car",
-            "road_type": "ferry",
-            "method": "heuristic"
-          }
+            "distance_km": 27,
+            "drive_min": 75,
+            "transport_mode": "ferry",
+            "road_type": "Ferry Papeete Vaiare, puis route côtière jusqu'à la baie de Paopao.",
+            "method": "corrige-audit",
+            "multimodal": true,
+            "justification": "La traversée entre Tahiti et Moorea se fait en ferry en une trentaine de minutes, puis une quinzaine de minutes de route sur l'île relient Vaiare à Paopao."
+          },
+          "stay_at": "PF::papeete",
+          "stay_nights": 1
         },
         {
           "day": 3,
           "slice": 1,
           "region_code": "moorea",
           "suggested_days": 0.2,
-          "rating": 6.1,
+          "rating": 7.6,
           "night": {
             "place_id": "PF::paopao",
             "coords": [
@@ -217,8 +223,8 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "best_time": "7h-10h",
-                "tip": "Masque et tuba suffisent, pas besoin de palmes"
+                "meilleur moment": "7h-10h",
+                "astuce": "Masque et tuba suffisent, pas besoin de palmes"
               }
             },
             {
@@ -226,14 +232,16 @@
               "place_id": "",
               "activity_duration_min": 90
             }
-          ]
+          ],
+          "stay_at": "PF::paopao",
+          "stay_nights": 1
         },
         {
           "day": 4,
           "slice": 1,
           "region_code": "moorea",
           "suggested_days": 0.2,
-          "rating": 6.1,
+          "rating": 7.6,
           "night": {
             "place_id": "PF::paopao",
             "coords": [
@@ -282,8 +290,8 @@
               "activity_duration_min": 180,
               "practical_info": {
                 "distance": "~6 km aller-retour",
-                "duration": "~3h",
-                "difficulty": "Facile à modéré"
+                "durée": "~3h",
+                "difficulté": "Facile à modéré"
               }
             },
             {
@@ -293,19 +301,23 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 260,
-            "drive_min": 50,
-            "transport_mode": "car",
-            "road_type": "flight",
-            "method": "heuristic"
-          }
+            "distance_km": 272,
+            "drive_min": 260,
+            "transport_mode": "flight",
+            "road_type": "Route vers Temae, vol Air Tahiti, puis navette bateau",
+            "method": "corrige-audit",
+            "multimodal": true,
+            "justification": "Moorea-Bora Bora ne se fait qu en avion : douze kilomètres de route de Paopao à l aéroport de Temae, vol Air Tahiti d environ 250 km en cinquante minutes, puis navette bateau du motu de l aéroport à Vaitape, dix kilomètres en un quart d heure."
+          },
+          "stay_at": "PF::paopao",
+          "stay_nights": 1
         },
         {
           "day": 5,
           "slice": 1,
           "region_code": "bora-bora",
           "suggested_days": 0.3,
-          "rating": 6.8,
+          "rating": 7.5,
           "night": {
             "place_id": "PF::vaitape",
             "coords": [
@@ -348,8 +360,8 @@
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
-                "duration": "~3h (demi-journée)",
-                "booking": "Réservation la veille conseillée"
+                "durée": "~3h (demi-journée)",
+                "réservation": "Réservation la veille conseillée"
               }
             },
             {
@@ -357,14 +369,16 @@
               "place_id": "",
               "activity_duration_min": 45
             }
-          ]
+          ],
+          "stay_at": "PF::vaitape",
+          "stay_nights": 1
         },
         {
           "day": 6,
           "slice": 1,
           "region_code": "bora-bora",
           "suggested_days": 0.3,
-          "rating": 6.8,
+          "rating": 7.5,
           "night": {
             "place_id": "PF::vaitape",
             "coords": [
@@ -413,8 +427,8 @@
               "activity_duration_min": 120,
               "practical_info": {
                 "distance": "~32 km",
-                "duration": "~2h en vélo, ~1h en scooter",
-                "difficulty": "Facile (plat)"
+                "durée": "~2h en vélo, ~1h en scooter",
+                "difficulté": "Facile (plat)"
               }
             },
             {
@@ -422,25 +436,28 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "best_time": "17h-18h30",
-                "booking": "Réservation conseillée"
+                "meilleur moment": "17h-18h30",
+                "réservation": "Réservation conseillée"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 50,
-            "drive_min": 25,
-            "transport_mode": "car",
-            "road_type": "flight",
-            "method": "heuristic"
-          }
+            "distance_km": 45,
+            "drive_min": 225,
+            "transport_mode": "ferry",
+            "road_type": "Liaison maritime de Bora Bora à Raiatea via le lagon et le large.",
+            "method": "corrige-audit",
+            "justification": "Vaitape et Uturoa sont sur deux îles distinctes, la liaison se fait par navette maritime en une heure trois quarts environ, l'avion existe aussi mais la distance est trop courte pour être traitée comme un vol."
+          },
+          "stay_at": "PF::vaitape",
+          "stay_nights": 1
         },
         {
           "day": 7,
           "slice": 1,
           "region_code": "raiatea",
           "suggested_days": 0.5,
-          "rating": 5.6,
+          "rating": 6.7,
           "night": {
             "place_id": "PF::uturoa",
             "coords": [
@@ -462,7 +479,7 @@
               "visit_duration_min": 45
             },
             {
-              "text": "Le Marae Taputapuātea, inscrit au patrimoine mondial de l'UNESCO depuis 2017, s'étend en bord de lagon à la pointe sud-est de Raiatea. Dédié au dieu 'Oro, ce centre politique, cérémoniel et funéraire réunissait les chefs de tout le triangle polynésien. Plusieurs marae aux fonctions distinctes se succèdent sur un vaste site de pierres de basalte face à la passe sacrée Te Ava Mo'a.",
+              "text": "Le Marae Taputapuātea, inscrit au patrimoine mondial de l'UNESCO depuis 2017, s'étend en bord de lagon à la pointe sud-est de Raiatea, à environ 35 km d'Uturoa, 45 minutes de route. Dédié au dieu 'Oro, ce centre politique, cérémoniel et funéraire réunissait les chefs de tout le triangle polynésien. Plusieurs marae aux fonctions distinctes se succèdent sur un vaste site de pierres de basalte face à la passe sacrée Te Ava Mo'a.",
               "place_id": "",
               "visit_duration_min": 90
             },
@@ -483,8 +500,8 @@
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "duration": "~1h30",
-                "booking": "Réservation la veille conseillée"
+                "durée": "~1h30",
+                "réservation": "Réservation la veille conseillée"
               }
             },
             {
@@ -492,14 +509,16 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "PF::uturoa",
+          "stay_nights": 1
         },
         {
           "day": 8,
           "slice": 1,
           "region_code": "raiatea",
           "suggested_days": 0.5,
-          "rating": 5.6,
+          "rating": 6.7,
           "night": {
             "place_id": "PF::uturoa",
             "coords": [
@@ -542,8 +561,8 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "difficulty": "Facile (eau peu profonde)",
-                "tip": "Protégez-vous du soleil : le fond clair réfléchit les UV"
+                "difficulté": "Facile (eau peu profonde)",
+                "astuce": "Protégez-vous du soleil : le fond clair réfléchit les UV"
               }
             },
             {
@@ -558,19 +577,23 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 230,
-            "drive_min": 50,
-            "transport_mode": "car",
-            "road_type": "flight",
-            "method": "heuristic"
-          }
+            "distance_km": 228,
+            "drive_min": 240,
+            "transport_mode": "flight",
+            "road_type": "Vol Air Tahiti Raiatea-Tahiti puis route vers Papeete",
+            "method": "corrige-audit",
+            "multimodal": true,
+            "justification": "Retour de Raiatea à Tahiti en avion : trois kilomètres jusqu à l aéroport d Uturoa, vol Air Tahiti d environ 220 km en quarante-cinq minutes, puis cinq kilomètres de Faa a à Papeete."
+          },
+          "stay_at": "PF::uturoa",
+          "stay_nights": 1
         },
         {
           "day": 9,
           "slice": 1,
           "region_code": "tahiti",
           "suggested_days": 1,
-          "rating": 7.2,
+          "rating": 7.8,
           "night": {
             "place_id": "PF::papeete",
             "coords": [
@@ -602,7 +625,7 @@
               "visit_duration_min": 45
             },
             {
-              "text": "Les grottes de Maraa, creusées dans la falaise côtière à Paea, abritent des bassins d'eau douce cristalline dans un décor de fougères. Un arrêt rapide et surprenant.",
+              "text": "Les grottes de Maraa, creusées dans la falaise côtière à Paea, à une trentaine de minutes de route depuis Papeete, abritent des bassins d'eau douce cristalline dans un décor de fougères. Un arrêt rapide et surprenant.",
               "place_id": "",
               "visit_duration_min": 30
             },
@@ -623,14 +646,16 @@
               "place_id": "",
               "activity_duration_min": 45
             }
-          ]
+          ],
+          "stay_at": "PF::papeete",
+          "stay_nights": 1
         },
         {
           "day": 10,
           "slice": 1,
           "region_code": "tahiti",
           "suggested_days": 1,
-          "rating": 7.2,
+          "rating": 7.8,
           "night": {
             "place_id": "PF::papeete",
             "coords": [
@@ -668,9 +693,9 @@
               "activity_duration_min": 180,
               "practical_info": {
                 "distance": "~7 km aller-retour",
-                "duration": "~3-4h",
-                "difficulty": "Modéré",
-                "tip": "Permis parfois requis, se renseigner la veille"
+                "durée": "~3-4h",
+                "difficulté": "Modéré",
+                "astuce": "Permis parfois requis, se renseigner la veille"
               }
             },
             {
@@ -678,7 +703,9 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "PF::papeete",
+          "stay_nights": 1
         }
       ],
       "segments": [
@@ -732,10 +759,17 @@
         "audience": []
       },
       "seo": {
-        "h1_title": "Circuit Tahiti, Moorea et Bora Bora : Lagons et Montagnes",
+        "h1_title": "Itinéraire Polynésie 11 jours : Tahiti, Moorea, Bora Bora",
         "intro_paragraph": "De Papeete la vibrante à Raiatea la sacrée, cet itinéraire de 11 jours traverse les îles de la Société au fil de quatre escales. Marchés animés et cascades à Tahiti, crêtes volcaniques et lagon cristallin à Moorea, bleu infini de Bora Bora, puis patrimoine UNESCO et vanille à Raiatea - chaque île apporte sa couleur au voyage.",
-        "seo_hook": "Un island-hopping complet en Polynésie française : 4 îles, 11 jours, entre lagons turquoise, sommets volcaniques et culture ma'ohi",
-        "featured_list": [],
+        "seo_hook": "Ce circuit Tahiti, Moorea, Bora Bora et Raiatea relie 4 îles en 11 jours, jour par jour : cascades, marae de Taputapuātea, vanille de Taha'a.",
+        "featured_list": [
+          "Papeete : le marché Mapuru a Paraita vend vanille, monoï et couronnes de tiare",
+          "Tahiti : la cascade Vaimahuta de Faarumai dévale 80 m de paroi basaltique",
+          "Moorea : le belvédère d'Opunohu offre un panorama à 360° sur les deux baies",
+          "Bora Bora : le mont Otemanu culmine à 727 m au-dessus du lagon",
+          "Raiatea : le marae Taputapuātea est classé à l'UNESCO depuis 2017",
+          "Taha'a : l'île produit environ 80 % de la vanille de Polynésie"
+        ],
         "places_taglines": {
           "PF::papeete": "Capitale polynésienne animée entre marché couvert, roulottes du soir et front de mer face à Moorea",
           "PF::paopao": "Village de Moorea niché entre les deux baies mythiques au pied du mont Rotui",
@@ -805,7 +839,7 @@
           "slice": 1,
           "region_code": "tahiti",
           "suggested_days": 1,
-          "rating": 7.2,
+          "rating": 7.8,
           "night": {
             "place_id": "PF::papeete",
             "coords": [
@@ -854,8 +888,8 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "best_time": "18h-21h",
-                "tip": "Arrivez tôt pour avoir le choix des tables"
+                "meilleur moment": "18h-21h",
+                "astuce": "Arrivez tôt pour avoir le choix des tables"
               }
             },
             {
@@ -863,14 +897,16 @@
               "place_id": "",
               "activity_duration_min": 45
             }
-          ]
+          ],
+          "stay_at": "PF::papeete",
+          "stay_nights": 1
         },
         {
           "day": 2,
           "slice": 1,
           "region_code": "tahiti",
           "suggested_days": 1,
-          "rating": 7.2,
+          "rating": 7.8,
           "night": {
             "place_id": "PF::papeete",
             "coords": [
@@ -925,19 +961,23 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 17,
-            "drive_min": 30,
-            "transport_mode": "car",
-            "road_type": "ferry",
-            "method": "heuristic"
-          }
+            "distance_km": 27,
+            "drive_min": 75,
+            "transport_mode": "ferry",
+            "road_type": "Ferry Papeete Vaiare, puis route côtière jusqu'à la baie de Paopao.",
+            "method": "corrige-audit",
+            "multimodal": true,
+            "justification": "La traversée entre Tahiti et Moorea se fait en ferry en une trentaine de minutes, puis une quinzaine de minutes de route sur l'île relient Vaiare à Paopao."
+          },
+          "stay_at": "PF::papeete",
+          "stay_nights": 1
         },
         {
           "day": 3,
           "slice": 1,
           "region_code": "moorea",
           "suggested_days": 0.2,
-          "rating": 6.1,
+          "rating": 7.6,
           "night": {
             "place_id": "PF::paopao",
             "coords": [
@@ -986,8 +1026,8 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "best_time": "7h-10h",
-                "tip": "Masque et tuba suffisent, pas besoin de palmes"
+                "meilleur moment": "7h-10h",
+                "astuce": "Masque et tuba suffisent, pas besoin de palmes"
               }
             },
             {
@@ -995,14 +1035,16 @@
               "place_id": "",
               "activity_duration_min": 90
             }
-          ]
+          ],
+          "stay_at": "PF::paopao",
+          "stay_nights": 1
         },
         {
           "day": 4,
           "slice": 1,
           "region_code": "moorea",
           "suggested_days": 0.2,
-          "rating": 6.1,
+          "rating": 7.6,
           "night": {
             "place_id": "PF::paopao",
             "coords": [
@@ -1034,7 +1076,7 @@
               "visit_duration_min": 50
             },
             {
-              "text": "La distillerie-usine de jus de fruits Manutea, installée dans la baie d'Opunohu, transforme ananas et fruits locaux. Dégustation gratuite des jus, liqueurs et confitures artisanales.",
+              "text": "La distillerie-usine de jus de fruits Manutea transforme ananas et fruits locaux. Dégustation gratuite des jus, liqueurs et confitures artisanales.",
               "place_id": "",
               "visit_duration_min": 40
             },
@@ -1051,8 +1093,8 @@
               "activity_duration_min": 180,
               "practical_info": {
                 "distance": "~6 km aller-retour",
-                "duration": "~3h",
-                "difficulty": "Facile à modéré"
+                "durée": "~3h",
+                "difficulté": "Facile à modéré"
               }
             },
             {
@@ -1062,19 +1104,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 150,
-            "drive_min": 40,
-            "transport_mode": "car",
-            "road_type": "flight",
-            "method": "heuristic"
-          }
+            "distance_km": 157,
+            "drive_min": 193,
+            "transport_mode": "flight",
+            "road_type": "avion",
+            "method": "vol-calcule"
+          },
+          "stay_at": "PF::paopao",
+          "stay_nights": 1
         },
         {
           "day": 5,
           "slice": 1,
           "region_code": "huahine",
           "suggested_days": 0.5,
-          "rating": 5.6,
+          "rating": 7.1,
           "night": {
             "place_id": "PF::fare",
             "coords": [
@@ -1117,8 +1161,8 @@
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "duration": "~1h30",
-                "booking": "Réservation la veille conseillée"
+                "durée": "~1h30",
+                "réservation": "Réservation la veille conseillée"
               }
             },
             {
@@ -1126,14 +1170,16 @@
               "place_id": "",
               "activity_duration_min": 45
             }
-          ]
+          ],
+          "stay_at": "PF::fare",
+          "stay_nights": 1
         },
         {
           "day": 6,
           "slice": 1,
           "region_code": "huahine",
           "suggested_days": 0.5,
-          "rating": 5.6,
+          "rating": 7.1,
           "night": {
             "place_id": "PF::fare",
             "coords": [
@@ -1155,29 +1201,29 @@
               "visit_duration_min": 30
             },
             {
-              "text": "La baie d'Avea, sur la côte sud-ouest de Huahine Iti, est l'un des plus beaux mouillages de Polynésie. Sable blanc, cocotiers penchés sur l'eau, et un lagon peu profond qui vire du vert émeraude au bleu cobalt. Peu de monde - c'est l'anti-Bora Bora.",
+              "text": "La baie d'Avea, sur la côte sud-ouest de Huahine Iti, est l'un des plus beaux mouillages de Polynésie. Comptez un aller-retour par la route depuis Fare. Sable blanc, cocotiers penchés sur l'eau, et un lagon peu profond qui vire du vert émeraude au bleu cobalt. Peu de monde - c'est l'anti-Bora Bora.",
               "place_id": "",
               "visit_duration_min": 60
             },
             {
-              "text": "Le Marae Anini, à la pointe sud de Huahine Iti, s'avance sur un cap rocheux face à l'océan. Ce temple en pierres de basalte servait aux cérémonies liées à la navigation - logique pour une île d'où partaient les grandes pirogues vers les îles Sous-le-Vent.",
+              "text": "Le Marae Anini, à la pointe sud de Huahine Iti, s'avance sur un cap rocheux face à l'océan. Comptez un aller-retour par la route depuis Fare. Ce temple en pierres de basalte servait aux cérémonies liées à la navigation - logique pour une île d'où partaient les grandes pirogues vers les îles Sous-le-Vent.",
               "place_id": "",
               "visit_duration_min": 40
             },
             {
-              "text": "Remontez par la côte est en passant par le village de Parea. Les jardins débordent de fruits à pain, papayers et bananiers. Si vous croisez un habitant, il y a de bonnes chances qu'il vous offre un pamplemousse - l'hospitalité à Huahine n'est pas un mythe.",
+              "text": "Remontez par la côte est en passant par le village de Parea ; comptez un aller-retour par la route depuis Fare pour cette excursion. Les jardins débordent de fruits à pain, papayers et bananiers. Si vous croisez un habitant, il y a de bonnes chances qu'il vous offre un pamplemousse - l'hospitalité à Huahine n'est pas un mythe.",
               "place_id": "",
               "visit_duration_min": 30
             }
           ],
           "activities": [
             {
-              "text": "Snorkeling dans le lagon de la baie d'Avea : l'eau est calme, peu profonde, et les coraux sont en bon état. Poissons-perroquets, demoiselles et parfois des tortues vertes qui broutent les herbiers. Masque et tuba suffisent.",
+              "text": "Snorkeling dans le lagon de la baie d'Avea ; comptez un aller-retour par la route depuis Fare. L'eau est calme, peu profonde, et les coraux sont en bon état. Poissons-perroquets, demoiselles et parfois des tortues vertes qui broutent les herbiers. Masque et tuba suffisent.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "difficulty": "Facile",
-                "tip": "Protégez-vous du soleil, le fond clair réfléchit les UV"
+                "difficulté": "Facile",
+                "astuce": "Protégez-vous du soleil, le fond clair réfléchit les UV"
               }
             },
             {
@@ -1186,18 +1232,20 @@
               "activity_duration_min": 150,
               "practical_info": {
                 "distance": "~30 km",
-                "duration": "~3-4h en vélo",
-                "difficulty": "Facile (plat)"
+                "durée": "~3-4h en vélo",
+                "difficulté": "Facile (plat)"
               }
             }
-          ]
+          ],
+          "stay_at": "PF::fare",
+          "stay_nights": 1
         },
         {
           "day": 7,
           "slice": 1,
           "region_code": "huahine",
           "suggested_days": 0.5,
-          "rating": 5.6,
+          "rating": 7.1,
           "night": {
             "place_id": "PF::fare",
             "coords": [
@@ -1241,19 +1289,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 40,
-            "drive_min": 30,
-            "transport_mode": "car",
+            "distance_km": 44,
+            "drive_min": 200,
+            "transport_mode": "ferry",
             "road_type": "ferry",
-            "method": "heuristic"
-          }
+            "method": "qualifie-ia"
+          },
+          "stay_at": "PF::fare",
+          "stay_nights": 1
         },
         {
           "day": 8,
           "slice": 1,
           "region_code": "raiatea",
           "suggested_days": 0.5,
-          "rating": 5.6,
+          "rating": 6.7,
           "night": {
             "place_id": "PF::uturoa",
             "coords": [
@@ -1275,12 +1325,12 @@
               "visit_duration_min": 45
             },
             {
-              "text": "Le Marae Taputapuātea, inscrit au patrimoine mondial de l'UNESCO depuis 2017, s'étend en bord de lagon à la pointe sud-est de Raiatea. Dédié au dieu 'Oro, ce centre politique, cérémoniel et funéraire réunissait les chefs de tout le triangle polynésien. Plusieurs marae aux fonctions distinctes se succèdent sur un vaste site de pierres de basalte face à la passe sacrée Te Ava Mo'a.",
+              "text": "Le Marae Taputapuātea, inscrit au patrimoine mondial de l'UNESCO depuis 2017, s'étend en bord de lagon à la pointe sud-est de Raiatea. Comptez un aller-retour par la route depuis Uturoa. Dédié au dieu 'Oro, ce centre politique, cérémoniel et funéraire réunissait les chefs de tout le triangle polynésien. Plusieurs marae aux fonctions distinctes se succèdent sur un vaste site de pierres de basalte face à la passe sacrée Te Ava Mo'a.",
               "place_id": "",
               "visit_duration_min": 90
             },
             {
-              "text": "En face du marae, la montagne sacrée Tea'etapu domine la vallée d'Opoa. Un sentier mène au sommet pour une vue plongeante sur le site, le lagon et l'océan.",
+              "text": "En face du marae, la montagne sacrée Tea'etapu domine la vallée d'Opoa. Comptez un aller-retour par la route depuis Uturoa jusqu'au départ du sentier, puis une marche vers le sommet pour une vue plongeante sur le site, le lagon et l'océan.",
               "place_id": "",
               "visit_duration_min": 40
             },
@@ -1296,8 +1346,8 @@
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "duration": "~1h30",
-                "booking": "Réservation la veille conseillée"
+                "durée": "~1h30",
+                "réservation": "Réservation la veille conseillée"
               }
             },
             {
@@ -1305,14 +1355,16 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "PF::uturoa",
+          "stay_nights": 1
         },
         {
           "day": 9,
           "slice": 1,
           "region_code": "raiatea",
           "suggested_days": 0.5,
-          "rating": 5.6,
+          "rating": 6.7,
           "night": {
             "place_id": "PF::uturoa",
             "coords": [
@@ -1355,8 +1407,8 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "difficulty": "Facile (eau peu profonde)",
-                "tip": "Protégez-vous du soleil : le fond clair réfléchit les UV"
+                "difficulté": "Facile (eau peu profonde)",
+                "astuce": "Protégez-vous du soleil : le fond clair réfléchit les UV"
               }
             },
             {
@@ -1372,18 +1424,20 @@
           ],
           "to_next_leg": {
             "distance_km": 50,
-            "drive_min": 20,
-            "transport_mode": "car",
-            "road_type": "flight",
-            "method": "heuristic"
-          }
+            "drive_min": 255,
+            "transport_mode": "ferry",
+            "road_type": "ferry",
+            "method": "qualifie-ia"
+          },
+          "stay_at": "PF::uturoa",
+          "stay_nights": 1
         },
         {
           "day": 10,
           "slice": 1,
           "region_code": "bora-bora",
           "suggested_days": 0.3,
-          "rating": 6.8,
+          "rating": 7.5,
           "night": {
             "place_id": "PF::vaitape",
             "coords": [
@@ -1426,8 +1480,8 @@
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
-                "duration": "~3h (demi-journée)",
-                "booking": "Réservation la veille conseillée"
+                "durée": "~3h (demi-journée)",
+                "réservation": "Réservation la veille conseillée"
               }
             },
             {
@@ -1435,14 +1489,16 @@
               "place_id": "",
               "activity_duration_min": 45
             }
-          ]
+          ],
+          "stay_at": "PF::vaitape",
+          "stay_nights": 1
         },
         {
           "day": 11,
           "slice": 1,
           "region_code": "bora-bora",
           "suggested_days": 0.3,
-          "rating": 6.8,
+          "rating": 7.5,
           "night": {
             "place_id": "PF::vaitape",
             "coords": [
@@ -1491,8 +1547,8 @@
               "activity_duration_min": 120,
               "practical_info": {
                 "distance": "~32 km",
-                "duration": "~2h en vélo, ~1h en scooter",
-                "difficulty": "Facile (plat)"
+                "durée": "~2h en vélo, ~1h en scooter",
+                "difficulté": "Facile (plat)"
               }
             },
             {
@@ -1500,18 +1556,20 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "best_time": "17h-18h30",
-                "booking": "Réservation conseillée"
+                "meilleur moment": "17h-18h30",
+                "réservation": "Réservation conseillée"
               }
             }
-          ]
+          ],
+          "stay_at": "PF::vaitape",
+          "stay_nights": 1
         },
         {
           "day": 12,
           "slice": 1,
           "region_code": "bora-bora",
           "suggested_days": 0.3,
-          "rating": 6.8,
+          "rating": 7.5,
           "night": {
             "place_id": "PF::vaitape",
             "coords": [
@@ -1532,7 +1590,7 @@
               "visit_duration_min": 45
             },
             {
-              "text": "Le Motu Tapu, petit îlot au sud du lagon, a servi de décor à un film muet en 1929 - Tabu, réalisé par Murnau. C'est un banc de sable bordé de quelques cocotiers, au milieu d'une eau irréelle. On ne peut pas y accoster (réserve), mais on l'admire depuis le bateau.",
+              "text": "Le Motu Tapu, petit îlot au sud du lagon, a servi de décor à un film muet en 1929 - Tabu, réalisé par Murnau. C'est un banc de sable bordé de quelques cocotiers, au milieu d'une eau irréelle. On l'admire depuis le bateau.",
               "place_id": "",
               "visit_duration_min": 30
             },
@@ -1548,8 +1606,8 @@
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "duration": "~2h (transport + plongée)",
-                "booking": "Réservation obligatoire, 1-2 jours à l'avance"
+                "durée": "~2h (transport + plongée)",
+                "réservation": "Réservation obligatoire, 1-2 jours à l'avance"
               }
             },
             {
@@ -1559,19 +1617,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 350,
-            "drive_min": 60,
-            "transport_mode": "car",
-            "road_type": "flight",
-            "method": "heuristic"
-          }
+            "distance_km": 467,
+            "drive_min": 220,
+            "transport_mode": "flight",
+            "road_type": "avion",
+            "method": "vol-calcule"
+          },
+          "stay_at": "PF::vaitape",
+          "stay_nights": 1
         },
         {
           "day": 13,
           "slice": 1,
           "region_code": "rangiroa",
           "suggested_days": 0.5,
-          "rating": 5.4,
+          "rating": 6.8,
           "night": {
             "place_id": "PF::avatoru",
             "coords": [
@@ -1602,7 +1662,7 @@
               "visit_duration_min": 50
             },
             {
-              "text": "Le petit phare de Tiputa, à l'entrée de la passe, offre un point de vue sur le ballet des dauphins et les couleurs changeantes du courant - tantôt bleu profond, tantôt vert émeraude selon la marée.",
+              "text": "Le petit phare de Tiputa, à l'entrée de la passe, se rejoint en bateau depuis le motu d'Avatoru. Il offre un point de vue sur le ballet des dauphins et les couleurs changeantes du courant - tantôt bleu profond, tantôt vert émeraude selon la marée.",
               "place_id": "",
               "visit_duration_min": 25
             }
@@ -1613,9 +1673,9 @@
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "duration": "~1h30",
-                "difficulty": "Intermédiaire (courant)",
-                "booking": "Réservation obligatoire"
+                "durée": "~1h30",
+                "difficulté": "Intermédiaire (courant)",
+                "réservation": "Réservation obligatoire"
               }
             },
             {
@@ -1623,14 +1683,16 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "PF::avatoru",
+          "stay_nights": 1
         },
         {
           "day": 14,
           "slice": 1,
           "region_code": "rangiroa",
           "suggested_days": 0.5,
-          "rating": 5.4,
+          "rating": 6.8,
           "night": {
             "place_id": "PF::avatoru",
             "coords": [
@@ -1667,8 +1729,8 @@
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "difficulty": "Facile",
-                "tip": "Emportez crème solaire et eau, pas d'ombre sur les motus"
+                "difficulté": "Facile",
+                "astuce": "Emportez crème solaire et eau, pas d'ombre sur les motus"
               }
             },
             {
@@ -1676,14 +1738,16 @@
               "place_id": "",
               "activity_duration_min": 75
             }
-          ]
+          ],
+          "stay_at": "PF::avatoru",
+          "stay_nights": 1
         },
         {
           "day": 15,
           "slice": 1,
           "region_code": "rangiroa",
           "suggested_days": 0.5,
-          "rating": 5.4,
+          "rating": 6.8,
           "night": {
             "place_id": "PF::avatoru",
             "coords": [
@@ -1720,31 +1784,33 @@
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "duration": "~2h",
-                "booking": "Réservation obligatoire",
-                "difficulty": "Niveau 2 minimum (courant)"
+                "durée": "~2h",
+                "réservation": "Réservation obligatoire",
+                "difficulté": "Niveau 2 minimum (courant)"
               }
             },
             {
-              "text": "Dernière soirée sur l'atoll. Le ciel des Tuamotu, sans pollution lumineuse, est l'un des plus beaux de Polynésie pour observer les étoiles. La Voie lactée est visible à l'oeil nu - un spectacle qu'on ne voit plus nulle part en Europe.",
+              "text": "Dernière soirée sur l'atoll. Le ciel des Tuamotu, sans pollution lumineuse, est l'un des plus beaux de Polynésie pour observer les étoiles. La Voie lactée est visible à l'oeil nu.",
               "place_id": "",
               "activity_duration_min": 45
             }
           ],
           "to_next_leg": {
-            "distance_km": 200,
-            "drive_min": 50,
-            "transport_mode": "car",
-            "road_type": "flight",
-            "method": "heuristic"
-          }
+            "distance_km": 249,
+            "drive_min": 201,
+            "transport_mode": "flight",
+            "road_type": "avion",
+            "method": "vol-calcule"
+          },
+          "stay_at": "PF::avatoru",
+          "stay_nights": 1
         },
         {
           "day": 16,
           "slice": 1,
           "region_code": "fakarava",
           "suggested_days": 0.5,
-          "rating": 5.2,
+          "rating": 6.5,
           "night": {
             "place_id": "PF::rotoava",
             "coords": [
@@ -1782,12 +1848,12 @@
           ],
           "activities": [
             {
-              "text": "Snorkeling à l'entrée de la passe Garuae, côté lagon. Le courant entrant apporte une eau cristalline et des bancs de poissons tropicaux. Restez dans la zone calme et laissez les poissons venir à vous - la densité de vie sous-marine est stupéfiante.",
+              "text": "Sortie de snorkeling encadrée en bateau vers l'entrée de la passe Garuae, côté lagon, au départ de Rotoava. Le courant entrant apporte une eau cristalline et des bancs de poissons tropicaux. L'accès à l'eau dépend des conditions et du choix du guide local : ne vous engagez pas seul dans la passe.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "difficulty": "Facile à intermédiaire",
-                "tip": "Snorkelez à marée montante quand le courant entre dans le lagon"
+                "difficulté": "Facile à intermédiaire",
+                "astuce": "Snorkelez à marée montante quand le courant entre dans le lagon"
               }
             },
             {
@@ -1795,14 +1861,16 @@
               "place_id": "",
               "activity_duration_min": 30
             }
-          ]
+          ],
+          "stay_at": "PF::rotoava",
+          "stay_nights": 1
         },
         {
           "day": 17,
           "slice": 1,
           "region_code": "fakarava",
           "suggested_days": 0.5,
-          "rating": 5.2,
+          "rating": 6.5,
           "night": {
             "place_id": "PF::rotoava",
             "coords": [
@@ -1839,9 +1907,9 @@
               "place_id": "",
               "activity_duration_min": 150,
               "practical_info": {
-                "duration": "~2h30 (trajet + plongée)",
-                "booking": "Réservation obligatoire, 2 jours à l'avance minimum",
-                "difficulty": "Niveau 2 minimum, courant fort"
+                "durée": "~2h30 (trajet + plongée)",
+                "réservation": "Réservation obligatoire, 2 jours à l'avance minimum",
+                "difficulté": "Niveau 2 minimum, courant fort"
               }
             },
             {
@@ -1849,14 +1917,16 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "PF::rotoava",
+          "stay_nights": 1
         },
         {
           "day": 18,
           "slice": 1,
           "region_code": "fakarava",
           "suggested_days": 0.5,
-          "rating": 5.2,
+          "rating": 6.5,
           "night": {
             "place_id": "PF::rotoava",
             "coords": [
@@ -1889,30 +1959,32 @@
           ],
           "activities": [
             {
-              "text": "Dernière plongée ou snorkeling à Garuae pour ceux qui en veulent encore. Sinon, passez la matinée dans l'eau du lagon côté village - profondeur au genou, fond de sable, coraux colorés à portée de masque. Pas besoin de bateau ni de guide.",
+              "text": "Dernière plongée ou sortie de snorkeling encadrée à Garuae, accessible en bateau depuis Rotoava, pour ceux qui en veulent encore. Sinon, passez la matinée dans l'eau du lagon côté village - profondeur au genou, fond de sable, coraux colorés à portée de masque. Pas besoin de bateau ni de guide pour cette baignade côté village.",
               "place_id": "",
               "activity_duration_min": 90
             },
             {
-              "text": "Les Tuamotu sont l'un des derniers endroits au monde sans pollution lumineuse. Si le ciel est dégagé ce soir-là, sortez après le dîner : la Voie lactée forme un arc complet d'un horizon à l'autre, si dense qu'elle projette une ombre. C'est peut-être le souvenir le plus marquant de tout le voyage.",
+              "text": "Aux Tuamotu, si le ciel est dégagé ce soir-là, sortez après le dîner : la Voie lactée forme un arc complet d'un horizon à l'autre, si dense qu'elle projette une ombre. C'est peut-être le souvenir le plus marquant de tout le voyage.",
               "place_id": "",
               "activity_duration_min": 45
             }
           ],
           "to_next_leg": {
-            "distance_km": 490,
-            "drive_min": 75,
-            "transport_mode": "car",
-            "road_type": "flight",
-            "method": "heuristic"
-          }
+            "distance_km": 448,
+            "drive_min": 218,
+            "transport_mode": "flight",
+            "road_type": "avion",
+            "method": "vol-calcule"
+          },
+          "stay_at": "PF::rotoava",
+          "stay_nights": 1
         },
         {
           "day": 19,
           "slice": 1,
           "region_code": "tahiti",
           "suggested_days": 1,
-          "rating": 7.2,
+          "rating": 7.8,
           "night": {
             "place_id": "PF::papeete",
             "coords": [
@@ -1931,44 +2003,44 @@
           },
           "visits": [
             {
-              "text": "De retour à Tahiti pour les deux derniers jours, prenez la direction de la presqu'île (Tahiti Iti), souvent ignorée des visiteurs. L'isthme de Taravao relie les deux parties de l'île - au-delà, la route devient plus étroite, la végétation plus dense, les touristes disparaissent.",
+              "text": "De retour à Tahiti pour les deux derniers jours, prenez la direction de la presqu'île (Tahiti Iti), souvent ignorée des visiteurs. Comptez un aller-retour par la route depuis Papeete. L'isthme de Taravao relie les deux parties de l'île - au-delà, la route devient plus étroite, la végétation plus dense, les touristes disparaissent.",
               "place_id": "",
               "visit_duration_min": 30
             },
             {
-              "text": "Le Marae Arahurahu, à Paea (PK 22,5 côte ouest), est le mieux restauré de Tahiti. Sa plateforme de pierres en terrasses, entourée de cocotiers, accueille encore des reconstitutions de cérémonies traditionnelles.",
+              "text": "Le Marae Arahurahu, à Paea (PK 22,5 côte ouest), est le mieux restauré de Tahiti. Comptez un aller-retour par la route depuis Papeete. Sa plateforme de pierres en terrasses, entourée de cocotiers, accueille encore des reconstitutions de cérémonies traditionnelles.",
               "place_id": "",
               "visit_duration_min": 45
             },
             {
-              "text": "Les grottes de Maraa, creusées dans la falaise côtière à Paea, abritent des bassins d'eau douce cristalline dans un décor de fougères. Un arrêt rapide et surprenant.",
+              "text": "Les grottes de Maraa, creusées dans la falaise côtière à Paea, abritent des bassins d'eau douce cristalline dans un décor de fougères. Comptez un aller-retour par la route depuis Papeete. Un arrêt rapide et surprenant.",
               "place_id": "",
               "visit_duration_min": 30
             },
             {
-              "text": "Montez au plateau de Taravao, à 600 mètres d'altitude. La route serpente à travers des pâturages (oui, des vaches à Tahiti) et débouche sur un panorama qui embrasse toute la côte nord, le lagon et Moorea au loin. Par temps clair, c'est l'un des plus beaux points de vue de l'île.",
+              "text": "Montez au plateau de Taravao, à 600 mètres d'altitude ; comptez un aller-retour par la route depuis Papeete. La route serpente à travers des pâturages (oui, des vaches à Tahiti) et débouche sur un panorama qui embrasse toute la côte nord, le lagon et Moorea au loin. Par temps clair, c'est l'un des plus beaux points de vue de l'île.",
               "place_id": "",
               "visit_duration_min": 50
             },
             {
-              "text": "Redescendez vers la côte sud et le village de Teahupo'o, célèbre dans le monde du surf pour sa vague mythique. Depuis le rivage, on ne voit pas grand-chose - la vague se forme sur le récif, à 500 mètres au large. Mais le village lui-même, coincé entre montagne et lagon, vaut le détour pour son atmosphère.",
+              "text": "Redescendez vers la côte sud et le village de Teahupo'o, célèbre dans le monde du surf pour sa vague mythique ; comptez un aller-retour par la route depuis Papeete pour cette excursion. Depuis le rivage, on ne voit pas grand-chose - la vague se forme sur le récif, à 500 mètres au large. Mais le village lui-même, coincé entre montagne et lagon, vaut le détour pour son atmosphère.",
               "place_id": "",
               "visit_duration_min": 40
             },
             {
-              "text": "Continuez jusqu'au bout de la route côté est, vers le village de Tautira. La route s'arrête là - au-delà, c'est la falaise du Pari, accessible uniquement à pied ou en bateau. Le village est tranquille, bordé par une rivière et un lagon protégé.",
+              "text": "Continuez jusqu'au bout de la route côté est, vers le village de Tautira ; comptez un aller-retour par la route depuis Papeete pour cette excursion. La route s'arrête là - au-delà, c'est la falaise du Pari, accessible uniquement à pied ou en bateau. Le village est tranquille, bordé par une rivière et un lagon protégé.",
               "place_id": "",
               "visit_duration_min": 35
             }
           ],
           "activities": [
             {
-              "text": "Baignade dans le lagon de Teahupo'o, côté intérieur (pas côté vague). L'eau est calme, chaude, et le fond sablonneux. Quelques prestataires proposent des sorties en bateau pour aller voir la vague de plus près - même sans surf, le spectacle de la houle qui se dresse sur le récif est impressionnant.",
+              "text": "Baignade dans le lagon de Teahupo'o, côté intérieur (pas côté vague) ; comptez un aller-retour par la route depuis Papeete. L'eau est calme, chaude, et le fond sablonneux. Quelques prestataires proposent des sorties en bateau pour aller voir la vague de plus près - même sans surf, le spectacle de la houle qui se dresse sur le récif est impressionnant.",
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "duration": "~1h30",
-                "tip": "La vague n'est active que de mai à octobre avec la houle australe"
+                "durée": "~1h30",
+                "astuce": "La vague n'est active que de mai à octobre avec la houle australe"
               }
             },
             {
@@ -1976,14 +2048,16 @@
               "place_id": "",
               "activity_duration_min": 45
             }
-          ]
+          ],
+          "stay_at": "PF::papeete",
+          "stay_nights": 1
         },
         {
           "day": 20,
           "slice": 1,
           "region_code": "tahiti",
           "suggested_days": 1,
-          "rating": 7.2,
+          "rating": 7.8,
           "night": {
             "place_id": "PF::papeete",
             "coords": [
@@ -2025,7 +2099,9 @@
               "place_id": "",
               "activity_duration_min": 30
             }
-          ]
+          ],
+          "stay_at": "PF::papeete",
+          "stay_nights": 1
         }
       ],
       "segments": [
@@ -2118,14 +2194,16 @@
         ]
       },
       "seo": {
-        "h1_title": "Polynésie complète : Société et Tuamotu en 20 jours",
+        "h1_title": "Itinéraire Polynésie 20 jours : Bora Bora et Fakarava",
         "intro_paragraph": "Cet itinéraire de 20 jours traverse deux archipels de Polynésie française. Première partie dans les îles de la Société : marchés et cascades à Tahiti, crêtes volcaniques à Moorea, authenticité préservée à Huahine, patrimoine UNESCO à Raiatea, lagon mythique à Bora Bora. Puis cap sur les Tuamotu - Rangiroa et Fakarava - où les passes à requins et les atolls déserts offrent un tout autre visage de la Polynésie.",
-        "seo_hook": "Deux archipels, huit îles, 20 jours : des volcans de la Société aux atolls coralliens des Tuamotu, le circuit polynésien le plus complet",
+        "seo_hook": "Ce road trip en Polynésie française détaille les 20 jours île par île : Tahiti, Moorea, Huahine, Bora Bora, puis les atolls de Rangiroa et Fakarava.",
         "featured_list": [
-          "Tahiti : marché de Papeete, cascades de Faarumai et côte ouest sauvage",
-          "Huahine : 40 marae à Maeva, pièges à poissons ancestraux et lagon préservé",
-          "Raiatea : Marae Taputapuātea, site UNESCO berceau de la civilisation polynésienne",
-          "Fakarava : passe de Tumakohua et son mur de 700 requins, réserve de biosphère UNESCO"
+          "Tahiti : les trois cascades de Faarumai s'atteignent au PK 22 de la côte est",
+          "Moorea : le belvédère d'Opunohu domine les deux baies à 240 m d'altitude",
+          "Huahine : les pièges à poissons en pierre du lac Fauna Nui servent toujours",
+          "Raiatea : le marae Taputapuātea est inscrit au patrimoine UNESCO depuis 2017",
+          "Bora Bora : le mont Otemanu dresse son sommet de basalte à 727 m",
+          "Fakarava : on plonge dans la passe de Tumakohua parmi 200 à 700 requins gris"
         ],
         "places_taglines": {
           "PF::papeete": "Capitale polynésienne animée entre marché couvert, roulottes du soir et front de mer face à Moorea",

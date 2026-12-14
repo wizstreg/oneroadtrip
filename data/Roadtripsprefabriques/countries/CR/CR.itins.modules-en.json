@@ -12,9 +12,9 @@
       "dept_code": "CR",
       "dept_name": "Costa Rica",
       "title": "Costa Rica Road Trip: Wild Caribbean & Southern Pacific Coast",
-      "subtitle": "Tortuguero's canals, Puerto Viejo's Afro-Caribbean beaches, Marino Ballena Park: two coasts and two radically different atmospheres in 11 days.",
+      "subtitle": "This route connects Tortuguero's canals, Puerto Viejo's Afro-Caribbean beaches and Marino Ballena Park: two coasts and two radically different atmospheres in 11 days.",
       "notes": "",
-      "climate": "Best time: February-April (dry season on Pacific coast, less rain in Caribbean, 25-30°C). Avoid May-November: heavy downpours on South Pacific, Caribbean stays humid year-round. September-October possible but expect showers.",
+      "climate": "Best time: February-April (dry season on Pacific coast, less rain in Caribbean, 25-30°C). Avoid May-November: the South Pacific experiences heavy downpours, and the Caribbean stays humid year-round. September-October possible but expect showers.",
       "specialties": [
         "Rice and beans cooked in coconut milk (Caribbean coast specialty)",
         "Rondón (Caribbean seafood and coconut stew)",
@@ -42,7 +42,7 @@
           "slice": 1,
           "region_code": "CR-TO",
           "suggested_days": 2,
-          "rating": 6.3,
+          "rating": 7.2,
           "night": {
             "place_id": "CR::tortuguero",
             "coords": [
@@ -59,7 +59,7 @@
           },
           "visits": [
             {
-              "text": "The journey from San José to Tortuguero unfolds in two stages: a roughly 3-hour drive to the La Pavona boat dock, then a 90-minute river cruise along the canals of the Rio La Suerte and Tortuguero River. Both boat segments are experiences in themselves—howler monkeys swinging through the treetops, herons stalking the muddy banks, vegetation closing overhead like a living tunnel.",
+              "text": "The journey from San José to Tortuguero unfolds in two stages: a roughly 3-hour drive to the La Pavona boat dock, then a 90-minute river cruise along the canals of the Rio La Suerte and Tortuguero River. Both boat segments are experiences in themselves—howler monkeys in the trees, herons along the banks, vegetation closing in above the water.",
               "place_id": "",
               "visit_duration_min": 90
             },
@@ -71,7 +71,7 @@
           ],
           "activities": [
             {
-              "text": "Arrive mid-afternoon. First evening in the village: stroll the main walkway, grab dinner at one of the small Caribbean eateries serving rice & beans with fresh-caught fish. No ATMs here—bring enough cash before you leave San José.",
+              "text": "You arrive in mid-afternoon. For your first evening in the village, stroll along the main street and dine at one of the small Caribbean restaurants on rice & beans and fresh fish.",
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
@@ -83,16 +83,18 @@
             "distance_km": 80,
             "drive_min": 270,
             "transport_mode": "car",
-            "road_type": "San José → La Pavona road (~3h), then boat La Pavona → Tortuguero (~1h30)",
+            "road_type": "Road SJ → La Pavona (~3h), then boat La Pavona → Tortuguero (~1h30)",
             "method": "heuristic"
-          }
+          },
+          "stay_at": "CR::tortuguero",
+          "stay_nights": 1
         },
         {
           "day": 2,
           "slice": 1,
           "region_code": "CR-TO",
           "suggested_days": 2,
-          "rating": 6.3,
+          "rating": 7.2,
           "night": {
             "place_id": "CR::tortuguero",
             "coords": [
@@ -119,7 +121,7 @@
               "visit_duration_min": 120
             },
             {
-              "text": "Cerro Tortuguero is a small 120-meter hill accessible by boat then on foot from the village. Its summit offers the only panoramic view in the region: Caribbean Sea, network of canals, and endless forest.",
+              "text": "Cerro Tortuguero is a small 120-metre hill reached by boat and then on foot from the village. Its summit offers a panoramic view of the area: the Caribbean Sea, the network of canals and forest stretching as far as the eye can see.",
               "place_id": "",
               "visit_duration_min": 90
             }
@@ -130,29 +132,40 @@
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "best_time": "6am-9am",
+                "best time": "6am-9am",
                 "duration": "2h",
                 "tip": "Choose a motorless boat to avoid scaring the animals"
               }
             },
             {
-              "text": "During nesting season (July-October), a guided nighttime walk on the beach lets you watch green sea turtles coming ashore to lay their eggs in the black sand. An accredited guide is mandatory. No lights or flash photography permitted.",
+              "text": "During nesting season (July-October), a guided nighttime walk on the beach lets you watch green sea turtles coming ashore to lay their eggs in the black sand. An accredited guide is mandatory. No lights or flash are permitted.",
               "place_id": "",
               "activity_duration_min": 150,
               "practical_info": {
-                "best_time": "8pm-11pm",
+                "best time": "8pm-11pm",
                 "booking": "Advance booking required through the national park",
                 "tip": "Only during season (July-October). Follow your guide's instructions strictly."
               }
             }
-          ]
+          ],
+          "to_next_leg": {
+            "distance_km": 210,
+            "drive_min": 270,
+            "transport_mode": "car",
+            "road_type": "Boat to La Pavona, then road via Guápiles and Limón",
+            "method": "corrige-audit",
+            "multimodal": true,
+            "justification": "Tortuguero n a pas de route : bateau sur les canaux jusqu à l embarcadère de La Pavona, une trentaine de kilomètres en une heure, puis 180 km de route par Cariari, Guápiles et Limón jusqu à Puerto Viejo, environ trois heures et demie."
+          },
+          "stay_at": "CR::tortuguero",
+          "stay_nights": 1
         },
         {
           "day": 3,
           "slice": 1,
           "region_code": "CR-PV",
           "suggested_days": 3,
-          "rating": 6.3,
+          "rating": 7,
           "night": {
             "place_id": "CR::puerto-viejo",
             "coords": [
@@ -195,14 +208,16 @@
             "transport_mode": "car",
             "road_type": "Boat Tortuguero → La Pavona (~1h30), then road La Pavona → Puerto Viejo via Limón (~4h)",
             "method": "heuristic"
-          }
+          },
+          "stay_at": "CR::puerto-viejo",
+          "stay_nights": 2
         },
         {
           "day": 4,
           "slice": 1,
           "region_code": "CR-PV",
           "suggested_days": 3,
-          "rating": 6.3,
+          "rating": 7,
           "night": {
             "place_id": "CR::puerto-viejo",
             "coords": [
@@ -219,7 +234,7 @@
           },
           "visits": [
             {
-              "text": "Cahuita National Park, 20 km from Puerto Viejo, protects one of Costa Rica's best-preserved coral reefs. The reef surrounds Punta Cahuita: 35 coral species including some colonies reaching 2 meters in diameter, 123 fish species, nurse sharks, and manta rays. A 1991 earthquake lifted the coast by one meter, damaging part of the coral—but the reef is regenerating.",
+              "text": "Cahuita National Park, 20 km from Puerto Viejo, protects a coral reef in Costa Rica. The reef surrounds Punta Cahuita: 35 coral species, some reaching 2 metres in diameter, 123 fish species, nurse sharks and manta rays. In 1991, an earthquake raised the coast by a metre, damaging some of the coral - but the reef is recovering.",
               "place_id": "",
               "visit_duration_min": 60
             },
@@ -231,7 +246,7 @@
           ],
           "activities": [
             {
-              "text": "Snorkeling trip with a certified guide on the Cahuita reef, accessible only by boat with an escort. Local guides offer 2-hour sessions from the beach with all equipment provided.",
+              "text": "This snorkeling trip, swimming with a mask and snorkel, takes place with a certified guide on the Cahuita reef, accessible only by boat with an escort. Local guides offer 2-hour sessions from the beach with all equipment provided.",
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
@@ -241,18 +256,20 @@
               }
             },
             {
-              "text": "Return to Puerto Viejo for a free afternoon at Playa Cocles, the area's most popular surf beach. Waves suitable for all levels—locals offer year-round lessons.",
+              "text": "You return to Puerto Viejo for a free late afternoon at Playa Cocles, the area's most renowned surf beach. The waves are suitable for all levels, and locals offer lessons year-round.",
               "place_id": "",
               "activity_duration_min": 90
             }
-          ]
+          ],
+          "stay_at": "CR::puerto-viejo",
+          "stay_nights": 1
         },
         {
           "day": 5,
           "slice": 1,
           "region_code": "CR-PV",
           "suggested_days": 3,
-          "rating": 6.3,
+          "rating": 7,
           "night": {
             "place_id": "CR::puerto-viejo",
             "coords": [
@@ -281,7 +298,7 @@
           ],
           "activities": [
             {
-              "text": "Full-day bike ride along the Puerto Viejo-Manzanillo coastal road. The 13 km stretch is flat, shaded, and punctuated with beaches. It's the best way to explore the coast at the local pace.",
+              "text": "You spend the day cycling along the coastal road between Puerto Viejo and Manzanillo. The 13 km stretch is flat, shaded, and punctuated with beaches. It's the best way to explore the coast at the local pace.",
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
@@ -291,25 +308,27 @@
               }
             },
             {
-              "text": "Snorkeling at Punta Uva or Manzanillo. These are the two best snorkeling spots on the Caribbean coast after Cahuita: coral reefs, tropical fish, rays, and sometimes sea turtles.",
+              "text": "You can snorkel at Punta Uva or Manzanillo. These are the two best snorkeling spots on the Caribbean coast after Cahuita: coral reefs, tropical fish, rays, and sometimes sea turtles.",
               "place_id": "",
               "activity_duration_min": 90
             }
           ],
           "to_next_leg": {
-            "distance_km": 210,
-            "drive_min": 270,
+            "distance_km": 217,
+            "drive_min": 265,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "CR::puerto-viejo",
+          "stay_nights": 1
         },
         {
           "day": 6,
           "slice": 1,
           "region_code": "CR-SJ",
           "suggested_days": 1,
-          "rating": 6.4,
+          "rating": 6.9,
           "night": {
             "place_id": "CR::san-jose",
             "coords": [
@@ -333,25 +352,27 @@
           ],
           "activities": [
             {
-              "text": "Arrive late morning. Free afternoon in the center: Barrio Amón for its Victorian houses, Mercado Central for lunch, Plaza de la Cultura for a first urban taste before descending to the Pacific.",
+              "text": "You arrive late in the morning. The afternoon is free in the center: you can visit Barrio Amón for its Victorian houses, have lunch at Mercado Central and discover Plaza de la Cultura for a first taste of the city before descending to the Pacific.",
               "place_id": "",
               "activity_duration_min": 180
             }
           ],
           "to_next_leg": {
-            "distance_km": 175,
-            "drive_min": 210,
+            "distance_km": 107,
+            "drive_min": 199,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "CR::san-jose",
+          "stay_nights": 1
         },
         {
           "day": 7,
           "slice": 1,
           "region_code": "CR-MA",
           "suggested_days": 1.5,
-          "rating": 8.3,
+          "rating": 8.2,
           "night": {
             "place_id": "CR::manuel-antonio",
             "coords": [
@@ -368,7 +389,7 @@
           },
           "visits": [
             {
-              "text": "Manuel Antonio National Park is Costa Rica's smallest (683 hectares of land) but one of its richest in biodiversity. The main trail, flat and well-maintained, follows an 18-hectare mangrove before reaching Playa Manuel Antonio, considered among the country's finest beaches.",
+              "text": "Manuel Antonio National Park covers 683 hectares of land and is home to rich biodiversity. The main trail, flat and well maintained, runs beside an 18-hectare mangrove before reaching Playa Manuel Antonio.",
               "place_id": "",
               "visit_duration_min": 180
             },
@@ -389,18 +410,20 @@
               }
             },
             {
-              "text": "Swimming at Playa Manuel Antonio after the hike. Snorkeling possible on the sides of the beach to spot moray eels, angelfish, and starfish.",
+              "text": "You can swim at Playa Manuel Antonio after the hike. You can also snorkel at the sides of the beach to spot moray eels, angelfish, and starfish.",
               "place_id": "",
               "activity_duration_min": 90
             }
-          ]
+          ],
+          "stay_at": "CR::manuel-antonio",
+          "stay_nights": 1
         },
         {
           "day": 8,
           "slice": 1,
           "region_code": "CR-MA",
           "suggested_days": 1.5,
-          "rating": 8.3,
+          "rating": 8.2,
           "night": {
             "place_id": "CR::manuel-antonio",
             "coords": [
@@ -424,7 +447,7 @@
           ],
           "activities": [
             {
-              "text": "Kayak excursion through the Isla Damas mangrove. The channels of the Río Damas estuary harbor crocodiles, monkeys, egrets, and terns. Local operators provide equipment and guides.",
+              "text": "You set out on a kayak excursion through the Isla Damas mangrove. The channels of the Río Damas estuary harbor crocodiles, monkeys, egrets, and terns. Local operators provide equipment and guides.",
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
@@ -434,25 +457,27 @@
               }
             },
             {
-              "text": "Free afternoon in Manuel Antonio. The Quepos marina offers offshore sport fishing, coastal tours, and sea kayak rentals.",
+              "text": "The afternoon is free in Manuel Antonio. The Quepos marina offers offshore sport fishing, coastal tours, and sea kayak rentals.",
               "place_id": "",
               "activity_duration_min": 120
             }
           ],
           "to_next_leg": {
-            "distance_km": 55,
-            "drive_min": 75,
+            "distance_km": 69,
+            "drive_min": 91,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "CR::manuel-antonio",
+          "stay_nights": 1
         },
         {
           "day": 9,
           "slice": 1,
           "region_code": "CR-UV",
           "suggested_days": 2,
-          "rating": 6,
+          "rating": 6.6,
           "night": {
             "place_id": "CR::uvita",
             "coords": [
@@ -481,7 +506,7 @@
           ],
           "activities": [
             {
-              "text": "Boat excursion for humpback whale watching. Two migration seasons: December-April (Northern Hemisphere whales) and July-October (Southern Hemisphere whales). Spotted dolphins and bottlenose dolphins are present year-round. Manta rays are also regularly spotted.",
+              "text": "You set out on a boat excursion to watch humpback whales. Two migration seasons: December-April (Northern Hemisphere whales) and July-October (Southern Hemisphere whales). Spotted dolphins and bottlenose dolphins are present year-round. Manta rays are also regularly spotted.",
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
@@ -491,25 +516,27 @@
               }
             },
             {
-              "text": "Low-tide snorkeling near the tombolo. The coral reefs around Isla Ballena (2 km from the tombolo) harbor whitetip reef sharks, spiny lobsters, and scorpionfish.",
+              "text": "At low tide, you can snorkel near the tombolo.",
               "place_id": "",
               "activity_duration_min": 90
             }
           ],
           "to_next_leg": {
-            "distance_km": 170,
-            "drive_min": 210,
+            "distance_km": 159,
+            "drive_min": 241,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "CR::uvita",
+          "stay_nights": 1
         },
         {
           "day": 10,
           "slice": 1,
           "region_code": "CR-SJ",
           "suggested_days": 1,
-          "rating": 6.4,
+          "rating": 6.9,
           "night": {
             "place_id": "CR::san-jose",
             "coords": [
@@ -543,11 +570,13 @@
           ],
           "activities": [
             {
-              "text": "Final morning in San José before your flight. Stroll along Avenida Central between Plaza de la Cultura and Parque Central. Stop at Mercado Central for a last Costa Rican coffee and end-of-trip shopping.",
+              "text": "Enjoy a final morning in San José before your flight. Stroll along Avenida Central between Plaza de la Cultura and Parque Central, then stop at Mercado Central for a last Costa Rican coffee and end-of-trip shopping.",
               "place_id": "",
               "activity_duration_min": 120
             }
-          ]
+          ],
+          "stay_at": "CR::san-jose",
+          "stay_nights": 1
         }
       ],
       "segments": [
@@ -601,22 +630,23 @@
         "audience": []
       },
       "seo": {
-        "h1_title": "Costa Rica Road Trip: Wild Caribbean & Southern Pacific Coast",
+        "h1_title": "Costa Rica itinerary: 11 days, Caribbean to South Pacific",
         "intro_paragraph": "Tortuguero and its Amazonian canals, Puerto Viejo and its Afro-Caribbean vibe, Uvita's whale tail tombolo, and Manuel Antonio Park: this circuit explores both faces of coastal Costa Rica, from the Atlantic side to the southern Pacific in 11 days.",
-        "seo_hook": "Tortuguero's jungle canals, Puerto Viejo's Caribbean rhythms, Uvita's whale tail: two Costa Rican coasts, two worlds in 11 days.",
+        "seo_hook": "This 11-day road trip links Tortuguero, Puerto Viejo, Manuel Antonio and Uvita: day-by-day stops, boat transfers and snorkeling on Cahuita's reef.",
         "featured_list": [
-          "Tortuguero: canals of Costa Rica's mini-Amazon and nesting sea turtles",
-          "Puerto Viejo: Afro-Caribbean atmosphere, Cahuita reef, and wild beaches",
-          "Manzanillo: Gandoca Refuge, snorkeling, and manatees",
-          "Manuel Antonio Park: capuchin monkeys and turquoise Pacific beaches",
-          "Uvita: whale's tail tombolo and humpback whale migrations"
+          "Tortuguero: a car-free village between the sea and the canals",
+          "Cahuita: the coral reef holds 35 species of coral",
+          "Manzanillo: the Gandoca-Manzanillo Refuge protects 10 km of beach",
+          "Manuel Antonio: the squirrel monkeys here are endemic",
+          "Uvita: at low tide a sandbar traces a whale's tail",
+          "San José: the 1897 National Theatre was funded by a coffee tax"
         ],
         "places_taglines": {
-          "CR::tortuguero": "Where jungle canals whisper with howler monkeys and sea turtles claim the night",
-          "CR::puerto-viejo": "Where reggae rhythms meet coral reefs and the Caribbean pulses Afro-Tico",
-          "CR::san-jose": "Where coffee barons built an opera house and pre-Columbian gold still glitters underground",
-          "CR::manuel-antonio": "Where the Pacific catches its breath in turquoise coves guarded by capuchins",
-          "CR::uvita": "Where the ocean sculpted a whale's tail in sand and humpbacks breach twice a year"
+          "CR::tortuguero": "Green turtles nest on the black sand from July to October.",
+          "CR::puerto-viejo": "This old fishing village is explored by bike, rondón included.",
+          "CR::san-jose": "The Gold Museum gathers more than 1,600 pre-Columbian pieces.",
+          "CR::manuel-antonio": "Punta Catedral, once an island, is circled by a panoramic trail.",
+          "CR::uvita": "Humpback whales migrate through these waters twice a year."
         }
       },
       "seo_keywords": [
@@ -642,8 +672,8 @@
         "highlights": [
           "Tortuguero: silent navigation through Amazonian canals at sunrise",
           "Green sea turtles: nighttime nesting on Tortuguero beaches (July-October)",
-          "Cahuita reef: one of Costa Rica's last intact coral reefs",
-          "Uvita: whale's tail tombolo visible only at low tide",
+          "Cahuita reef: a coral reef in Costa Rica",
+          "In Uvita, the whale's tail tombolo is visible only at low tide. A tombolo is a sand or shingle bar connecting an island to the coast.",
           "Humpback whales at Marino Ballena Park: two migration seasons per year"
         ]
       }
@@ -656,10 +686,10 @@
       "source_url": "",
       "dept_code": "CR",
       "dept_name": "Costa Rica",
-      "title": "Costa Rica Road Trip: Volcanoes, Cloud Forests & Pacific Beaches",
-      "subtitle": "From San José to Arenal Volcano, through the mists of Monteverde to the turquoise beaches of Manuel Antonio: Costa Rica's classic triangle in ten days.",
+      "title": "Costa Rica Road Trip: Volcanoes, Forests and Pacific Beaches",
+      "subtitle": "Discover Costa Rica's classic triangle in ten days, from San José to Arenal Volcano and from the mists of Monteverde to the turquoise beaches of Manuel Antonio.",
       "notes": "",
-      "climate": "Best period: December to April (dry season), temperatures 20–30°C depending on elevation. Avoid September–October: daily torrential rains, muddy mountain roads, oppressive coastal humidity. Monteverde stays misty year-round; Manuel Antonio can hit 32°C during the day.",
+      "climate": "Best period: December to April (dry season), temperatures 20–30°C depending on elevation. Avoid September and October: torrential rain falls daily, mountain roads are muddy and humidity is oppressive on the coast. Monteverde stays misty year-round; Manuel Antonio can hit 32°C during the day.",
       "specialties": [
         "Gallo pinto (rice and black beans—the national breakfast)",
         "Casado (traditional plate with rice, beans, plantain, salad, and protein)",
@@ -687,7 +717,7 @@
           "slice": 1,
           "region_code": "CR-LA",
           "suggested_days": 2,
-          "rating": 7.8,
+          "rating": 8.5,
           "night": {
             "place_id": "CR::la-fortuna",
             "coords": [
@@ -704,24 +734,24 @@
           },
           "visits": [
             {
-              "text": "The drive from San José to La Fortuna cuts through the Central Valley before hugging Lake Arenal's shoreline. Arenal's textbook cone emerges on approach: 1,670 meters of grey basalt commanding the plain below.",
+              "text": "The San José–La Fortuna road crosses the Central Valley. The perfect cone of Arenal Volcano comes into view as you approach: 1,670 meters of gray basalt towering over the plain.",
               "place_id": "",
               "visit_duration_min": 30
             },
             {
-              "text": "Downtown La Fortuna is compact—a white-steepled church, a leafy plaza, and a lineup of tour operators. It's the perfect base camp for three days of volcano country exploration.",
+              "text": "Downtown La Fortuna is compact: a white church, a park and a row of tour agencies. It's the ideal logistical base for three days in the region.",
               "place_id": "",
               "visit_duration_min": 30
             }
           ],
           "activities": [
             {
-              "text": "First evening in La Fortuna: stroll the plaza, then settle in for dinner at one of the local restaurants with volcano views framed by the windows.",
+              "text": "First evening in La Fortuna: a stroll around the central park and dinner at one of the local restaurants with a view of the volcano.",
               "place_id": "",
               "activity_duration_min": 90
             },
             {
-              "text": "Get to bed early—tomorrow starts with the Arenal 1968 Trail at dawn, before clouds roll in and swallow the summit.",
+              "text": "Settle in early—tomorrow begins with the Arenal 1968 hike at dawn, before the clouds hide the summit.",
               "place_id": "",
               "activity_duration_min": 30,
               "practical_info": {
@@ -735,14 +765,16 @@
             "transport_mode": "car",
             "road_type": "",
             "method": "heuristic"
-          }
+          },
+          "stay_at": "CR::la-fortuna",
+          "stay_nights": 1
         },
         {
           "day": 2,
           "slice": 1,
           "region_code": "CR-LA",
           "suggested_days": 2,
-          "rating": 7.8,
+          "rating": 8.5,
           "night": {
             "place_id": "CR::la-fortuna",
             "coords": [
@@ -759,39 +791,41 @@
           },
           "visits": [
             {
-              "text": "The Arenal 1968 Trail takes its name from the July eruption that buried three villages under molten rock. Two routes to choose from: Sendero Bosque (4.7 km through the forest) or Sendero Colada (4 km, straight toward the lava fields). Black fractured terrain gives way to forest reclaiming its territory.",
+              "text": "The Arenal 1968 trail is named after the eruption that buried three villages under lava in July of that year. Plan a round-trip drive from La Fortuna to reach its entrance. Choose between two routes: Sendero Bosque (4.7 km through the forest) or Sendero Colada (4 km, directly to the lava fields). The black, fractured terrain contrasts with the vegetation reclaiming the land.",
               "place_id": "",
               "visit_duration_min": 120
             },
             {
-              "text": "Mirador El Silencio, accessed from the 1968 Trail, offers one of the most direct angles on Arenal's cone. On clear days, Lake Arenal spreads out below.",
+              "text": "Mirador El Silencio offers one of the most direct views of Arenal's cone. Its entrance is separate from that of the Arenal 1968 trail; plan a round-trip drive from La Fortuna. On clear days, you can also see Lake Arenal below.",
               "place_id": "",
               "visit_duration_min": 30
             },
             {
-              "text": "Mistico Hanging Bridges features 3 km of trails punctuated by 16 bridges—six of them suspended high above the canopy. Guides armed with spotting scopes pick out sloths, toucans, and howler monkeys in the branches.",
+              "text": "Mistico Hanging Bridges park requires a round-trip drive from La Fortuna. It offers 3 km of trails with 16 bridges, including 6 suspended above the canopy. Guides equipped with spotting scopes locate sloths, toucans and howler monkeys in the trees.",
               "place_id": "",
               "visit_duration_min": 120
             }
           ],
           "activities": [
             {
-              "text": "Late in the day, head to the natural hot springs at the volcano's base. Geothermal activity heats the water to between 25 and 38°C. A free thermal river flows near the Tabacon Hot Springs resort—accessible from the roadside.",
+              "text": "Late in the day, head to the natural hot springs near the volcano. The water, heated by geothermal activity, ranges between 25 and 38°C. A free thermal river lies near Tabacon Hot Springs, accessible by following the side of the road.",
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "best_time": "5 PM to 8 PM",
+                "best time": "5 PM to 8 PM",
                 "tip": "Free option: natural river near Tabacon. Resort complexes also offer landscaped pools."
               }
             }
-          ]
+          ],
+          "stay_at": "CR::la-fortuna",
+          "stay_nights": 1
         },
         {
           "day": 3,
           "slice": 1,
           "region_code": "CR-LA",
           "suggested_days": 2,
-          "rating": 7.8,
+          "rating": 8.5,
           "night": {
             "place_id": "CR::la-fortuna",
             "coords": [
@@ -808,12 +842,12 @@
           },
           "visits": [
             {
-              "text": "La Fortuna Waterfall plunges 70 meters into an emerald pool. The entrance fee gets you down some 500 steps to the base—and back up again. The climb is real in the midday heat.",
+              "text": "La Fortuna Waterfall plunges 70 meters into an emerald pool. From the paid entrance, you need to descend about 500 steps to reach it, then climb back up on the return—the effort is considerable in intense heat.",
               "place_id": "",
               "visit_duration_min": 90
             },
             {
-              "text": "Cerro Chato is Arenal's dormant neighbor, accessed via the Observatory Lodge trailhead. Its crater cradles a blue lake where swimming is possible. The hike is demanding and should be avoided in rainy conditions.",
+              "text": "Cerro Chato is the extinct volcano next to Arenal, but access to its crater is prohibited. From La Fortuna, plan a round-trip drive to Arenal Observatory Lodge. Walk the trails of its forest reserve to watch birds and admire Cerro Chato and Arenal from the property, without taking the closed crater trail.",
               "place_id": "",
               "visit_duration_min": 240
             }
@@ -829,25 +863,27 @@
               }
             },
             {
-              "text": "Lake Arenal, created in 1972, is Costa Rica's largest. The northern shore offers volcano views from the water. Local outfitters run kayak, stand-up paddle, and boat tours.",
+              "text": "Lake Arenal, created in 1972, is the largest in Costa Rica. Plan a round-trip drive from La Fortuna to reach the departure points for activities on the lake. Its northern shore offers views of the volcano from the water. Local operators offer kayaking, stand-up paddleboarding and boat trips.",
               "place_id": "",
               "activity_duration_min": 120
             }
           ],
           "to_next_leg": {
-            "distance_km": 34.7,
-            "drive_min": 69,
+            "distance_km": 77,
+            "drive_min": 139,
             "transport_mode": "car",
-            "road_type": "Mountain road, partially unpaved—4x4 recommended during rainy season",
-            "method": "heuristic"
-          }
+            "road_type": "Mountain road, partially unpaved - 4x4 recommended in the rainy season",
+            "method": "osrm"
+          },
+          "stay_at": "CR::la-fortuna",
+          "stay_nights": 1
         },
         {
           "day": 4,
           "slice": 1,
           "region_code": "CR-MV",
           "suggested_days": 2,
-          "rating": 7.1,
+          "rating": 7.8,
           "night": {
             "place_id": "CR::monteverde",
             "coords": [
@@ -864,17 +900,17 @@
           },
           "visits": [
             {
-              "text": "The La Fortuna–Monteverde road follows Lake Arenal's northern shore. It's one of the country's most scenic drives: the volcano in your rearview, the Tilarán winds picking up, the road climbing steadily toward cloud forest.",
+              "text": "The La Fortuna–Monteverde road follows Lake Arenal's northern shore. It's one of the country's most scenic drives: you see the volcano in your rearview mirror and approach the winds of Tilarán as the road climbs gradually toward the cloud forest.",
               "place_id": "",
               "visit_duration_min": 60
             },
             {
-              "text": "Santa Elena is Monteverde's base village. A handful of commercial streets gather restaurants, tour agencies, and lodging. The vibe is more laid-back than La Fortuna—a mountain town sitting at 1,400 meters.",
+              "text": "Santa Elena is the village that serves as a base for Monteverde. A few shopping streets are home to restaurants, tour agencies and accommodations. The atmosphere is more relaxed than in La Fortuna—it's a small mountain town at an elevation of 1,400 meters.",
               "place_id": "",
               "visit_duration_min": 45
             },
             {
-              "text": "Santa Elena Reserve sees fewer visitors than its Monteverde neighbor yet sprawls across 310 hectares at 1,600 meters. On clear days, its mirador delivers views of Arenal and—conditions permitting—both coasts.",
+              "text": "Santa Elena Reserve, less visited than neighboring Monteverde, covers 310 hectares at an elevation of 1,600 meters. On clear days, its lookout offers a view of Arenal Volcano and, depending on conditions, as far as both coasts.",
               "place_id": "",
               "visit_duration_min": 120
             }
@@ -890,16 +926,18 @@
             "distance_km": 115,
             "drive_min": 240,
             "transport_mode": "car",
-            "road_type": "Mountain road, final kilometers on gravel—4x4 recommended",
+            "road_type": "Mountain road, final km on a gravel track - 4x4 recommended",
             "method": "heuristic"
-          }
+          },
+          "stay_at": "CR::monteverde",
+          "stay_nights": 1
         },
         {
           "day": 5,
           "slice": 1,
           "region_code": "CR-MV",
           "suggested_days": 2,
-          "rating": 7.1,
+          "rating": 7.8,
           "night": {
             "place_id": "CR::monteverde",
             "coords": [
@@ -916,7 +954,7 @@
           },
           "visits": [
             {
-              "text": "Monteverde Cloud Forest Reserve stretches across more than 10,500 hectares at 1,400 meters. Centuries-old trees vanish into mist, orchids—over 500 species—cling to their trunks. Nine marked trails thread through this unique ecosystem, including Sendero Bosque Nuboso, your best shot at spotting the resplendent quetzal.",
+              "text": "Monteverde Biological Reserve covers more than 10,500 hectares of cloud forest at an elevation of 1,400 meters. Century-old trees disappear into the mist, and orchids—more than 500 species—grow on their trunks. Nine marked trails cross this unique ecosystem, including Sendero Bosque Nuboso, ideal for spotting the resplendent quetzal.",
               "place_id": "",
               "visit_duration_min": 180
             },
@@ -926,7 +964,7 @@
               "visit_duration_min": 120
             },
             {
-              "text": "Monteverde Butterfly Garden showcases around 490 species in screened enclosures. Chrysalises mid-emergence are particularly spectacular. Children and adults alike enjoy the life-cycle demonstrations.",
+              "text": "Monteverde Butterfly Garden showcases around 490 species in a screened enclosure. Butterflies emerging from their chrysalises are particularly spectacular. Children and adults alike enjoy the life-cycle demonstrations.",
               "place_id": "",
               "visit_duration_min": 60
             }
@@ -943,19 +981,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 165.2,
-            "drive_min": 270,
+            "distance_km": 189,
+            "drive_min": 253,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "CR::monteverde",
+          "stay_nights": 1
         },
         {
           "day": 6,
           "slice": 1,
           "region_code": "CR-MA",
           "suggested_days": 1.5,
-          "rating": 8.3,
+          "rating": 8.2,
           "night": {
             "place_id": "CR::manuel-antonio",
             "coords": [
@@ -972,22 +1012,22 @@
           },
           "visits": [
             {
-              "text": "The descent from Monteverde toward the Central Pacific cuts across the Guanacaste agricultural plain before meeting the coast. Cloud-forest humidity gives way to coastal heat. Quepos, a small port town 5 km from the park, serves as the area's base.",
+              "text": "The descent from Monteverde toward the central Pacific crosses the Guanacaste agricultural plain before reaching the coast. Heat replaces the humidity of the cloud forest. Quepos, a small port town 5 km from the park, serves as the area's base.",
               "place_id": "",
               "visit_duration_min": 30
             }
           ],
           "activities": [
             {
-              "text": "Come evening, head to Playa Espadilla Norte, the public beach outside the park boundaries. This is the classic spot to watch the sun drop into the Pacific. Palms, gentle surf, golden light—Costa Rica's postcard image made real.",
+              "text": "In the evening, head to Playa Espadilla Norte, the public beach outside the park. This is the classic spot to watch the sunset over the Pacific. Palm trees, gentle waves and low-angle light make up the postcard image of Costa Rica.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "best_time": "5:30 PM to 6:30 PM"
+                "best time": "5:30 PM to 6:30 PM"
               }
             },
             {
-              "text": "Quepos comes alive at night. The town is known for fresh-catch restaurants and a relaxed vibe. Stroll the waterfront before dinner.",
+              "text": "Quepos comes alive in the evening. The town is known for its fresh fish restaurants and relaxed atmosphere. A stroll along the waterfront before dinner.",
               "place_id": "",
               "activity_duration_min": 90
             }
@@ -998,14 +1038,16 @@
             "transport_mode": "car",
             "road_type": "",
             "method": "heuristic"
-          }
+          },
+          "stay_at": "CR::manuel-antonio",
+          "stay_nights": 1
         },
         {
           "day": 7,
           "slice": 1,
           "region_code": "CR-MA",
           "suggested_days": 1.5,
-          "rating": 8.3,
+          "rating": 8.2,
           "night": {
             "place_id": "CR::manuel-antonio",
             "coords": [
@@ -1022,12 +1064,12 @@
           },
           "visits": [
             {
-              "text": "Manuel Antonio National Park is Costa Rica's smallest (683 hectares on land) yet one of its richest. The main trail, flat and well-maintained, follows an 18-hectare mangrove before reaching Playa Manuel Antonio—widely considered one of the country's finest beaches.",
+              "text": "Manuel Antonio National Park (683 hectares of land) is one of Costa Rica's richest. The main trail, flat and well maintained, follows the 18-hectare mangrove before reaching Playa Manuel Antonio, considered one of the country's most beautiful beaches.",
               "place_id": "",
               "visit_duration_min": 180
             },
             {
-              "text": "Punta Catedral is a former island connected to the mainland by a sand tombolo, forming a whale-tail peninsula. The loop trail offers views of both beaches and the park's 12 offshore islands, which serve as seabird sanctuaries.",
+              "text": "Punta Catedral is a former island connected to the mainland by a sandy tombolo, forming a whale-tail-shaped peninsula. The trail around it is temporarily closed. From Playa Manuel Antonio, observe the peninsula and the forest covering its hills, then walk along the beach without taking the closed trail.",
               "place_id": "",
               "visit_duration_min": 60
             },
@@ -1039,7 +1081,7 @@
           ],
           "activities": [
             {
-              "text": "Hire a certified naturalist guide at the park entrance. Armed with a spotting scope, they'll pick out two-toed sloths clinging to branches, white-headed capuchin monkeys, and Central American squirrel monkeys—endemic to Manuel Antonio. The difference between a solo visit and a guided one is night and day.",
+              "text": "Hire a certified naturalist guide at the park entrance. Equipped with a spotting scope, they'll spot two-toed sloths clinging to branches, white-headed capuchin monkeys and squirrel monkeys, endemic to Manuel Antonio. The difference between a solo visit and a guided one is considerable.",
               "place_id": "",
               "activity_duration_min": 150,
               "practical_info": {
@@ -1048,18 +1090,20 @@
               }
             },
             {
-              "text": "After the hike, swim at Playa Manuel Antonio. The turquoise water is sheltered by overhanging forest. Snorkeling is possible at the beach's edges to spot morays, angelfish, and starfish.",
+              "text": "After the hike, a swim at Playa Manuel Antonio. The turquoise waters are sheltered by the forest above. Snorkeling is possible at the sides of the beach to observe moray eels, angelfish and starfish.",
               "place_id": "",
               "activity_duration_min": 90
             }
-          ]
+          ],
+          "stay_at": "CR::manuel-antonio",
+          "stay_nights": 1
         },
         {
           "day": 8,
           "slice": 1,
           "region_code": "CR-MA",
           "suggested_days": 1.5,
-          "rating": 8.3,
+          "rating": 8.2,
           "night": {
             "place_id": "CR::manuel-antonio",
             "coords": [
@@ -1083,7 +1127,7 @@
           ],
           "activities": [
             {
-              "text": "The kayaking excursion through Isla Damas mangrove follows the Río Damas estuary for half a day. The network of channels shelters crocodiles, monkeys, shorebirds, and terns. Local outfitters provide gear and guides.",
+              "text": "The kayaking excursion through the Isla Damas mangrove takes you down the Río Damas estuary over half a day. The network of channels shelters crocodiles, monkeys, shorebirds and terns. Local outfitters provide equipment and guides.",
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
@@ -1093,18 +1137,20 @@
               }
             },
             {
-              "text": "Free afternoon at the beach. Quepos has an active marina: deep-sea sportfishing, sea-kayak rentals, and coastal tours depart from here.",
+              "text": "Free afternoon at the beach. Quepos has an active marina: deep-sea sportfishing trips and coastal tours depart from there, and sea kayaks are available to rent.",
               "place_id": "",
               "activity_duration_min": 120
             }
-          ]
+          ],
+          "stay_at": "CR::manuel-antonio",
+          "stay_nights": 1
         },
         {
           "day": 9,
           "slice": 1,
           "region_code": "CR-MA",
           "suggested_days": 1.5,
-          "rating": 8.3,
+          "rating": 8.2,
           "night": {
             "place_id": "CR::manuel-antonio",
             "coords": [
@@ -1121,7 +1167,7 @@
           },
           "visits": [
             {
-              "text": "Playa Gemelas, a small cove inside the park, is Manuel Antonio's least-visited beach. Perfect for a quiet morning between forest and Pacific, after the big hiking days.",
+              "text": "Playa Gemelas, a small cove inside the park, is Manuel Antonio's least-visited beach. Ideal for a quiet morning between the forest and the Pacific after long days of hiking.",
               "place_id": "",
               "visit_duration_min": 90
             }
@@ -1138,25 +1184,27 @@
               }
             },
             {
-              "text": "Final evening in Quepos: dinner on the waterfront with catch-of-the-day. The town is lively at night, with several restaurants along the water.",
+              "text": "Final evening in Quepos: dinner by the sea with fish of the day. The town is lively in the evening, with several restaurants along the waterfront.",
               "place_id": "",
               "activity_duration_min": 90
             }
           ],
           "to_next_leg": {
-            "distance_km": 88.5,
-            "drive_min": 89,
+            "distance_km": 107,
+            "drive_min": 199,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "CR::manuel-antonio",
+          "stay_nights": 1
         },
         {
           "day": 10,
           "slice": 1,
           "region_code": "CR-SJ",
           "suggested_days": 1,
-          "rating": 6.4,
+          "rating": 6.9,
           "night": {
             "place_id": "CR::san-jose",
             "coords": [
@@ -1174,12 +1222,12 @@
           },
           "visits": [
             {
-              "text": "The National Theatre of San José, inaugurated in 1897, was financed by a coffee tax imposed on Central Valley growers. Its neoclassical facade opens onto an Italian-style auditorium adorned with imported marble and paintings commissioned from European artists. Visit by day or catch an evening performance.",
+              "text": "The National Theater of San José, inaugurated in 1897, was financed by a coffee tax imposed on Central Valley growers. Its neoclassical facade opens onto an Italian-style auditorium adorned with imported marble and paintings commissioned from European artists. It can be visited during the day, or you can attend a performance in the evening.",
               "place_id": "",
               "visit_duration_min": 60
             },
             {
-              "text": "Beneath the Plaza de la Cultura, the Pre-Columbian Gold Museum gathers more than 1,600 pieces—animal figurines, ritual jewelry, frog-shaped pendants—created by the peoples who lived in Costa Rica before the Spanish arrived. The museum's subterranean architecture is remarkable in its own right.",
+              "text": "Beneath the Plaza de la Cultura, the Pre-Columbian Gold Museum holds more than 1,600 pieces—animal figurines, ritual jewelry, frog-shaped pendants—created by the peoples who lived in Costa Rica before the Spanish arrived. The museum's underground architecture is itself unusual.",
               "place_id": "",
               "visit_duration_min": 90
             },
@@ -1189,35 +1237,30 @@
               "visit_duration_min": 90
             },
             {
-              "text": "The Mercado Central, steps from the National Theatre, has been the city's covered market since 1880. Tropical fruit, herbs, pottery, and daily casado sit side by side with vendors of roasted coffee. The atmosphere is everyday tico life, far removed from tourism.",
+              "text": "The Mercado Central, steps from the National Theater, has been the city's covered market since 1880. Tropical fruit, herbs, pottery and the day's casado are sold alongside roasted coffee. The atmosphere is that of an ordinary Costa Rican market, far removed from tourism.",
               "place_id": "",
               "visit_duration_min": 45
             },
             {
-              "text": "Barrio Amón, north of downtown, lines up Victorian and Art Deco mansions from the early 20th century. A few galleries and cafés occupy the old homes of coffee-baron families. A fine end-of-trip stroll.",
+              "text": "Barrio Amón, north of downtown, is lined with Victorian and Art Deco houses from the early 20th century. A few galleries and cafés occupy the old homes of coffee-growing families. A good place for an end-of-trip stroll.",
               "place_id": "",
               "visit_duration_min": 45
             }
           ],
           "activities": [
             {
-              "text": "Wander Avenida Central, the pedestrian street connecting Plaza de la Cultura to Parque Central. Colorful buildings, live music, and sugarcane juice vendors compose the scene of a final Costa Rican afternoon.",
+              "text": "Wander along Avenida Central, the pedestrian street connecting Plaza de la Cultura to Parque Central. Colorful buildings, live music and sugarcane juice vendors set the scene for a final Costa Rican afternoon.",
               "place_id": "",
               "activity_duration_min": 60
             },
             {
-              "text": "Parque Central is downtown San José's green lung. Families of green parrots nest in the trees and appear each afternoon—a distinctly tico urban quirk.",
+              "text": "Parque Central is downtown San José's green lung. Families of green parrots nest in the trees and appear every day in the late afternoon—a typically Costa Rican urban quirk.",
               "place_id": "",
               "activity_duration_min": 45
             }
           ],
-          "to_next_leg": {
-            "distance_km": 165,
-            "drive_min": 180,
-            "transport_mode": "car",
-            "road_type": "",
-            "method": "heuristic"
-          }
+          "stay_at": "CR::san-jose",
+          "stay_nights": 1
         }
       ],
       "segments": [
@@ -1270,21 +1313,22 @@
         "audience": []
       },
       "seo": {
-        "h1_title": "Costa Rica Road Trip: Volcanoes, Cloud Forests & Pacific Beaches",
-        "intro_paragraph": "From San José to Arenal Volcano, through Monteverde's misty highlands to the turquoise beaches of Manuel Antonio. In Costa Rica, nature reigns: monkeys, toucans, and sloths accompany every stage of this classic triangle itinerary.",
-        "seo_hook": "Arenal Volcano, Monteverde cloud forests, and Manuel Antonio beaches: Costa Rica's wild triangle unites jungle, wildlife, and coast in 10 days.",
+        "h1_title": "Costa Rica itinerary 10 days: Arenal and Monteverde",
+        "intro_paragraph": "Set off from San José for Arenal Volcano, explore Monteverde's cloud forest and relax on the beaches of Manuel Antonio. In Costa Rica, nature reigns: monkeys, toucans and sloths accompany you at every stop along this classic triangle.",
+        "seo_hook": "This 10-day road trip links Arenal volcano, the Monteverde cloud forest and Manuel Antonio park, with what to see each day and the drive times.",
         "featured_list": [
-          "La Fortuna: Arenal Volcano, natural hot springs, and a 70-meter waterfall",
-          "1968 Trail: hike across lava fields from the historic eruption",
-          "Monteverde: cloud forest at 1,400 meters, quetzals, and zipline canopy tours",
-          "Manuel Antonio: national park uniting tropical jungle with turquoise beaches",
-          "San José: pre-Columbian museums and a neoclassical theatre financed by coffee barons"
+          "La Fortuna: the Arenal 1968 trail crosses the lava fields of that eruption",
+          "Arenal: the volcano's hot springs sit between 25 and 38°C",
+          "Monteverde: more than 10,500 hectares of cloud forest where the resplendent quetzal lives",
+          "Manuel Antonio: the 683-hectare park shelters endemic squirrel monkeys",
+          "San José: the Gold Museum holds more than 1,600 pre-Columbian pieces",
+          "Quepos: catamaran trips offer sightings of dolphins and, from July to November, humpback whales"
         ],
         "places_taglines": {
-          "CR::la-fortuna": "Where the perfect cone of Arenal Volcano commands the skyline and hot springs flow from the earth",
-          "CR::monteverde": "A cloud forest suspended at 1,400 meters, where mist clings to ancient trees and quetzals flash through the canopy",
-          "CR::manuel-antonio": "Costa Rica's most captivating convergence—white-faced monkeys in the jungle, turquoise water at the forest's edge",
-          "CR::san-jose": "The cultural heart of Costa Rica, where pre-Columbian gold and jade tell stories older than the coffee barons' marble theatre"
+          "CR::la-fortuna": "La Fortuna's waterfall drops 70 metres below some 500 steps.",
+          "CR::monteverde": "On the Monteverde canopy tour, some cables exceed 700 metres.",
+          "CR::manuel-antonio": "Punta Catedral is a former island joined by a sand tombolo.",
+          "CR::san-jose": "At Mercado Central, casado is sold alongside fruit and roasted coffee."
         }
       },
       "seo_keywords": [
@@ -1309,7 +1353,7 @@
           "Natural hot springs heated by the volcano's geothermal activity",
           "Monteverde cloud forest: exceptional biodiversity and the resplendent quetzal",
           "Manuel Antonio National Park: capuchin monkeys, sloths, and pristine beaches",
-          "Pacific catamaran cruise: dolphins year-round, humpback whales in season (July–November)"
+          "Catamaran cruise on the Pacific: dolphins and whales in season (July–November)"
         ]
       }
     },
@@ -1324,7 +1368,7 @@
       "title": "Costa Rica Road Trip: Classic Triangle & Caribbean Coast",
       "subtitle": "Arenal volcano, Monteverde cloud forest, Manuel Antonio park, and the wild Caribbean coast from Tortuguero to Puerto Viejo: Costa Rica's four flagship destinations in fifteen days.",
       "notes": "",
-      "climate": "Best period: December-April, temperatures 22-30°C, little rain on the Pacific side. The Caribbean coast (Tortuguero, Puerto Viejo) receives rain year-round, peaking in July and December. Avoid September-October: torrential rains, difficult access to Tortuguero.",
+      "climate": "Best time: December-April, temperatures of 22 to 30°C, little rain on the Pacific side. The Caribbean coast (Tortuguero, Puerto Viejo) gets rain all year round, peaking in July and December. Avoid September-October on the Pacific side: torrential rain. It is, on the other hand, one of the driest periods on the Caribbean coast.",
       "specialties": [
         "Gallo pinto—traditional rice and beans, the cornerstone of Costa Rican breakfast",
         "Casado—the national plate combining rice, beans, plantains, salad, and choice of protein",
@@ -1352,7 +1396,7 @@
           "slice": 1,
           "region_code": "CR-LA",
           "suggested_days": 2,
-          "rating": 7.8,
+          "rating": 8.5,
           "night": {
             "place_id": "CR::la-fortuna",
             "coords": [
@@ -1381,7 +1425,7 @@
           ],
           "activities": [
             {
-              "text": "First evening in La Fortuna: stroll around the central park, dinner at one of the local restaurants with views of the volcano.",
+              "text": "For your first evening in La Fortuna, stroll around the central park and dine at one of the local restaurants with views of the volcano.",
               "place_id": "",
               "activity_duration_min": 90
             },
@@ -1400,14 +1444,16 @@
             "transport_mode": "car",
             "road_type": "",
             "method": "heuristic"
-          }
+          },
+          "stay_at": "CR::la-fortuna",
+          "stay_nights": 1
         },
         {
           "day": 2,
           "slice": 1,
           "region_code": "CR-LA",
           "suggested_days": 2,
-          "rating": 7.8,
+          "rating": 8.5,
           "night": {
             "place_id": "CR::la-fortuna",
             "coords": [
@@ -1434,7 +1480,7 @@
               "visit_duration_min": 30
             },
             {
-              "text": "Mistico Hanging Bridges Park weaves 3 km of trails across 16 bridges—six of them suspended above the canopy. Guides armed with spotting scopes pick out sloths, toucans, and howler monkeys in the treetops.",
+              "text": "Mistico Hanging Bridges park, about thirty minutes' drive from La Fortuna, offers 3 km of trails dotted with 16 bridges, 6 of them suspended above the canopy. Guides equipped with spotting scopes pick out sloths, toucans and howler monkeys in the trees.",
               "place_id": "",
               "visit_duration_min": 120
             }
@@ -1445,18 +1491,20 @@
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "best_time": "5pm–8pm",
+                "best time": "5pm–8pm",
                 "tip": "Free option: natural river near Tabacon. Hotel resorts also offer landscaped pools."
               }
             }
-          ]
+          ],
+          "stay_at": "CR::la-fortuna",
+          "stay_nights": 1
         },
         {
           "day": 3,
           "slice": 1,
           "region_code": "CR-LA",
           "suggested_days": 2,
-          "rating": 7.8,
+          "rating": 8.5,
           "night": {
             "place_id": "CR::la-fortuna",
             "coords": [
@@ -1478,7 +1526,7 @@
               "visit_duration_min": 90
             },
             {
-              "text": "Cerro Chato is Arenal's dormant neighbor, accessed from the Observatory Lodge. Its crater holds a blue-tinted lake where swimming is possible. The hike is demanding and inadvisable in rainy conditions.",
+              "text": "Cerro Chato, the extinct volcano next to Arenal, can be seen from the centre of La Fortuna, but the authorities have closed the trail to its crater and hiking there is forbidden. For a swim, head to the Río Fortuna at the foot of La Fortuna waterfall: downstream from the main pool, the river forms calmer pools between volcanic rocks, away from the crowd gathered beneath the falls.",
               "place_id": "",
               "visit_duration_min": 240
             }
@@ -1500,19 +1548,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 34.7,
-            "drive_min": 69,
+            "distance_km": 77,
+            "drive_min": 139,
             "transport_mode": "car",
-            "road_type": "Mountain road, partially unpaved—4x4 recommended in rainy season",
-            "method": "heuristic"
-          }
+            "road_type": "Mountain road, partially unpaved - 4x4 recommended in the rainy season",
+            "method": "osrm"
+          },
+          "stay_at": "CR::la-fortuna",
+          "stay_nights": 1
         },
         {
           "day": 4,
           "slice": 1,
           "region_code": "CR-MV",
           "suggested_days": 2,
-          "rating": 7.1,
+          "rating": 7.8,
           "night": {
             "place_id": "CR::monteverde",
             "coords": [
@@ -1555,16 +1605,18 @@
             "distance_km": 115,
             "drive_min": 240,
             "transport_mode": "car",
-            "road_type": "Mountain road, final kilometers on gravel track—4x4 recommended",
+            "road_type": "Mountain road, final km on a gravel track - 4x4 recommended",
             "method": "heuristic"
-          }
+          },
+          "stay_at": "CR::monteverde",
+          "stay_nights": 1
         },
         {
           "day": 5,
           "slice": 1,
           "region_code": "CR-MV",
           "suggested_days": 2,
-          "rating": 7.1,
+          "rating": 7.8,
           "night": {
             "place_id": "CR::monteverde",
             "coords": [
@@ -1608,19 +1660,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 165.2,
-            "drive_min": 270,
+            "distance_km": 189,
+            "drive_min": 253,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "CR::monteverde",
+          "stay_nights": 1
         },
         {
           "day": 6,
           "slice": 1,
           "region_code": "CR-MA",
           "suggested_days": 1.5,
-          "rating": 8.3,
+          "rating": 8.2,
           "night": {
             "place_id": "CR::manuel-antonio",
             "coords": [
@@ -1644,11 +1698,11 @@
           ],
           "activities": [
             {
-              "text": "Evening, head to Playa Espadilla Norte, the public beach outside the park. It's the classic spot to watch the Pacific sunset. Palms, gentle waves, raking light—Costa Rica's postcard image.",
+              "text": "Evening, head to Playa Espadilla Norte, the public beach outside the park. It's the classic spot to watch the Pacific sunset. Palms, gentle waves and raking light form an Épinal image, an idealized representation of Costa Rica.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "best_time": "5:30pm–6:30pm"
+                "best time": "5:30pm–6:30pm"
               }
             },
             {
@@ -1656,14 +1710,16 @@
               "place_id": "",
               "activity_duration_min": 90
             }
-          ]
+          ],
+          "stay_at": "CR::manuel-antonio",
+          "stay_nights": 1
         },
         {
           "day": 7,
           "slice": 1,
           "region_code": "CR-MA",
           "suggested_days": 1.5,
-          "rating": 8.3,
+          "rating": 8.2,
           "night": {
             "place_id": "CR::manuel-antonio",
             "coords": [
@@ -1685,7 +1741,7 @@
               "visit_duration_min": 180
             },
             {
-              "text": "Punta Catedral is a former island linked to the mainland by a sand tombolo, forming a whale-tail peninsula. The loop trail offers views of both beaches and the park's 12 islands, which serve as seabird sanctuaries.",
+              "text": "Punta Catedral is a former island linked to the mainland by a tombolo, a strip of sand connecting an island to the coast. It thus forms a whale-tail peninsula. The loop trail offers views of both beaches and the park's 12 islands, which serve as seabird sanctuaries.",
               "place_id": "",
               "visit_duration_min": 60
             },
@@ -1697,7 +1753,7 @@
           ],
           "activities": [
             {
-              "text": "Hire a certified naturalist guide at the park entrance. Armed with a spotting scope, they'll locate two-toed sloths clinging to branches, white-headed capuchin monkeys, and squirrel monkeys—endemic to Manuel Antonio. The difference between a solo visit and a guided one is considerable.",
+              "text": "Hire a certified naturalist guide at the park entrance. Equipped with a spotting scope, he picks out two-toed sloths clinging to branches, white-headed capuchin monkeys and squirrel monkeys. The difference between a solo visit and a guided one is considerable.",
               "place_id": "",
               "activity_duration_min": 150,
               "practical_info": {
@@ -1710,14 +1766,16 @@
               "place_id": "",
               "activity_duration_min": 90
             }
-          ]
+          ],
+          "stay_at": "CR::manuel-antonio",
+          "stay_nights": 1
         },
         {
           "day": 8,
           "slice": 1,
           "region_code": "CR-MA",
           "suggested_days": 1.5,
-          "rating": 8.3,
+          "rating": 8.2,
           "night": {
             "place_id": "CR::manuel-antonio",
             "coords": [
@@ -1751,25 +1809,27 @@
               }
             },
             {
-              "text": "Free afternoon at the beach. Quepos has an active marina: offshore sportfishing, sea kayak rentals, and coastal tours launch from there.",
+              "text": "Enjoy your free afternoon at the beach. Quepos has an active marina: offshore sportfishing, sea kayak rentals, and coastal tours launch from there.",
               "place_id": "",
               "activity_duration_min": 120
             }
           ],
           "to_next_leg": {
-            "distance_km": 165,
-            "drive_min": 195,
+            "distance_km": 107,
+            "drive_min": 199,
             "transport_mode": "car",
-            "road_type": "National highway via Parrita, good road",
-            "method": "heuristic"
-          }
+            "road_type": "National road via Parrita, good road",
+            "method": "osrm"
+          },
+          "stay_at": "CR::manuel-antonio",
+          "stay_nights": 1
         },
         {
           "day": 9,
           "slice": 1,
           "region_code": "CR-SJ",
           "suggested_days": 1,
-          "rating": 6.4,
+          "rating": 6.9,
           "night": {
             "place_id": "CR::san-jose",
             "coords": [
@@ -1793,7 +1853,7 @@
           ],
           "activities": [
             {
-              "text": "Free afternoon in San José: Barrio Amón, Mercado Central, or the Jade Museum depending on your interests. Prep your bags for Tortuguero—bring cash (no ATMs on-site) and book the La Pavona boat if not already arranged.",
+              "text": "Enjoy your free afternoon in San José and visit Barrio Amón, the Mercado Central or the Jade Museum, as you prefer. Also pack for Tortuguero: bring cash, as the village's only ATM often runs out of money, and book the boat from La Pavona if you have not already done so.",
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
@@ -1802,19 +1862,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 120,
-            "drive_min": 180,
-            "transport_mode": "car",
-            "road_type": "Road SJ → La Pavona (~3h), then boat La Pavona → Tortuguero (~1.5h)",
-            "method": "heuristic"
-          }
+            "distance_km": 140,
+            "drive_min": 330,
+            "transport_mode": "boat",
+            "road_type": "boat",
+            "method": "qualifie-ia"
+          },
+          "stay_at": "CR::san-jose",
+          "stay_nights": 1
         },
         {
           "day": 10,
           "slice": 1,
           "region_code": "CR-TO",
           "suggested_days": 2,
-          "rating": 6.3,
+          "rating": 7.2,
           "night": {
             "place_id": "CR::tortuguero",
             "coords": [
@@ -1843,21 +1905,23 @@
           ],
           "activities": [
             {
-              "text": "Mid-afternoon arrival. First evening in the village: stroll the main street, dinner at one of the small Caribbean eateries with rice and beans and fresh fish. No ATM on-site—bring cash before departure.",
+              "text": "You will arrive in mid-afternoon. For your first evening in the village, stroll along the main path and dine at one of the small Caribbean restaurants, with rice & beans and fresh fish. The village's only ATM often runs out of money - bring cash before you leave.",
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
                 "tip": "Bring enough cash—no ATMs in Tortuguero"
               }
             }
-          ]
+          ],
+          "stay_at": "CR::tortuguero",
+          "stay_nights": 1
         },
         {
           "day": 11,
           "slice": 1,
           "region_code": "CR-TO",
           "suggested_days": 2,
-          "rating": 6.3,
+          "rating": 7.2,
           "night": {
             "place_id": "CR::tortuguero",
             "coords": [
@@ -1895,36 +1959,40 @@
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "best_time": "6am–9am",
+                "best time": "6am–9am",
                 "duration": "2 hours",
                 "tip": "Choose a motorless craft to avoid frightening the animals"
               }
             },
             {
-              "text": "During nesting season (July–October), a guided nighttime outing on the beach lets you observe green turtles laying their eggs on the black sand. An accredited guide is mandatory. No lights or flash allowed.",
+              "text": "During nesting season (July–October), a guided nighttime outing on the beach lets you observe green turtles laying their eggs on the black sand. An accredited guide is mandatory. Lights and flash are not allowed.",
               "place_id": "",
               "activity_duration_min": 150,
               "practical_info": {
-                "best_time": "8pm–11pm",
+                "best time": "8pm–11pm",
                 "booking": "Reservation required through the national park",
                 "tip": "Only during season (July–October). Strictly follow the guide's instructions."
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 220,
-            "drive_min": 330,
+            "distance_km": 210,
+            "drive_min": 270,
             "transport_mode": "car",
-            "road_type": "Boat Tortuguero → La Pavona (~1.5h), then road La Pavona → Puerto Viejo via Limón (~4h)",
-            "method": "heuristic"
-          }
+            "road_type": "Boat to La Pavona, then road via Guápiles and Limón",
+            "method": "corrige-audit",
+            "multimodal": true,
+            "justification": "Tortuguero n a pas de route : bateau sur les canaux jusqu à l embarcadère de La Pavona, une trentaine de kilomètres en une heure, puis 180 km de route par Cariari, Guápiles et Limón jusqu à Puerto Viejo, environ trois heures et demie."
+          },
+          "stay_at": "CR::tortuguero",
+          "stay_nights": 1
         },
         {
           "day": 12,
           "slice": 1,
           "region_code": "CR-PV",
           "suggested_days": 3,
-          "rating": 6.3,
+          "rating": 7,
           "night": {
             "place_id": "CR::puerto-viejo",
             "coords": [
@@ -1946,7 +2014,7 @@
               "visit_duration_min": 60
             },
             {
-              "text": "Puerto Viejo is a former fishing village turned epicenter of the southern Caribbean coast. Its Afro-Caribbean, Bribri, and Tico blend creates an atmosphere found nowhere else in Costa Rica—reggae music, vivid colors, rondón (Caribbean coconut-milk soup) in little roadside eateries.",
+              "text": "Puerto Viejo is a former fishing village turned epicenter of the southern Caribbean coast. Its Afro-Caribbean, Bribri, and Costa Rican blend creates an atmosphere found nowhere else in Costa Rica: reggae music, vivid colors, and rondón (Caribbean coconut-milk soup) in little roadside eateries.",
               "place_id": "",
               "visit_duration_min": 60
             }
@@ -1960,14 +2028,16 @@
                 "tip": "Bike rental available everywhere in the village—ideal transport for the region"
               }
             }
-          ]
+          ],
+          "stay_at": "CR::puerto-viejo",
+          "stay_nights": 1
         },
         {
           "day": 13,
           "slice": 1,
           "region_code": "CR-PV",
           "suggested_days": 3,
-          "rating": 6.3,
+          "rating": 7,
           "night": {
             "place_id": "CR::puerto-viejo",
             "coords": [
@@ -1984,7 +2054,7 @@
           },
           "visits": [
             {
-              "text": "Cahuita National Park, 20 km from Puerto Viejo, protects one of Costa Rica's best-preserved coral reefs. The reef encircles Punta Cahuita: 35 coral species—some reaching 2 meters in diameter—123 fish species, nurse sharks, and manta rays. A 1991 earthquake lifted the coast one meter, damaging part of the corals—but the reef is recovering.",
+              "text": "Cahuita National Park, 20 km from Puerto Viejo, protects a coral reef. The reef surrounds Punta Cahuita: 35 species of coral, some reaching 2 meters in diameter, 123 species of fish, nurse sharks and manta rays. In 1991, an earthquake raised the coast by one meter, damaging part of the coral - but the reef is regenerating.",
               "place_id": "",
               "visit_duration_min": 60
             },
@@ -2006,18 +2076,20 @@
               }
             },
             {
-              "text": "Return to Puerto Viejo for a free late afternoon at Playa Cocles, the area's most renowned surf beach. Waves suit all levels—locals offer lessons year-round.",
+              "text": "Return to Puerto Viejo to enjoy a free late afternoon on Playa Cocles, one of the surf beaches in the area. Waves for all levels - locals offer lessons all year round.",
               "place_id": "",
               "activity_duration_min": 90
             }
-          ]
+          ],
+          "stay_at": "CR::puerto-viejo",
+          "stay_nights": 1
         },
         {
           "day": 14,
           "slice": 1,
           "region_code": "CR-PV",
           "suggested_days": 3,
-          "rating": 6.3,
+          "rating": 7,
           "night": {
             "place_id": "CR::puerto-viejo",
             "coords": [
@@ -2046,7 +2118,7 @@
           ],
           "activities": [
             {
-              "text": "Full-day bike ride along the Puerto Viejo–Manzanillo coastal road. The 13 km are flat, shaded, and dotted with beaches. It's the best way to explore the coast at the local pace.",
+              "text": "Spend a day cycling along the coastal road between Puerto Viejo and Manzanillo. The 13 km are flat, shaded, and dotted with beaches. It's the best way to explore the coast at the local pace.",
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
@@ -2056,25 +2128,27 @@
               }
             },
             {
-              "text": "Snorkeling at Punta Uva or Manzanillo. These are the Caribbean coast's two best mask-and-snorkel spots after Cahuita: coral reefs, tropical fish, rays, and sometimes sea turtles.",
+              "text": "Go snorkeling at Punta Uva or Manzanillo. These are the Caribbean coast's two best mask-and-snorkel spots after Cahuita: coral reefs, tropical fish, rays, and sometimes sea turtles.",
               "place_id": "",
               "activity_duration_min": 90
             }
           ],
           "to_next_leg": {
-            "distance_km": 210,
-            "drive_min": 270,
+            "distance_km": 217,
+            "drive_min": 265,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "CR::puerto-viejo",
+          "stay_nights": 1
         },
         {
           "day": 15,
           "slice": 1,
           "region_code": "CR-SJ",
           "suggested_days": 1,
-          "rating": 6.4,
+          "rating": 6.9,
           "night": {
             "place_id": "CR::san-jose",
             "coords": [
@@ -2098,11 +2172,13 @@
           ],
           "activities": [
             {
-              "text": "Final morning in San José returning from the Caribbean. Stroll along Avenida Central, stop at Mercado Central for a last Costa Rican coffee and end-of-trip shopping before the airport transfer.",
+              "text": "On your final morning in San José after returning from the Caribbean, stroll along Avenida Central and stop at Mercado Central for a last Costa Rican coffee and end-of-trip shopping before the airport transfer.",
               "place_id": "",
               "activity_duration_min": 180
             }
-          ]
+          ],
+          "stay_at": "CR::san-jose",
+          "stay_nights": 1
         }
       ],
       "segments": [
@@ -2173,23 +2249,24 @@
         "audience": []
       },
       "seo": {
-        "h1_title": "Costa Rica Road Trip: Classic Triangle & Caribbean Coast",
-        "intro_paragraph": "Fifteen days to cover Costa Rica's four flagship destinations: Arenal volcano and its thermal springs, the cloud forest of Monteverde, Manuel Antonio's monkeys and beaches, then the pivot to the Caribbean with Tortuguero's canals and Puerto Viejo's Afro-Caribbean shores.",
-        "seo_hook": "Arenal volcano, Monteverde cloud forest, Manuel Antonio, and wild Caribbean coast—fifteen days to discover Costa Rica's two faces.",
+        "h1_title": "Costa Rica itinerary: 15 days, Arenal to Puerto Viejo",
+        "intro_paragraph": "In fifteen days, you discover Costa Rica's four flagship destinations: Arenal volcano and its thermal springs, the cloud forest of Monteverde, Manuel Antonio's monkeys and beaches, then the Caribbean with Tortuguero's canals and Puerto Viejo's Afro-Caribbean beaches.",
+        "seo_hook": "This 15-day road trip links Arenal's lava trails and Monteverde's cloud forest to Manuel Antonio, the Tortuguero canals and Puerto Viejo.",
         "featured_list": [
-          "Arenal: active volcano, waterfall, hot springs, and suspension bridges through the canopy",
-          "Monteverde: cloud forest, resplendent Quetzal, and canopy ziplines",
-          "Manuel Antonio: endemic squirrel monkeys and turquoise Pacific beaches",
-          "Tortuguero: Amazonian canals and sea turtles in season",
-          "Puerto Viejo & Cahuita: Afro-Caribbean vibe and pristine coral reef"
+          "Arenal: the 1968 trail crosses lava flows from the eruption that buried three villages",
+          "Monteverde: the reserve spreads over 10,500 hectares of cloud forest",
+          "Manuel Antonio: Costa Rica's smallest national park, 683 hectares on the Pacific",
+          "Tortuguero: the village has no cars, you get around by boat or on foot",
+          "Cahuita: the reef shelters 35 coral species and 123 species of fish",
+          "Puerto Viejo: 13 flat, shaded kilometres of coast road to cycle to Manzanillo"
         ],
         "places_taglines": {
-          "CR::la-fortuna": "Where the perfect cone of Arenal volcano rises above thermal rivers and jungle trails",
-          "CR::monteverde": "Cloud forest station high on the Tilarán Range, home to orchids and the elusive Quetzal",
-          "CR::manuel-antonio": "Where rainforest meets turquoise Pacific waters and monkeys play on golden sand",
-          "CR::san-jose": "The cosmopolitan crossroads between two coasts, where Tico culture pulses strongest",
-          "CR::tortuguero": "A roadless village wrapped in jungle canals, where sea turtles return each summer",
-          "CR::puerto-viejo": "Caribbean soul meets Costa Rican heart—where reggae rhythms echo through coconut groves"
+          "CR::la-fortuna": "Hot springs below Arenal sit between 25 and 38°C.",
+          "CR::monteverde": "Some canopy tour cables run over 700 metres long.",
+          "CR::manuel-antonio": "A sand tombolo links Punta Catedral to the mainland.",
+          "CR::san-jose": "In San José, visit Mercado Central or the Jade Museum.",
+          "CR::tortuguero": "Green turtles nest on the beach from July to October.",
+          "CR::puerto-viejo": "Puerto Viejo blends Afro-Caribbean, Bribri and Tico cultures."
         }
       },
       "seo_keywords": [
@@ -2221,7 +2298,7 @@
           "Manuel Antonio: endemic squirrel monkeys and turquoise Pacific beach",
           "Tortuguero: silent navigation through Amazonian canals at sunrise",
           "Green turtles: nighttime nesting on Tortuguero beaches (July–October)",
-          "Cahuita reef: one of Costa Rica's last intact coral reefs"
+          "Cahuita reef: guided snorkeling on the coral reef of Cahuita National Park"
         ]
       }
     },
@@ -2233,7 +2310,7 @@
       "source_url": "",
       "dept_code": "CR",
       "dept_name": "Costa Rica",
-      "title": "Complete Costa Rica: Caribbean, Volcanoes, Cloud Forests & Pacific Coast",
+      "title": "Complete Costa Rica: Caribbean, Volcanoes, Forests & Pacific",
       "subtitle": "The complete circuit in 21 days: Tortuguero's jungle canals, Caribbean coast, Arenal volcano, Monteverde cloud forest, Manuel Antonio National Park, and Uvita's whale tail.",
       "notes": "",
       "climate": "Best time: December to April (dry season), 25-30°C at low elevation, 18-22°C in Monteverde. Avoid September-October (torrential rains, roads sometimes impassable). The Caribbean coast (Tortuguero, Puerto Viejo) stays humid year-round.",
@@ -2264,7 +2341,7 @@
           "slice": 1,
           "region_code": "CR-TO",
           "suggested_days": 2,
-          "rating": 6.3,
+          "rating": 7.2,
           "night": {
             "place_id": "CR::tortuguero",
             "coords": [
@@ -2293,7 +2370,7 @@
           ],
           "activities": [
             {
-              "text": "Arrive mid-afternoon. First evening in the village: stroll the main walkway, grab dinner at one of the small Caribbean eateries serving rice & beans with fresh-caught fish. No ATMs on-site—bring cash before you leave the mainland.",
+              "text": "Arrival in the middle of the afternoon. First evening in the village: walk along the main street, then dine at one of the small Caribbean restaurants on rice & beans and fresh fish.",
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
@@ -2305,16 +2382,18 @@
             "distance_km": 80,
             "drive_min": 270,
             "transport_mode": "car",
-            "road_type": "San José → La Pavona by road (~3h), then boat La Pavona → Tortuguero (~1h30)",
+            "road_type": "Road SJ → La Pavona (~3h), then boat La Pavona → Tortuguero (~1h30)",
             "method": "heuristic"
-          }
+          },
+          "stay_at": "CR::tortuguero",
+          "stay_nights": 1
         },
         {
           "day": 2,
           "slice": 1,
           "region_code": "CR-TO",
           "suggested_days": 2,
-          "rating": 6.3,
+          "rating": 7.2,
           "night": {
             "place_id": "CR::tortuguero",
             "coords": [
@@ -2348,33 +2427,44 @@
           ],
           "activities": [
             {
-              "text": "Early morning canoe or kayak excursion through the canals—motorless if possible. Your vessel glides silently beneath the canopy: caimans sunning on muddy banks, spider monkeys and howlers swinging through branches overhead, kingfishers perched in ambush. Wildlife activity peaks before 9am.",
+              "text": "Early morning canoe or kayak excursion through the canals—motorless if possible. Your vessel glides silently beneath the canopy: caimans sunning on muddy banks, spider monkeys and howlers swinging through branches overhead, kingfishers perched in ambush. Wildlife activity peaks in the morning.",
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "best_time": "6am-9am",
+                "best time": "6am-9am",
                 "duration": "2h",
                 "tip": "Choose a motorless boat to avoid spooking wildlife"
               }
             },
             {
-              "text": "During nesting season (July-October), join a guided night walk to watch green sea turtles haul themselves onto the black sand to lay eggs. Accredited guide required—no lights or camera flashes permitted.",
+              "text": "During nesting season (July-October), you can join a guided night outing to observe green sea turtles on the black sand. An accredited guide must accompany you, and lights and flashes are prohibited.",
               "place_id": "",
               "activity_duration_min": 150,
               "practical_info": {
-                "best_time": "8pm-11pm",
+                "best time": "8pm-11pm",
                 "booking": "Mandatory reservation through the national park",
                 "tip": "Only available in season (July-October)"
               }
             }
-          ]
+          ],
+          "to_next_leg": {
+            "distance_km": 210,
+            "drive_min": 270,
+            "transport_mode": "car",
+            "road_type": "Boat to La Pavona, then road via Guápiles and Limón",
+            "method": "corrige-audit",
+            "multimodal": true,
+            "justification": "Tortuguero n a pas de route : bateau sur les canaux jusqu à l embarcadère de La Pavona, une trentaine de kilomètres en une heure, puis 180 km de route par Cariari, Guápiles et Limón jusqu à Puerto Viejo, environ trois heures et demie."
+          },
+          "stay_at": "CR::tortuguero",
+          "stay_nights": 1
         },
         {
           "day": 3,
           "slice": 1,
           "region_code": "CR-PV",
           "suggested_days": 3,
-          "rating": 6.3,
+          "rating": 7,
           "night": {
             "place_id": "CR::puerto-viejo",
             "coords": [
@@ -2398,7 +2488,7 @@
           ],
           "activities": [
             {
-              "text": "First evening in Puerto Viejo: explore the oceanfront on foot or by bicycle. Bike rental is the local currency here—distances between beaches are short and the road runs flat as a paddleboard.",
+              "text": "First evening in Puerto Viejo: explore the oceanfront on foot or by bicycle. Renting a bike is the classic way to get around here—distances between beaches are short and the road runs flat as a paddleboard.",
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
@@ -2412,14 +2502,16 @@
             "transport_mode": "car",
             "road_type": "Boat Tortuguero → La Pavona (~1h30), then road La Pavona → Puerto Viejo via Limón (~4h)",
             "method": "heuristic"
-          }
+          },
+          "stay_at": "CR::puerto-viejo",
+          "stay_nights": 2
         },
         {
           "day": 4,
           "slice": 1,
           "region_code": "CR-PV",
           "suggested_days": 3,
-          "rating": 6.3,
+          "rating": 7,
           "night": {
             "place_id": "CR::puerto-viejo",
             "coords": [
@@ -2443,7 +2535,7 @@
           ],
           "activities": [
             {
-              "text": "Snorkeling excursion with a certified guide to Cahuita's reef, accessible only by boat. Two-hour sessions with all equipment provided.",
+              "text": "Join a snorkeling excursion with a certified guide to Cahuita's reef, accessible only by boat. Sessions last 2 hours and equipment is provided.",
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
@@ -2452,18 +2544,20 @@
               }
             },
             {
-              "text": "Return to Puerto Viejo for late afternoon at Playa Cocles, a renowned surf beach where the Salsa Brava wave breaks over shallow reef—a magnet for experienced surfers from December through April.",
+              "text": "Return to Puerto Viejo for a free late afternoon at Playa Cocles, a well-known surfing beach.",
               "place_id": "",
               "activity_duration_min": 90
             }
-          ]
+          ],
+          "stay_at": "CR::puerto-viejo",
+          "stay_nights": 1
         },
         {
           "day": 5,
           "slice": 1,
           "region_code": "CR-PV",
           "suggested_days": 3,
-          "rating": 6.3,
+          "rating": 7,
           "night": {
             "place_id": "CR::puerto-viejo",
             "coords": [
@@ -2487,7 +2581,7 @@
           ],
           "activities": [
             {
-              "text": "Bike day from Puerto Viejo to Manzanillo (13 km flat and shaded) with beach-hopping stops. Snorkeling at Punta Uva or Manzanillo—among the best mask-and-fin spots on the Caribbean coast after Cahuita.",
+              "text": "Spend a day cycling from Puerto Viejo to Manzanillo along a flat, shaded 13 km route, stopping at beaches. Go snorkeling at Punta Uva or Manzanillo, which are among the best spots on the Caribbean coast for this activity after Cahuita.",
               "place_id": "",
               "activity_duration_min": 240,
               "practical_info": {
@@ -2497,19 +2591,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 295,
-            "drive_min": 360,
+            "distance_km": 217,
+            "drive_min": 265,
             "transport_mode": "car",
-            "road_type": "Puerto Viejo → San José (~4h30), then San José → La Fortuna (~3h)—can be split with overnight in SJ",
-            "method": "heuristic"
-          }
+            "road_type": "Puerto Viejo → San José (~4h30), then San José → La Fortuna (~3h) - possible in two stages with an overnight in SJ",
+            "method": "osrm"
+          },
+          "stay_at": "CR::puerto-viejo",
+          "stay_nights": 1
         },
         {
           "day": 6,
           "slice": 1,
           "region_code": "CR-SJ",
           "suggested_days": 1,
-          "rating": 6.4,
+          "rating": 6.9,
           "night": {
             "place_id": "CR::san-jose",
             "coords": [
@@ -2538,25 +2634,27 @@
           ],
           "activities": [
             {
-              "text": "Arrive late morning. Lunch at Mercado Central, tour the Teatro Nacional early afternoon, then drive toward La Fortuna (~3h).",
+              "text": "You arrive in the late morning. You have lunch at Mercado Central, then visit the Teatro Nacional in the early afternoon.",
               "place_id": "",
               "activity_duration_min": 120
             }
           ],
           "to_next_leg": {
-            "distance_km": 180,
-            "drive_min": 195,
+            "distance_km": 138,
+            "drive_min": 160,
             "transport_mode": "car",
-            "road_type": "National route via Ciudad Quesada, partially winding",
-            "method": "heuristic"
-          }
+            "road_type": "National road via Ciudad Quesada, partly winding",
+            "method": "osrm"
+          },
+          "stay_at": "CR::san-jose",
+          "stay_nights": 1
         },
         {
           "day": 7,
           "slice": 1,
           "region_code": "CR-LF",
           "suggested_days": 2,
-          "rating": 7.8,
+          "rating": 8.5,
           "night": {
             "place_id": "CR::la-fortuna",
             "coords": [
@@ -2578,28 +2676,30 @@
               "visit_duration_min": 60
             },
             {
-              "text": "La Fortuna Waterfall, fed by runoff from the volcano's northern slopes, plunges 70 meters into a turquoise pool reached by descending 500-530 steps. Going down takes 15-20 minutes; coming back up demands proper footwear and functioning lungs.",
+              "text": "La Fortuna Waterfall, fed by runoff from the volcano's northern slopes, plunges 70 meters into a turquoise pool reached by descending 500-530 steps. Going down takes 15 to 20 minutes, and coming back up requires more effort. Bring good shoes.",
               "place_id": "",
               "visit_duration_min": 120
             }
           ],
           "activities": [
             {
-              "text": "Evening at the natural hot springs heated by volcanic activity. Multiple options at different price points: the public Tabacón springs are the most famous, while the free springs along Rio Chollin downstream can be accessed independently.",
+              "text": "You spend the evening at the natural hot springs heated by volcanic activity. Multiple options at different price points: the public Tabacón springs are the most famous, while the free springs along Rio Chollin downstream can be accessed independently.",
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
                 "tip": "Free springs are located about 1 km downstream from the Tabacón complex"
               }
             }
-          ]
+          ],
+          "stay_at": "CR::la-fortuna",
+          "stay_nights": 1
         },
         {
           "day": 8,
           "slice": 1,
           "region_code": "CR-LF",
           "suggested_days": 2,
-          "rating": 7.8,
+          "rating": 8.5,
           "night": {
             "place_id": "CR::la-fortuna",
             "coords": [
@@ -2616,37 +2716,39 @@
           },
           "visits": [
             {
-              "text": "The Arenal 1968 trail (4 to 4.7 km, 1h30 to 3h) crosses the solidified lava flows from the founding eruption. Two route options: Sendero Bosque (regenerating forest) and Sendero Colada (open lava field). Direct views of the volcano's cone when skies cooperate.",
+              "text": "The Arenal 1968 trail (4 to 4.7 km, 1h30 to 3h) crosses the solidified lava flows from the founding eruption. The trail offers two routes: Sendero Bosque through regenerating forest and Sendero Colada through an open lava field. In clear weather, you have a direct view of the volcano's cone.",
               "place_id": "",
               "visit_duration_min": 180
             },
             {
-              "text": "The Mistico Hanging Bridges (3 km, 16 bridges including 6 suspended) traverse the rainforest canopy. Walking height ranges from 40 to 80 meters above ground—prime territory for spotting birds and monkeys from the treetops.",
+              "text": "The Mistico Hanging Bridges (3 km, 16 bridges including 6 suspended) traverse the rainforest canopy. You walk between 40 and 80 meters above the ground, an ideal height for spotting birds and monkeys from the treetops.",
               "place_id": "",
               "visit_duration_min": 120
             }
           ],
           "activities": [
             {
-              "text": "Kayaking or windsurfing on Lake Arenal. The artificial lake (85 km²) is framed by the volcano to the east and green hills to the west—prevailing winds make it one of Central America's premier windsurfing destinations.",
+              "text": "You can go kayaking or windsurfing on Lake Arenal. The artificial lake (85 km²) is framed by the volcano to the east and green hills to the west—prevailing winds make it one of Central America's premier windsurfing destinations.",
               "place_id": "",
               "activity_duration_min": 150
             }
           ],
           "to_next_leg": {
             "distance_km": 70,
-            "drive_min": 120,
-            "transport_mode": "car",
-            "road_type": "Route La Fortuna → Monteverde via Lake Arenal crossing or mountain road—gravel section, 4x4 recommended",
-            "method": "heuristic"
-          }
+            "drive_min": 265,
+            "transport_mode": "boat",
+            "road_type": "boat",
+            "method": "qualifie-ia"
+          },
+          "stay_at": "CR::la-fortuna",
+          "stay_nights": 1
         },
         {
           "day": 9,
           "slice": 1,
           "region_code": "CR-MV",
           "suggested_days": 2,
-          "rating": 7.1,
+          "rating": 7.8,
           "night": {
             "place_id": "CR::monteverde",
             "coords": [
@@ -2674,19 +2776,21 @@
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
-                "best_time": "7am-10am",
+                "best time": "7am-10am",
                 "duration": "2h to 3h",
                 "tip": "Quetzals are observable November-May, with peak sightings March-April (nesting season)"
               }
             }
-          ]
+          ],
+          "stay_at": "CR::monteverde",
+          "stay_nights": 1
         },
         {
           "day": 10,
           "slice": 1,
           "region_code": "CR-MV",
           "suggested_days": 2,
-          "rating": 7.1,
+          "rating": 7.8,
           "night": {
             "place_id": "CR::monteverde",
             "coords": [
@@ -2719,19 +2823,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 165,
-            "drive_min": 210,
+            "distance_km": 143,
+            "drive_min": 177,
             "transport_mode": "car",
-            "road_type": "Mountain road Monteverde → San José (~3h30) then San José → Manuel Antonio (~2h30)—long haul, consider overnight in SJ",
-            "method": "heuristic"
-          }
+            "road_type": "Mountain road Monteverde → San José (~3h30) then San José → Manuel Antonio (~2h30) - long drive, consider an overnight in SJ",
+            "method": "osrm"
+          },
+          "stay_at": "CR::monteverde",
+          "stay_nights": 1
         },
         {
           "day": 11,
           "slice": 1,
           "region_code": "CR-SJ",
           "suggested_days": 1,
-          "rating": 6.4,
+          "rating": 6.9,
           "night": {
             "place_id": "CR::san-jose",
             "coords": [
@@ -2748,7 +2854,7 @@
           },
           "visits": [
             {
-              "text": "Pivot stop in San José between the Highlands and Pacific coast. The Jade Museum, facing Plaza de la Democracia, houses the Americas' largest collection of pre-Columbian jade: jadeite figurines, pendants, and ritual masks dating from 500 BC to 800 AD.",
+              "text": "San José is a central stop between the Highlands and the Pacific. The Jade Museum, facing Plaza de la Democracia, houses the Americas' largest collection of pre-Columbian jade: jadeite figurines, pendants, and ritual masks dating from 500 BC to 800 AD.",
               "place_id": "",
               "visit_duration_min": 90
             },
@@ -2760,25 +2866,27 @@
           ],
           "activities": [
             {
-              "text": "Arrive mid-morning from Monteverde (~3h30). Afternoon museums or stroll through Barrio Amón before descending to Manuel Antonio.",
+              "text": "You arrive in the morning from Monteverde (about 3h30). In the afternoon, you visit museums or stroll through Barrio Amón before descending to Manuel Antonio.",
               "place_id": "",
               "activity_duration_min": 150
             }
           ],
           "to_next_leg": {
-            "distance_km": 175,
-            "drive_min": 195,
+            "distance_km": 107,
+            "drive_min": 199,
             "transport_mode": "car",
-            "road_type": "National route via Parrita, good road",
-            "method": "heuristic"
-          }
+            "road_type": "National road via Parrita, good road",
+            "method": "osrm"
+          },
+          "stay_at": "CR::san-jose",
+          "stay_nights": 1
         },
         {
           "day": 12,
           "slice": 1,
           "region_code": "CR-MA",
           "suggested_days": 1.5,
-          "rating": 8.3,
+          "rating": 8.2,
           "night": {
             "place_id": "CR::manuel-antonio",
             "coords": [
@@ -2807,7 +2915,7 @@
           ],
           "activities": [
             {
-              "text": "Certified naturalist guide right at park entrance: armed with a spotting scope, they locate two-toed sloths, white-headed capuchin monkeys, and the endemic Central American squirrel monkey found only in Manuel Antonio.",
+              "text": "A certified naturalist guide accompanies you from the park entrance: equipped with a spotting scope, the guide locates two-toed sloths, white-headed capuchin monkeys, and squirrel monkeys endemic to Manuel Antonio.",
               "place_id": "",
               "activity_duration_min": 150,
               "practical_info": {
@@ -2816,18 +2924,20 @@
               }
             },
             {
-              "text": "Swimming at Playa Manuel Antonio. Snorkeling possible on the beach's flanks for moray eels, angelfish, and starfish.",
+              "text": "You can swim at Playa Manuel Antonio. On the sides of the beach, you can snorkel to observe moray eels, angelfish, and starfish.",
               "place_id": "",
               "activity_duration_min": 90
             }
-          ]
+          ],
+          "stay_at": "CR::manuel-antonio",
+          "stay_nights": 1
         },
         {
           "day": 13,
           "slice": 1,
           "region_code": "CR-MA",
           "suggested_days": 1.5,
-          "rating": 8.3,
+          "rating": 8.2,
           "night": {
             "place_id": "CR::manuel-antonio",
             "coords": [
@@ -2851,7 +2961,7 @@
           ],
           "activities": [
             {
-              "text": "Kayak excursion through the Isla Damas mangrove. The channels threading through the Río Damas estuary shelter crocodiles, monkeys, egrets, and terns. Early departure for peak wildlife activity.",
+              "text": "You go on a kayak excursion through the Isla Damas mangrove. The channels threading through the Río Damas estuary shelter crocodiles, monkeys, egrets, and terns. Leave early to enjoy the wildlife when it is most active.",
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
@@ -2860,25 +2970,27 @@
               }
             },
             {
-              "text": "Afternoon at leisure. Quepos marina offers sport fishing, coastal tours, and sea kayak rentals. Sunset at Playa Espadilla Norte.",
+              "text": "The afternoon is free. Quepos marina offers sport fishing, coastal tours, and sea kayak rentals. You can watch the sunset from Playa Espadilla Norte.",
               "place_id": "",
               "activity_duration_min": 120
             }
           ],
           "to_next_leg": {
-            "distance_km": 55,
-            "drive_min": 75,
+            "distance_km": 69,
+            "drive_min": 91,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "CR::manuel-antonio",
+          "stay_nights": 1
         },
         {
           "day": 14,
           "slice": 1,
           "region_code": "CR-UV",
           "suggested_days": 2,
-          "rating": 6,
+          "rating": 6.6,
           "night": {
             "place_id": "CR::uvita",
             "coords": [
@@ -2900,14 +3012,14 @@
               "visit_duration_min": 120
             },
             {
-              "text": "Nauyaca Waterfalls, accessible from Dominical (~30 min north of Uvita), rank among Costa Rica's most spectacular cascades. The hike (~16 km round-trip) can also be done on horseback. Swimming permitted in the lower pool.",
+              "text": "Nauyaca Waterfalls, accessible from Dominical (~30 min north of Uvita), rank among Costa Rica's most spectacular cascades. The hike (~16 km round-trip) can also be done on horseback. Swimming is permitted in the lower pool.",
               "place_id": "",
               "visit_duration_min": 300
             }
           ],
           "activities": [
             {
-              "text": "Boat excursion for humpback whale watching (two seasons: December-April and July-October). Spotted dolphins and manta rays present year-round.",
+              "text": "You take a boat excursion to watch humpback whales (two seasons: December to April and July to October). Spotted dolphins and manta rays are present year-round.",
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
@@ -2918,18 +3030,20 @@
           ],
           "to_next_leg": {
             "distance_km": 60,
-            "drive_min": 120,
-            "transport_mode": "car",
-            "road_type": "Road Uvita → Sierpe (~1h), then boat Sierpe → Drake Bay (~1h)",
-            "method": "heuristic"
-          }
+            "drive_min": 210,
+            "transport_mode": "boat",
+            "road_type": "boat",
+            "method": "qualifie-ia"
+          },
+          "stay_at": "CR::uvita",
+          "stay_nights": 1
         },
         {
           "day": 15,
           "slice": 1,
           "region_code": "CR-OS",
           "suggested_days": 2,
-          "rating": 6,
+          "rating": 8.8,
           "night": {
             "place_id": "CR::drake-bay",
             "coords": [
@@ -2946,25 +3060,27 @@
           },
           "visits": [
             {
-              "text": "Drake Bay (Bahía Drake) is accessible only by boat from Sierpe (~1h) or by small plane from San José. Your car stays behind in Sierpe at a guarded parking lot. Drake Bay village serves as the launching point for exploring the Osa Peninsula—one of the most biodiverse spots on the planet. Plan minimum 2 nights.",
+              "text": "Drake Bay (Bahía Drake) can be reached by boat from Sierpe (~1 hour), by air from San José or by road. If you take the boat, leave the car in a guarded car park in Sierpe. Drake Bay village is a base for exploring the Osa Peninsula, one of the most biodiverse areas on the planet. Plan for at least 2 nights.",
               "place_id": "",
               "visit_duration_min": 90
             }
           ],
           "activities": [
             {
-              "text": "First evening in Drake Bay. Sunset walk along the main beach. Lodges offer guided tours for the following day—Corcovado or Isla del Caño, book upon arrival.",
+              "text": "You spend your first evening in Drake Bay. You walk along the main beach at sunset. Lodges offer guided tours for the following day—Corcovado or Isla del Caño, book upon arrival.",
               "place_id": "",
               "activity_duration_min": 120
             }
-          ]
+          ],
+          "stay_at": "CR::drake-bay",
+          "stay_nights": 1
         },
         {
           "day": 16,
           "slice": 1,
           "region_code": "CR-OS",
           "suggested_days": 2,
-          "rating": 6,
+          "rating": 8.8,
           "night": {
             "place_id": "CR::drake-bay",
             "coords": [
@@ -2993,21 +3109,32 @@
           ],
           "activities": [
             {
-              "text": "Corcovado or Isla del Caño—both are mutually exclusive for one day. Corcovado for hiking enthusiasts and terrestrial wildlife (jaguars, tapirs, scarlet macaws). Isla del Caño for divers and marine life lovers.",
+              "text": "Corcovado or Isla del Caño—both are mutually exclusive for one day. Corcovado is suitable for hiking and terrestrial wildlife enthusiasts (jaguars, tapirs, scarlet macaws). Isla del Caño is suitable for divers and marine life lovers.",
               "place_id": "",
               "activity_duration_min": 360,
               "practical_info": {
                 "tip": "Choose based on priorities: land wildlife → Corcovado; diving → Isla del Caño"
               }
             }
-          ]
+          ],
+          "to_next_leg": {
+            "distance_km": 85,
+            "drive_min": 120,
+            "transport_mode": "car",
+            "road_type": "Boat up the Sierpe river, then the coastal road to Uvita",
+            "method": "corrige-audit",
+            "multimodal": true,
+            "justification": "Drake Bay se quitte en bateau par la mer et le río Sierpe jusqu au village de Sierpe, une trentaine de kilomètres en une heure, puis 55 km de route par Palmar Norte et la Costanera Sur jusqu à Uvita, une heure."
+          },
+          "stay_at": "CR::drake-bay",
+          "stay_nights": 1
         },
         {
           "day": 17,
           "slice": 1,
           "region_code": "CR-UV",
           "suggested_days": 2,
-          "rating": 6,
+          "rating": 6.6,
           "night": {
             "place_id": "CR::uvita",
             "coords": [
@@ -3031,18 +3158,20 @@
           ],
           "activities": [
             {
-              "text": "Transition and relaxation day along the coast. Beach at Dominical (surfing) or Playa Hermosa (calm swimming), lunch at one of Ojochal's small restaurants renowned for international cuisine, return to Uvita for the night.",
+              "text": "This is a day of transition and relaxation along the coast. You enjoy the beach at Dominical (surfing) or Playa Hermosa (calm swimming), have lunch at one of Ojochal's small restaurants renowned for international cuisine, then return to Uvita for the night.",
               "place_id": "",
               "activity_duration_min": 240
             }
-          ]
+          ],
+          "stay_at": "CR::uvita",
+          "stay_nights": 1
         },
         {
           "day": 18,
           "slice": 1,
           "region_code": "CR-UV",
           "suggested_days": 2,
-          "rating": 6,
+          "rating": 6.6,
           "night": {
             "place_id": "CR::uvita",
             "coords": [
@@ -3059,14 +3188,14 @@
           },
           "visits": [
             {
-              "text": "Free day in Uvita and surroundings. Hiking option: the San Gerardo de Dota area on the Inter-American Highway (~2h northeast of Uvita) is the other prime Resplendent Quetzal viewing site, set in a mountain valley landscape dramatically different from Monteverde.",
+              "text": "This is a free day in Uvita and the surrounding area. In Marino Ballena National Park, walk along Uvita beach and reach the Punta Uvita tombolo at low tide. The walk follows the Pacific and lets you discover the sandbar that forms the whale's tail.",
               "place_id": "",
               "visit_duration_min": 120
             }
           ],
           "activities": [
             {
-              "text": "Return to Marino Ballena Park for sunset on the whale tail. Entry is free in the evening after official park closure. Stunning Pacific views.",
+              "text": "You return to Marino Ballena National Park in the late afternoon, during admission hours, to watch the sunset over the whale's tail. The view of the Pacific is magnificent.",
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
@@ -3074,25 +3203,27 @@
               }
             },
             {
-              "text": "Snorkeling at low tide around the tombolo or kayak excursion through the Sierpe River mangroves depending on mood.",
+              "text": "Snorkel around the tombolo at low tide or take a kayak trip through the mangroves of the río Sierpe, as you prefer; for the río Sierpe, allow for a round trip from Uvita during the day.",
               "place_id": "",
               "activity_duration_min": 120
             }
           ],
           "to_next_leg": {
-            "distance_km": 170,
-            "drive_min": 210,
+            "distance_km": 159,
+            "drive_min": 241,
             "transport_mode": "car",
-            "road_type": "Inter-American Highway Uvita → San José via Cerro de la Muerte (elev. 3,400 m)",
-            "method": "heuristic"
-          }
+            "road_type": "Inter-American Highway Uvita → San José via Cerro de la Muerte (alt. 3,400 m)",
+            "method": "osrm"
+          },
+          "stay_at": "CR::uvita",
+          "stay_nights": 1
         },
         {
           "day": 19,
           "slice": 1,
           "region_code": "CR-SJ",
           "suggested_days": 1,
-          "rating": 6.4,
+          "rating": 6.9,
           "night": {
             "place_id": "CR::san-jose",
             "coords": [
@@ -3109,25 +3240,27 @@
           },
           "visits": [
             {
-              "text": "Return to San José (~3h30 from Uvita via the Inter-American Highway, which crests Cerro de la Muerte at 3,400 m elevation—the national route's highest point, often shrouded in clouds). The descent into San José delivers dramatic views across the Central Valley.",
+              "text": "Return to San José (~3 hours 30 minutes from Uvita by the coastal road). The descent into San José offers striking views of the Central Valley.",
               "place_id": "",
               "visit_duration_min": 60
             }
           ],
           "activities": [
             {
-              "text": "Final evening in San José. Dinner in Barrio Escalante, the capital's gastronomic quarter, or at Mercado Central to stay rooted in local authenticity. Pack for tomorrow's flight.",
+              "text": "You spend your last evening in San José. You have dinner in Barrio Escalante, the capital’s food district, then pack for the next day’s flight.",
               "place_id": "",
               "activity_duration_min": 180
             }
-          ]
+          ],
+          "stay_at": "CR::san-jose",
+          "stay_nights": 1
         },
         {
           "day": 20,
           "slice": 1,
           "region_code": "CR-SJ",
           "suggested_days": 1,
-          "rating": 6.4,
+          "rating": 6.9,
           "night": {
             "place_id": "CR::san-jose",
             "coords": [
@@ -3144,21 +3277,23 @@
           },
           "visits": [
             {
-              "text": "Final morning before your flight. The Pre-Columbian Gold Museum beneath Plaza de la Cultura and the National Theatre are both within walking distance of downtown hotels.",
+              "text": "This is your final morning before your flight. The Pre-Columbian Gold Museum beneath Plaza de la Cultura and the National Theatre are both within walking distance of downtown hotels.",
               "place_id": "",
               "visit_duration_min": 90
             }
           ],
           "activities": [
             {
-              "text": "Final stroll along Avenida Central. Stop at Mercado Central for a last Costa Rican coffee and end-of-trip shopping before transferring to Juan Santamaría Airport.",
+              "text": "Take a final stroll along Avenida Central, then stop at Mercado Central for a last Costa Rican coffee and some end-of-trip shopping before your transfer to Juan Santamaría Airport.",
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
                 "tip": "Allow 2h before international flight for transfer and airport formalities"
               }
             }
-          ]
+          ],
+          "stay_at": "CR::san-jose",
+          "stay_nights": 1
         }
       ],
       "segments": [
@@ -3245,27 +3380,26 @@
         "audience": []
       },
       "seo": {
-        "h1_title": "Complete Costa Rica: Caribbean, Volcanoes, Cloud Forests & Pacific Coast",
+        "h1_title": "Costa Rica itinerary: 3 weeks, Tortuguero to Corcovado",
         "intro_paragraph": "21 days to cross Costa Rica in all its diversity: Tortuguero's jungle canals, Cahuita's Caribbean beaches, Arenal's active volcano, Monteverde's cloud forest, Manuel Antonio's wildlife haven, Uvita's whale tail tombolo, and Corcovado's primeval jungle.",
-        "seo_hook": "Tortuguero canals, Arenal volcano, Monteverde cloud forest, Manuel Antonio beaches, Uvita's whale tail & Corcovado: 21 days of Costa Rica.",
+        "seo_hook": "This 21-day Costa Rica itinerary links Tortuguero's canals, Arenal, Monteverde, Manuel Antonio and Corcovado, with daily stops and drive times.",
         "featured_list": [
-          "Tortuguero: jungle canals and sea turtles in Costa Rica's Little Amazon",
-          "Cahuita & Puerto Viejo: coral reefs and Afro-Caribbean culture",
-          "Volcán Arenal: lava trails, hot springs, and Lake Arenal",
-          "Monteverde: cloud forest, Resplendent Quetzals, and canopy tours",
-          "Manuel Antonio: endemic wildlife and Pacific beaches",
-          "Uvita: Marino Ballena Park and humpback whale watching",
-          "Drake Bay & Corcovado: primary biodiversity of the Osa Peninsula"
+          "Tortuguero: the village has no cars and can be reached by boat",
+          "Cahuita: the coral reef shelters 35 species of coral",
+          "Arenal: the 1968 trail crosses the lava flows of the eruption",
+          "Monteverde: the reserve holds over 400 bird species, including the quetzal",
+          "Manuel Antonio: Costa Rica's smallest park covers 683 hectares",
+          "Corcovado: 41,788 hectares of primary rainforest on the Osa Peninsula"
         ],
         "places_taglines": {
-          "CR::tortuguero": "Where jungle canals wind through the rainforest and sea turtles nest on midnight shores",
-          "CR::puerto-viejo": "A sun-drenched slice of the Caribbean where reggae rhythms meet turquoise reefs",
-          "CR::san-jose": "Where coffee barons built marble theaters and pre-Columbian gold still gleams underground",
-          "CR::la-fortuna": "Where volcanic hot springs bubble beneath a perfectly conical peak that shaped the land in fire",
-          "CR::monteverde": "Where clouds cling to the mountaintops and the Resplendent Quetzal hides in emerald mist",
-          "CR::manuel-antonio": "Where howler monkeys wake you at dawn and the jungle spills onto pristine Pacific sand",
-          "CR::uvita": "Where the ocean sculpts a whale's tail in sand and humpbacks breach just offshore",
-          "CR::drake-bay": "The edge of the wild, where boats replace roads and the jungle holds jaguars and scarlet macaws"
+          "CR::tortuguero": "Cerro Tortuguero rises 120 metres above the canals and the sea.",
+          "CR::puerto-viejo": "A flat 13-kilometre road passes beaches on the way to Manzanillo.",
+          "CR::san-jose": "The Jade Museum holds the Americas' largest pre-Columbian jade collection.",
+          "CR::la-fortuna": "The waterfall plunges 70 metres into a pool reached by 500 steps.",
+          "CR::monteverde": "Monteverde is where canopy zip-lining began in Costa Rica.",
+          "CR::manuel-antonio": "A guide's spotting scope finds the endemic squirrel monkeys here.",
+          "CR::uvita": "At low tide the sandbar draws a whale's tail.",
+          "CR::drake-bay": "A boat from Sierpe reaches the village in about an hour."
         }
       },
       "seo_keywords": [
@@ -3293,7 +3427,7 @@
         "highlights": [
           "Tortuguero: silent navigation through Amazonian canals at sunrise",
           "Green sea turtles: nighttime nesting on Tortuguero beaches (July-October)",
-          "Cahuita reef: one of Costa Rica's last intact coral reefs",
+          "Cahuita reef: explore a Costa Rican coral reef",
           "Arenal 1968: walking the 1968 lava flows with direct views of the volcano",
           "Resplendent Quetzal: observable in Monteverde and San Gerardo de Dota",
           "Manuel Antonio: endemic squirrel monkeys and turquoise Pacific beaches",

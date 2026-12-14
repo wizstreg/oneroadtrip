@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<!-- ort-pwa-injected-v1 -->
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#ffffff">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="OneRoadTrip">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/icons/favicon-16.png">
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('/service-worker.js').catch(() => {});
+    });
+  }
+</script>
+<script src="/pwa-install-button.js" defer></script>
+<!-- /ort-pwa-injected-v1 -->
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Roadtrip durch East Anglia in 10 Tagen: die komplette Route | OneRoadTrip</title>
+<meta name="description" content="East Anglia in 10 Tagen entdecken: von Cambridge nach London über die Küsten von Norfolk und Suffolk. Komplette Route Tag für Tag, praktische Tipps und Orte, die Sie nicht verpassen sollten.">
+<link rel="canonical" href="https://www.oneroadtrip.com/blog/de/road-trip-east-anglia-10-tage.html">
+<meta property="og:title" content="Roadtrip durch East Anglia in 10 Tagen: die komplette Route">
+<meta property="og:locale" content="de_DE">
+<meta property="og:description" content="Von Cambridge nach London: Entdecken Sie das geheime England auf einem 10-tägigen Roadtrip durch East Anglia.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://images.unsplash.com/photo-1565589992055-c5509ad498b1?w=1200&q=80&auto=format&fit=crop">
+<link rel="alternate" hreflang="fr" href="https://www.oneroadtrip.com/blog/fr/road-trip-east-anglia-10-jours.html">
+<link rel="alternate" hreflang="en" href="https://www.oneroadtrip.com/blog/en/road-trip-east-anglia-10-days.html">
+<link rel="alternate" hreflang="es" href="https://www.oneroadtrip.com/blog/es/road-trip-east-anglia-10-dias.html">
+<link rel="alternate" hreflang="it" href="https://www.oneroadtrip.com/blog/it/road-trip-east-anglia-10-giorni.html">
+<link rel="alternate" hreflang="pt" href="https://www.oneroadtrip.com/blog/pt/road-trip-east-anglia-10-dias.html">
+<link rel="alternate" hreflang="nl" href="https://www.oneroadtrip.com/blog/nl/road-trip-east-anglia-10-dagen.html">
+<link rel="alternate" hreflang="de" href="https://www.oneroadtrip.com/blog/de/road-trip-east-anglia-10-tage.html">
+<link rel="alternate" hreflang="x-default" href="https://www.oneroadtrip.com/blog/fr/road-trip-east-anglia-10-jours.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#113f7a;--navy-d:#0c2c56;--cream:#faf8f4;--ink:#3a2f22;--text:#4a4030;--muted:#8a7d68;--line:#e3e0d8;--terra:#c1502e;--max:800px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--cream);color:var(--text);font-family:'Archivo',system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.78}
+a{color:var(--navy)}a:hover{color:var(--navy-d)}
+.lang-bar{display:flex;justify-content:center;background:#fff;border-bottom:1px solid var(--line)}.lang-bar a{padding:10px 18px;color:var(--muted);text-decoration:none;font-size:.8rem;font-weight:600;text-transform:uppercase;letter-spacing:.06em}.lang-bar a.active{color:var(--navy);border-bottom:3px solid var(--navy)}
+.hero{position:relative;display:flex;align-items:stretch;min-height:460px;background:var(--navy);overflow:hidden}
+.hero img{order:2;position:static;width:54%;min-height:460px;height:auto;object-fit:cover;opacity:1;transform:none;display:block}
+.hero-overlay{display:none}
+.hero-content{order:1;position:relative;width:46%;max-width:none;margin:0;padding:70px 40px;border:0;background:var(--navy);color:#fff;display:flex;flex-direction:column;justify-content:center}
+.hero-tag{align-self:flex-start;display:inline-block;background:none;color:#fff;font-size:12px;font-weight:600;letter-spacing:2px;text-transform:uppercase;opacity:.85;padding:0;border-radius:0;transform:none;margin:0}
+.hero-content h1{font-family:'Instrument Serif',serif;font-weight:400;font-size:44px;line-height:1.1;letter-spacing:0;margin:12px 0 18px;color:#fff}
+.hero-meta{font-size:14px;line-height:1.6;opacity:.85;font-weight:400;color:#fff}
+.photo-credit{position:absolute;right:12px;bottom:10px;z-index:3;font-size:11px;color:rgba(255,255,255,.8);text-shadow:0 1px 3px rgba(0,0,0,.6)}.photo-credit a{color:#fff}
+article{max-width:var(--max);margin:0 auto;padding:44px 24px 64px}
+article p{font-size:16px;line-height:1.78;color:var(--text);margin:0 0 18px}
+article>p:first-of-type{font-family:'Instrument Serif',serif;font-size:22px;font-style:italic;line-height:1.5;color:var(--ink)}
+article ul,article ol{margin:0 0 18px 22px}article li{font-size:16px;line-height:1.7;color:var(--text);margin-bottom:6px}
+article strong,article b{color:var(--ink)}
+h2{font-family:'Instrument Serif',serif;font-weight:400;font-size:32px;line-height:1.2;color:var(--ink);margin:52px 0 18px;letter-spacing:0}
+h3{font-family:'Archivo',sans-serif;font-weight:700;font-size:19px;line-height:1.35;color:var(--ink);margin:28px 0 10px}
+.toc{display:block;background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 24px;margin:32px 0 40px}
+.toc h2,.toc summary{font-family:'Instrument Serif',serif;font-weight:400;font-size:22px;line-height:1.3;color:var(--navy);margin:0;cursor:pointer;list-style:none}
+.toc summary::-webkit-details-marker{display:none}
+.toc ol{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px 24px;counter-reset:toc}
+.toc li{counter-increment:toc;font-size:14px;line-height:1.5;margin:0}
+.toc a{color:var(--ink);text-decoration:none;border:0}.toc a:hover{color:var(--navy)}
+.toc a::before{content:counter(toc,decimal-leading-zero) " · ";color:var(--navy);font-weight:600}
+figure{margin:32px 0}
+figure img{width:100%;height:400px;object-fit:cover;border-radius:16px;border:0;background:var(--line);display:block}
+figcaption{font-size:13px;color:var(--muted);text-align:center;margin-top:8px;font-style:italic}
+.day-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px 28px;margin:20px 0}
+.day-label{display:block;background:none;color:var(--navy);font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:0;border-radius:0;margin-bottom:6px}
+.day-card h3{font-family:'Instrument Serif',serif;font-weight:400;font-size:26px;line-height:1.2;color:var(--ink);margin:0 0 12px}
+.day-card p{font-size:15px;line-height:1.75;margin-bottom:10px}.day-card p:last-child{margin-bottom:0}
+.day-card ul{margin:0 0 10px 20px}.day-card li{font-size:15px}
+.tip-box{position:relative;background:#fff;border:2px solid var(--navy);border-radius:14px;padding:18px 24px;margin:24px 0}
+.tip-box::before{display:none}
+.tip-title{font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--navy);margin-bottom:6px}
+.tip-box p{font-size:15px;line-height:1.7;margin-bottom:8px}.tip-box p:last-child{margin-bottom:0}
+.tip-box ul{margin:0 0 0 20px}.tip-box li{font-size:15px}
+.info-box{position:relative;background:#fff;border:1px solid var(--line);border-left:4px solid var(--terra);border-radius:12px;padding:16px 22px;margin:24px 0;font-size:15px;line-height:1.7;color:var(--text)}
+.info-box::before{display:none}.info-box strong{color:var(--terra)}
+.cta-box{text-align:left;background:var(--navy);border:0;border-radius:16px;padding:40px 36px;margin:52px 0;color:#fff}
+.cta-box h2{color:#fff;margin:0 0 12px;font-size:30px}
+.cta-box p{color:#fff;opacity:.9;font-size:15px;margin-bottom:22px;max-width:560px}
+.cta-btn{display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--navy);padding:12px 24px;border-radius:999px;text-decoration:none;font-weight:600;font-size:14px}
+a.cta-btn,a.cta-btn:visited{color:var(--navy)}a.cta-btn:hover{background:var(--line);color:var(--navy-d)}
+.faq{margin-top:48px}.faq h2{margin-top:0}
+.faq details{border-bottom:1px solid var(--line);padding:16px 0}
+.faq summary{font-weight:600;font-size:16px;color:var(--ink);cursor:pointer;list-style:none;display:flex;gap:10px;align-items:baseline}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{content:'+';color:var(--navy);font-weight:700;width:14px;flex-shrink:0}
+.faq details[open] summary::before{content:'−'}
+.faq .faq-answer{margin:10px 0 0 24px;font-size:15px;line-height:1.7;color:var(--text)}
+.faq .faq-answer p{margin:0 0 8px}.faq .faq-answer p:last-child{margin-bottom:0}
+.back-home{text-align:center;padding:24px;font-size:14px}.back-home a{color:var(--navy)}
+.floating-cta{position:fixed;bottom:20px;right:20px;z-index:1000;display:flex;align-items:center;gap:8px;background:var(--navy);color:#fff;padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:600;font-size:14px;box-shadow:0 8px 20px -6px rgba(0,0,0,.35);max-width:calc(100vw - 40px)}
+a.floating-cta,a.floating-cta:visited{color:#fff}.floating-cta:hover{background:var(--navy-d);color:#fff}
+.floating-cta svg{width:18px;height:18px;fill:currentColor;flex-shrink:0}
+@media(max-width:760px){
+  .hero{flex-direction:column;min-height:0}
+  .hero-content{width:100%;padding:32px 20px}
+  .hero img{width:100%;height:220px;min-height:0}
+  .hero-content h1{font-size:30px}
+  article{padding:32px 20px 48px}
+  article>p:first-of-type{font-size:19px}
+  h2{font-size:26px;margin-top:40px}
+  .toc ol{grid-template-columns:1fr}
+  figure img{height:240px}
+  .day-card{padding:20px}
+  .day-card h3{font-size:22px}
+  .cta-box{padding:28px 22px}
+}
+@media(max-width:480px){.floating-cta{bottom:14px;right:14px;left:14px;justify-content:center;padding:14px 18px;font-size:13px}}
+</style>
+</head>
+<body>
+<header id="site-header" class="ort-hdr"></header>
+
+<header class="hero"><img src="https://images.unsplash.com/photo-1565589992055-c5509ad498b1?w=1400&q=80&auto=format&fit=crop" alt="Fischerboot am Strand von Aldeburgh, Suffolk, East Anglia"><div class="hero-overlay"></div><div class="hero-content"><span class="hero-tag">England · 10 Tage</span><h1>Roadtrip durch East Anglia in 10 Tagen: das geheime England</h1><p class="hero-meta">Aktualisiert 2026 · Lesezeit: 12 Min.</p></div><span class="photo-credit">Foto: <a href="https://unsplash.com/@pmason303" target="_blank" rel="noopener">Peter Mason</a> / Unsplash</span></header>
+<article>
+<p>Wer an einen Roadtrip durch England denkt, hat meist die Cotswolds, Cornwall oder den Lake District im Kopf. Doch nur zwei Stunden von London entfernt liegt eine Region, die die meisten Touristen übersehen: endlose Kiesstrände, mittelalterliche Kathedralen, Dörfer wie aus dem Märchen und einige der ruhigsten Landschaften des Landes. Diese Region heißt <strong>East Anglia</strong> und umfasst die Grafschaften Cambridgeshire, Norfolk und Suffolk.</p>
+<p>In diesem Artikel stellen wir Ihnen eine <strong>komplette 10-tägige Route mit dem Auto</strong> vor, um das Beste von East Anglia zu entdecken, mit praktischen Tipps, sehenswerten Orten und allem, was Sie für die Planung Ihrer Reise brauchen.</p>
+<nav class="toc"><h2>Inhalt</h2><ol><li><a href="#why">Warum East Anglia?</a></li><li><a href="#itinerary">Route Tag für Tag</a></li><li><a href="#highlights">Die 5 Highlights</a></li><li><a href="#practical">Praktische Infos</a></li><li><a href="#map">Interaktive Karte</a></li><li><a href="#faq">Häufige Fragen</a></li></ol></nav>
+<h2 id="why">Warum East Anglia für einen Roadtrip?</h2>
+<p>East Anglia gehört zu den am meisten unterschätzten Regionen Englands. Während die Cotswolds jedes Jahr Millionen Besucher empfangen, finden Sie hier ebenso schöne mittelalterliche Dörfer, aber ohne den Andrang. Die Region verbindet viel Geschichte mit außergewöhnlicher Natur: Salzwiesen, Klippen, weite Strände und die berühmten Norfolk Broads, das größte geschützte Feuchtgebiet Großbritanniens.</p>
+<p>East Anglia ist auch ideal für alle, die gern langsam reisen: ruhige Straßen, die sich zwischen Windmühlen hindurchschlängeln, Fischerdörfer, in denen die Zeit stehen geblieben scheint, und eine regionale Küche mit frischem Fisch, Craft Beer und Produkten vom Bauernhof.</p>
+<figure><img src="https://images.unsplash.com/photo-1590161311659-852a5207c5b0?w=1200&q=80&auto=format&fit=crop" alt="College in Cambridge mit historischer Fassade und grünem Rasen"><figcaption>Cambridge, Ausgangspunkt dieses Roadtrips durch East Anglia</figcaption></figure>
+<h2 id="itinerary">Die komplette Route: 10 Tage in East Anglia</h2>
+<p>Diese Route führt durch die drei Grafschaften von East Anglia, beginnt in Cambridge und endet in London, mit kurzen Fahrstrecken zwischen den Etappen.</p>
+<div class="day-card"><span class="day-label">Tag 1</span><h3>Cambridge: die Universitätsstadt</h3><p>Ihr Roadtrip beginnt in Cambridge, einer der schönsten Städte Englands. Schlendern Sie zwischen den prächtigen Colleges umher, machen Sie eine Stocherkahnfahrt (Punting) auf dem Cam entlang der „Backs“ und besuchen Sie das Fitzwilliam Museum (Eintritt frei). In der Nähe zeigt das Imperial War Museum in Duxford eine beeindruckende Luftfahrtsammlung.</p></div>
+<div class="tip-box"><div class="tip-title">Tipp</div><p>Buchen Sie Ihre Kahnfahrt früh am Morgen oder bei Sonnenuntergang, um dem Andrang zu entgehen und das schönste Licht zu genießen.</p></div>
+<div class="day-card"><span class="day-label">Tag 2</span><h3>Bury St Edmunds: Geschichte und Craft Beer</h3><p>Fahren Sie nach Südosten nach Bury St Edmunds, einer Stadt voller mittelalterlicher Geschichte. Ihr Prunkstück ist die Benediktinerabtei aus dem 11. Jahrhundert. Verpassen Sie nicht The Nutshell, den kleinsten Pub Großbritanniens (kaum 10 m²), und die Brauerei Greene King. Die Altstadt mit ihrem Marktplatz und den georgianischen Straßen lädt zu einem gemütlichen Bummel ein.</p></div>
+<div class="day-card"><span class="day-label">Tag 3</span><h3>Lavenham: das schönste mittelalterliche Dorf Englands</h3><p>Nur 20 Minuten von Bury St Edmunds entfernt ist Lavenham eines der am besten erhaltenen mittelalterlichen Dörfer ganz Englands. Im 15. Jahrhundert gehörte es dank des Wollhandels zu den reichsten Orten des Landes. Harry-Potter-Fans werden die Straßen wiedererkennen: Lavenham diente als Kulisse für Godric’s Hollow. Besuchen Sie die Kirche St Peter and St Paul und essen Sie in einem der Gastropubs zu Mittag.</p></div>
+<figure><img src="https://images.unsplash.com/photo-1629231736448-2f2ab5dbea98?w=1200&q=80&auto=format&fit=crop" alt="Mittelalterliche Fachwerkhäuser in Lavenham, Suffolk"><figcaption>Die mittelalterlichen Fachwerkhäuser von Lavenham, ein Juwel aus dem 15. Jahrhundert</figcaption></figure>
+<div class="day-card"><span class="day-label">Tag 4</span><h3>Southwold: das Juwel der Küste von Suffolk</h3><p>Fahren Sie an die Küste nach Southwold, mit seinem weißen Leuchtturm mitten im Ort, der traditionsreichen Brauerei Adnams und dem nostalgischen Pier mit skurrilen mechanischen Spielautomaten. Weiter geht es nach Aldeburgh, wo die Fischerboote auf dem Kiesstrand liegen und die Skulptur „Scallop“ an Benjamin Britten erinnert.</p></div>
+<div class="day-card"><span class="day-label">Tage 5–6</span><h3>Wells-next-the-Sea: das Herz der Küste von Norfolk</h3><p>Fahren Sie nach Norden an die Küste von Norfolk. Wells-next-the-Sea empfängt Sie mit seinem malerischen Hafen, einem weiten Sandstrand und den berühmten bunten Strandhütten. Spazieren Sie zum Holkham Beach, einem der spektakulärsten Strände des Landes. Nehmen Sie ein Boot nach Blakeney Point, wo die größte Kegelrobbenkolonie Englands lebt.</p></div>
+<figure><img src="https://images.unsplash.com/photo-1689151225456-05da0c8ddc33?w=1200&q=80&auto=format&fit=crop" alt="Blau-weiße Strandhütte an der Küste von Norfolk"><figcaption>Die typischen bunten Strandhütten an der Küste von Norfolk</figcaption></figure>
+<div class="day-card"><span class="day-label">Tag 7</span><h3>Holt: georgianische Eleganz in Norfolk</h3><p>Holt ist ein kleines Marktstädtchen, das 1708 einem Brand zum Opfer fiel und im georgianischen Stil wieder aufgebaut wurde. Die Straßen sind voller unabhängiger Läden, Kunstgalerien und gemütlicher Cafés. Hier beginnt die North Norfolk Railway, eine historische Dampfeisenbahn nach Sheringham.</p></div>
+<div class="day-card"><span class="day-label">Tag 8</span><h3>Norwich: die Kulturhauptstadt von East Anglia</h3><p>Norwich überrascht mit seinem kulturellen Reichtum. Die normannische Kathedrale mit einem der größten Kreuzgänge Englands, die mittelalterliche Burg, heute ein Museum, und der lebhafte Markt sind einen Vormittag wert. Keine englische Stadt nördlich von London hat mehr mittelalterliche Kirchen. In Tombland gibt es ausgezeichnete Restaurants.</p></div>
+<div class="tip-box"><div class="tip-title">Tipp</div><p>Reservieren Sie in Norwich einen Tisch in einem der Restaurants in Tombland. Die Gastronomie hat sich in den letzten Jahren enorm entwickelt.</p></div>
+<div class="day-card"><span class="day-label">Tag 9</span><h3>Wroxham und die Norfolk Broads / Ely</h3><p>Mieten Sie am Vormittag in Wroxham ein Boot und fahren Sie durch die Norfolk Broads: stille Wasserwege zwischen Schilf, seltene Vögel und Pubs direkt am Ufer. Am Nachmittag geht es nach Ely mit seiner beeindruckenden Kathedrale, dem „Ship of the Fens“, mit ihrem einzigartigen achteckigen Turm und mittelalterlichen Glasfenstern.</p></div>
+<figure><img src="https://images.unsplash.com/photo-1684823915290-48c4ade86a4b?w=1200&q=80&auto=format&fit=crop" alt="Imposante mittelalterliche Kathedrale, East Anglia"><figcaption>Die Kathedrale von Ely, bekannt als „Ship of the Fens“</figcaption></figure>
+<div class="day-card"><span class="day-label">Tag 10</span><h3>London: das Ende der Reise</h3><p>Ihr Roadtrip endet mit der Fahrt nach London, etwa zwei Stunden weiter südlich. Wenn Sie früh in Ely aufbrechen, lohnt sich ein Halt in Duxford für das Imperial War Museum. Ein perfekter Abschluss für 10 Tage im geheimen England.</p></div>
+<h2 id="highlights">Die 5 Highlights</h2>
+<h3>1. Cambridge und seine Colleges</h3><p>Über die Universität hinaus ist Cambridge eine lebendige Stadt mit hervorragenden Museen, Märkten unter freiem Himmel und einer ganz eigenen Atmosphäre.</p>
+<h3>2. Lavenham</h3><p>Mit über 300 denkmalgeschützten Gebäuden ist Lavenham ein Freilichtmuseum mittelalterlicher englischer Architektur.</p>
+<figure><img src="https://images.unsplash.com/photo-1606492707206-bd0841bb6332?w=1200&q=80&auto=format&fit=crop" alt="Historisches Fachwerkhaus in Lavenham"><figcaption>Mittelalterliche Architektur in Lavenham: über 300 denkmalgeschützte Gebäude</figcaption></figure>
+<h3>3. Die Küste von Norfolk</h3><p>Von Holkham bis Blakeney: weite Strände, endloser Himmel, Meerestiere und Dörfer mit mehr Charme, als Sie sich vorstellen können.</p>
+<h3>4. Die Norfolk Broads</h3><p>Mit dem Boot ab Wroxham durch stille Wasserwege fahren, seltene Vögel beobachten und Pubs entdecken, die nur per Boot erreichbar sind.</p>
+<h3>5. Die Kathedrale von Ely</h3><p>Ihr achteckiger Turm, errichtet nach dem Einsturz des ursprünglichen Turms im Jahr 1322, ist ein architektonisches Meisterwerk, das auch acht Jahrhunderte später noch staunen lässt.</p>
+<h2 id="practical">Praktische Informationen</h2>
+<h3>Wann reisen?</h3><p>Mai bis September ist die beste Zeit. Mai und Juni für lange Tage und weniger Touristen. September für ein besonders schönes Licht. Der Winter zeigt die Küste von ihrer rauen, kargen Seite.</p>
+<h3>Wie kommt man hin?</h3><p>Nächster Flughafen: London Stansted (45 Min. von Cambridge). Ab London: 2 Std. mit dem Auto. Mit dem Eurostar nach St Pancras, dann mit dem Direktzug nach Cambridge (unter 1 Std.).</p>
+<h3>Autofahren in England</h3><p>Es herrscht Linksverkehr. Die Straßen in East Anglia sind ruhig. Kreisverkehre werden im Uhrzeigersinn befahren. Ein Automatikwagen erleichtert die Sache, wenn Sie den Linksverkehr nicht gewohnt sind.</p>
+<h3>Budget</h3><p>70–100 GBP pro Nacht in einem B&amp;B, 12–20 GBP pro Mahlzeit im Pub, 25–40 GBP pro Tag für den Mietwagen. Viele Sehenswürdigkeiten sind kostenlos.</p>
+<div class="tip-box"><div class="tip-title">Spartipp</div><p>Wenn Sie mehrere Anlagen des National Trust besuchen möchten, lohnt sich ein Pass schon nach 3 bis 4 Besuchen.</p></div>
+<div class="cta-box" id="map"><h2>Diese Route auf der interaktiven Karte entdecken</h2><p>Wir haben diesen Roadtrip mit allen Etappen und Empfehlungen als kostenlose interaktive Route aufbereitet.</p><a href="/roadtrip_detail.html?cc=GB&itin=GB%3A%3Aest-anglia-10j&lang=de&days=11" class="cta-btn">Die komplette Route auf OneRoadTrip ansehen</a></div>
+<div class="faq" id="faq"><h2>Häufige Fragen</h2>
+<details><summary>Geht es auch in weniger als 10 Tagen?</summary><div class="faq-answer"><p>Ja, in 7 Tagen, wenn Sie einige Etappen zusammenlegen. Am schönsten ist East Anglia aber ohne Eile.</p></div></details>
+<details><summary>Ist die Reise für Familien geeignet?</summary><div class="faq-answer"><p>Bestens. Sichere Strände, die Norfolk Broads, die Dampfeisenbahn in Holt und Museen wie das Imperial War Museum in Duxford.</p></div></details>
+<details><summary>Muss ich die Unterkünfte im Voraus buchen?</summary><div class="faq-answer"><p>Im Juli und August ja, vor allem in Wells-next-the-Sea, Southwold und Lavenham. Buchen Sie 2 bis 3 Monate im Voraus.</p></div></details>
+<details><summary>Was ist der Unterschied zu den Cotswolds?</summary><div class="faq-answer"><p>Die Cotswolds bestehen aus sanften Hügeln und Dörfern aus goldgelbem Stein. East Anglia verbindet Küste, Marschland, mittelalterliche Geschichte und Universitätsstädte, mit deutlich weniger Tourismus.</p></div></details>
+<details><summary>Kommt man auch mit öffentlichen Verkehrsmitteln hin?</summary><div class="faq-answer"><p>Cambridge, Norwich und London sind gut mit dem Zug verbunden. Für die Küste und die Dörfer ist ein Auto aber unverzichtbar.</p></div></details>
+</div>
+</article>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Roadtrip durch East Anglia in 10 Tagen","description":"Komplette 10-Tage-Route: Cambridge, Bury St Edmunds, Lavenham, Southwold, Wells-next-the-Sea, Holt, Norwich, Wroxham, Ely, London.","author":{"@type":"Organization","name":"OneRoadTrip","url":"https://www.oneroadtrip.com"},"publisher":{"@type":"Organization","name":"OneRoadTrip"},"datePublished":"2026-03-03","dateModified":"2026-03-03"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Kann man den Roadtrip durch East Anglia in weniger als 10 Tagen machen?","acceptedAnswer":{"@type":"Answer","text":"Ja, in 7 Tagen, wenn Sie einige Etappen zusammenlegen. Am schönsten ist East Anglia aber ohne Eile."}},{"@type":"Question","name":"Ist East Anglia für Familien geeignet?","acceptedAnswer":{"@type":"Answer","text":"Bestens: sichere Strände, die Norfolk Broads, eine Dampfeisenbahn und interaktive Museen."}},{"@type":"Question","name":"Was ist der Unterschied zu den Cotswolds?","acceptedAnswer":{"@type":"Answer","text":"Die Cotswolds bestehen aus Hügeln und goldgelbem Stein. East Anglia verbindet Küste, Marschland, mittelalterliche Geschichte und Universitätsstädte."}}]}</script>
+<a href="/roadtrip_detail.html?cc=GB&itin=GB%3A%3Aest-anglia-10j&lang=de&days=11" class="floating-cta"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>Diese Reise planen</a>
+<footer id="footer-legal"></footer>
+<script src="/js/ort-config.js"></script>
+<script src="/js/ort-i18n-auth.js"></script>
+<script src="/js/ort-header.js"></script>
+<script src="/js/ort-footer.js"></script>
+
+<!-- ort-tp-badge-v1 -->
+<script>(function ortTpBadge(){
+  if(!(window.matchMedia&&matchMedia('(min-width:901px)').matches))return;
+  var lang=(document.documentElement.lang||'fr').slice(0,2).toLowerCase();
+  var T={fr:'Noter sur Trustpilot',en:'Rate on Trustpilot',es:'Valorar en Trustpilot',it:'Valuta su Trustpilot',pt:'Avaliar no Trustpilot',de:'Auf Trustpilot bewerten',nl:'Beoordelen op Trustpilot',ar:'قيّمنا على Trustpilot'};
+  var url=lang==='fr'?'https://fr.trustpilot.com/review/oneroadtrip.com':'https://www.trustpilot.com/review/oneroadtrip.com';
+  var calme=!!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches);
+  function add(){
+    if(document.getElementById('ortTp'))return;
+    var st=document.createElement('style');
+    st.textContent='#ortTp{position:fixed;left:16px;bottom:16px;z-index:10048;display:inline-flex;align-items:center;gap:7px;padding:9px 16px;background:#00b67a;color:#fff!important;border:0;border-radius:999px;box-shadow:0 6px 18px rgba(0,80,50,.3);font:700 14px/1.2 Inter,system-ui,sans-serif;text-decoration:none!important}'
+      +'#ortTp:hover{background:#00995f}'
+      +'#ortTp b{color:#fff;font-size:17px;line-height:1}'
+      +'#ortTp.pulse{animation:ortTpPulse 1.1s ease-in-out 2}'
+      +'@keyframes ortTpPulse{0%,100%{transform:scale(1);box-shadow:0 6px 18px rgba(0,80,50,.3)}50%{transform:scale(1.08);box-shadow:0 0 0 9px rgba(0,182,122,.28)}}'
+      +'[dir="rtl"] #ortTp{left:auto;right:16px}'
+      +'#ortTp:focus-visible{outline:3px solid #e49d16;outline-offset:2px}'
+      +'@media print{#ortTp{display:none}}';
+    document.head.appendChild(st);
+    var a=document.createElement('a');a.id='ortTp';a.href=url;a.target='_blank';a.rel='noopener';
+    var s=document.createElement('b');s.setAttribute('aria-hidden','true');s.textContent='★';
+    a.appendChild(s);a.appendChild(document.createTextNode(T[lang]||T.en));
+    document.body.appendChild(a);
+    if(calme)return;
+    var survol=false;
+    a.addEventListener('mouseenter',function(){survol=true;});
+    a.addEventListener('mouseleave',function(){survol=false;});
+    function pulse(){if(survol||document.visibilityState==='hidden')return;a.classList.remove('pulse');void a.offsetWidth;a.classList.add('pulse');}
+    setTimeout(pulse,4000);setInterval(pulse,60000);
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',add);else add();
+})();</script>
+<!-- /ort-tp-badge-v1 -->
+
+
+
+<!-- ort-credits-photos-v1 -->
+<style>#ort-credits{max-width:1100px;margin:24px auto;padding:12px 16px;font:12px/1.5 system-ui,sans-serif;color:#666}#ort-credits h2{font-size:13px;margin:0 0 6px;color:#444}#ort-credits ul{margin:0;padding:0;list-style:none}#ort-credits a{color:#666}.ort-ia-wrap{position:relative}.ort-ia-badge{position:absolute;left:8px;bottom:8px;z-index:5;background:rgba(0,0,0,.65);color:#fff;font:600 11px/1.2 system-ui,sans-serif;padding:3px 7px;border-radius:4px;pointer-events:none}</style>
+<section id="ort-credits" data-lang="de" hidden><h2>Bildnachweise</h2><ul></ul></section>
+<script>
+(function(){try{
+  var T={"titre":"Bildnachweise","modif":"zugeschnitten und konvertiert","source":"Quelle","par":"von","ia":"Für diesen Ort ist kein schönes lizenzfreies Foto verfügbar. Wir haben eine KI genutzt, um Ihnen ein Bild zu zeigen, das dem, was Sie entdecken werden, so genau wie möglich entspricht. Es ist kein Foto.","badge":"KI-Bild"},box=document.getElementById("ort-credits");if(!box)return;var ul=box.querySelector("ul");
+  var RE=/photos\.oneroadtrip\.com(?:\/|%2F)([A-Za-z0-9_-]+)(?:\/|%2F)([A-Za-z0-9._~-]+?\.(?:webp|jpe?g|png))/i;
+  var faits={},pays={};
+  [].forEach.call(ul.querySelectorAll("li[data-u]"),function(li){faits[li.getAttribute("data-u")]=1;});
+  function e(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+  var IA={};[].forEach.call(ul.querySelectorAll("li[data-ia]"),function(li){IA[li.getAttribute("data-u")]=1;});
+  function badge(el){try{if(el.getAttribute("data-ia-done"))return;el.setAttribute("data-ia-done","1");var p=el.parentNode;if(!p)return;if(getComputedStyle(p).position==="static")p.classList.add("ort-ia-wrap");var b=document.createElement("span");b.className="ort-ia-badge";b.textContent=T.badge;p.appendChild(b);}catch(x){}}
+  function ajoute(u,c){if(faits[u]||!c)return;faits[u]=1;var li=document.createElement("li");li.setAttribute("data-u",u);
+    if(c.ia){IA[u]=1;li.setAttribute("data-ia","1");li.textContent=u.split("/").pop()+" : "+T.ia;ul.appendChild(li);box.hidden=false;return;}
+    var lic=c.licence_url?'<a href="'+e(c.licence_url)+'" rel="license noopener" target="_blank">'+e(c.licence)+'</a>':e(c.licence);
+    var src=c.page?' · <a href="'+e(c.page)+'" rel="noopener" target="_blank">'+T.source+'</a>':"";
+    li.innerHTML=e(u.split("/").pop())+" : "+T.par+" "+e(c.auteur||"?")+", "+lic+src+" · "+T.modif;ul.appendChild(li);box.hidden=false;}
+  function charge(cc,cb){if(pays[cc]){pays[cc].then(cb);return;}pays[cc]=fetch("/credits-photos/"+cc+".json").then(function(r){return r.ok?r.json():{};}).catch(function(){return {};});pays[cc].then(cb);}
+  function voit(s,el){if(!s)return;var m=RE.exec(s);if(!m)return;var u="https://photos.oneroadtrip.com/"+m[1]+"/"+m[2];
+    if(IA[u]){if(el&&el.tagName==="IMG")badge(el);return;}
+    if(faits[u])return;charge(m[1],function(d){ajoute(u,d[m[2]]);if(IA[u]&&el&&el.tagName==="IMG")badge(el);});}
+  function scan(n){try{(n.querySelectorAll?[n].concat([].slice.call(n.querySelectorAll("img,[style]"))):[]).forEach(function(el){if(el.getAttribute){voit(el.getAttribute("src"),el);voit(el.getAttribute("style"),el);}});}catch(x){}}
+  scan(document.body);
+  if(window.MutationObserver)new MutationObserver(function(ms){ms.forEach(function(m){if(m.type==="attributes")scan(m.target);else [].forEach.call(m.addedNodes,scan);});}).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:["src","style"]});
+}catch(e){}})();
+</script>
+<!-- /ort-credits-photos-v1 -->
+<!-- ort-page-tracking-v1 -->
+<script>
+(function(){try{
+  if(window.__ortTrackStarted)return; window.__ortTrackStarted=true;
+  /* Rien n'est envoye depuis le site local (tests) ni depuis un appareil marque "ne pas me compter"
+     (ouvrir une page avec ?ort_no_stats=1 pour marquer l'appareil, ?ort_no_stats=0 pour annuler). */
+  var LH=location.hostname||"";if(location.protocol==="file:"||LH==="localhost"||LH==="[::1]"||/^127\./.test(LH)||/^192\.168\./.test(LH)||/^10\./.test(LH))return;
+  try{var NQ=new URLSearchParams(location.search).get("ort_no_stats");if(NQ==="1")localStorage.setItem("ort_no_stats","1");if(NQ==="0")localStorage.removeItem("ort_no_stats");if(localStorage.getItem("ort_no_stats")==="1")return;}catch(e){}
+  var openTs=Date.now(),maxScroll=0,sent=false;
+  function device(){try{var w=window.innerWidth||0;return (/Mobi|Android|iPhone|iPad|iPod/i.test(navigator.userAgent)||w<=900)?"mobile":"desktop";}catch(e){return "unknown";}}
+  function campaign(){try{var p=new URLSearchParams(location.search);var c=p.get("utm_campaign")||p.get("utm_source")||p.get("src")||"";return c?String(c).slice(0,80):"(direct)";}catch(e){return "(direct)";}}
+  function referrer(){try{var r=(document&&document.referrer)?document.referrer:"";if(!r||typeof r!=="string")return "(direct)";var h="";try{h=new URL(r).hostname;}catch(e){return "(direct)";}h=h.replace(/^www\./,"");if(!h)return "(direct)";if(h.indexOf("oneroadtrip")!==-1)return "(interne)";return h.slice(0,80);}catch(e){return "(direct)";}}
+  function visitorId(){try{var k="ort_vid";var v=localStorage.getItem(k);if(!v){v="v"+Date.now().toString(36)+Math.random().toString(36).slice(2,10);localStorage.setItem(k,v);}return v;}catch(e){return "(anon)";}}
+  function lang(){try{return (typeof currentLang!=="undefined"&&currentLang)?currentLang:((document&&document.documentElement&&document.documentElement.lang)||"?");}catch(e){return "?";}}
+  window.addEventListener("scroll",function(){try{var el=document.scrollingElement||document.documentElement;if(!el)return;var sc=el.scrollTop/((el.scrollHeight-el.clientHeight)||1)*100;if(sc>maxScroll)maxScroll=Math.min(100,Math.round(sc));}catch(e){}},{passive:true});
+  function send(){
+    if(sent)return; sent=true;
+    try{
+      var dur=Date.now()-openTs;
+      var body={fields:{tpl:{integerValue:0},itin:{stringValue:"__PAGE__"},cc:{stringValue:"__PAGE__"},lang:{stringValue:lang()},device:{stringValue:device()},campaign:{stringValue:campaign()},referrer:{stringValue:referrer()},visitor:{stringValue:visitorId()},durationMs:{integerValue:dur},scrollPct:{integerValue:maxScroll},page:{stringValue:"road-trip-east-anglia-10-tage"},ts:{timestampValue:new Date(openTs).toISOString()}}};
+      var url="https://firestore.googleapis.com/v1/projects/oneroadtrip-prod/databases/(default)/documents/template_events";
+      var blob=new Blob([JSON.stringify(body)],{type:"application/json"});
+      if(navigator.sendBeacon){navigator.sendBeacon(url,blob);}else{fetch(url,{method:"POST",body:JSON.stringify(body),keepalive:true});}
+    }catch(e){}
+  }
+  window.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden")send();});
+  window.addEventListener("pagehide",send);
+  window.addEventListener("beforeunload",send);
+}catch(e){}})();
+</script>
+<!-- /ort-page-tracking-v1 -->
+</body>
+</html>

@@ -42,7 +42,7 @@
           "slice": 1,
           "region_code": "BB",
           "suggested_days": 1,
-          "rating": 7.3,
+          "rating": 7.8,
           "night": {
             "place_id": "BB::bridgetown",
             "coords": [
@@ -77,36 +77,38 @@
           ],
           "activities": [
             {
-              "text": "Paseo a pie por el barrio histórico desde National Heroes Square hasta el Careenage: los edificios del Parlamento neogóticos (1872), la estatua de Lord Nelson erigida en 1813, doce años antes que la de Londres, y las callejuelas comerciales de Broad Street. La ciudad es lo suficientemente compacta como para ser explorada íntegramente a pie en dos horas.",
+              "text": "Pasea por el casco histórico desde National Heroes Square hasta el Careenage para descubrir los edificios neogóticos del Parlamento (1872) y las calles comerciales de Broad Street. La ciudad es lo bastante compacta como para recorrerla entera a pie en dos horas.",
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "tip": "El calor es intenso al mediodía; salir temprano por la mañana (8h-11h) o al final de la tarde"
+                "consejo": "El calor es intenso al mediodía; salir temprano por la mañana (8h-11h) o al final de la tarde"
               }
             },
             {
-              "text": "Baño en Carlisle Bay, la amplia bahía en semicírculo al sur del centro de la ciudad. El lugar alberga seis pecios de navíos de madera hundidos entre los siglos XVII y XIX, visibles haciendo snorkel a profundidades de 6 a 15 metros en aguas cristalinas. Varios operadores proponen salidas de buceo o snorkel desde la playa. A primera hora de la mañana (6h-7h), ponis de polo son bañados en Pebbles Beach; a veces es posible nadar con ellos.",
+              "text": "Báñese en Carlisle Bay, la amplia bahía en semicírculo al sur del centro de la ciudad. El lugar alberga seis pecios de navíos de madera hundidos entre los siglos XVII y XIX, visibles haciendo snorkel a profundidades de 6 a 15 metros en aguas cristalinas. Varios operadores proponen salidas de buceo o snorkel desde la playa. A primera hora de la mañana (6h-7h), se baña a los ponis de polo en Pebbles Beach; a veces es posible nadar con ellos.",
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "tip": "Snorkel posible de forma autónoma sobre los pecios poco profundos de Carlisle Bay"
+                "consejo": "Snorkel posible de forma autónoma sobre los pecios poco profundos de Carlisle Bay"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 13,
-            "drive_min": 25,
+            "distance_km": 11,
+            "drive_min": 13,
             "transport_mode": "car",
             "road_type": "Carretera costera (Highway 1)",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "BB::bridgetown",
+          "stay_nights": 6
         },
         {
           "day": 2,
           "slice": 1,
           "region_code": "BB",
           "suggested_days": 0.5,
-          "rating": 5.5,
+          "rating": 7.7,
           "night": {
             "place_id": "BB::holetown",
             "coords": [
@@ -129,33 +131,44 @@
               "visit_duration_min": 60
             },
             {
-              "text": "El Parque Marino de Folkestone, gestionado por el gobierno de Barbados, es la principal reserva marina de la costa oeste. Su arrecife artificial —una barcaza hundida intencionalmente— es accesible haciendo snorkel desde la playa a unos cien metros de la orilla. Peces loro, rayas, tortugas carey y tortugas verdes son observadas regularmente. El agua es cristalina y poco profunda en la zona designada para nadadores. La entrada al centro museístico del parque es gratuita.",
+              "text": "El Parque Marino de Folkestone, gestionado por el gobierno de Barbados, es la principal reserva marina de la costa oeste. Su arrecife artificial —una barcaza hundida intencionalmente— es accesible haciendo snorkel desde la playa a unos cien metros de la orilla. Se observan con regularidad peces loro, rayas y tortugas carey. El agua es cristalina y poco profunda en la zona designada para nadadores. La entrada al centro museístico del parque es gratuita.",
               "place_id": "",
               "visit_duration_min": 75
             }
           ],
           "activities": [
             {
-              "text": "Jornada de playa en Paynes Bay o en Batts Rock Beach, dos de las playas más hermosas de la costa oeste, tranquilas y sombreadas por cocoteros. La costa oeste es la menos ventosa de la isla, con temperaturas del agua alrededor de 27-28°C todo el año. Varios beach bars ofrecen tumbonas y rum punch. Son jornadas de puro relax tras el vuelo transatlántico.",
+              "text": "Pase el día en Paynes Bay o en Batts Rock Beach, dos de las playas más hermosas de la costa oeste, tranquilas y sombreadas por cocoteros. La costa oeste es la menos ventosa de la isla, con temperaturas del agua alrededor de 27-28°C todo el año. Varios beach bars ofrecen tumbonas y rum punch. Son jornadas de puro relax tras el vuelo transatlántico.",
               "place_id": "",
               "activity_duration_min": 240,
               "practical_info": {
-                "tip": "Todas las playas de Barbados son públicas; los hoteles no tienen playa privada legalmente"
+                "consejo": "Todas las playas de Barbados son públicas; los hoteles no tienen playa privada legalmente"
               }
             },
             {
               "text": "Atardecer desde Reeds Bay al final de la tarde: las aguas de la costa oeste se encienden en tonos naranja y rosa frente al mar Caribe. Varios beach bars del sector ofrecen cócteles de ron por la noche con música en vivo los jueves y viernes.",
               "place_id": "",
               "activity_duration_min": 90
+            },
+            {
+              "text": "Para una cena gastronómica en la costa oeste, elige The Tides en Holetown, un establecimiento de referencia desde hace 20 años que ofrece mariscos y pescados locales en un jardín tropical junto al agua y de ambiente romántico, o Lone Star en Mount Standfast, que sirve cocina mediterránea-caribeña en un antiguo garaje de los años 50 directamente sobre la playa. Ambos exigen reserva anticipada.",
+              "place_id": "",
+              "activity_duration_min": 150,
+              "practical_info": {
+                "reserva": "Reserva obligatoria 2-3 días de antelación en temporada alta",
+                "consejo": "The Tides: plato principal alrededor de 60-80 BDS$. Dress code smart casual."
+              }
             }
-          ]
+          ],
+          "stay_at": "BB::bridgetown",
+          "stay_nights": 0
         },
         {
           "day": 3,
           "slice": 1,
           "region_code": "BB",
           "suggested_days": 0.5,
-          "rating": 5.5,
+          "rating": 7.7,
           "night": {
             "place_id": "BB::holetown",
             "coords": [
@@ -173,41 +186,43 @@
           },
           "visits": [
             {
-              "text": "Excursión matutina a Speightstown (15 km al norte de Holetown), el 'Little Bristol' de Barbados, apodada así porque la mayoría de su comercio transitaba directamente hacia Bristol, Inglaterra, sin pasar por Bridgetown. La ciudad conserva su arquitectura colonial de los siglos XVII y XVIII en Queen Street, con sus casas de comerciantes con galerías cubiertas. El Arlington House Museum, instalado en una mansión comercial del siglo XVIII, narra la historia del comercio azucarero y la trata de esclavos a través de exposiciones interactivas en tres niveles.",
+              "text": "Haga una excursión matutina a Speightstown (15 km al norte de Holetown), apodada el 'Little Bristol' de Barbados porque la mayoría de su comercio transitaba directamente hacia Bristol, Inglaterra, sin pasar por Bridgetown. La ciudad conserva su arquitectura colonial de los siglos XVII y XVIII en Queen Street, con sus casas de comerciantes con galerías cubiertas. El Arlington House Museum, instalado en una mansión comercial del siglo XVIII, narra la historia del comercio azucarero y la trata de esclavos a través de exposiciones interactivas en tres niveles.",
               "place_id": "",
               "visit_duration_min": 90
             }
           ],
           "activities": [
             {
-              "text": "Crucero en catamarán desde Holetown o Bridgetown para nadar con tortugas marinas en mar abierto. Varios operadores (Cool Runnings, Tiami) proponen salidas de 4 horas con snorkel sobre arrecife, nado con tortugas carey en libertad y almuerzo-rum punch a bordo. Las tortugas caguama y carey son abundantes en las aguas de la costa oeste, habituadas a la presencia humana. Las tortugas carey son una especie protegida; respetar la distancia reglamentaria.",
+              "text": "Un crucero en catamarán desde Holetown o Bridgetown permite nadar con tortugas marinas en mar abierto. Varios operadores (Cool Runnings, Tiami) proponen salidas de 4 horas con buceo con máscara y tubo sobre un arrecife, nado con tortugas carey en libertad y almuerzo con rum punch a bordo. Las tortugas caguama y carey son abundantes en las aguas de la costa oeste, habituadas a la presencia humana. Las tortugas carey son una especie protegida; respete la distancia reglamentaria.",
               "place_id": "",
               "activity_duration_min": 240,
               "practical_info": {
-                "booking": "Reserva obligatoria; salidas desde Holetown Pier o Bridgetown Shallow Draft",
-                "tip": "Preferir los barcos pequeños (máx. 20 personas) para una experiencia más auténtica"
+                "reserva": "Reserva obligatoria; salidas desde Holetown Pier o Bridgetown Shallow Draft",
+                "consejo": "Preferir los barcos pequeños (máx. 20 personas) para una experiencia más auténtica"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 20,
-            "drive_min": 35,
+            "distance_km": 11,
+            "drive_min": 13,
             "transport_mode": "car",
-            "road_type": "Carretera central (Highway 2)",
-            "method": "heuristic"
-          }
+            "road_type": "",
+            "method": "osrm"
+          },
+          "stay_at": "BB::bridgetown",
+          "stay_nights": 0
         },
         {
           "day": 4,
           "slice": 1,
           "region_code": "BB",
-          "suggested_days": 0.3,
-          "rating": 5,
+          "suggested_days": 0.5,
+          "rating": 8.7,
           "night": {
-            "place_id": "BB::saint-thomas",
+            "place_id": "BB::saint-peter",
             "coords": [
-              13.19,
-              -59.55
+              13.262,
+              -59.6207
             ],
             "map_keywords": [
               "Mount Gay Rum Distillery Saint Lucy Barbados",
@@ -220,34 +235,43 @@
           },
           "visits": [
             {
-              "text": "Saint Nicholas Abbey, en la parroquia de St. Peter, es una de las tres únicas grandes casas coloniales jacobinas que quedan en pie en las Américas; las otras dos se encuentran en Virginia. Construida hacia 1658 por Benjamin Berringer, su fachada con frontones festoneados característicos del estilo jacobino británico ha permanecido inalterada durante 370 años. La plantación azucarera de 400 acres sigue en actividad, produciendo un ron premiado destilado in situ en un alambique de cobre pot still. La visita incluye la gran casa, la destilería, una película de archivo de 1935 que muestra la vida en la plantación, y una degustación de ron añejo.",
+              "text": "Saint Nicholas Abbey, en la parroquia de St. Peter, es una de las tres únicas grandes casas coloniales jacobeanas que quedan en pie en las Américas; las otras dos se encuentran en Virginia. Construida hacia 1658 por Benjamin Berringer, su fachada con frontones festoneados característicos del estilo jacobeano británico ha permanecido inalterada durante 370 años. La plantación azucarera de 400 acres sigue en actividad, produciendo un ron premiado destilado in situ en un alambique de cobre pot still. La visita incluye la gran casa, la destilería, una película de archivo de 1935 que muestra la vida en la plantación, y una degustación de ron añejo.",
               "place_id": "",
               "visit_duration_min": 120
             },
             {
-              "text": "Cherry Tree Hill, justo al norte de Saint Nicholas Abbey, es el mirador más célebre de la costa este de Barbados. La avenida de caobas centenarias que sube hacia la cima es una de las imágenes emblemáticas de la isla. Desde la cima, la vista abarca los acantilados de la costa atlántica, los campos de caña de azúcar ondulantes y, al norte, la Animal Flower Cave en el promontorio norte de la isla. Una parada de 20 minutos que vale la pena.",
+              "text": "Cherry Tree Hill, justo al norte de Saint Nicholas Abbey, es el mirador más célebre de la costa este de Barbados. La avenida de caobas centenarias que sube hacia la cima es una de las imágenes emblemáticas de la isla. Desde la cima, la vista abarca los acantilados de la costa atlántica, los campos de caña de azúcar ondulantes y, al norte, la Animal Flower Cave en el promontorio norte de la isla. Esta parada de 20 minutos merece el desvío.",
               "place_id": "",
               "visit_duration_min": 30
             }
           ],
           "activities": [
             {
-              "text": "Visita a la destilería Mount Gay en St. Lucy, la destilería de ron más antigua del mundo en producción continua, cuyo primer documento de propiedad data de 1703. El agua utilizada se extrae de un pozo artesiano excavado en 1703 y aún en servicio, filtrada naturalmente a través del calcáreo coralino de la isla. En clima tropical, el 'angel's share' —la parte del ron que se evapora durante el envejecimiento en barrica— alcanza del 6 al 9% anual frente al 2,5% en Europa, acelerando considerablemente la maduración. La visita signature dura 2 horas e incluye la casa de fermentación, los alambiques de cobre y una degustación de 4 rones.",
+              "text": "Visite la destilería Mount Gay en St. Lucy, la destilería de ron más antigua del mundo en producción continua, cuyo primer documento de propiedad data de 1703. El agua utilizada se extrae de un pozo artesiano excavado en 1703 y aún en servicio, filtrada naturalmente a través del calcáreo coralino de la isla. En clima tropical, el 'angel's share' —la parte del ron que se evapora durante el envejecimiento en barrica— alcanza del 6 al 9% anual frente al 2,5% en Europa, acelerando considerablemente la maduración. La visita signature dura 2 horas e incluye la casa de fermentación, los alambiques de cobre y una degustación de 4 rones.",
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "booking": "Reserva obligatoria en mountgayrum.com; 2 salidas al día (10h y 14h), de lunes a viernes",
-                "tip": "Calzado cerrado obligatorio. Transporte desde Bridgetown disponible al reservar."
+                "reserva": "Reserva obligatoria en mountgayrum.com; 2 salidas al día (10h y 14h), de lunes a viernes",
+                "consejo": "Calzado cerrado obligatorio. Transporte desde Bridgetown disponible al reservar."
               }
             }
-          ]
+          ],
+          "to_next_leg": {
+            "distance_km": 18,
+            "drive_min": 23,
+            "transport_mode": "car",
+            "road_type": "",
+            "method": "osrm"
+          },
+          "stay_at": "BB::bridgetown",
+          "stay_nights": 0
         },
         {
           "day": 5,
           "slice": 1,
           "region_code": "BB",
           "suggested_days": 0.3,
-          "rating": 5,
+          "rating": 6.4,
           "night": {
             "place_id": "BB::saint-thomas",
             "coords": [
@@ -270,33 +294,42 @@
               "visit_duration_min": 90
             },
             {
-              "text": "Welchman Hall Gully, adyacente a Harrison's Cave, es una garganta natural de 800 metros creada por el hundimiento del techo de cuevas calcáreas, un paisaje kárstico único en el Caribe. Las paredes de la garganta están cubiertas de vegetación tropical densa que incluye plataneros, helechos gigantes, lianas y bambúes. Monos verdes africanos (Cercopithecus aethiops), introducidos en la isla en el siglo XVII por los colonos y hoy población salvaje establecida de varios miles de individuos, son observados regularmente en los árboles.",
+              "text": "Welchman Hall Gully, adyacente a Harrison's Cave, es una garganta natural de 800 metros creada por el hundimiento del techo de cuevas calcáreas, un paisaje kárstico único en el Caribe. Las paredes de la garganta están cubiertas de vegetación tropical densa que incluye plataneros, helechos gigantes, lianas y bambúes. Monos verdes africanos (Cercopithecus aethiops), introducidos en la isla en el siglo XVII por los colonos y hoy población salvaje establecida de varios miles de individuos, se observan con regularidad en los árboles.",
               "place_id": "",
               "visit_duration_min": 75
             }
           ],
           "activities": [
             {
-              "text": "Visita a los Hunte's Gardens, un jardín tropical extraordinario de 2 hectáreas creado a partir de un barranco natural por Anthony Hunte, ex director del Barbados Tourism Board. Las plantas tropicales y subtropicales —heliconias, palmeras reales, orquídeas, bromelias— están dispuestas en capas sucesivas en el hueco del barranco. Hunte suele estar presente para recibir a los visitantes. La música clásica difundida en el jardín añade al carácter singular del lugar.",
+              "text": "Visite los Hunte's Gardens, un jardín tropical extraordinario de 2 hectáreas creado a partir de un barranco natural por Anthony Hunte, ex director del Barbados Tourism Board. Las plantas tropicales y subtropicales —heliconias, palmeras reales, orquídeas, bromelias— están dispuestas en capas sucesivas en el hueco del barranco. Hunte suele estar presente para recibir a los visitantes. La música clásica difundida en el jardín añade al carácter singular del lugar.",
               "place_id": "",
               "activity_duration_min": 75,
               "practical_info": {
-                "tip": "Abierto todos los días 9h-17h; incluir en el mismo circuito que Harrison's Cave, los dos sitios están a 10 minutos en coche"
+                "consejo": "Abierto todos los días 9h-17h; incluir en el mismo circuito que Harrison's Cave, los dos sitios están a 10 minutos en coche"
               }
             }
-          ]
+          ],
+          "to_next_leg": {
+            "distance_km": 9,
+            "drive_min": 13,
+            "transport_mode": "car",
+            "road_type": "",
+            "method": "osrm"
+          },
+          "stay_at": "BB::bridgetown",
+          "stay_nights": 0
         },
         {
           "day": 6,
           "slice": 1,
           "region_code": "BB",
           "suggested_days": 0.3,
-          "rating": 5,
+          "rating": 8.2,
           "night": {
-            "place_id": "BB::saint-thomas",
+            "place_id": "BB::saint-john",
             "coords": [
-              13.19,
-              -59.55
+              13.1733,
+              -59.4989
             ],
             "map_keywords": [
               "Sunbury Plantation House museum Saint Philip",
@@ -321,30 +354,32 @@
           ],
           "activities": [
             {
-              "text": "Visita al Codrington College, fundado en 1745 en la parroquia de St. John, una de las universidades más antiguas del hemisferio occidental aún en actividad. Sus edificios georgianos de bloques de coral blanco, su avenida de palmeras reales reflejada en el lago artificial y sus jardines cuidados hacen de él uno de los campus más hermosos del Caribe. La biblioteca alberga manuscritos que datan del siglo XVIII.",
+              "text": "Visite el Codrington College, fundado en 1745 en la parroquia de St. John, una de las universidades más antiguas del hemisferio occidental aún en actividad. Sus edificios georgianos de bloques de coral blanco, su avenida de palmeras reales reflejada en el lago artificial y sus jardines cuidados hacen de él uno de los campus más hermosos del Caribe. La biblioteca alberga manuscritos que datan del siglo XVIII.",
               "place_id": "",
               "activity_duration_min": 60
             },
             {
-              "text": "Almuerzo en la plantación Sunbury en el patio colonial (cocina Bajan tradicional), luego ruta panorámica a lo largo de Hackleton's Cliff, la cresta que domina la costa este a lo largo de 15 km desde alturas de 300 metros, para disfrutar de las vistas sobre las olas atlánticas rompiendo en la costa salvaje.",
+              "text": "Almuerce en el patio colonial de la plantación Sunbury, donde se ofrece cocina Bajan tradicional. Después, tome la ruta panorámica a lo largo de Hackleton's Cliff, la cresta que domina la costa este a lo largo de 15 km desde alturas de 300 metros, para admirar las olas atlánticas rompiendo en la costa salvaje.",
               "place_id": "",
               "activity_duration_min": 90
             }
           ],
           "to_next_leg": {
-            "distance_km": 22,
-            "drive_min": 35,
+            "distance_km": 8,
+            "drive_min": 11,
             "transport_mode": "car",
-            "road_type": "Carretera de la costa este",
-            "method": "heuristic"
-          }
+            "road_type": "",
+            "method": "osrm"
+          },
+          "stay_at": "BB::bridgetown",
+          "stay_nights": 0
         },
         {
           "day": 7,
           "slice": 1,
           "region_code": "BB",
           "suggested_days": 0.5,
-          "rating": 6.2,
+          "rating": 7.2,
           "night": {
             "place_id": "BB::bathsheba",
             "coords": [
@@ -362,7 +397,7 @@
           },
           "visits": [
             {
-              "text": "Bathsheba, en la costa este en la parroquia de St. Joseph, es la antítesis de la dorada y turística costa oeste. Aquí, el Atlántico rompe en olas poderosas sobre formaciones rocosas espectaculares: bloques de calcáreo y coral esculpido emergen del agua como esculturas naturales. El Soup Bowl, justo al norte del pueblo, es el spot de surf más célebre de Barbados, acogiendo cada otoño el Barbados Surf Pro de la ISA. La costa este es inhabitable para el baño (corrientes violentas) pero extraordinaria para la observación de las olas y la fotografía.",
+              "text": "Bathsheba, en la costa este en la parroquia de St. Joseph, es la antítesis de la dorada y turística costa oeste. Aquí, el Atlántico rompe en olas poderosas sobre formaciones rocosas espectaculares: bloques de calcáreo y coral esculpido emergen del agua como esculturas naturales. El Soup Bowl, justo al norte del pueblo, es el spot de surf más célebre de Barbados, acogiendo cada otoño el Barbados Surf Pro de la ISA. La costa este es peligrosa para el baño debido a las corrientes violentas, pero es extraordinaria para la observación de las olas y la fotografía.",
               "place_id": "",
               "visit_duration_min": 75
             },
@@ -374,33 +409,35 @@
           ],
           "activities": [
             {
-              "text": "Almuerzo en el Naniki Restaurant en Surinam, en las alturas de St. Joseph: un restaurante de cocina Bajan en un jardín tropical con vista a la costa este. Cocina local sin pretensiones: pollo asado, pez volador frito, macaroni pie, christophine. La dirección favorita de los lugareños que conocen la isla desde hace décadas. Reserva recomendada los fines de semana.",
+              "text": "Almuerce en el Naniki Restaurant en Surinam, en las alturas de St. Joseph: este restaurante de cocina Bajan se encuentra en un jardín tropical con vista a la costa este. Su cocina local sin pretensiones ofrece pollo asado, pez volador frito, macaroni pie y christophine; es el lugar favorito de los lugareños que conocen la isla desde hace décadas y se recomienda reservar los fines de semana.",
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "tip": "Abierto de lunes a sábado, solo almuerzo; contar 30 BDS$ por persona"
+                "consejo": "Abierto de lunes a sábado, solo almuerzo; contar 30 BDS$ por persona"
               }
             },
             {
-              "text": "Desvío por Chalky Mount, pueblo de alfareros tradicionales en los Scotland District, la región geológica única de Barbados formada de arenisca y arcilla en lugar de calcáreo, lo que le confiere un paisaje de colinas onduladas radicalmente diferente al resto de la isla. Artesanos perpetúan la alfarería en arcilla local en pequeños talleres abiertos a la visita.",
+              "text": "Haga un desvío por Chalky Mount, pueblo de alfareros tradicionales en los Scotland District. Esta región geológica única de Barbados está formada por arenisca y arcilla en lugar de calcáreo, lo que le confiere un paisaje de colinas onduladas radicalmente diferente al resto de la isla. Artesanos perpetúan la alfarería en arcilla local en pequeños talleres abiertos a la visita.",
               "place_id": "",
               "activity_duration_min": 60
             }
           ],
           "to_next_leg": {
-            "distance_km": 30,
-            "drive_min": 45,
+            "distance_km": 26,
+            "drive_min": 31,
             "transport_mode": "car",
-            "road_type": "Carretera de la costa este luego Highway 7",
-            "method": "heuristic"
-          }
+            "road_type": "Carretera de la costa este y luego Highway 7",
+            "method": "osrm"
+          },
+          "stay_at": "BB::bridgetown",
+          "stay_nights": 0
         },
         {
           "day": 8,
           "slice": 1,
           "region_code": "BB",
           "suggested_days": 0.2,
-          "rating": 6.1,
+          "rating": 6.7,
           "night": {
             "place_id": "BB::oistins",
             "coords": [
@@ -429,23 +466,25 @@
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
-                "best_time": "Viernes por la noche a partir de las 18h; llegar antes de las 19h para tener mesa",
-                "tip": "Llevar efectivo (BDS$); algunos puestos no aceptan tarjeta. Contar 30-40 BDS$ por plato + cerveza."
+                "mejor momento": "Viernes por la noche a partir de las 18h; llegar antes de las 19h para tener mesa",
+                "consejo": "Llevar efectivo (BDS$); algunos puestos no aceptan tarjeta. Contar 30-40 BDS$ por plato + cerveza."
               }
             },
             {
-              "text": "Baño en Miami Beach (Enterprise Beach), a 10 minutos a pie de Oistins, una de las pocas playas de la costa sur con aguas tranquilas y poco profundas, protegidas por un arrecife bordeante. Buen lugar para recuperarse con calma tras un día de ruta. Algunos beach bars con tumbonas.",
+              "text": "Báñese en Miami Beach (Enterprise Beach), a 10 minutos a pie de Oistins: es una de las pocas playas de la costa sur con aguas tranquilas y poco profundas, protegidas por un arrecife bordeante. Es un buen lugar para recuperarse con calma tras un día de ruta, y algunos bares de playa ofrecen tumbonas.",
               "place_id": "",
               "activity_duration_min": 120
             }
-          ]
+          ],
+          "stay_at": "BB::bridgetown",
+          "stay_nights": 0
         },
         {
           "day": 9,
           "slice": 1,
           "region_code": "BB",
           "suggested_days": 0.2,
-          "rating": 6.1,
+          "rating": 6.7,
           "night": {
             "place_id": "BB::oistins",
             "coords": [
@@ -463,41 +502,50 @@
           },
           "visits": [
             {
-              "text": "Jornada dedicada a la costa sur, las playas más animadas y accesibles de Barbados. Rockley Beach (Accra Beach), Worthing Beach y Dover Beach se encadenan a lo largo de 5 km de arena dorada entre Bridgetown y St. Lawrence Gap, con un oleaje más marcado que en la costa oeste, ideal para bodysurf. Dover Beach es el spot de surf para principiantes de la isla, con varias escuelas (Boosy's, Zed's) que proponen cursos desde 60 USD. La costa sur es la arteria de la vida nocturna de Barbados, especialmente St. Lawrence Gap.",
+              "text": "Esta jornada está dedicada a la costa sur, donde se encuentran las playas más animadas y accesibles de Barbados. Rockley Beach (Accra Beach), Worthing Beach y Dover Beach se encadenan a lo largo de 5 km de arena dorada entre Bridgetown y St. Lawrence Gap, con un oleaje más marcado que en la costa oeste, ideal para bodysurf. Dover Beach es el spot de surf para principiantes de la isla, con varias escuelas (Boosy's, Zed's) que proponen cursos desde 60 USD. La costa sur es la arteria de la vida nocturna de Barbados, especialmente St. Lawrence Gap.",
               "place_id": "",
               "visit_duration_min": 60
             }
           ],
           "activities": [
             {
-              "text": "Jornada de playa en Accra Beach (Rockley), la playa más frecuentada de la costa sur, con tumbonas, vendedores de cocos, motos de agua y el ambiente más animado de la isla. Ideal para observar la vida local los fines de semana, cuando las familias de Barbados invaden la playa a media mañana. El beach bar anexo ofrece cócteles, parrilladas y música soca desde el mediodía.",
+              "text": "Pase el día en Accra Beach (Rockley), la playa más frecuentada de la costa sur, con tumbonas, vendedores de cocoteros, motos de agua y el ambiente más animado de la isla. Es ideal para observar la vida local los fines de semana, cuando las familias de Barbados ocupan la playa a finales de la mañana. El beach bar anexo ofrece cócteles, parrilladas y música soca desde el mediodía.",
               "place_id": "",
               "activity_duration_min": 240,
               "practical_info": {
-                "tip": "Fin de semana = playa muy animada con lugareños. Entre semana = más tranquila. Parking de pago en la carretera."
+                "consejo": "Fin de semana = playa muy animada con lugareños. Entre semana = más tranquila. Parking de pago en la carretera."
               }
             },
             {
-              "text": "Cena en Champers, el restaurante con vistas al mar más célebre de la costa sur, encaramado sobre un acantilado de coral dominando el Atlántico en Rockley, con terraza abierta y menú de mariscos y pescados locales a la carta. Dirección de alta gama frecuentada por residentes expatriados y lugareños acomodados. Reserva recomendada para el atardecer.",
+              "text": "Cene en Champers, el restaurante con vistas al mar más célebre de la costa sur, situado sobre un acantilado de coral que domina el Atlántico en Rockley, con terraza abierta y mariscos y pescados locales a la carta. Este establecimiento de alta gama es frecuentado por residentes expatriados y lugareños acomodados; se recomienda reservar para el atardecer.",
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "booking": "Reserva muy recomendada, sobre todo en temporada alta (diciembre-abril)"
+                "reserva": "Reserva muy recomendada, sobre todo en temporada alta (diciembre-abril)"
               }
             }
-          ]
+          ],
+          "to_next_leg": {
+            "distance_km": 13,
+            "drive_min": 21,
+            "transport_mode": "car",
+            "road_type": "",
+            "method": "osrm"
+          },
+          "stay_at": "BB::bridgetown",
+          "stay_nights": 0
         },
         {
           "day": 10,
           "slice": 1,
           "region_code": "BB",
-          "suggested_days": 0.2,
-          "rating": 6.1,
+          "suggested_days": 0.5,
+          "rating": 8.8,
           "night": {
-            "place_id": "BB::oistins",
+            "place_id": "BB::saint-philip",
             "coords": [
-              13.0667,
-              -59.5333
+              13.1295,
+              -59.4674
             ],
             "map_keywords": [
               "Barbados Concorde Experience BGI airport museum",
@@ -510,53 +558,48 @@
           },
           "visits": [
             {
-              "text": "La costa sureste de Barbados, en la parroquia de St. Philip, esconde las playas más salvajes y menos frecuentadas de la isla: Bottom Bay, Foul Bay y The Crane Beach. The Crane Beach está regularmente clasificada entre las diez playas más hermosas del mundo por su arena rosa pálido (teñida por fragmentos de conchas y corales rosas) y sus acantilados de coral que la enmarcan. Accesible por una escalera tallada en la roca desde el Crane Hotel (1887, el hotel más antiguo aún en servicio del Caribe).",
+              "text": "La costa sureste de Barbados, en la parroquia de St. Philip, esconde las playas más salvajes y menos frecuentadas de la isla: Bottom Bay, Foul Bay y The Crane Beach. The Crane Beach está regularmente clasificada entre las diez playas más hermosas del mundo por su arena rosa pálido (teñida por fragmentos de conchas y corales rosas) y sus acantilados de coral que la enmarcan. Se accede a ella por una escalera tallada en la roca desde el Crane Hotel (1887), el hotel más antiguo aún en servicio del Caribe.",
               "place_id": "",
               "visit_duration_min": 60
             },
             {
-              "text": "Bottom Bay, a 3 km al sur de The Crane, es la playa más aislada del sector, accesible únicamente por una escalera desde un acantilado, lo que disuade a las multitudes. Un denso palmar sombrea la parte trasera de la playa. Las olas atlánticas son fuertes en el lado este, pero una piscina rocosa natural al norte de la playa ofrece una zona de baño protegida. Una de las playas más fotografiadas de Barbados.",
+              "text": "Bottom Bay, a 3 km al sur de The Crane, es la playa más aislada de la zona: solo se accede a ella por unas escaleras que bajan desde un acantilado, lo que disuade a las multitudes. Un denso palmeral da sombra a la parte posterior de la playa. Las olas del Atlántico son fuertes en el lado este. Es una de las playas más fotografiadas de Barbados.",
               "place_id": "",
               "visit_duration_min": 120
-            },
-            {
-              "text": "El Chattel Village de Holetown y el mercado de Cheapside en Bridgetown ilustran dos facetas del comercio local. Las chattel houses —esas casas de madera pintadas de colores vivos que los libertos tras 1834 construían desmontables para poder trasladarlas sobre tierras que no poseían— se han convertido en el símbolo arquitectónico de la Barbados popular. El Chattel Village es una réplica en miniatura de estas casas reconvertidas en tiendas de artesanía, ropa local y cosméticos de manteca de karité. El mercado de Cheapside en Bridgetown, en cambio, es el mercado cubierto de frutas y verduras locales donde los habitantes de Barbados hacen sus compras desde el siglo XIX: christophine, ñame, fruta del pan, manzanas de Citera y especias locales.",
-              "place_id": "",
-              "visit_duration_min": 75
             }
           ],
           "activities": [
             {
-              "text": "Jornada de playa y relax en la costa salvaje de St. Philip, un contraste total con la costa oeste urbanizada. Pocos servicios, pocos turistas, mucho carácter. Llevar el picnic. Baño posible en las zonas protegidas de The Crane y Bottom Bay.",
+              "text": "Pasa un día de playa y descanso en la costa salvaje de St. Philip, que contrasta totalmente con la urbanizada costa oeste. Hay pocos servicios y pocos turistas, pero mucho carácter; lleva un pícnic.",
               "place_id": "",
               "activity_duration_min": 300
             },
             {
-              "text": "Taller de cócteles de ron en Mount Gay o en uno de los bares asociados de Bridgetown: aprender a preparar el rum punch bajan tradicional, el Dark & Stormy y el rum sour con los rones de la isla. Varios operadores proponen sesiones de 2 horas que incluyen degustación de 4 rones e iniciación a la mixología con un barman local.",
+              "text": "Participe en un taller de cócteles de ron en Mount Gay o en uno de los bares asociados de Bridgetown: aprenderá a preparar el rum punch bajan tradicional, el Dark & Stormy y el rum sour con los rones de la isla. Varios operadores proponen sesiones de 2 horas que incluyen degustación de 4 rones e iniciación a la mixología con un barman local.",
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "booking": "Sesión Cocktail Workshop disponible en mountgayrum.com",
-                "tip": "También ofrecido en varios beach bars de la costa oeste; verificar las ofertas directamente in situ"
-              }
-            },
-            {
-              "text": "Cena gastronómica en la costa oeste: The Tides en Holetown (mariscos y pescados locales en un jardín tropical al borde del agua, ambiente romántico, dirección de referencia desde hace 20 años), o Lone Star en Mount Standfast (cocina mediterránea-caribeña en un antiguo garaje de los años 50 directamente sobre la playa). Ambos exigen reserva anticipada.",
-              "place_id": "",
-              "activity_duration_min": 150,
-              "practical_info": {
-                "booking": "Reserva obligatoria 2-3 días de antelación en temporada alta",
-                "tip": "The Tides: plato principal alrededor de 60-80 BDS$. Dress code smart casual."
+                "reserva": "Sesión Cocktail Workshop disponible en mountgayrum.com",
+                "consejo": "También ofrecido en varios beach bars de la costa oeste; verificar las ofertas directamente in situ"
               }
             }
-          ]
+          ],
+          "to_next_leg": {
+            "distance_km": 20,
+            "drive_min": 26,
+            "transport_mode": "car",
+            "road_type": "",
+            "method": "osrm"
+          },
+          "stay_at": "BB::bridgetown",
+          "stay_nights": 0
         },
         {
           "day": 11,
           "slice": 1,
           "region_code": "BB",
           "suggested_days": 1,
-          "rating": 7.3,
+          "rating": 7.8,
           "night": {
             "place_id": "BB::bridgetown",
             "coords": [
@@ -574,21 +617,23 @@
           },
           "visits": [
             {
-              "text": "Última mañana en Bridgetown para compras y despedidas. El Pelican Craft Centre, entre el puerto de cruceros y el centro de la ciudad, reúne a una cincuentena de artesanos de Barbados que venden directamente sus creaciones: alfarería en arcilla de Chalky Mount, cuadros de paisajes locales, esculturas de madera de caoba, joyería de coral y plata. El Chattel Village de Holetown es la otra dirección para regalos de calidad, en réplicas en miniatura de chattel houses, esas casas de madera móviles inventadas por los libertos tras la abolición de la esclavitud en 1834 para poder mudarse sobre tierras que no poseían.",
+              "text": "Dedique su última mañana en Bridgetown a las compras y las despedidas. El Pelican Craft Centre, entre el puerto de cruceros y el centro de la ciudad, reúne a una cincuentena de artesanos de Barbados que venden directamente sus creaciones: alfarería en arcilla de Chalky Mount, cuadros de paisajes locales, esculturas de madera de caoba, joyería de coral y plata. El Chattel Village de Holetown es la otra dirección para regalos de calidad, en réplicas en miniatura de chattel houses, esas casas de madera móviles inventadas por los libertos tras la abolición de la esclavitud en 1834 para poder mudarse sobre tierras que no poseían.",
               "place_id": "",
               "visit_duration_min": 90
             }
           ],
           "activities": [
             {
-              "text": "Último baño en Carlisle Bay antes del traslado hacia el aeropuerto Grantley Adams International (BGI), a 15 km al este de Bridgetown. Vuelos directos a París CDG, Londres Gatwick, Ámsterdam, Toronto y Miami. El aeropuerto está a 20-30 minutos en taxi desde la mayoría de hoteles de la costa oeste o sur según el tráfico.",
+              "text": "Tome un último baño en Carlisle Bay antes del traslado hacia el aeropuerto Grantley Adams International (BGI), a 15 km al este de Bridgetown. Hay vuelos directos a París CDG, Londres Gatwick, Ámsterdam, Toronto y Miami. El aeropuerto está a 20-30 minutos en taxi desde la mayoría de hoteles de la costa oeste o sur según el tráfico.",
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "tip": "Prever 2h30 antes de la salida para vuelos de largo recorrido; controles de seguridad a veces lentos en temporada alta"
+                "consejo": "Prever 2h30 antes de la salida para vuelos de largo recorrido; controles de seguridad a veces lentos en temporada alta"
               }
             }
-          ]
+          ],
+          "stay_at": "BB::bridgetown",
+          "stay_nights": 5
         }
       ],
       "segments": [
@@ -659,23 +704,23 @@
         ]
       },
       "seo": {
-        "h1_title": "Viaje a Barbados: Playas, Ron y Arrecifes de Coral",
+        "h1_title": "Qué ver en Barbados en 11 días: ron, playas, Bridgetown",
         "intro_paragraph": "Barbados es la única isla caribeña que acogió a George Washington fuera del continente americano, la única en firmar una carta de libre gobierno en 1652, y la única en albergar la destilería de ron más antigua del mundo. Entre Bridgetown patrimonio UNESCO, el fish fry de los viernes por la noche en Oistins, las cuevas calcáreas de Harrison's Cave y las playas de arena rosa de St. Philip, 11 días bastan para recorrerla por completo, tomándose el tiempo necesario para detenerse.",
-        "seo_hook": "Bridgetown UNESCO, ron Mount Gay desde 1703, grutas de Harrison's Cave y fish fry de Oistins: Barbados concentra lo mejor del Caribe en 11 días.",
+        "seo_hook": "La ruta de 11 días recorre Bridgetown UNESCO, el ron Mount Gay, Harrison's Cave y el fish fry de Oistins, con la arena rosa de The Crane Beach.",
         "featured_list": [
-          "Bridgetown y su Garrison: Patrimonio Mundial UNESCO desde 2011, 115 edificios coloniales de los siglos XVII-XIX",
-          "Mount Gay Rum: destilería de ron más antigua del mundo en producción continua desde 1703",
-          "Harrison's Cave: 2,3 km de cuevas calcáreas con estalactitas, cascadas y estanques esmeralda",
-          "Oistins Fish Fry: institución culinaria de los viernes por la noche, 2.ª atracción de la isla según TripAdvisor",
-          "Costa oeste Platinum Coast: playas tranquilas, snorkel con tortugas, atardeceres sobre el Caribe",
-          "Costa salvaje St. Philip: Bottom Bay y The Crane Beach entre las playas más hermosas de las Antillas"
+          "Bridgetown: refugiados sefardíes fundaron la sinagoga Nidhe Israel en 1654",
+          "Mount Gay: la destilería produce ron sin interrupción desde 1703",
+          "Harrison's Cave: 2,3 km de galerías excavadas en la caliza coralina",
+          "Oistins: el fish fry del viernes asa marlín y pez volador",
+          "The Crane Beach: una playa de arena rosa pálido que figura regularmente entre las diez mejores del mundo",
+          "Carlisle Bay: seis pecios de madera reposan entre 6 y 15 metros"
         ],
         "places_taglines": {
-          "BB::bridgetown": "Donde las murallas coloniales británicas se reflejan en aguas caribeñas desde 1628",
-          "BB::holetown": "Un litoral de arena blanca donde los pioneros ingleses soñaron con el paraíso en 1627",
-          "BB::bathsheba": "Donde el Atlántico esculpe catedrales de roca frente a playas desiertas",
-          "BB::oistins": "Un puerto que huele a marlín asado y suena a calipso cada viernes por la noche",
-          "BB::saint-thomas": "Entre destilerías centenarias y catedrales de estalactitas bajo tierra"
+          "BB::bridgetown": "La Garrison reúne más de 80 edificios históricos en 60 hectáreas.",
+          "BB::holetown": "La iglesia de St. James, de 1628, sigue en funcionamiento.",
+          "BB::bathsheba": "La botánica Iris Bannochie creó los Andromeda Botanic Gardens en 1954.",
+          "BB::oistins": "El mercado Berinda Cox vende atún y mahi-mahi todos los días.",
+          "BB::saint-thomas": "Anthony Hunte creó los Hunte's Gardens en un barranco natural."
         }
       },
       "seo_keywords": [
@@ -705,7 +750,7 @@
           "Mount Gay Rum: destilería en producción desde 1703, pozo artesiano original y degustación in situ",
           "Harrison's Cave: 2,3 km de cuevas calcáreas con estalactitas de millones de años de antigüedad",
           "Oistins Fish Fry: los viernes por la noche, marlín y pez volador asados in situ, ambiente local auténtico",
-          "Tortugas marinas en libertad: snorkel desde la costa oeste con tortugas carey todo el año"
+          "Puede hacer snorkel con tortugas carey en libertad desde la costa oeste durante todo el año."
         ],
         "warnings": [
           "Costa este (Bathsheba): baño prohibido por corrientes atlánticas peligrosas",

@@ -12,9 +12,9 @@
       "dept_code": "MU",
       "dept_name": "Maurícia",
       "title": "Circuito Ilha Maurícia: O Essencial em 10 dias",
-      "subtitle": "Do norte tropical ao sul selvagem - praias, florestas, falésias e memória crioula em volta completa.",
+      "subtitle": "Do norte balnear ao sul selvagem - praias, florestas, falésias e memória crioula em sentido horário.",
       "notes": "Circuito em volta no sentido horário, do norte ao sudoeste. 4 mudanças de alojamento em 10 dias. Quer mais visitas e atividades em alguns destes locais, ou descobrir Port-Louis, a Rota do Chá e o planalto central? Veja o nosso circuito 'Maurícia em profundidade' de 15 dias",
-      "climate": "Melhor período: maio a outubro (inverno austral), temperaturas de 20 a 25°C, tempo seco e ensolarado. Evite janeiro-março: risco de ciclones, chuvas intensas e calor úmido (30-33°C). A costa leste é mais exposta aos ventos alísios o ano todo.",
+      "climate": "Melhor período: maio a outubro (inverno austral), temperaturas de 20 a 25°C, tempo seco e ensolarado. Evite janeiro-março: risco de ciclones, chuvas intensas e calor húmido (30-33°C). A costa leste é mais exposta aos ventos alísios o ano todo.",
       "specialties": [
         "praias",
         "snorkeling",
@@ -41,7 +41,7 @@
           "slice": 1,
           "region_code": "MU-NORD",
           "suggested_days": 1,
-          "rating": 6.9,
+          "rating": 6.7,
           "night": {
             "place_id": "MU::grand-baie",
             "coords": [
@@ -77,14 +77,16 @@
               "place_id": "",
               "activity_duration_min": 45
             }
-          ]
+          ],
+          "stay_at": "MU::grand-baie",
+          "stay_nights": 2
         },
         {
           "day": 2,
           "slice": 1,
           "region_code": "MU-NORD",
           "suggested_days": 1,
-          "rating": 6.9,
+          "rating": 6.7,
           "night": {
             "place_id": "MU::grand-baie",
             "coords": [
@@ -107,34 +109,43 @@
               "visit_duration_min": 45
             },
             {
-              "text": "Pereybere é uma praia de bolso com um ambiente diferente de Grand Baie - mais local, menos turística. Os vendedores de bolinhos de chili percorrem a beira-mar ao fim da manhã. Faça o passeio a pé desde Cap Malheureux, fica a 10 minutos. Bain Boeuf fica a mais 5 minutos ao longo da costa - uma enseada calma, quase sem turistas.",
+              "text": "Pereybère é uma pequena praia com um ambiente diferente de Grand Baie - mais local, menos turística. Os vendedores de gâteaux piments percorrem a beira-mar no fim da manhã. Fica a poucos minutos de carro de Cap Malheureux. Bain Boeuf fica na costa entre as duas - uma enseada calma, quase sem turistas.",
               "place_id": "",
               "visit_duration_min": 60
             }
           ],
           "activities": [
             {
-              "text": "Opção A - se ainda não fez o catamarã: banho em Pereybère ou Bain Boeuf à tarde, ambiente local, nenhum resort à vista. Opção B - se preferir dedicar este dia inteiro aos ilhéus: excursão de catamarã para Coin de Mire, Île Plate e Îlot Gabriel (cerca de 6h, almoço a bordo, snorkeling à volta de Îlot Gabriel). Neste caso, reserve na véspera e parta directamente de manhã desde o porto de Grand Baie - Cap Malheureux e Pereybère podem fazer-se em 1h na véspera à noite.",
+              "text": "Opção A - se ainda não fez o catamarã: banho em Pereybère ou Bain Boeuf à tarde, ambiente local, nenhum resort à vista. Opção B - se preferir dedicar este dia inteiro aos ilhéus: excursão de catamarã para Coin de Mire, Île Plate e Îlot Gabriel (cerca de 6h, almoço a bordo, snorkeling à volta de Îlot Gabriel). Neste caso, reserve na véspera e parta diretamente de manhã desde o porto de Grand Baie - Cap Malheureux e Pereybère podem fazer-se em 1h na véspera à noite.",
               "place_id": "",
               "activity_duration_min": 360,
               "practical_info": {
-                "duration": "dia completo se catamarã",
-                "booking": "reserva recomendada na véspera"
+                "duração": "dia completo se catamarã",
+                "reserva": "reserva recomendada na véspera"
               }
             }
-          ]
+          ],
+          "to_next_leg": {
+            "distance_km": 15,
+            "drive_min": 12,
+            "transport_mode": "car",
+            "road_type": "",
+            "method": "osrm"
+          },
+          "stay_at": "MU::grand-baie",
+          "stay_nights": 2
         },
         {
           "day": 3,
           "slice": 1,
           "region_code": "MU-NORD",
-          "suggested_days": 1,
-          "rating": 6.9,
+          "suggested_days": 0.3,
+          "rating": 7.5,
           "night": {
-            "place_id": "MU::grand-baie",
+            "place_id": "MU::pamplemousses",
             "coords": [
-              -20.013,
-              57.583
+              -20.1109,
+              57.5738
             ],
             "map_keywords": [
               "Sir Seewoosagur Ramgoolam Botanical Garden Pamplemousses",
@@ -149,12 +160,12 @@
               "visit_duration_min": 90
             },
             {
-              "text": "A Aventura do Açúcar em Beau Plan é um museu instalado numa antiga refinaria de açúcar do século XIX. Conta a história da cana-de-açúcar - e da escravatura que a tornou possível. As máquinas da época ainda estão no lugar. Conte com 1h a 1h30.",
+              "text": "L'Aventure du Sucre, em Beau Plan, é um museu instalado numa antiga fábrica de açúcar do século XIX. Conta a história da cana-de-açúcar - e da escravatura que a tornou possível. As máquinas da época ainda estão no lugar. Conte com 1h a 1h30.",
               "place_id": "",
               "visit_duration_min": 75
             },
             {
-              "text": "O Château de Labourdonnais em Mapou é uma residência colonial construída em 1859 - uma das raras ainda habitáveis do país. A propriedade inclui um pomar com 70 espécies frutíferas e uma destilaria de rum artesanal. A visita guiada dura cerca de 45 minutos.",
+              "text": "O Château de Labourdonnais, em Mapou, é uma mansão colonial construída em 1859. A propriedade inclui um pomar com 70 espécies de fruta e uma destilaria de rum artesanal. A visita guiada dura cerca de 45 minutos.",
               "place_id": "",
               "visit_duration_min": 60
             }
@@ -167,19 +178,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 35,
-            "drive_min": 50,
+            "distance_km": 31,
+            "drive_min": 41,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "MU::grand-baie",
+          "stay_nights": 0
         },
         {
           "day": 4,
           "slice": 1,
           "region_code": "MU-EST",
           "suggested_days": 0.5,
-          "rating": 5.4,
+          "rating": 7.3,
           "night": {
             "place_id": "MU::trou-d-eau-douce",
             "coords": [
@@ -215,14 +228,16 @@
               "place_id": "",
               "activity_duration_min": 45
             }
-          ]
+          ],
+          "stay_at": "MU::trou-d-eau-douce",
+          "stay_nights": 1
         },
         {
           "day": 5,
           "slice": 1,
           "region_code": "MU-EST",
           "suggested_days": 0.5,
-          "rating": 5.4,
+          "rating": 7.3,
           "night": {
             "place_id": "MU::trou-d-eau-douce",
             "coords": [
@@ -242,7 +257,7 @@
               "visit_duration_min": 90
             },
             {
-              "text": "A Reserva Natural da Vallée de Ferney protege uma das últimas florestas endémicas da ilha. Aqui cruza-se com o peneireiro-das-maurícias - um falcão que quase se extinguiu nos anos 1970 e cuja população aumentou graças a um programa de reprodução em cativeiro. O trilho principal dura 2h ida e volta.",
+              "text": "A Reserva natural da Vallée de Ferney protege uma das últimas florestas endémicas da ilha. Aqui pode ver o peneireiro-das-maurícias - um falcão que esteve à beira da extinção nos anos 1970 e cuja população recuperou graças a um programa de reprodução em cativeiro. O trilho principal leva 2h ida e volta. Conte com uns quarenta minutos de carro desde Trou d'Eau Douce.",
               "place_id": "",
               "visit_duration_min": 120
             }
@@ -254,25 +269,27 @@
               "activity_duration_min": 60
             },
             {
-              "text": "Se não for dia de mercado: passeio de carro ao longo da costa entre Pointe de Flacq e Roches Noires - praias quase desertas, pescadores que reparam as redes, sem turistas. É o este autêntico, a 15 minutos de Belle Mare.",
+              "text": "Se não for dia de mercado: passeio de carro ao longo da costa entre Pointe de Flacq e Roches Noires - praias quase desertas, pescadores que reparam as redes, sem turistas. É o leste autêntico, a 15 minutos de Belle Mare.",
               "place_id": "",
               "activity_duration_min": 60
             }
           ],
           "to_next_leg": {
-            "distance_km": 25,
-            "drive_min": 35,
+            "distance_km": 36,
+            "drive_min": 45,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "MU::trou-d-eau-douce",
+          "stay_nights": 1
         },
         {
           "day": 6,
           "slice": 1,
           "region_code": "MU-SUD-EST",
           "suggested_days": 0.5,
-          "rating": 5.7,
+          "rating": 6.8,
           "night": {
             "place_id": "MU::mahebourg",
             "coords": [
@@ -288,12 +305,12 @@
           },
           "visits": [
             {
-              "text": "Mahébourg é a aldeia mais autêntica do sudeste - uma frente de mar sem hotéis, casas crioulas, velhos pescadores nos cais. O Museu Nacional de História relata a batalha de Grand Port de agosto de 1810: única vitória naval de Napoleão contra os Ingleses, figura no Arco do Triunfo em Paris. A visita leva cerca de 45 minutos.",
+              "text": "Mahébourg é a aldeia mais autêntica do sudeste - uma marginal sem hotéis, casas crioulas, velhos pescadores nos cais. Percorra a marginal a pé: foi ao largo que se travou a batalha de Grand Port, em agosto de 1810, que figura no Arco do Triunfo, em Paris.",
               "place_id": "",
               "visit_duration_min": 60
             },
             {
-              "text": "Blue Bay é classificada como parque marinho desde 2000 - um dos recifes de coral mais bem preservados do oceano Índico ocidental. Há fornecedores que propõem passeios de barco de fundo de vidro que permitem ver os corais sem se molhar. Conte com 1h de passeio.",
+              "text": "Blue Bay é parque marinho desde 2000. Há fornecedores que propõem passeios de barco de fundo de vidro que permitem ver os corais sem se molhar. Conte com 1h de passeio.",
               "place_id": "",
               "visit_duration_min": 60
             },
@@ -316,19 +333,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 45,
-            "drive_min": 60,
+            "distance_km": 50,
+            "drive_min": 55,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "MU::mahebourg",
+          "stay_nights": 1
         },
         {
           "day": 7,
           "slice": 1,
           "region_code": "MU-SUD",
           "suggested_days": 0.5,
-          "rating": 7.5,
+          "rating": 7.3,
           "night": {
             "place_id": "MU::chamarel",
             "coords": [
@@ -345,17 +364,17 @@
           },
           "visits": [
             {
-              "text": "Gris-Gris é um dos raros lugares da Maurícia sem barreira de coral - o oceano Índico bate directamente na rocha basáltica. As ondas projectam salpicos a vários metros. Não desça nas rochas molhadas. La Roche qui Pleure fica a 5 minutos a pé: a água escorre permanentemente na parede, criando um efeito de lágrimas - uma curiosidade geológica.",
+              "text": "Gris-Gris é um dos raros locais da Maurícia sem barreira de coral - o oceano Índico bate diretamente na rocha basáltica. As ondas lançam borrifos a vários metros. Não desça para as rochas molhadas. A Roche qui Pleure fica a 5 minutos a pé: a água escorre permanentemente pela parede, criando um efeito de lágrimas - uma curiosidade geológica. Conte com quase uma hora de carro desde Chamarel.",
               "place_id": "",
               "visit_duration_min": 45
             },
             {
-              "text": "As Rochester Falls encontram-se a 4 km de Souillac, acessíveis por caminho de terra. A cascata cai sobre colunas de basalto de ângulos perfeitamente rectilíneos - uma formação vulcânica rara que dá a impressão de uma arquitectura artificial. Altura de queda: cerca de 10 metros. Use calçado fechado.",
+              "text": "As Rochester Falls ficam a 4 km de Souillac, com acesso por um caminho de terra, a quase uma hora de carro de Chamarel. A cascata cai sobre colunas de basalto de arestas perfeitamente retilíneas - uma formação vulcânica que dá a impressão de uma arquitetura artificial. Altura da queda: cerca de 10 metros. Use calçado fechado.",
               "place_id": "",
               "visit_duration_min": 60
             },
             {
-              "text": "O miradouro de Macondé oferece uma das vistas costeiras mais espectaculares da Maurícia - a falésia mergulha sobre a Baie du Cap, e em tempo limpo distingue-se a Île aux Bénitiers ao longe. Fica na estrada entre a costa sul e Chamarel: não o perca mesmo que esteja cansado. Estacionamento à beira da estrada, 2 minutos a pé.",
+              "text": "O miradouro de Macondé oferece uma das vistas costeiras mais espetaculares da Maurícia - a falésia mergulha sobre a Baie du Cap, e em tempo limpo distingue-se a Île aux Bénitiers ao longe. Fica na estrada entre a costa sul e Chamarel: não o perca mesmo que esteja cansado. Estacionamento à beira da estrada, 2 minutos a pé.",
               "place_id": "",
               "visit_duration_min": 30
             }
@@ -371,19 +390,21 @@
               "place_id": "",
               "activity_duration_min": 30
             }
-          ]
+          ],
+          "stay_at": "MU::le-morne-brabant",
+          "stay_nights": 0
         },
         {
           "day": 8,
           "slice": 1,
           "region_code": "MU-OESTE",
-          "suggested_days": 1,
-          "rating": 8.2,
+          "suggested_days": 0.5,
+          "rating": 7.3,
           "night": {
-            "place_id": "MU::le-morne-brabant",
+            "place_id": "MU::chamarel",
             "coords": [
-              -20.4569,
-              57.3117
+              -20.4403,
+              57.3796
             ],
             "map_keywords": [
               "Terre des Sept Couleurs Chamarel Mauritius",
@@ -406,7 +427,7 @@
               "visit_duration_min": 30
             },
             {
-              "text": "A Destilaria de Chamarel produz os únicos runs agrícolas da ilha - e o único café arábica cultivado na Maurícia. Visite as plantações, siga o percurso de destilação, termine por uma degustação. Conte com 1h. Se o café mauriciano lhe intriga, é aqui ou em lado nenhum.",
+              "text": "A Rhumerie de Chamarel produz runs agrícolas. Visite as plantações, siga o percurso de destilação e termine com uma prova. Conte com 1h.",
               "place_id": "",
               "visit_duration_min": 60
             },
@@ -422,14 +443,23 @@
               "place_id": "",
               "activity_duration_min": 120
             }
-          ]
+          ],
+          "to_next_leg": {
+            "distance_km": 18,
+            "drive_min": 25,
+            "transport_mode": "car",
+            "road_type": "",
+            "method": "osrm"
+          },
+          "stay_at": "MU::le-morne-brabant",
+          "stay_nights": 0
         },
         {
           "day": 9,
           "slice": 1,
           "region_code": "MU-OESTE",
           "suggested_days": 1,
-          "rating": 8.2,
+          "rating": 8.6,
           "night": {
             "place_id": "MU::le-morne-brabant",
             "coords": [
@@ -462,24 +492,26 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 15,
-            "drive_min": 20,
+            "distance_km": 21,
+            "drive_min": 25,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "MU::le-morne-brabant",
+          "stay_nights": 3
         },
         {
           "day": 10,
           "slice": 1,
           "region_code": "MU-OESTE",
           "suggested_days": 0.5,
-          "rating": 5.7,
+          "rating": 8.8,
           "night": {
-            "place_id": "MU::mahebourg",
+            "place_id": "MU::tamarin",
             "coords": [
-              -20.43,
-              57.6833
+              -20.3292,
+              57.3777
             ],
             "map_keywords": [
               "Tamarin Bay Mauritius dolphins",
@@ -489,14 +521,14 @@
           },
           "visits": [
             {
-              "text": "A baía de Tamarin é um dos raros lugares do mundo onde golfinhos-rotadores e golfinhos-corcundas vivem em residência permanente. As saídas partem por volta das 6h30 desde os cais - os golfinhos são activos cedo de manhã. Regresso por volta das 8h30-9h. Não é uma atracção preparada: está num barco de pescador, e os golfinhos estão lá ou não estão.",
+              "text": "Na baía de Tamarin vivem em permanência golfinhos-rotadores e roazes. As saídas partem por volta das 6h30 dos cais - os golfinhos estão ativos de manhã cedo. Regresso por volta das 8h30-9h. Não é uma atração preparada: está num barco de pescador, e os golfinhos estão lá ou não estão.",
               "place_id": "",
               "visit_duration_min": 120
             }
           ],
           "activities": [
             {
-              "text": "Compras de última hora em Quatre Bornes se tiver tempo - a cidade fica na estrada entre Tamarin e o aeroporto. O mercado de têxteis e as galerias comerciais estão abertas desde as 9h. Conte com 30 a 45 minutos se tiver compras a fazer.",
+              "text": "Compras de última hora em Quatre Bornes se tiver tempo - a cidade fica no caminho entre Tamarin e o aeroporto. O mercado de têxteis realiza-se à quinta-feira e ao domingo; as galerias comerciais abrem a partir das 9h. Conte com 30 a 45 minutos se tiver compras a fazer.",
               "place_id": "",
               "activity_duration_min": 45
             },
@@ -505,7 +537,9 @@
               "place_id": "",
               "activity_duration_min": 75
             }
-          ]
+          ],
+          "stay_at": "MU::mahebourg",
+          "stay_nights": 0
         }
       ],
       "segments": [
@@ -554,7 +588,8 @@
       "meta": {
         "themes": [
           "Mer & Côtes",
-          "Nature"
+          "Nature",
+          "Bestseller"
         ],
         "audience": [
           "couples",
@@ -564,14 +599,16 @@
         ]
       },
       "seo": {
-        "h1_title": "Circuito Ilha Maurícia: O Essencial em 10 dias",
-        "intro_paragraph": "Este circuito faz a volta à Maurícia no sentido horário - norte tropical, este selvagem, sul de falésias, sudoeste vulcânico. Em 10 dias, passa por 4 alojamentos diferentes e atravessa paisagens que nada têm a ver umas com as outras. Da lagoa de Grand Baie ao cume classificado UNESCO do Morne Brabant, a ilha mostra-se em toda a sua diversidade.",
-        "seo_hook": "Praias do norte, recifes do este, falésias do sul, terras coloridas de Chamarel e memória dos escravos no Morne - Maurícia em 10 dias sem ziguezagues.",
+        "h1_title": "Roteiro Ilha Maurícia em 10 dias: Grand Baie e Chamarel",
+        "intro_paragraph": "Este circuito faz a volta à Maurícia no sentido horário - norte balnear, leste selvagem, sul de falésias, sudoeste vulcânico. Em 10 dias, passa por 4 alojamentos diferentes e atravessa paisagens que nada têm a ver umas com as outras. Da lagoa de Grand Baie ao cume classificado UNESCO do Morne Brabant, a ilha mostra-se em toda a sua diversidade.",
+        "seo_hook": "A viagem dá a volta à ilha no sentido horário: 10 etapas de Grand Baie a Tamarin, com a Île aux Cerfs, Blue Bay e as terras de Chamarel.",
         "featured_list": [
-          "Grand Baie: base norte ideal para os ilhéus e as praias de Mont Choisy",
-          "Île aux Cerfs: lagoa em água profunda, acessível de barco desde Trou d'Eau Douce",
-          "Chamarel: dunas das sete cores vulcânicas e cascata de 100 metros",
-          "Le Morne Brabant: cume classificado UNESCO, símbolo da memória escrava da ilha"
+          "Pamplemousses: o jardim botânico de 1770 reúne mais de 650 espécies",
+          "Île aux Cerfs: 10 minutos de barco desde Trou d'Eau Douce, praias de acesso livre",
+          "Blue Bay: parque marinho desde 2000, de máscara ou em barco com fundo de vidro",
+          "Chamarel: a Terra das Sete Cores nasce do basalto decomposto em argilas",
+          "Le Morne Brabant: 556 m, património UNESCO desde 2008 pelos escravos fugitivos",
+          "Tamarin: as saídas para ver delfins partem do cais por volta das 6h30"
         ],
         "places_taglines": {
           "MU::grand-baie": "Onde o Índico desenha lagoas de todos os azuis",
@@ -611,7 +648,7 @@
         "highlights": [
           "Excursão de catamarã para os ilhéus do norte desde Grand Baie - Coin de Mire, Île Plate e Îlot Gabriel",
           "Ascensão guiada do Morne Brabant (556 m), classificado UNESCO desde 2008 pela memória dos escravos fugitivos",
-          "Parque marinho de Blue Bay - um dos recifes de coral mais bem preservados do oceano Índico ocidental",
+          "Parque marinho de Blue Bay - recife de coral protegido para explorar com snorkel ou em barco de fundo de vidro",
           "Saída para golfinhos ao nascer do dia na baía de Tamarin - espécies residentes durante o ano todo"
         ]
       }
@@ -624,10 +661,10 @@
       "source_url": "",
       "dept_code": "MU",
       "dept_name": "Maurícia",
-      "title": "Maurícia em profundidade: 15 dias do interior até as costas",
-      "subtitle": "Planalto central, Rota do Chá, florestas endêmicas, sul selvagem e recompensa de praias — o circuito para compreender a Maurícia.",
-      "notes": "Circuito em espiral desde o interior até as costas. 6 mudanças de alojamento em 15 dias. O planalto central (Curepipe, Moka) é nitidamente mais fresco e húmido que as costas — leve um casaco leve. Quer mais visitas e atividades em alguns destes locais, ou uma primeira experiência mais curta? Veja o nosso circuito 'Essencial da Maurícia' em 10 dias.",
-      "climate": "Melhor época: maio a novembro, temperaturas de 20 a 26°C, seco e ensolarado. Evite janeiro-março (risco de ciclones, chuvas intensas, calor úmido até 33°C). O planalto central (Curepipe) permanece mais fresco o ano todo.",
+      "title": "Maurícia em profundidade: 15 dias do interior até às costas",
+      "subtitle": "Planalto central, Rota do Chá, florestas endémicas, sul selvagem e praias como recompensa — o circuito para compreender a Maurícia.",
+      "notes": "Circuito em espiral desde o interior até às costas. 6 mudanças de alojamento em 15 dias. O planalto central (Curepipe, Moka) é nitidamente mais fresco e húmido do que as costas — leve uma camisola leve. Quer mais visitas e atividades em alguns destes locais, ou uma primeira descoberta mais curta? Veja o nosso circuito «Essencial da Maurícia» em 10 dias.",
+      "climate": "Melhor época: maio a novembro, temperaturas de 20 a 26 °C, tempo seco e soalheiro. Evite janeiro–março (risco de ciclones, chuvas abundantes, calor húmido até 33 °C). O planalto central (Curepipe) mantém-se mais fresco durante todo o ano.",
       "specialties": [
         "dholl puri",
         "chá de baunilha de Bois Chéri",
@@ -672,7 +709,7 @@
           },
           "visits": [
             {
-              "text": "Vá ao Mercado Central às 7h da manhã — é a hora em que as bancas transbordam de especiarias, frutas tropicais e comida de rua fresca. Prove o dholl puri, uma panqueca recheada com ervilhas partidas que se vende há gerações nas ruas de Port-Louis. Mine frit, gâteaux piments, bol renversé: o mercado oferece a melhor refeição do dia, e a mais barata.",
+              "text": "Vá ao Mercado Central logo às 7h — é a hora em que as bancas transbordam de especiarias, fruta tropical e comida de rua fresca. Prove o dholl puri, um pão achatado recheado com ervilhas partidas que se vende há gerações nas ruas de Port-Louis. Mine frit, gâteaux piments, bol renversé: o mercado oferece a melhor refeição do dia, e a mais barata.",
               "place_id": "",
               "visit_duration_min": 90
             },
@@ -682,19 +719,19 @@
               "visit_duration_min": 45
             },
             {
-              "text": "O Blue Penny Museum conserva dois dos selos mais raros do mundo: o One Penny e o Two Pence de 1847, primeiros selos emitidos na Maurícia. São expostos apenas sob luz atenuada para não se deteriorarem. O museu também traça a história da ilha desde os Portugueses — conte com 1h de visita.",
+              "text": "O Blue Penny Museum conserva dois dos selos mais raros do mundo: o One Penny e o Two Pence de 1847, primeiros selos emitidos na Maurícia. São expostos apenas sob luz atenuada para não se deteriorarem. O museu também traça a história da ilha desde os portugueses — conte com 1 hora de visita.",
               "place_id": "",
               "visit_duration_min": 60
             },
             {
-              "text": "Chinatown estende-se em torno da Rue Royale — alguns quarteirões de pagodes, mercearias e restaurantes cantoneses que recordam que a Maurícia absorveu ondas migratórias chinesas desde o século XIX. Não é um bairro turístico polido: é um verdadeiro enclave de bairro, com os seus cheiros e as suas lojas.",
+              "text": "Chinatown estende-se em torno da Rue Royale — alguns quarteirões de pagodes, mercearias e restaurantes cantoneses que recordam que a Maurícia absorveu vagas migratórias chinesas desde o século XIX. Não é um bairro turístico arranjadinho: é um verdadeiro enclave de vida de bairro, com os seus cheiros e as suas pequenas lojas.",
               "place_id": "",
               "visit_duration_min": 45
             }
           ],
           "activities": [
             {
-              "text": "O Caudan Waterfront ocupa antigos armazéns coloniais reabilitados de frente para o porto. É o canto mais arejado de Port-Louis — uma boa opção para almoçar à sombra antes da tarde.",
+              "text": "O Caudan Waterfront ocupa antigos armazéns coloniais reabilitados de frente para o porto. É a zona mais arejada de Port-Louis — uma boa opção para almoçar à sombra antes da tarde.",
               "place_id": "",
               "activity_duration_min": 60
             },
@@ -705,19 +742,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 25,
-            "drive_min": 35,
+            "distance_km": 24,
+            "drive_min": 25,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "MU::port-louis",
+          "stay_nights": 1
         },
         {
           "day": 2,
           "slice": 1,
           "region_code": "MU-CENTRE",
           "suggested_days": 0.5,
-          "rating": 5.8,
+          "rating": 5.7,
           "night": {
             "place_id": "MU::curepipe",
             "coords": [
@@ -733,17 +772,17 @@
           },
           "visits": [
             {
-              "text": "A Eureka tem 109 portas — sim, 109. Esta casa criolla de 1830 é a maior da ilha, construída em Moka num estilo colonial típico das Mascarenhas: varandas em três lados, madeira de canforeira, mobiliário de época. Passeie pelos compartimentos, observe as fotografias amarelecidas e desça ao jardim — margeia um rio onde pode tomar banho.",
+              "text": "A Eureka tem 109 portas — sim, 109. Esta casa crioula de 1830 é a maior da ilha, construída em Moka num estilo colonial típico das Mascarenhas: varandas em três lados, madeira de canforeira, mobiliário de época. Passeie pelos compartimentos, observe as fotografias amarelecidas e desça ao jardim — estende-se ao longo de um rio onde pode tomar banho.",
               "place_id": "",
               "visit_duration_min": 90
             },
             {
-              "text": "Trou aux Cerfs é uma cratera vulcânica de 300 metros de diâmetro e 85 metros de profundidade no coração de Curepipe. Um trilho percorre-a em menos de um quilómetro. Com tempo limpo, tem a cadeia montanhosa do planalto central de um lado — e por vezes as duas costas da ilha.",
+              "text": "Trou aux Cerfs é uma cratera vulcânica de 300 metros de diâmetro e 85 metros de profundidade no coração de Curepipe. Um trilho dá a volta à cratera em menos de um quilómetro. Com tempo limpo, vê-se a cadeia montanhosa do planalto central de um lado — e por vezes as duas costas da ilha.",
               "place_id": "",
               "visit_duration_min": 45
             },
             {
-              "text": "Curepipe é a cidade mais húmida da Maurícia, empoleirada a 550 metros de altitude. Enevoada de manhã, fresca (18-22°C), tem uma atmosfera de cidade de montanha colonial — casas de madeira, mercado coberto, ambiente calmo. Leve um casaco leve para a noite.",
+              "text": "Curepipe é a cidade mais húmida da Maurícia, situada a 550 metros de altitude. Enevoada de manhã, fresca (18–22 °C), tem uma atmosfera de cidade colonial de montanha — casas de madeira, mercado coberto, ritmo lento. Leve uma camisola leve para a noite.",
               "place_id": "",
               "visit_duration_min": 45
             }
@@ -754,14 +793,16 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "MU::curepipe",
+          "stay_nights": 1
         },
         {
           "day": 3,
           "slice": 1,
           "region_code": "MU-CENTRE",
           "suggested_days": 0.5,
-          "rating": 5.8,
+          "rating": 5.7,
           "night": {
             "place_id": "MU::curepipe",
             "coords": [
@@ -782,12 +823,12 @@
               "visit_duration_min": 45
             },
             {
-              "text": "Bois Chéri produz chá desde 1892 — é a primeira e mais antiga plantação da ilha. Visite a fábrica para compreender o processo de transformação da folha à chávena. Suba depois ao restaurante panorâmico: a vista sobre a costa sul com tempo limpo vale por si só a deslocação. Prove o chá de baunilha e o chá de coco — são as assinaturas da casa. ⚠️ A fábrica só se visita em certos dias da semana: verifique antes de partir.",
+              "text": "Bois Chéri produz chá desde 1892 - é a primeira e mais antiga plantação da ilha. Conte com uma excursão de ida e volta no mesmo dia a partir de Curepipe. Visite a fábrica para compreender o processo de transformação da folha à chávena. Suba depois ao restaurante panorâmico: a vista sobre a costa sul num dia limpo justifica, por si só, o desvio. Prove o chá de baunilha e o chá de coco - são as especialidades da casa. ⚠️ A fábrica só pode ser visitada em determinados dias da semana: confirme antes de partir.",
               "place_id": "",
               "visit_duration_min": 90
             },
             {
-              "text": "Domaine de Saint-Aubin: plantação açucareira desde 1819, uma das mais antigas da Maurícia. É aqui que se produz o primeiro rum agrícola da ilha. A Maison de la Vanille explica toda a cadeia de transformação — da orquídea Vanilla planifolia à vagem seca. Conte 1h30 para percorrer o domínio.",
+              "text": "Domaine de Saint-Aubin: plantação de cana-de-açúcar desde 1819, uma das mais antigas das Maurícias. Conte com uma excursão de ida e volta no mesmo dia a partir de Curepipe. É aqui que se produz o primeiro rum agrícola da ilha. A Maison de la Vanille explica toda a cadeia de transformação - da orquídea Vanilla planifolia à vagem seca. Conte com 1h30 para percorrer a propriedade.",
               "place_id": "",
               "visit_duration_min": 90
             }
@@ -800,19 +841,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 30,
-            "drive_min": 40,
+            "distance_km": 36,
+            "drive_min": 44,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "MU::curepipe",
+          "stay_nights": 1
         },
         {
           "day": 4,
           "slice": 1,
           "region_code": "MU-SUD-OUEST",
           "suggested_days": 0.5,
-          "rating": 7.5,
+          "rating": 7.3,
           "night": {
             "place_id": "MU::chamarel",
             "coords": [
@@ -829,12 +872,12 @@
           },
           "visits": [
             {
-              "text": "Grand Bassin — Ganga Talao em crioulo — é um lago de cratera a 550 metros de altitude rodeado de templos hindus multicores. Uma estátua de Shiva de 33 metros recebe-o à entrada. É o local de peregrinação mais importante da Maurícia para a comunidade hindu. Em fevereiro-março, durante o Maha Shivaratri, centenas de milhares de peregrinos caminham até aqui descalços desde toda a ilha — por vezes 40 quilómetros a pé para alcançar o lago.",
+              "text": "Grand Bassin - Ganga Talao em crioulo - é um lago de cratera a 550 metros de altitude, rodeado de templos hindus multicolores. Conte com uma excursão de ida e volta no mesmo dia a partir de Chamarel. Uma estátua de Shiva de 33 metros recebe os visitantes à entrada. É o local de peregrinação mais importante das Maurícias para a comunidade hindu. Em fevereiro-março, durante Maha Shivaratri, centenas de milhares de peregrinos chegam descalços de toda a ilha - por vezes percorrem 40 quilómetros a pé para chegar ao lago.",
               "place_id": "",
               "visit_duration_min": 60
             },
             {
-              "text": "O Parque Nacional das Gargantas da Rivière Noire cobre 6 574 hectares — é a maior zona de floresta nativa ainda de pé na Maurícia. Os trilhos de Macchabée atravessam uma floresta de dossel com fetos arbóreos e uma fauna endêmica rara. Conte 3 a 5 horas conforme o seu ritmo. Leve água, calçado fechado e protetor solar.",
+              "text": "O Parc National des Gorges de la Rivière Noire ocupa 6 574 hectares - é a maior área de floresta nativa ainda existente nas Maurícias. Os trilhos de Macchabée atravessam uma floresta de copas densas com fetos arbóreos e fauna endémica rara. Preveja uma deslocação de carro desde Chamarel até ao início dos trilhos, seguida da caminhada. Conte com 3 a 5 horas, consoante o seu ritmo. Leve água, calçado fechado e protetor solar.",
               "place_id": "",
               "visit_duration_min": 240
             },
@@ -846,18 +889,20 @@
           ],
           "activities": [
             {
-              "text": "Dia físico — chegue a Chamarel no fim da tarde e relaxe. A aldeia é calma, os alojamentos estão frequentemente perdidos no verde. É uma boa noite para não fazer nada.",
+              "text": "Dia de esforço físico — chegue a Chamarel no fim da tarde e relaxe. A aldeia é calma, os alojamentos estão frequentemente perdidos no meio da vegetação. É uma boa noite para não fazer nada.",
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "MU::chamarel",
+          "stay_nights": 2
         },
         {
           "day": 5,
           "slice": 1,
           "region_code": "MU-SUD-OUEST",
           "suggested_days": 0.5,
-          "rating": 7.5,
+          "rating": 7.3,
           "night": {
             "place_id": "MU::chamarel",
             "coords": [
@@ -879,37 +924,39 @@
               "visit_duration_min": 45
             },
             {
-              "text": "A cascata de Chamarel cai de quase 100 metros — é a mais alta da ilha. O miradouro é acessível desde o local das Terres des 7 Couleurs. É mais impressionante na época das chuvas (dezembro-março), mas permanece visível todo o ano.",
+              "text": "A cascata de Chamarel cai de quase 100 metros — é a mais alta da ilha. O miradouro é acessível a partir do recinto da Terre des Sept Couleurs. É mais impressionante na época das chuvas (dezembro–março), mas permanece visível todo o ano.",
               "place_id": "",
               "visit_duration_min": 30
             },
             {
-              "text": "A Rhumerie de Chamarel é a única exploração de café arábica da Maurícia, cultivado em solo vulcânico a 300 metros de altitude. Também produz rum — rum branco, rum velho, rum com especiarias. Reserve tempo para a degustação: está incluída na visita e as garrafas não se encontram em todo o lado.",
+              "text": "La Rhumerie de Chamarel produz rum - rum branco, rum envelhecido e rum com especiarias. Reserve tempo para a degustação: está incluída na visita e as garrafas não se encontram em todo o lado.",
               "place_id": "",
               "visit_duration_min": 75
             }
           ],
           "activities": [
             {
-              "text": "A Ebony Forest é uma reserva privada de floresta de ébano nativa com 140 espécies de plantas. O trilho sobe até ao Point Sublime — uma vista sobranceira sobre Le Morne e toda a costa oeste. Conte 1h30 ida e volta. É uma das raras oportunidades de ver como era a Maurícia antes da desflorestação.",
+              "text": "A Ebony Forest é uma reserva privada de floresta nativa de ébano com 140 espécies de plantas. O trilho sobe até ao Point Sublime — uma vista sobranceira sobre Le Morne e toda a costa oeste. Conte com 1 hora e 30 minutos de ida e volta. É uma das raras oportunidades de ver como era a Maurícia antes da desflorestação.",
               "place_id": "",
               "activity_duration_min": 90
             }
           ],
           "to_next_leg": {
-            "distance_km": 15,
-            "drive_min": 25,
+            "distance_km": 9,
+            "drive_min": 13,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "MU::chamarel",
+          "stay_nights": 2
         },
         {
           "day": 6,
           "slice": 1,
           "region_code": "MU-SUD-OUEST",
           "suggested_days": 1,
-          "rating": 8.2,
+          "rating": 8.6,
           "night": {
             "place_id": "MU::le-morne-brabant",
             "coords": [
@@ -924,12 +971,12 @@
           },
           "visits": [
             {
-              "text": "Le Morne Brabant culmina a 556 metros e é classificado como Património Mundial da UNESCO desde 2008. Este rochedo maciço pousado no mar servia de refúgio aos escravos fugitivos nos séculos XVIII e XIX. A lenda conta que aquando da abolição da escravatura em 1835, polícias subiram para os prevenir — e que ao vê-los chegar, os escravos acreditaram que vinham capturá-los e atiraram-se ao vazio. Guia obrigatório para alcançar o cume. Reserve 3 a 4 horas ida e volta.",
+              "text": "Le Morne Brabant culmina a 556 metros e é classificado como Património Mundial da UNESCO desde 2008. Este rochedo maciço pousado no mar servia de refúgio aos escravos fugitivos nos séculos XVIII e XIX. A lenda conta que, aquando da abolição da escravatura em 1835, polícias subiram para os informar — e que, ao vê-los chegar, os escravos acreditaram que vinham capturá-los e se lançaram no vazio. Guia obrigatório para alcançar o cume. Reserve 3 a 4 horas de ida e volta.",
               "place_id": "",
               "visit_duration_min": 240
             },
             {
-              "text": "O Monument de la Route de l'Esclave situa-se ao pé do Morne, de frente para o mar. Recorda que esta península era um dos últimos refúgios dos escravos em fuga na Maurícia. Sóbrio, sóbrio em excesso mesmo — alguns minutos bastam, mas contam.",
+              "text": "O Monument de la Route de l'Esclave situa-se ao pé do Morne, de frente para o mar. Recorda que esta península era um dos últimos refúgios dos escravos em fuga na Maurícia. Sóbrio, até excessivamente sóbrio — alguns minutos bastam, mas contam.",
               "place_id": "",
               "visit_duration_min": 20
             }
@@ -940,14 +987,16 @@
               "place_id": "",
               "activity_duration_min": 120
             }
-          ]
+          ],
+          "stay_at": "MU::chamarel",
+          "stay_nights": 0
         },
         {
           "day": 7,
           "slice": 1,
           "region_code": "MU-SUD-OUEST",
           "suggested_days": 1,
-          "rating": 8.2,
+          "rating": 8.6,
           "night": {
             "place_id": "MU::le-morne-brabant",
             "coords": [
@@ -963,37 +1012,39 @@
           },
           "visits": [
             {
-              "text": "Flic en Flac é a grande praia da costa oeste — vários quilómetros de areia, água límpida, pôr do sol de frente para o mar. Menos confidencial que Le Morne, mas bem mais extensa. O Cathedral Dive Site, a dois quilómetros ao largo, oferece arcos subaquáticos a 30 metros de profundidade — reservado a mergulhadores certificados.",
+              "text": "Flic en Flac é a grande praia da costa oeste - vários quilómetros de areia, água límpida, pôr do sol de frente para o mar. Conte com uma excursão de ida e volta no mesmo dia a partir de Le Morne. Menos recatada do que Le Morne, mas muito mais longa. O Cathedral Dive Site, a dois quilómetros da costa, oferece arcos subaquáticos a 30 metros de profundidade - reservado a mergulhadores certificados.",
               "place_id": "",
               "visit_duration_min": 120
             },
             {
-              "text": "O Casela Nature Parks situa-se nos contrafortes da Rivière Noire, entre Le Morne e Flic en Flac. Tirolesa, quad, safari de buggy, interação com leões e girafas: é um parque animal e de aventura que convém tanto a famílias como a adultos. Conte meia jornada.",
+              "text": "Casela Nature Parks situa-se no sopé das montanhas de Rivière Noire, entre Le Morne e Flic en Flac. Conte com uma excursão de ida e volta no mesmo dia a partir de Le Morne. Slide, moto-quatro, safari em buggy e interação com leões e girafas: é um parque de animais e aventura adequado tanto a famílias como a adultos. Conte com meio dia.",
               "place_id": "",
               "visit_duration_min": 180
             }
           ],
           "activities": [
             {
-              "text": "Partida às 6h30 para o passeio dos golfinhos na baía de Tamarin — a 15 minutos de Le Morne. Os golfinhos-de-bico-comprido e os golfinhos-corcunda são residentes na baía e visíveis quase todo o ano ao nascer do sol. Operadores locais propõem estas saídas de barco pneumático. Chegue cedo: os golfinhos mergulham assim que o calor aumenta.",
+              "text": "Partida às 6h30 para a saída de observação de golfinhos na baía de Tamarin - preveja o trajeto de carro desde Le Morne, seguido da saída de barco. Os golfinhos-rotadores e os golfinhos-corcundas residem na baía e são visíveis quase todo o ano ao nascer do sol. Operadores locais propõem estas saídas em barcos pneumáticos. Chegue cedo: os golfinhos mergulham assim que o calor aumenta.",
               "place_id": "",
               "activity_duration_min": 120
             }
           ],
           "to_next_leg": {
-            "distance_km": 70,
-            "drive_min": 90,
+            "distance_km": 61,
+            "drive_min": 70,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "MU::chamarel",
+          "stay_nights": 0
         },
         {
           "day": 8,
           "slice": 1,
           "region_code": "MU-SUD",
           "suggested_days": 0.5,
-          "rating": 5.7,
+          "rating": 6.8,
           "night": {
             "place_id": "MU::mahebourg",
             "coords": [
@@ -1010,40 +1061,42 @@
           },
           "visits": [
             {
-              "text": "Em Gris-Gris, esqueça a lagoa. Aqui o oceano bate diretamente na rocha — não há barreira de coral para o travar. O vento sopra, as ondas explodem nas falésias negras. Parece a Bretanha, não os trópicos. A 200 metros, La Roche qui Pleure é uma falésia de onde escorre água permanentemente por filtração na rocha vulcânica.",
+              "text": "Em Gris-Gris, esqueça a lagoa. Conte com uma excursão de ida e volta no mesmo dia a partir de Mahébourg. Aqui o oceano bate diretamente na rocha - não há barreira de coral para o travar. O vento sopra e as ondas rebentam contra as falésias negras. Dir-se-ia que estamos na Bretanha, e não nos trópicos. A 200 metros, La Roche qui Pleure é uma falésia de onde a água escorre constantemente por filtração através da rocha vulcânica.",
               "place_id": "",
               "visit_duration_min": 45
             },
             {
-              "text": "As Rochester Falls situam-se a 4 quilómetros de Souillac. O que torna esta cascata única são as suas colunas basálticas retangulares perfeitamente geométricas — como se alguém tivesse empilhado tijolos de rocha negra. Banho possível na piscina natural em baixo. Faça o caminho desde o estacionamento: 10 minutos a pé.",
+              "text": "Rochester Falls situa-se a 4 quilómetros de Souillac. Conte com uma excursão de ida e volta no mesmo dia a partir de Mahébourg. O que torna esta cascata única são as suas colunas basálticas retangulares perfeitamente geométricas - como se alguém tivesse empilhado tijolos de rocha negra. É possível tomar banho na poça em baixo. Siga o caminho a partir do parque de estacionamento: 10 minutos a pé.",
               "place_id": "",
               "visit_duration_min": 60
             },
             {
-              "text": "O La Vanille Nature Park abriga tartarugas-gigantes de Aldabra — algumas ultrapassam os 100 anos e os 200 quilos. Há também crocodilos-do-nilo e um insectário. Não é um parque animal espetacular, mas as tartarugas que pode aproximar-se e tocar valem o desvio, especialmente com crianças.",
+              "text": "La Vanille Nature Park alberga tartarugas gigantes de Aldabra - algumas ultrapassam os 100 anos e os 200 quilos. Conte com uma excursão de ida e volta no mesmo dia a partir de Mahébourg. Há também crocodilos do Nilo e um insetário. Não é um parque de animais espetacular, mas as tartarugas de que se pode aproximar e que pode tocar justificam o desvio, sobretudo com crianças.",
               "place_id": "",
               "visit_duration_min": 75
             },
             {
-              "text": "Bel Ombre é um antigo domínio açucareiro reconvertido no sudoeste da ilha, com uma natureza preservada e caminhos de caminhada nas colinas. Não indispensável, mas se passar pela zona, a reserva natural anexa ao domínio dá uma ideia de como era a Maurícia antes da cana-de-açúcar.",
+              "text": "Bel Ombre é uma antiga propriedade açucareira reconvertida no sudoeste da ilha, com natureza preservada e trilhos nas colinas. Conte com uma excursão de ida e volta no mesmo dia a partir de Mahébourg. Não é indispensável, mas se passar pela zona, a reserva natural contígua à propriedade dá uma ideia de como eram as Maurícias antes da cana-de-açúcar.",
               "place_id": "",
               "visit_duration_min": 60
             }
           ],
           "activities": [
             {
-              "text": "Dia de estrada no sul selvagem. Faça a costa, pare quando quiser — é um dia de quilometragem e descoberta. Leve um piquenique ou coma num pequeno restaurante em Souillac: a aldeia é calma, autêntica, sem turistas.",
+              "text": "Dia de estrada no sul selvagem. Siga pela costa, pare quando quiser — é um dia de quilómetros e descoberta. Leve um piquenique ou coma num pequeno restaurante em Souillac: a aldeia é calma, autêntica, sem turistas.",
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "MU::mahebourg",
+          "stay_nights": 1
         },
         {
           "day": 9,
           "slice": 1,
           "region_code": "MU-SUD",
           "suggested_days": 0.5,
-          "rating": 5.7,
+          "rating": 6.8,
           "night": {
             "place_id": "MU::mahebourg",
             "coords": [
@@ -1059,42 +1112,44 @@
           },
           "visits": [
             {
-              "text": "O Museu Naval e Histórico de Mahébourg está instalado numa casa colonial do início do século XIX. Traça a batalha de Grand Port de 1810 — única vitória naval de Napoleão face aos Ingleses. O nome «Grand Port» está gravado no Arco do Triunfo em Paris, entre as grandes batalhas do Império. Conte 1h. À segunda-feira, o mercado de Mahébourg instala-se em frente: frutas, especiarias, artesanato — chegue cedo.",
+              "text": "O Musée Naval et Historique de Mahébourg está instalado numa casa colonial do início do século XIX. Relata a batalha de Grand Port de 1810 - a única vitória naval de Napoleão contra os ingleses. O nome «Grand Port» está gravado no Arco do Triunfo em Paris, entre as grandes batalhas do Império. Conte com 1 hora. À segunda-feira, o mercado de Mahébourg oferece fruta, especiarias e artesanato - chegue cedo.",
               "place_id": "",
               "visit_duration_min": 60
             },
             {
-              "text": "Blue Bay é um parque marinho protegido com um dos recifes de coral mais bem preservados da ilha. Snorkeling desde a praia ou excursão de barco de fundo de vidro para ver os corais sem se molhar. A água é pouco profunda — 2 a 4 metros por vezes — o que faz deste um dos melhores locais de snorkeling da Maurícia.",
+              "text": "Blue Bay é um parque marinho protegido com um dos recifes de coral mais bem preservados da ilha. Snorkeling a partir da praia ou excursão de barco com fundo de vidro para ver os corais sem se molhar. A água é pouco profunda — 2 a 4 metros em alguns pontos — o que faz deste um dos melhores locais de snorkeling da Maurícia.",
               "place_id": "",
               "visit_duration_min": 120
             },
             {
-              "text": "Pointe d'Esny é a praia vizinha de Blue Bay, mais tranquila, bordeada por um mangal. Um punhado de pequenas casas crioulas, pouca gente. Se Blue Bay estiver cheia, refugie-se aqui.",
+              "text": "Pointe d'Esny é a praia vizinha de Blue Bay, mais tranquila, ladeada por um mangal. Um punhado de pequenas casas crioulas, pouca gente. Se Blue Bay estiver cheia, refugie-se aqui.",
               "place_id": "",
               "visit_duration_min": 60
             }
           ],
           "activities": [
             {
-              "text": "Mahébourg é uma aldeia de pescadores autêntica com uma marginal onde os habitantes se encontram ao fim do dia. Sem comércio turístico, sem resort. Uma boa noite para comer peixe grelhado num pequeno restaurante local e observar o mar.",
+              "text": "Mahébourg é uma autêntica vila de pescadores com uma frente marítima onde os habitantes se reúnem ao fim do dia. Uma boa noite para comer peixe grelhado num pequeno restaurante local e contemplar o mar.",
               "place_id": "",
               "activity_duration_min": 90
             }
           ],
           "to_next_leg": {
-            "distance_km": 35,
-            "drive_min": 45,
+            "distance_km": 37,
+            "drive_min": 48,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "MU::mahebourg",
+          "stay_nights": 1
         },
         {
           "day": 10,
           "slice": 1,
           "region_code": "MU-EST",
           "suggested_days": 0.5,
-          "rating": 5.4,
+          "rating": 7.3,
           "night": {
             "place_id": "MU::trou-d-eau-douce",
             "coords": [
@@ -1109,7 +1164,7 @@
           },
           "visits": [
             {
-              "text": "A Île aux Cerfs alcança-se em 10 minutos de barco desde Trou d'Eau Douce. Dia completo no local: praias de areia branca, lagoa turquesa, snorkeling, caiaque. O local é muito frequentado — parta às 9h com os primeiros catamarãs se quiser uma praia calma de manhã. Evite o fim de semana se possível.",
+              "text": "A Île aux Cerfs alcança-se em 10 minutos de barco desde Trou d'Eau Douce. Dia completo no local: praias de areia branca, lagoa turquesa, snorkeling, caiaque. O local é muito frequentado — parta logo às 9h com os primeiros catamarãs se quiser uma praia calma de manhã. Evite o fim de semana se possível.",
               "place_id": "",
               "visit_duration_min": 360
             }
@@ -1120,14 +1175,16 @@
               "place_id": "",
               "activity_duration_min": 90
             }
-          ]
+          ],
+          "stay_at": "MU::trou-d-eau-douce",
+          "stay_nights": 1
         },
         {
           "day": 11,
           "slice": 1,
           "region_code": "MU-EST",
           "suggested_days": 0.5,
-          "rating": 5.4,
+          "rating": 7.3,
           "night": {
             "place_id": "MU::trou-d-eau-douce",
             "coords": [
@@ -1142,7 +1199,7 @@
           },
           "visits": [
             {
-              "text": "A reserva natural do Vale de Ferney protege uma floresta endêmica na qual vive o peneireiro-das-maurícias — uma das aves de rapina mais raras do mundo. Nos anos 1970, restavam apenas 4 indivíduos. Graças a um programa de conservação, a população ultrapassa hoje os 400 indivíduos. Guias da reserva levam-no pelos trilhos para os observar.",
+              "text": "A reserva natural da Vallée de Ferney protege uma floresta endémica onde vive o peneireiro-das-maurícias - uma das aves de rapina mais raras do mundo. Conte com uma excursão de ida e volta no mesmo dia a partir de Trou d'Eau Douce. Nos anos 1970 restavam apenas 4 indivíduos. Graças a um programa de conservação, a população ultrapassa hoje os 400 indivíduos. Os guias da reserva levam-no pelos trilhos para os observar.",
               "place_id": "",
               "visit_duration_min": 120
             },
@@ -1154,25 +1211,27 @@
           ],
           "activities": [
             {
-              "text": "As aldeias costeiras do leste — Trou d'Eau Douce, Pointe de Flacq — mantiveram uma atmosfera de pesca tranquila. Uma hora de passeio a pé basta para sentir o ritmo da costa leste mauriciana, longe dos resorts do norte.",
+              "text": "As aldeias costeiras do leste — Trou d'Eau Douce, Pointe de Flacq — mantiveram um ambiente piscatório tranquilo. Uma hora de passeio a pé basta para sentir o ritmo da costa leste mauriciana, longe dos resorts do norte.",
               "place_id": "",
               "activity_duration_min": 60
             }
           ],
           "to_next_leg": {
             "distance_km": 40,
-            "drive_min": 50,
+            "drive_min": 54,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "MU::trou-d-eau-douce",
+          "stay_nights": 1
         },
         {
           "day": 12,
           "slice": 1,
           "region_code": "MU-NORD-EST",
           "suggested_days": 0.3,
-          "rating": 6.2,
+          "rating": 6.6,
           "night": {
             "place_id": "MU::cap-malheureux",
             "coords": [
@@ -1188,12 +1247,12 @@
           },
           "visits": [
             {
-              "text": "A Île d'Ambre alcança-se de caiaque desde Rivière La Chaux, na extremidade nordeste. Conte 2 a 3 horas de excursão no mangal, com floresta nativa e ruínas de um antigo lazareto colonial na ilha. Operadores propõem estas saídas guiadas. Sem praia de postal — uma natureza bruta e pouco frequentada.",
+              "text": "A Île d'Ambre alcança-se de caiaque a partir da costa nordeste. Preveja o trajeto de carro desde Cap Malheureux até ao ponto de partida da excursão, seguido da travessia de caiaque. Conte com 2 a 3 horas de excursão pelo mangal, com floresta nativa e ruínas de um antigo lazareto colonial na ilha. Há operadores que propõem estas saídas guiadas. Sem praia de postal - uma natureza selvagem e pouco frequentada.",
               "place_id": "",
               "visit_duration_min": 180
             },
             {
-              "text": "Roches Noires: a costa nordeste da Maurícia é a menos turística da ilha. Basalto negro, mar agitado, vento constante. Poste Lafayette é uma praia selvagem com vento e pouca gente. Não é uma praia de banho tranquilo — é uma costa para contemplar o mar.",
+              "text": "Roches Noires: a costa nordeste das Maurícias é a menos turística da ilha. Conte com uma excursão de ida e volta no mesmo dia a partir de Cap Malheureux. Basalto negro, mar agitado e vento constante. Poste Lafayette é uma praia selvagem, com vento e pouca gente. Não é uma praia para banhos tranquilos - é uma costa para contemplar o mar.",
               "place_id": "",
               "visit_duration_min": 45
             },
@@ -1205,25 +1264,27 @@
           ],
           "activities": [
             {
-              "text": "A costa nordeste é a Maurícia bruta — sem resort, sem lagoa polida. Uma boa meia jornada de estrada em pequenas estradas costeiras entre aldeias de pescadores. Leve em conta comprar peixe fresco num dos mercados à beira-mar ao fim do dia.",
+              "text": "Na costa nordeste, uma boa metade do dia na estrada, por pequenas estradas costeiras entre aldeias de pescadores. Planeie comprar peixe fresco num dos mercados à beira-mar ao fim do dia.",
               "place_id": "",
               "activity_duration_min": 90
             }
           ],
           "to_next_leg": {
-            "distance_km": 15,
-            "drive_min": 20,
+            "distance_km": 5,
+            "drive_min": 7,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "MU::grand-baie",
+          "stay_nights": 0
         },
         {
           "day": 13,
           "slice": 1,
           "region_code": "MU-NORD",
           "suggested_days": 1,
-          "rating": 6.9,
+          "rating": 6.7,
           "night": {
             "place_id": "MU::grand-baie",
             "coords": [
@@ -1244,7 +1305,7 @@
               "visit_duration_min": 90
             },
             {
-              "text": "L'Aventure du Sucre está instalado na antiga refinaria de açúcar de Beau Plan. O museu traça a história completa da cana-de-açúcar na Maurícia: os inícios da cultura, a escravatura, o sistema de trabalho contratado indiano, a mecanização. Degustação de açúcares brutos de diferentes cores e de rums agrícolas no final. Conte 1h30.",
+              "text": "L'Aventure du Sucre está instalado na antiga fábrica de açúcar de Beau Plan. O museu traça a história completa da cana-de-açúcar na Maurícia: os inícios da cultura, a escravatura, o sistema de trabalho contratado indiano, a mecanização. Degustação de açúcares brutos de diferentes cores e de rums agrícolas no final. Conte com 1 hora e 30 minutos.",
               "place_id": "",
               "visit_duration_min": 90
             },
@@ -1256,18 +1317,20 @@
           ],
           "activities": [
             {
-              "text": "No fim do dia, junte-se às praias do norte. Grand Baie é a cidade mais animada desta costa — restaurantes, bares, lojas. Após 12 dias de cultura e natureza, é uma mudança de ritmo bem-vinda.",
+              "text": "No fim do dia, siga para as praias do norte. Grand Baie é a cidade mais animada desta costa — restaurantes, bares, lojas. Após 12 dias de cultura e natureza, é uma mudança de ritmo bem-vinda.",
               "place_id": "",
               "activity_duration_min": 90
             }
-          ]
+          ],
+          "stay_at": "MU::grand-baie",
+          "stay_nights": 2
         },
         {
           "day": 14,
           "slice": 1,
           "region_code": "MU-NORD",
           "suggested_days": 1,
-          "rating": 6.9,
+          "rating": 6.7,
           "night": {
             "place_id": "MU::grand-baie",
             "coords": [
@@ -1283,7 +1346,7 @@
           },
           "visits": [
             {
-              "text": "Excursão de catamarã de dia inteiro aos ilhéus do norte. O Coin de Mire é um rochedo em forma de ponta de espingarda — não se desembarca, é um santuário de aves, mas faz-se snorkeling ao redor em águas cristalinas. Île Plate: farol colonial, snorkeling nos recifes. Îlot Gabriel: praia de areia branca, churrasco a bordo, banho. Regresso no fim da tarde. Reserve na véspera — os lugares esgotam depressa.",
+              "text": "Excursão de catamarã de dia inteiro aos ilhéus do norte. O Coin de Mire é um rochedo em forma de cunha de espingarda — não se desembarca, é um santuário de aves, mas faz-se snorkeling à volta em águas cristalinas. Île Plate: farol colonial, snorkeling nos recifes. Îlot Gabriel: praia de areia branca, churrasco a bordo, banho. Regresso no fim da tarde. Reserve na véspera — os lugares esgotam depressa.",
               "place_id": "",
               "visit_duration_min": 420
             }
@@ -1296,19 +1359,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 55,
-            "drive_min": 75,
+            "distance_km": 75,
+            "drive_min": 58,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "MU::grand-baie",
+          "stay_nights": 2
         },
         {
           "day": 15,
           "slice": 1,
           "region_code": "MU-NORD",
           "suggested_days": 0.5,
-          "rating": 5.7,
+          "rating": 6.8,
           "night": {
             "place_id": "MU::mahebourg",
             "coords": [
@@ -1323,7 +1388,7 @@
           },
           "visits": [
             {
-              "text": "Último banho matinal em Trou aux Biches ou Mont Choisy — as duas praias mais belas do norte, a 10-15 minutos de Grand Baie. Trou aux Biches é mais animada, Mont Choisy mais selvagem. Escolha conforme o seu estado de espírito matinal.",
+              "text": "Último banho matinal em Trou aux Biches ou Mont Choisy - as duas praias mais bonitas do norte. Conte com uma excursão de ida e volta no mesmo dia a partir de Mahébourg. Trou aux Biches é mais animada, Mont Choisy mais selvagem. Escolha conforme a sua disposição de manhã.",
               "place_id": "",
               "visit_duration_min": 90
             }
@@ -1334,7 +1399,9 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "MU::grand-baie",
+          "stay_nights": 0
         }
       ],
       "segments": [
@@ -1410,14 +1477,16 @@
         ]
       },
       "seo": {
-        "h1_title": "Maurícia em profundidade: 15 dias do interior até as costas",
-        "intro_paragraph": "Este circuito de 15 dias explora a Maurícia ao contrário dos circuitos clássicos: primeiro o planalto central enevoado, as plantações de chá do século XIX e as gargantas da Rivière Noire, antes de descer para o sul selvagem e as suas falésias vulcânicas. As praias chegam na segunda parte — como uma recompensa merecida após dias de floresta, caminhada e terroir.",
-        "seo_hook": "Planalto enevoado, Rota do Chá, florestas nativas, sul vulcânico: a Maurícia para quem quer compreender a ilha antes de a bronzear.",
+        "h1_title": "Roteiro Maurícias 15 dias: chá e costa",
+        "intro_paragraph": "Este circuito de 15 dias explora a Maurícia ao contrário dos circuitos clássicos: primeiro o planalto central enevoado, as plantações de chá do século XIX e as gargantas da Rivière Noire, antes de descer para o sul selvagem e as suas falésias vulcânicas. As praias chegam na segunda parte — como uma recompensa merecida após dias de floresta, caminhada e sabores da terra.",
+        "seo_hook": "Este roteiro de 15 dias parte de Port Louis, atravessa o planalto do chá e Chamarel e chega a Mahébourg após Grand Baie. Etapas dia a dia.",
         "featured_list": [
-          "Aapravasi Ghat: local UNESCO onde desembarcaram 500 000 trabalhadores contratados desde 1834",
-          "Parque das Gargantas da Rivière Noire: 6 574 hectares de floresta nativa, caminhadas até 5h",
-          "Bois Chéri: primeira plantação de chá da Maurícia desde 1892, restaurante panorâmico",
-          "Le Morne Brabant: subida guiada ao rochedo-refúgio dos escravos fugitivos, UNESCO 2008"
+          "Aapravasi Ghat: cais UNESCO onde desembarcaram trabalhadores indianos desde 1834",
+          "Bois Chéri: a mais antiga plantação de chá da Maurícia, ativa desde 1892",
+          "Trou aux Cerfs: cratera vulcânica de 300 m de diâmetro no centro de Curepipe",
+          "Le Morne Brabant: rochedo de 556 m que servia de refúgio aos escravos fugitivos",
+          "Terra das Sete Cores: dunas de terra vulcânica; chegue à abertura, às 8h30",
+          "Vale de Ferney: o francelho da Maurícia vive nesta floresta endémica"
         ],
         "places_taglines": {
           "MU::port-louis": "Onde o mercado crioulo fervilha ao amanhecer e a história da imigração se conta no Aapravasi Ghat",
@@ -1459,9 +1528,9 @@
         ],
         "highlights": [
           "Aapravasi Ghat: local UNESCO por onde transitaram quase 500 000 trabalhadores contratados entre 1834 e 1924",
-          "Parque das Gargantas da Rivière Noire: 6 574 hectares de floresta endêmica com caminhadas de 3 a 5 horas",
+          "Parc des Gorges de la Rivière Noire: 6 574 hectares de floresta endémica com caminhadas de 3 a 5 horas",
           "Bois Chéri: primeira plantação de chá da Maurícia, ativa desde 1892, com vista panorâmica sobre a costa sul",
-          "Peneireiro-das-maurícias no Vale de Ferney: ave de rapina salva da extinção nos anos 1970, de 4 indivíduos a mais de 400 hoje"
+          "Peneireiro-das-maurícias na Vallée de Ferney: ave de rapina salva da extinção nos anos 1970, de 4 indivíduos a mais de 400 hoje"
         ]
       }
     },
@@ -1476,7 +1545,7 @@
       "title": "Maurícias em família - 15 dias à volta da ilha, do sudeste ao Morne",
       "subtitle": "Quinze dias de excursões a partir de quatro bases costeiras para nadar com golfinhos, avistar baleias, experimentar o buggy e explorar a ilha com crianças.",
       "notes": "Itinerário pensado para uma família com criança de 6 anos e adolescente de 14 anos, com carro alugado. Os 4 últimos dias no Morne (17-21 de julho) são em fórmula all inclusive e não incluem excursões aqui. Para agrupar os passeios no mar (golfinhos + baleias + ilhotas), um único prestador cobre quase tudo a partir da costa oeste: Vitamin Sea ou Dolswim (grupos pequenos, abordagem ética, o que evita a confusão de barcos que perseguem os cetáceos). Para o sudeste e a Île aux Aigrettes: reserva direta junto à Mauritius Wildlife Foundation em Pointe Jérôme. Quad/buggy: idade mínima 16 anos para conduzir - o adolescente de 14 anos e a criança de 6 anos vão como passageiros em buggy de dois ou três lugares. Julho = inverno austral, água em torno de 23 °C, preveja um lycra ou fato fino para as crianças.",
-      "climate": "Melhor época: maio a dezembro, temperaturas de 20 a 28°C, mar calmo e pouca chuva. Evite janeiro a março (ciclones, calor úmido até 33°C, chuvas intensas). A costa leste recebe mais chuva que o oeste durante todo o ano.",
+      "climate": "Melhor época: maio a dezembro, temperaturas de 20 a 28°C, mar calmo e pouca chuva. Evite janeiro a março (ciclones, calor húmido até 33°C, chuvas intensas). A costa leste recebe mais chuva que o oeste durante todo o ano.",
       "specialties": [
         "praias e lagoas",
         "fauna marinha",
@@ -1503,7 +1572,7 @@
           "slice": 1,
           "region_code": "MU-GP",
           "suggested_days": 1,
-          "rating": 5.9,
+          "rating": 7.3,
           "night": {
             "place_id": "MU::blue-bay",
             "coords": [
@@ -1518,12 +1587,12 @@
           },
           "visits": [
             {
-              "text": "Primeiro contacto com a ilha: a praia de Blue Bay e o seu parque marinho classificado em 2004. É a única lagoa das Maurícias protegida com estatuto de Marine Park, com uma água de um azul elétrico que dá nome ao local. O recife de coral começa praticamente a nado desde a praia pública: barbatanas, máscara, snorkel no saco e as crianças observam peixes-papagaio e cirurgiões a 1 metro de profundidade. Prático para uma primeira tarde sem conduzir muito longe do aeroporto. Evite o canto sábado-domingo, fica cheio de piqueniques familiares mauricianos - simpático mas barulhento.",
+              "text": "Primeiro contacto com a ilha: a praia de Blue Bay e o seu parque marinho, protegido desde 2004. A água de um azul elétrico dá nome ao lugar. O recife de coral começa quase a nado a partir da praia pública: barbatanas, máscara e tubo na mochila, e as crianças observam peixes-papagaio e peixes-cirurgião a 1 metro de profundidade. Prático para uma primeira tarde sem conduzir muito longe do aeroporto. Evite o local ao sábado e ao domingo, fica cheio de piqueniques de famílias mauricianas: simpático mas barulhento.",
               "place_id": "",
               "visit_duration_min": 120
             },
             {
-              "text": "A frente marítima de Mahébourg para a chegada tranquila. Antiga capital fundada em 1804 sob Decaen, a cidade manteve um lado provinciano que contrasta com Port-Louis. Passeio ao longo do waterfront, vendedores de bolinhos piri-piri e samoosas por 5 rúpias a unidade. As crianças ligam-se rapidamente aos locais que jogam dominó nos bancos. Se chegar numa segunda de manhã, o grande bazar colorido vale a pena - caso contrário o mercado de sábado é ainda mais bem fornecido.",
+              "text": "A marginal de Mahébourg para uma chegada tranquila. Antiga capital fundada em 1804 sob Decaen, a cidade manteve um ar provinciano que contrasta com Port-Louis. Passeio ao longo do waterfront, com vendedores de gâteaux piments e chamuças a 5 rupias cada. As crianças criam logo laços com os locais que jogam dominó nos bancos. Se chegar numa segunda-feira de manhã, o grande bazar colorido vale o desvio.",
               "place_id": "",
               "visit_duration_min": 60
             }
@@ -1534,17 +1603,19 @@
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "tip": "Traga as suas toalhas e água, não há comércio no local"
+                "dica": "Traga as suas toalhas e água, não há comércio no local"
               }
             }
-          ]
+          ],
+          "stay_at": "MU::blue-bay",
+          "stay_nights": 1
         },
         {
           "day": 2,
           "slice": 1,
           "region_code": "MU-GP",
           "suggested_days": 1,
-          "rating": 5.9,
+          "rating": 7.3,
           "night": {
             "place_id": "MU::blue-bay",
             "coords": [
@@ -1564,7 +1635,7 @@
               "visit_duration_min": 150
             },
             {
-              "text": "O Museu Nacional de História de Mahébourg, instalado no château Gheude, mansão colonial francesa do século XVIII. Sala dedicada à batalha naval de Grand Port (agosto de 1810), única vitória naval francesa inscrita no Arco do Triunfo em Paris. Os adolescentes costumam gostar graças às maquetas de barcos e aos canhões. Pequeno museu mas bem feito, gratuito, perfeito a meio do dia se o calor apertar. Fechado à terça-feira.",
+              "text": "O Museu Nacional de História de Mahébourg, instalado numa mansão colonial francesa do século XVIII. Uma sala é dedicada à batalha naval de Grand Port (agosto de 1810), única vitória naval francesa inscrita no Arco do Triunfo em Paris. Os adolescentes ficam muitas vezes cativados pelas maquetes de navios e pelos canhões. Museu pequeno mas bem feito, gratuito, perfeito a meio do dia quando o calor aperta. Fechado à terça-feira.",
               "place_id": "",
               "visit_duration_min": 60
             },
@@ -1580,27 +1651,29 @@
               "place_id": "",
               "activity_duration_min": 45,
               "practical_info": {
-                "tip": "Escolha um barco com um fundo bem limpo, alguns estão opacos de calcário",
-                "booking": "diretamente na praia"
+                "dica": "Escolha um barco com um fundo bem limpo, alguns estão opacos de calcário",
+                "reserva": "diretamente na praia"
               }
             },
             {
-              "text": "Mercado de Mahébourg ao sábado de manhã, ou mercado central de Curepipe em alternativa. Todas as frutas do inverno austral estão lá: lichias doces de morrer, mangas José, ananases Victoria. Prove a salada de frutas chili-tamarindo, estranha mas viciante. As crianças escolhem as suas frutas, os comerciantes oferecem muitas vezes um pedaço para provar - é o costume.",
+              "text": "Mercado de Mahébourg na segunda-feira de manhã, dia da grande feira, ou o mercado central de Curepipe como alternativa, a meia hora de carro de Blue Bay. Encontra ali as frutas do inverno austral, entre elas o ananás Victoria. Prove a salada de frutas com malagueta e tamarindo, estranha mas viciante. As crianças escolhem a fruta e os vendedores oferecem muitas vezes um pedaço para provar: é o costume.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "best_time": "sábado de manhã antes das 10h",
-                "tip": "Negoceie gentilmente, os preços turista ficam a -30 % do primeiro preço"
+                "melhor altura": "sábado de manhã antes das 10h",
+                "dica": "Negoceie gentilmente, os preços turista ficam a -30 % do primeiro preço"
               }
             }
-          ]
+          ],
+          "stay_at": "MU::blue-bay",
+          "stay_nights": 1
         },
         {
           "day": 3,
           "slice": 1,
           "region_code": "MU-GP",
           "suggested_days": 1,
-          "rating": 5.9,
+          "rating": 7.3,
           "night": {
             "place_id": "MU::blue-bay",
             "coords": [
@@ -1615,17 +1688,17 @@
           },
           "visits": [
             {
-              "text": "O parque de La Vanille em Rivière des Anguilles, o coup de coeur quase sistemático das famílias com pequenos. 1 000 tartarugas gigantes de Aldabra em liberdade semi-enquadrada, 2 000 crocodilos do Nilo criados no local, e um insetário que dá arrepios aos adolescentes. O grande espetáculo: a refeição dos crocodilos, todos os dias exceto segunda e sexta às 11h30. As crianças podem subir às costas das tartarugas bebés no recinto pedagógico. Conte com 2 a 3 horas no local. Restaurante aceitável no sítio se quiser encadear.",
+              "text": "O parque de La Vanille em Rivière des Anguilles, a meia hora de carro de Blue Bay, a paixão quase garantida das famílias com crianças pequenas. 1 000 tartarugas-gigantes de Aldabra em semiliberdade, 2 000 crocodilos-do-nilo criados no local e um insetário que arrepia os adolescentes. O grande espetáculo: a refeição dos crocodilos, todos os dias exceto segunda e sexta-feira às 11h30. Conte com 2 a 3 horas no local. Restaurante razoável no recinto se quiser continuar.",
               "place_id": "",
               "visit_duration_min": 150
             },
             {
-              "text": "As Rochester Falls em Souillac, cascata insólita formada por prismas de basalto retangulares esculpidos pela erosão. Altura modesta, 10 metros, mas o efeito geológico é único na ilha. Acesso por uma pista esburacada através dos campos de cana - é melhor um carro alto. Banho possível na piscina, desde que as chuvas não tenham caído nos dias anteriores (corrente). Evite depois das 16h, os arredores esvaziam-se depressa.",
+              "text": "As Rochester Falls em Souillac, a uns quarenta minutos de carro de Blue Bay, uma cascata insólita formada por prismas de basalto retangulares esculpidos pela erosão. Altura modesta, 10 metros, mas o efeito geológico é único na ilha. Acesso por uma pista esburacada através dos campos de cana: é melhor um carro alto. É possível tomar banho na lagoa, desde que não tenha chovido nos dias anteriores (corrente). Evite depois das 16h, os arredores esvaziam-se depressa.",
               "place_id": "",
               "visit_duration_min": 45
             },
             {
-              "text": "Gris-Gris, falésia batida pelos vagalhões do sul selvagem. Sem recife de coral aqui, portanto o oceano bate diretamente na rocha: as ondas explodem a 10 metros de altura sobre a 'Roche qui pleure', concreção calcária talhada pelo sal. É o único lugar das Maurícias que se assemelha à costa irlandesa, o que surpreende sempre. Banho estritamente proibido, correntes violentas. Cinco minutos a pé do estacionamento, acessível a crianças pequenas.",
+              "text": "Gris-Gris, a uns quarenta minutos de carro de Blue Bay, falésia batida pelas ondas do sul selvagem. Aqui não há recife de coral, por isso o oceano bate diretamente na rocha: as ondas explodem a 10 metros de altura na 'Roche qui pleure', concreção calcária esculpida pelo sal. Banho estritamente proibido, correntes violentas. A cinco minutos a pé do parque de estacionamento, acessível a crianças pequenas.",
               "place_id": "",
               "visit_duration_min": 45
             }
@@ -1636,33 +1709,35 @@
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "booking": "tour às 10h, 11h30, 13h30, 15h",
-                "duration": "1h30 visita + refeição"
+                "reserva": "tour às 10h, 11h30, 13h30, 15h",
+                "duração": "1h30 visita + refeição"
               }
             },
             {
-              "text": "Lanche em Souillac: os famosos bolinhos piri-piri e as samoosas no Gardénia, instituição local desde os anos 1970. É turístico, mas bem feito - e bem mais instrutivo sobre a cozinha de rua mauriciana do que as demonstrações em hotel. Conte com 80 MUR para um lanche a quatro.",
+              "text": "Lanche em Souillac: os famosos gâteaux piments e as chamuças no Gardénia, instituição local desde os anos 1970. É turístico, mas bem feito - e bem mais instrutivo sobre a cozinha de rua mauriciana do que as demonstrações em hotel. Conte com 80 MUR para um lanche a quatro.",
               "place_id": "",
               "activity_duration_min": 30,
               "practical_info": {
-                "tip": "Peça as almôndegas de peixe adicionais, especialidade menos conhecida"
+                "dica": "Peça as almôndegas de peixe adicionais, especialidade menos conhecida"
               }
             }
           ],
           "to_next_leg": {
-            "distance_km": 35,
-            "drive_min": 50,
+            "distance_km": 40,
+            "drive_min": 51,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "MU::blue-bay",
+          "stay_nights": 1
         },
         {
           "day": 4,
           "slice": 1,
           "region_code": "MU-FL",
           "suggested_days": 0.5,
-          "rating": 5.4,
+          "rating": 7.3,
           "night": {
             "place_id": "MU::trou-d-eau-douce",
             "coords": [
@@ -1693,7 +1768,7 @@
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "tip": "Evite a praia principal, vá para a ponta sudeste"
+                "dica": "Evite a praia principal, vá para a ponta sudeste"
               }
             },
             {
@@ -1701,17 +1776,19 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Garrafa de água na geleira, sem fonte na ilha"
+                "dica": "Garrafa de água na geleira, sem fonte na ilha"
               }
             }
-          ]
+          ],
+          "stay_at": "MU::trou-d-eau-douce",
+          "stay_nights": 1
         },
         {
           "day": 5,
           "slice": 1,
           "region_code": "MU-FL",
           "suggested_days": 0.5,
-          "rating": 5.4,
+          "rating": 7.3,
           "night": {
             "place_id": "MU::trou-d-eau-douce",
             "coords": [
@@ -1731,7 +1808,7 @@
               "visit_duration_min": 150
             },
             {
-              "text": "O Bras d'Eau National Park, alternativa gratuita e pouco frequentada para um passeio familiar na floresta. Trilho sinalizado de cerca de 3 km em torno de um antigo reservatório colonial, fazível em 1h com crianças. Foudis das Maurícias (pássaro vermelho escarlate emblemático) e martins-pescadores visíveis facilmente. Os centros de informação à entrada emprestam mapas e dão os conselhos do dia.",
+              "text": "O Bras d'Eau National Park, a uns vinte minutos de carro a norte de Trou d'Eau Douce, alternativa gratuita e pouco frequentada para um passeio em família pela floresta. Trilho sinalizado de cerca de 3 km à volta de um antigo reservatório colonial, feito em 1 h com crianças. Os centros de informação à entrada emprestam mapas e dão os conselhos do dia.",
               "place_id": "",
               "visit_duration_min": 90
             }
@@ -1742,7 +1819,7 @@
               "place_id": "",
               "activity_duration_min": 90,
               "practical_info": {
-                "tip": "Combo buggy + cavalo ou buggy + tirolesa reservável no local"
+                "dica": "Combo buggy + cavalo ou buggy + tirolesa reservável no local"
               }
             },
             {
@@ -1750,14 +1827,16 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "MU::trou-d-eau-douce",
+          "stay_nights": 1
         },
         {
           "day": 6,
           "slice": 1,
           "region_code": "MU-PL",
           "suggested_days": 0.5,
-          "rating": 5.4,
+          "rating": 7.3,
           "night": {
             "place_id": "MU::trou-d-eau-douce",
             "coords": [
@@ -1772,12 +1851,12 @@
           },
           "visits": [
             {
-              "text": "Port-Louis, a capital, a 1h de estrada. Comece pelo Aapravasi Ghat, classificado UNESCO em 2006: foi aqui que desembarcaram entre 1834 e 1920 mais de 450 000 trabalhadores contratados indianos, primeira grande migração sob contrato da história. Vestígios de escadas e edifícios de origem, museu gratuito. Cinco minutos mais longe, o mercado central explode de cores e cheiros - passe pela ala das especiarias, o caril mauriciano aí está a metade do preço de Curepipe.",
+              "text": "Port-Louis, a capital, a 1 h de carro. Comece pelo Aapravasi Ghat, classificado pela UNESCO em 2006: foi aqui que desembarcaram entre 1834 e 1920 mais de 450 000 trabalhadores indianos contratados. Vestígios de escadarias e edifícios originais, museu gratuito. Cinco minutos mais à frente, o mercado central explode de cores e aromas: passe pela ala das especiarias, onde o caril mauriciano custa metade do preço de Curepipe.",
               "place_id": "",
               "visit_duration_min": 120
             },
             {
-              "text": "O jardim botânico Sir Seewoosagur Ramgoolam em Pamplemousses, o mais antigo jardim tropical do hemisfério sul (1735). 37 hectares, mais de 600 espécies incluindo os famosos nenúfares gigantes Victoria amazonica de 2 metros de diâmetro, suficientemente resistentes para suportar uma criança - só para a foto, não se experimenta. Alameda de palmeiras talipot que só florescem uma vez em 60 anos antes de morrer. Visita guiada recomendada, 200 MUR por duas horas com um guia francófono.",
+              "text": "O jardim botânico Sir Seewoosagur Ramgoolam em Pamplemousses, a menos de uma hora de carro de Trou d'Eau Douce, o jardim tropical mais antigo do hemisfério sul (1735). 37 hectares, mais de 600 espécies, entre elas os famosos nenúfares gigantes Victoria amazonica com 2 metros de diâmetro, resistentes o suficiente para aguentar uma criança: só para a fotografia, ninguém experimenta. Alameda de palmeiras talipot que florescem uma única vez em 60 anos antes de morrer. Visita guiada recomendada, 200 MUR por duas horas com um guia francófono.",
               "place_id": "",
               "visit_duration_min": 120
             },
@@ -1789,11 +1868,11 @@
           ],
           "activities": [
             {
-              "text": "Pausa no Champ de Mars, mais antigo hipódromo do hemisfério sul (1812). Se calhar num sábado de corrida (maio a novembro), entrada gratuita, ambiente elétrico: 30 000 mauricianos de jeans-camisa gritam pelo seu cavalo. Caso contrário, vista sobre a Cidadela e a skyline desde o relvado central.",
+              "text": "Pausa no Champ de Mars, o hipódromo mais antigo do hemisfério sul (1812). Se calhar num sábado de corridas (do final de março ao início de dezembro), entrada gratuita e ambiente elétrico: 30 000 mauricianos de jeans e camisa gritam pelo seu cavalo. Caso contrário, vista sobre a Cidadela e o skyline a partir do relvado central.",
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "best_time": "sábado de corrida, verifique o calendário em mauritiusturfclub.com"
+                "melhor altura": "sábado de corrida, verifique o calendário em mauritiusturfclub.com"
               }
             },
             {
@@ -1803,12 +1882,14 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 35,
-            "drive_min": 45,
+            "distance_km": 41,
+            "drive_min": 49,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "MU::trou-d-eau-douce",
+          "stay_nights": 1
         },
         {
           "day": 7,
@@ -1851,7 +1932,7 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Estacionamento difícil, estacione no hotel Veranda e caminhe 200 m"
+                "dica": "Estacionamento difícil, estacione no hotel Veranda e caminhe 200 m"
               }
             },
             {
@@ -1859,7 +1940,9 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "MU::mont-choisy",
+          "stay_nights": 1
         },
         {
           "day": 8,
@@ -1881,23 +1964,25 @@
           },
           "visits": [
             {
-              "text": "Dia de catamarã para as ilhotas do norte (Coin de Mire e Île Plate) ou rumo a sudoeste na Île aux Bénitiers - à escolha conforme a sua energia. As duas partem de Grand Baie. Privilegie Ocean Cruises Mauritius (20 lugares máximo), muito menos lotado do que os barcos de 60-80 pessoas. No programa: vela, duas paragens de snorkeling, almoço churrasco a bordo, e observação à distância dos golfinhos na baía de Tamarin (só do barco, sem entrada na água). Conte com 2 800 MUR adulto, 1 400 MUR criança.",
+              "text": "Dia de catamarã até às ilhotas do norte (Coin de Mire e Île Plate) com partida de Grand Baie. Prefira a Ocean Cruises Mauritius (20 lugares no máximo), muito menos cheia do que os barcos de 60 a 80 pessoas. No programa: vela, duas paragens de snorkeling e almoço de churrasco a bordo. Conte com 2 800 MUR por adulto e 1 400 MUR por criança.",
               "place_id": "",
               "visit_duration_min": 360
             }
           ],
           "activities": [
             {
-              "text": "Snorkeling no Aquário de Flic en Flac (uma das paragens do catamarã sudoeste): maciço coralino a 5 metros de fundo, apelidado de aquário pela sua densidade de peixes-anjo, sargentos-maiores, peixes-papagaio. Visibilidade superior a 15 metros em julho. Boia de colete fornecida para as crianças, máscaras e snorkels incluídos no preço da saída.",
+              "text": "Snorkeling na lagoa partilhada pela Île Plate e pela Île Gabriel, a paragem clássica do catamarã das ilhotas do norte. Água límpida e pouco profunda, corais, peixes-papagaio, peixes-sargento e peixes-borboleta. Pelo caminho, o barco contorna as falésias do Coin de Mire, reserva natural onde não se desembarca. Colete fornecido para as crianças, máscaras e tubos incluídos no preço da saída.",
               "place_id": "",
               "activity_duration_min": 60
             },
             {
-              "text": "Pausa na areia da Île aux Bénitiers ou na praia de Coin de Mire conforme a opção escolhida. Île aux Bénitiers: grande praia com churrasco organizado, monte de areia no meio da água que emerge na maré baixa. Ambiente familiar descontraído, areia muito fina. Coin de Mire: mais selvagem, desembarque às vezes complicado conforme a ondulação.",
+              "text": "Pausa na areia da Île Gabriel, vizinha da Île Plate, onde os catamarãs do norte fazem escala para o almoço. Pequena ilha coberta de casuarinas, praia de areia branca e lagoa pouco profunda entre as duas ilhotas, perfeita para o pequeno de 6 anos. Ambiente familiar descontraído. O Coin de Mire contempla-se a partir do barco: reserva natural de falésias abruptas, onde não se desembarca.",
               "place_id": "",
               "activity_duration_min": 90
             }
-          ]
+          ],
+          "stay_at": "MU::mont-choisy",
+          "stay_nights": 1
         },
         {
           "day": 9,
@@ -1924,19 +2009,19 @@
               "visit_duration_min": 150
             },
             {
-              "text": "Eureka, a casa crioula de Moka: 109 portas, 109 janelas, é a maior casa colonial em madeira ainda de pé da ilha, construída em 1830. Visita-se os compartimentos mobilados de época, almoça-se no jardim tropical com vista sobre a queda do barranco. Especificidade: aqui fala-se francês-crioulo com um sotaque arrastado, tem-se tempo. Anedota engraçada para os adolescentes: a cozinha, 'gîte aux nègres', está separada da casa principal por um corredor coberto para evitar que o fumo invada os quartos.",
+              "text": "Eureka, a casa crioula de Moka, a uns quarenta minutos de carro de Mont Choisy: 109 portas, 109 janelas, é a maior casa colonial de madeira ainda de pé na ilha, construída em 1830. Visitam-se as divisões mobiladas de época e almoça-se no jardim tropical com vista para a cascata da ravina. Particularidade: aqui fala-se francês crioulo com um sotaque arrastado e leva-se tempo. Episódio divertido para os adolescentes: a cozinha, 'gîte aux nègres', está separada da casa principal por um corredor coberto para evitar que o fumo invada os quartos.",
               "place_id": "",
               "visit_duration_min": 90
             },
             {
-              "text": "O Trou aux Cerfs em Curepipe, cratera vulcânica perfeitamente circular de 350 metros de diâmetro e 85 metros de profundidade, adormecida há 700 000 anos. Estrada betão que faz a volta: 1,2 km em 20 minutos, fazível com carrinho de bebé. Vista a 360° sobre o planalto central e a cadeia montanhosa de Rivière Noire. Frequentemente chuvoso em Curepipe, preveja um corta-vento mesmo em julho.",
+              "text": "O Trou aux Cerfs em Curepipe, a menos de uma hora de carro de Mont Choisy, cratera vulcânica perfeitamente circular com 350 metros de diâmetro e 85 metros de profundidade, adormecida há 700 000 anos. Uma estrada de betão dá a volta: 1,2 km em 20 minutos, possível com carrinho de bebé. Vista de 360° sobre o planalto central e a cordilheira de Rivière Noire. Curepipe é muitas vezes chuvosa, leve um corta-vento mesmo em julho.",
               "place_id": "",
               "visit_duration_min": 45
             }
           ],
           "activities": [
             {
-              "text": "Paragem na aldeia histórica de Mahébourg, mercado de frutas e bancas de especiarias frescas. Massala mauriciano (mistura única com curcuma, coentros, cominho), vagens de baunilha a 100 MUR unidade, achards de legumes em boião. Compra de recordações comestíveis sem se arruinar. Prefira o comerciante que o deixa cheirar antes de comprar - melhor sinal de frescura.",
+              "text": "Paragem na vila histórica de Mahébourg, a mais de uma hora de carro de Mont Choisy, com o mercado de fruta e as bancas de especiarias frescas. Massala mauriciano (mistura única com curcuma, coentros e cominhos), vagens de baunilha a 100 MUR cada, achards de legumes em frasco. Recordações comestíveis sem gastar uma fortuna. Prefira o vendedor que o deixa cheirar antes de comprar: o melhor sinal de frescura.",
               "place_id": "",
               "activity_duration_min": 45
             },
@@ -1945,10 +2030,12 @@
               "place_id": "",
               "activity_duration_min": 60,
               "practical_info": {
-                "tip": "Prepare o troco exato, raramente aceitam notas grandes"
+                "dica": "Prepare o troco exato, raramente aceitam notas grandes"
               }
             }
-          ]
+          ],
+          "stay_at": "MU::mont-choisy",
+          "stay_nights": 1
         },
         {
           "day": 10,
@@ -1980,7 +2067,7 @@
               "visit_duration_min": 90
             },
             {
-              "text": "A Île Plate (Flat Island) em opção: 3 km de barco rápido, praia deserta, sem infraestrutura. Mais selvagem do que as ilhotas habituais. Mas o acesso é complicado (apenas com operador aprovado) e a travessia pode ser agitada - a evitar com uma criança de 6 anos se a água estiver má. Pergunte na véspera ao prestador.",
+              "text": "A Île Plate (Flat Island) como opção, de lancha rápida, pela sua praia. A travessia pode ser agitada: a evitar com uma criança de 6 anos se o mar estiver mau. Pergunte ao operador na véspera.",
               "place_id": "",
               "visit_duration_min": 240
             }
@@ -1992,18 +2079,20 @@
               "activity_duration_min": 90
             },
             {
-              "text": "Compras em La Croisette em Grand Baie ou no mercado artesanal de Flic en Flac: maquetas de barco (os famosos 'modelos reduzidos' fabricados à mão, a partir de 800 MUR), toalhas de mesa em algodão bordado, baunilha em vagens. Evite as lojas 'duty free' do Caudan, preços duplicados.",
+              "text": "Compras em La Croisette, em Grand Baie: maquetes de barcos (os famosos 'modèles réduits' feitos à mão, a partir de 800 MUR), toalhas de mesa de algodão bordado, baunilha em vagem. Evite as lojas 'duty free' do Caudan, preços a dobrar.",
               "place_id": "",
               "activity_duration_min": 60
             }
           ],
           "to_next_leg": {
-            "distance_km": 50,
-            "drive_min": 60,
+            "distance_km": 40,
+            "drive_min": 39,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "MU::mont-choisy",
+          "stay_nights": 1
         },
         {
           "day": 11,
@@ -2042,7 +2131,7 @@
           ],
           "activities": [
             {
-              "text": "Sesta na praia de Albion depois do despertar ao amanhecer. A praia pública é pequena mas deserta em dia de semana, acesso direto desde a aldeia. Farol de Albion visível ao longe (o único da ilha, construído em 1910).",
+              "text": "Sesta na praia de Albion depois de acordar de madrugada. A praia pública é pequena mas deserta durante a semana, com acesso direto a partir da aldeia. Farol de Albion visível ao longe (construído em 1910).",
               "place_id": "",
               "activity_duration_min": 90
             },
@@ -2051,7 +2140,9 @@
               "place_id": "",
               "activity_duration_min": 90
             }
-          ]
+          ],
+          "stay_at": "MU::albion",
+          "stay_nights": 1
         },
         {
           "day": 12,
@@ -2078,7 +2169,7 @@
               "visit_duration_min": 300
             },
             {
-              "text": "Casela Nature Park em opção à tarde (ou dia inteiro se cortar as baleias), a 10 minutos de Albion. 350 hectares, mix entre parque animal (girafas para alimentar, zebras, avestruzes) e parque de aventuras. Para o pequeno de 6 anos: Pangia Kids Park (mini-quinta, carrossel, mini-golfe). Para o adolescente: tirolesa de 400 m, a mais longa do oceano Índico, ou o canyon swing 40 m. Reservado aos 14 anos e mais com pais para estas últimas. Lado felinos, o parque propõe 'caminhada com leões' e tigres em drive-thru - práticas duvidosas sobre o bem-estar, a evitar.",
+              "text": "Casela Nature Park como opção à tarde (ou dia inteiro se dispensar as baleias), a 10 minutos de Albion. 350 hectares, mistura de parque de animais (girafas para alimentar, zebras, avestruzes) e parque de aventuras. Para o pequeno de 6 anos: Pangia Kids Park (miniquinta, carrossel, minigolfe). Para o adolescente: slide de 400 m ou o canyon swing de 40 m. Estas duas últimas são reservadas a maiores de 14 anos com os pais. Quanto aos felinos, o parque propõe 'caminhada com leões' e tigres em drive-thru: práticas duvidosas em termos de bem-estar animal, a evitar.",
               "place_id": "",
               "visit_duration_min": 300
             }
@@ -2089,15 +2180,17 @@
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "tip": "O eco-rider é mais calmo e mais pedagógico, melhor para o pequeno"
+                "dica": "O eco-rider é mais calmo e mais pedagógico, melhor para o pequeno"
               }
             },
             {
-              "text": "Pôr do sol em Tamarin na praia dos surfistas, a 5 minutos a sul de Albion. As ondas mauricianas mais conhecidas estão aqui: de 1 m a 2 m em julho, nível intermédio. Espetáculo garantido, escola de surf possível para o adolescente (1 500 MUR a sessão 1h30). Bar de praia Le Dock a 50 m, mocktails e tapas.",
+              "text": "Pôr do sol em Tamarin, na praia dos surfistas, a uns vinte minutos de carro a sul de Albion. As ondas mais conhecidas da Maurícia estão aqui: de 1 m a 2 m em julho, nível intermédio. Espetáculo garantido, escola de surf possível para o adolescente (1 500 MUR a sessão de 1h30). Bar de praia Le Dock a 50 m, mocktails e tapas.",
               "place_id": "",
               "activity_duration_min": 90
             }
-          ]
+          ],
+          "stay_at": "MU::albion",
+          "stay_nights": 1
         },
         {
           "day": 13,
@@ -2119,7 +2212,7 @@
           },
           "visits": [
             {
-              "text": "Parque Nacional das Gorges de Rivière Noire, 6 754 hectares criados em 1994, 2 % do território mauriciano. Para uma família com uma criança de 6 anos, duas opções simples: o passeio Macchabée Forest Walk (2,5 km planos à sombra, 1h30, partida centro de Pétrin) ou a combinação Gorges Viewpoint de carro + trilho curto (15 min de caminhada, vista espetacular sobre o vale). Evite a subida ao Piton de la Petite Rivière Noire (828 m, ponto culminante) com um pequeno, é demais. 9 espécies de pássaros endémicos observáveis: foudi escarlate, pombo rosa, peneireiro das Maurícias - paciência e binóculos.",
+              "text": "Parque nacional das Gargantas de Rivière Noire, a menos de uma hora de carro de Albion, 6 754 hectares criados em 1994, 2 % do território mauriciano. Para uma família com uma criança de 6 anos, duas opções simples: o passeio Macchabée Forest Walk (2,5 km planos à sombra, 1h30, partida do centro de Pétrin) ou a combinação Gorges Viewpoint de carro + trilho curto (15 min a pé, vista espetacular sobre o vale). Evite a subida ao Piton de la Petite Rivière Noire (828 m, ponto culminante) com um pequeno, é demasiado. 9 espécies de aves endémicas observáveis: fody-escarlate, pombo-rosado, peneireiro-da-maurícia: paciência e binóculos.",
               "place_id": "",
               "visit_duration_min": 180
             },
@@ -2129,7 +2222,7 @@
               "visit_duration_min": 60
             },
             {
-              "text": "Chamarel e a Terra das Sete Cores, a 30 minutos ao sair do parque. Fenómeno geológico único: dunas de cinzas vulcânicas com 7 matizes (vermelho, castanho, violeta, verde, azul, púrpura, amarelo). Pequeno, mas claramente a ver uma vez. No mesmo sítio, vista sobre a cascata de Chamarel (100 m de queda) e um parque de tartarugas de Aldabra. Forfait combinado 350 MUR/adulto, gratuito -3 anos.",
+              "text": "Chamarel e a Terra das Sete Cores, a 30 minutos à saída do parque. Fenómeno geológico surpreendente: dunas de cinzas vulcânicas em 7 tonalidades (vermelho, castanho, violeta, verde, azul, púrpura, amarelo). Pequeno, mas sem dúvida a ver uma vez. No mesmo local, vista para a cascata de Chamarel (100 m de queda) e um parque de tartarugas de Aldabra. Bilhete combinado 350 MUR por adulto, grátis para menores de 3 anos.",
               "place_id": "",
               "visit_duration_min": 120
             }
@@ -2140,15 +2233,17 @@
               "place_id": "",
               "activity_duration_min": 120,
               "practical_info": {
-                "booking": "rhumeriedechamarel.com"
+                "reserva": "rhumeriedechamarel.com"
               }
             },
             {
-              "text": "Piquenique em Pétrin Information Centre antes do passeio, ou compra de bolinhos piri-piri nos food trucks de Plaine Champagne. Estes vendedores ambulantes são os melhores da ilha para o snack frito local - os locais param aqui ao descer das peregrinações.",
+              "text": "Piquenique no Pétrin Information Centre antes do passeio, ou gâteaux piments nas food trucks de Plaine Champagne. Os locais param ali ao descer das peregrinações.",
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "MU::albion",
+          "stay_nights": 1
         },
         {
           "day": 14,
@@ -2170,12 +2265,12 @@
           },
           "visits": [
             {
-              "text": "Domaine de Bel Ombre, 2 500 hectares preservados na costa sul selvagem. Longe da multidão, é o que se aproxima mais das Maurícias de antes do turismo. Atividades: passeio natureza a cavalo (a partir de 6 anos em dupla com guia), caminhada guiada à cascata Alexandra (50 m), buggy 2 lugares nas pistas do domínio (1h30, 3 800 MUR o buggy). O restaurante La Citronnelle serve os melhores camarões grelhados à rum da ilha.",
+              "text": "Domaine de Bel Ombre, 2 500 hectares preservados na costa sul selvagem, a mais de uma hora de carro de Albion. Longe da multidão, é o que mais se aproxima da Maurícia de antes do turismo. Atividades: passeio na natureza a cavalo (a partir dos 6 anos, a dois com guia) e buggy de 2 lugares pelas pistas da propriedade (1h30, 3 800 MUR o buggy).",
               "place_id": "",
               "visit_duration_min": 240
             },
             {
-              "text": "Praia de Flic en Flac a 15 minutos a norte de Albion, 8 km de areia branca, uma das maiores da ilha. Lagoa ideal para as crianças: pouco profunda durante 200 metros, fundo arenoso. Casuarinas para a sombra. A porção sul (Wolmar) é mais selvagem, a porção norte mais animada. Snack no Domino's Pizza ou Chez Pepe para um almoço barato.",
+              "text": "Praia de Flic en Flac a 15 minutos a sul de Albion, 8 km de areia branca, uma das maiores da ilha. Lagoa ideal para as crianças: pouco profunda ao longo de 200 metros, fundo de areia. Casuarinas para a sombra. O troço sul (Wolmar) é mais selvagem, o troço norte mais animado. Lanche no Domino's Pizza ou no Chez Pepe para um almoço barato.",
               "place_id": "",
               "visit_duration_min": 150
             }
@@ -2186,7 +2281,7 @@
               "place_id": "",
               "activity_duration_min": 180,
               "practical_info": {
-                "tip": "Reserve na véspera, certos dias saturados"
+                "dica": "Reserve na véspera, certos dias saturados"
               }
             },
             {
@@ -2196,19 +2291,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 35,
-            "drive_min": 45,
+            "distance_km": 40,
+            "drive_min": 48,
             "transport_mode": "car",
             "road_type": "",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "MU::albion",
+          "stay_nights": 1
         },
         {
           "day": 15,
           "slice": 1,
           "region_code": "MU-BR",
           "suggested_days": 1,
-          "rating": 8.2,
+          "rating": 8.6,
           "night": {
             "place_id": "MU::le-morne-brabant",
             "coords": [
@@ -2223,7 +2320,7 @@
           },
           "visits": [
             {
-              "text": "Chegada ao Morne e instalação no hotel all inclusive. Antes de passar ao modo farniente: pequeno tour de descoberta da península. Praia pública do Morne, 7 km de areia branca de frente para uma das mais belas lagoas da ilha. O Crystal Rock, formação coralina emergente no meio da lagoa turquesa, é visível a 1 km ao largo desde a praia. Vento constante à tarde (alísios de junho-setembro): é a Meca mundial do kitesurf e do surf, classificação entre os 10 melhores spots do planeta.",
+              "text": "Chegada a Le Morne e instalação no hotel com tudo incluído. Antes de passar ao modo descanso: pequena volta de descoberta pela península. Praia pública de Le Morne, 7 km de areia branca em frente a uma das lagoas mais bonitas da ilha. O Crystal Rock, formação coralina que emerge no meio da lagoa turquesa, é visível a 1 km da costa a partir da praia. Vento constante à tarde (alísios de junho a setembro): é um local de referência do kitesurf e do surf.",
               "place_id": "",
               "visit_duration_min": 150
             },
@@ -2239,7 +2336,9 @@
               "place_id": "",
               "activity_duration_min": 90
             }
-          ]
+          ],
+          "stay_at": "MU::le-morne-brabant",
+          "stay_nights": 1
         }
       ],
       "segments": [
@@ -2311,15 +2410,16 @@
         ]
       },
       "seo": {
-        "h1_title": "Maurícias em família - 15 dias à volta da ilha, do sudeste ao Morne",
+        "h1_title": "Roteiro Maurícias em família: 15 dias, Blue Bay e Le Morne",
         "intro_paragraph": "Quinze dias de excursões a partir de quatro bases costeiras (Blue Bay, Trou d'Eau Douce, Mont Choisy, Albion) com um último salto ao Morne para a fórmula all inclusive. Programa ajustado para uma família com criança de 6 anos e adolescente de 14 anos: nado com os golfinhos de Tamarin, observação das baleias-jubarte em plena época, buggy no Domaine de l'Étoile, caminhada familiar nas Gorges de Rivière Noire, tartarugas gigantes na Île aux Aigrettes.",
-        "seo_hook": "15 dias em família em 4 bases costeiras: golfinhos de Tamarin, baleias-jubarte, buggy no Domaine de l'Étoile e tartarugas gigantes sem turismo de massas.",
+        "seo_hook": "Este roteiro de 15 dias em família liga Blue Bay a Le Morne por Mont Choisy e Albion: o que ver dia a dia, golfinhos em Tamarin e baleias-jubarte.",
         "featured_list": [
-          "Blue Bay: Île aux Aigrettes e tartarugas gigantes de Aldabra reintroduzidas desde 1985",
-          "Trou d'Eau Douce: Île aux Cerfs e buggy no Domaine de l'Étoile (1 200 hectares)",
-          "Mont Choisy: Île aux Bénitiers em catamarã e jardim botânico de Pamplemousses (1735)",
-          "Albion: nado com os golfinhos de Tamarin e baleias-jubarte em plena época de junho a outubro",
-          "Le Morne: Brabant classificado UNESCO em 2008 e lagoa turquesa com Crystal Rock"
+          "Île aux Aigrettes: tartarugas gigantes de Aldabra reintroduzidas desde 1985",
+          "Trou d'Eau Douce: a Île aux Cerfs fica a 10 minutos de barco-táxi",
+          "Domaine de l'Étoile: buggy em família em 1 200 hectares de reserva privada",
+          "Black River: as saídas de barco veem baleias-jubarte de junho a outubro",
+          "Chamarel: a Terra das Sete Cores é feita de dunas de cinza vulcânica",
+          "Le Morne Brabant: montanha refúgio de escravos fugitivos, UNESCO desde 2008"
         ],
         "places_taglines": {
           "MU::blue-bay": "Lagoa turquesa do sudeste, base perfeita para Mahébourg e Île aux Aigrettes",

@@ -14,7 +14,7 @@
       "title": "Roteiro Essencial do Camboja: Phnom Penh, Battambang e Angkor",
       "subtitle": "O triângulo de ouro khmer em 9 dias, entre capital efervescente, campo colonial e templos milenares",
       "notes": "",
-      "climate": "Melhor época: novembro a março, temperaturas de 25 a 30°C, pouca chuva. Evite a monção (junho-outubro) com chuvas torrenciais diárias e umidade sufocante. Abril-maio: calor extremo até 38°C, difícil para visitar os templos de Angkor.",
+      "climate": "Melhor época: novembro a março, temperaturas de 25 a 30°C, pouca chuva. Evite a monção (junho-outubro) com chuvas torrenciais diárias e humidade sufocante. Abril-maio: calor extremo até 38°C, difícil para visitar os templos de Angkor.",
       "specialties": [
         "Amok trey (caril de peixe cozido no vapor em folha de bananeira)",
         "Lok lak (carne salteada com pimenta de Kampot)",
@@ -42,7 +42,7 @@
           "slice": 1,
           "region_code": "phnom-penh",
           "suggested_days": 2,
-          "rating": 8.9,
+          "rating": 9,
           "night": {
             "place_id": "KH::phnom-penh",
             "coords": [
@@ -69,7 +69,7 @@
           ],
           "activities": [
             {
-              "text": "Passeio pelo calçadão Sisowath - caminhada de 3 km ao longo do Tonlé Sap, animada com esplanadas, vendedores de comida de rua e corredores ao pôr do sol",
+              "text": "Passeio pelo cais Sisowath - caminhada de 3 km ao longo do Tonlé Sap, animada com esplanadas, vendedores de comida de rua e corredores ao pôr do sol",
               "place_id": "",
               "activity_duration_min": 60
             },
@@ -78,14 +78,16 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "KH::phnom-penh",
+          "stay_nights": 1
         },
         {
           "day": 2,
           "slice": 1,
           "region_code": "phnom-penh",
           "suggested_days": 2,
-          "rating": 8.9,
+          "rating": 9,
           "night": {
             "place_id": "KH::phnom-penh",
             "coords": [
@@ -100,7 +102,7 @@
           },
           "visits": [
             {
-              "text": "Museu do Genocídio Tuol Sleng (S-21) - antigo liceu transformado em prisão pelos Khmer Vermelhos entre 1975 e 1979, audioguia disponível em inglês, visita dura mas indispensável para compreender a história do país",
+              "text": "Museu do Genocídio Tuol Sleng (S-21) - antigo liceu transformado em prisão pelos Khmer Vermelhos entre 1975 e 1979, audioguia disponível em francês, visita dura mas indispensável para compreender a história do país",
               "place_id": "",
               "visit_duration_min": 90
             },
@@ -123,19 +125,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 295,
-            "drive_min": 360,
+            "distance_km": 290,
+            "drive_min": 210,
             "transport_mode": "car",
             "road_type": "Estrada nacional 5 e depois estrada secundária",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "KH::phnom-penh",
+          "stay_nights": 1
         },
         {
           "day": 3,
           "slice": 1,
           "region_code": "battambang",
           "suggested_days": 1.5,
-          "rating": 6.3,
+          "rating": 7.3,
           "night": {
             "place_id": "KH::battambang",
             "coords": [
@@ -149,7 +153,7 @@
           },
           "visits": [
             {
-              "text": "Centro colonial de Battambang - segunda cidade do país, você percorre as ruas ladeadas por casas franco-khmer dos anos 1920, a antiga estação ferroviária e o mercado Phsar Nath",
+              "text": "Centro colonial de Battambang - você percorre as ruas ladeadas de casas franco-khmer dos anos 1920, a antiga estação ferroviária e o mercado Phsar Nath",
               "place_id": "",
               "visit_duration_min": 75
             }
@@ -161,18 +165,20 @@
               "activity_duration_min": 60
             },
             {
-              "text": "Aula de culinária khmer - workshop de 3 horas para aprender a preparar o amok, o lok lak e os rolinhos primavera frescos com ingredientes do mercado local",
+              "text": "Aula de culinária khmer - atelier de 3 horas para aprender a preparar o amok, o lok lak e os rolinhos de primavera frescos com ingredientes do mercado local",
               "place_id": "",
               "activity_duration_min": 180
             }
-          ]
+          ],
+          "stay_at": "KH::battambang",
+          "stay_nights": 1
         },
         {
           "day": 4,
           "slice": 1,
           "region_code": "battambang",
           "suggested_days": 1.5,
-          "rating": 6.3,
+          "rating": 7.3,
           "night": {
             "place_id": "KH::battambang",
             "coords": [
@@ -205,19 +211,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 170,
-            "drive_min": 150,
+            "distance_km": 172,
+            "drive_min": 126,
             "transport_mode": "car",
             "road_type": "Estrada nacional 6",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "KH::battambang",
+          "stay_nights": 1
         },
         {
           "day": 5,
           "slice": 1,
           "region_code": "siem-reap",
           "suggested_days": 2,
-          "rating": 9.8,
+          "rating": 9.9,
           "night": {
             "place_id": "KH::siem-reap",
             "coords": [
@@ -237,25 +245,27 @@
               "visit_duration_min": 75
             },
             {
-              "text": "Artisans d'Angkor - atelier-escola fundado em 1998 que forma jovens cambojanos na escultura em madeira e em pedra, laca e douramento; visita gratuita aos ateliers",
+              "text": "Artisans d'Angkor - atelier-escola fundado em 1998 que forma jovens cambojanos na escultura em madeira e em pedra, laca e douração; visita gratuita aos ateliers",
               "place_id": "",
               "visit_duration_min": 60
             }
           ],
           "activities": [
             {
-              "text": "Espetáculo de dança Apsara à noite - recriação das danças sagradas khmer inscritas no patrimônio imaterial da UNESCO desde 2003, acompanhadas de um jantar bufê em vários restaurantes de Siem Reap",
+              "text": "Espetáculo de dança Apsara à noite - recriação das danças sagradas khmer inscritas no património imaterial da UNESCO desde 2003, acompanhadas de um jantar buffet em vários restaurantes de Siem Reap",
               "place_id": "",
               "activity_duration_min": 90
             }
-          ]
+          ],
+          "stay_at": "KH::siem-reap",
+          "stay_nights": 1
         },
         {
           "day": 6,
           "slice": 1,
           "region_code": "angkor",
           "suggested_days": 2,
-          "rating": 9.8,
+          "rating": 9.9,
           "night": {
             "place_id": "KH::siem-reap",
             "coords": [
@@ -275,12 +285,12 @@
               "visit_duration_min": 150
             },
             {
-              "text": "Angkor Thom e Bayon - cidade fortificada de 9 km², você entra pela porta Sul ladeada por 108 estátuas - 54 deuses e 54 demônios segurando uma naga; o Bayon conta com 216 rostos monumentais esculpidos na pedra, datando do reinado de Jayavarman VII no século XIII",
+              "text": "Angkor Thom e Bayon - cidade fortificada de 9 km², você entra pela porta Sul ladeada por 108 estátuas - 54 deuses e 54 demónios segurando uma naga; o Bayon conta com 216 rostos monumentais esculpidos na pedra, datando do reinado de Jayavarman VII no século XIII",
               "place_id": "",
               "visit_duration_min": 90
             },
             {
-              "text": "Ta Prohm - templo do século XII deixado num estado semi-arruinado, as raízes gigantes de sumaúmas e de figueiras estrangulam-se ao redor das galerias; tornado famoso pelo filme Tomb Raider (2001)",
+              "text": "Ta Prohm - templo do século XII deixado num estado semi-arruinado, as raízes gigantes de sumaúmas e de figueiras-estranguladoras enroscam-se ao redor das galerias; tornado famoso pelo filme Tomb Raider (2001)",
               "place_id": "",
               "visit_duration_min": 75
             }
@@ -291,14 +301,16 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "KH::siem-reap",
+          "stay_nights": 1
         },
         {
           "day": 7,
           "slice": 1,
           "region_code": "angkor",
           "suggested_days": 2,
-          "rating": 9.8,
+          "rating": 9.9,
           "night": {
             "place_id": "KH::siem-reap",
             "coords": [
@@ -313,7 +325,7 @@
           },
           "visits": [
             {
-              "text": "Banteay Srei - apelidado de 'a cidadela das mulheres', este pequeno templo em arenito rosa do século X situado a 25 km de Angkor possui os baixos-relevos mais finamente cinzelados de toda a arte khmer",
+              "text": "Banteay Srei - apelidado «a cidadela das mulheres», este pequeno templo de arenito rosa do século X fica afastado do parque de Angkor; conte com meio dia de ida e volta de carro ou de tuk-tuk a partir de Siem Reap. Possui os baixos-relevos mais finamente cinzelados de toda a arte khmer",
               "place_id": "",
               "visit_duration_min": 75
             },
@@ -334,14 +346,16 @@
               "place_id": "",
               "activity_duration_min": 75
             }
-          ]
+          ],
+          "stay_at": "KH::siem-reap",
+          "stay_nights": 1
         },
         {
           "day": 8,
           "slice": 1,
           "region_code": "tonle-sap",
           "suggested_days": 2,
-          "rating": 9.8,
+          "rating": 9.9,
           "night": {
             "place_id": "KH::siem-reap",
             "coords": [
@@ -356,37 +370,39 @@
           },
           "visits": [
             {
-              "text": "Vila flutuante de Kampong Phluk - casas sobre palafitas de 8 a 10 metros de altura no Tonlé Sap, o maior lago de água doce do Sudeste Asiático cuja superfície passa de 2.500 km² na estação seca para 16.000 km² na monção",
+              "text": "Aldeia flutuante de Kampong Phluk - conte com meio dia de ida e volta a partir de Siem Reap; casas sobre estacas de 8 a 10 metros de altura no Tonlé Sap, o maior lago de água doce do Sudeste Asiático, cuja superfície passa de 2.500 km² na estação seca para 16.000 km² durante a monção",
               "place_id": "",
               "visit_duration_min": 90
             }
           ],
           "activities": [
             {
-              "text": "Passeio de barco pela floresta inundada - piroga a remos no mangue de Kampong Phluk, você desliza sob a copa das árvores submersas na época das chuvas (outubro-março)",
+              "text": "Passeio de barco pela floresta inundada - de piroga a remos no mangal de Kampong Phluk, você desliza sob a copa submersa no período de águas altas (agosto-dezembro)",
               "place_id": "",
               "activity_duration_min": 60
             },
             {
-              "text": "Centro de Visitantes APOPO - centro de desminagem onde ratos-gigantes-de-Gâmbia são treinados para detectar minas antipessoais, visita educativa de 45 minutos mostrando o trabalho de despoluição do Camboja, um dos países mais minados do mundo",
+              "text": "Centro de Visitantes APOPO - centro de desminagem onde ratos-gigantes-da-Gâmbia são treinados para detetar minas antipessoais, visita educativa de 45 minutos mostrando o trabalho de despoluição do Camboja, um dos países mais minados do mundo",
               "place_id": "",
               "activity_duration_min": 60
             }
           ],
           "to_next_leg": {
-            "distance_km": 320,
-            "drive_min": 360,
+            "distance_km": 316,
+            "drive_min": 233,
             "transport_mode": "car",
             "road_type": "Estrada nacional 6",
-            "method": "heuristic"
-          }
+            "method": "osrm"
+          },
+          "stay_at": "KH::siem-reap",
+          "stay_nights": 1
         },
         {
           "day": 9,
           "slice": 1,
           "region_code": "phnom-penh",
           "suggested_days": 2,
-          "rating": 8.9,
+          "rating": 9,
           "night": {
             "place_id": "KH::phnom-penh",
             "coords": [
@@ -408,11 +424,13 @@
           ],
           "activities": [
             {
-              "text": "Último passeio ao longo do Mekong - pôr do sol sobre o rio desde o cais Sisowath ou desde a ilha da Seda (Koh Dach) acessível por balsa desde a ponte Chroy Changvar",
+              "text": "Último passeio ao longo do Mekong - pôr do sol sobre o rio a partir do cais Sisowath ou da ilha da Seda (Koh Dach), a cerca de 45 minutos de tuk-tuk do centro de Phnom Penh pela ponte Chroy Changvar, seguido de travessia de balsa",
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "KH::phnom-penh",
+          "stay_nights": 1
         }
       ],
       "segments": [
@@ -469,14 +487,16 @@
         ]
       },
       "seo": {
-        "h1_title": "Roteiro Essencial do Camboja: Phnom Penh, Battambang e Angkor",
-        "intro_paragraph": "Este roteiro de 9 dias leva você através das três etapas imperdíveis do Camboja. Você começa por Phnom Penh, capital vibrante pousada na confluência do Mekong e do Tonlé Sap. Você continua rumo a Battambang, cidade colonial rodeada de arrozais onde ainda roda o lendário Bamboo Train. Você termina por Siem Reap e os templos de Angkor, maravilha arquitetônica surgindo da selva. Um percurso compacto que lhe dá o essencial do país numa única viagem.",
-        "seo_hook": "Pedras esculpidas na selva, arrozais dourados a perder de vista e sorrisos por toda parte. O Camboja essencial cabe em três etapas inesquecíveis.",
+        "h1_title": "Roteiro Camboja em 9 dias: Phnom Penh, Battambang, Angkor",
+        "intro_paragraph": "Este roteiro de 9 dias leva você através das três etapas imperdíveis do Camboja. Você começa por Phnom Penh, capital vibrante pousada na confluência do Mekong e do Tonlé Sap. Você continua rumo a Battambang, cidade colonial rodeada de arrozais onde ainda roda o lendário Bamboo Train. Você termina por Siem Reap e os templos de Angkor, maravilha arquitetónica surgindo da selva. Um percurso compacto que lhe dá o essencial do país numa única viagem.",
+        "seo_hook": "O roteiro de 9 dias sai de Phnom Penh e volta à capital, passando por Battambang, pelos templos de Angkor e pelo lago Tonlé Sap, dia a dia.",
         "featured_list": [
-          "Phnom Penh: a capital vibra entre Mekong e memória.",
-          "Battambang: o campo khmer conserva seu charme colonial.",
-          "Angkor: os templos surgem da selva ao nascer do sol.",
-          "Tonlé Sap: o lago gigante dita o ritmo da vida das vilas flutuantes."
+          "Phnom Penh: o piso do Pagode de Prata tem 5.000 azulejos de prata",
+          "Battambang: o Bamboo Train percorre cerca de 7 km sobre trilhos antigos entre arrozais",
+          "Phnom Sampeau: por volta das 17h30 milhões de morcegos saem da caverna",
+          "Angkor Wat: chegada por volta das 5h para ver o amanhecer no maior edifício religioso do mundo",
+          "Ta Prohm: raízes gigantes envolvem o templo do filme Tomb Raider",
+          "Kampong Phluk: casas de palafitas de 8 a 10 metros no lago Tonlé Sap"
         ],
         "places_taglines": {
           "KH::phnom-penh": "Onde o rio desenha o pulso de uma capital entre palácios e memórias.",
@@ -525,7 +545,7 @@
       "title": "Grande Volta pelo Camboja: Mekong, Angkor, Battambang e Litoral Sul",
       "subtitle": "O circuito completo em 15 dias, da capital aos templos passando pelos golfinhos do Mekong, o campo de Battambang e as praias de Kampot",
       "notes": "",
-      "climate": "Melhor época: novembro a fevereiro, temperaturas de 25 a 30°C, clima seco e ensolarado. Evite março-abril (calor extremo até 40°C) e maio-outubro (monção com chuvas diárias, alta umidade, estradas às vezes intransitáveis). Visite Angkor cedo pela manhã na estação seca.",
+      "climate": "Melhor época: novembro a fevereiro, temperaturas de 25 a 30°C, clima seco e ensolarado. Evite março-abril (calor extremo até 40°C) e maio-outubro (monção com chuvas diárias, alta humidade, estradas às vezes intransitáveis). Visite Angkor cedo pela manhã na estação seca.",
       "specialties": [
         "Amok trey (caril de peixe ao vapor em folha de bananeira)",
         "Lok lak (vaca salteada com pimenta de Kampot)",
@@ -555,7 +575,7 @@
           "slice": 1,
           "region_code": "phnom-penh",
           "suggested_days": 2,
-          "rating": 8.9,
+          "rating": 9,
           "night": {
             "place_id": "KH::phnom-penh",
             "coords": [
@@ -587,18 +607,20 @@
               "activity_duration_min": 60
             },
             {
-              "text": "Passeio pelo cais Sisowath e jantar de comida de rua no mercado noturno - espetinhos, panquecas cambojanas e suco de cana-de-açúcar fresco",
+              "text": "Passeio pelo cais Sisowath e jantar de comida de rua no mercado noturno - espetinhos, panquecas cambojanas e sumo de cana-de-açúcar fresco",
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "KH::phnom-penh",
+          "stay_nights": 1
         },
         {
           "day": 2,
           "slice": 1,
           "region_code": "phnom-penh",
           "suggested_days": 2,
-          "rating": 8.9,
+          "rating": 9,
           "night": {
             "place_id": "KH::phnom-penh",
             "coords": [
@@ -613,7 +635,7 @@
           },
           "visits": [
             {
-              "text": "Museu do Genocídio Tuol Sleng (S-21) - antigo liceu transformado em centro de detenção pelos Khmers Vermelhos (1975-1979), audioguia em francês, visita comovente mas essencial",
+              "text": "Museu do Genocídio Tuol Sleng (S-21) - antigo liceu transformado em centro de detenção pelos Khmers Vermelhos (1975-1979), audioguia em francês, visita dura mas essencial",
               "place_id": "",
               "visit_duration_min": 90
             },
@@ -636,19 +658,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 315,
-            "drive_min": 360,
+            "distance_km": 253,
+            "drive_min": 208,
             "transport_mode": "car",
-            "road_type": "Estrada Nacional 7",
-            "method": "heuristic"
-          }
+            "road_type": "Estrada nacional 7",
+            "method": "osrm"
+          },
+          "stay_at": "KH::phnom-penh",
+          "stay_nights": 1
         },
         {
           "day": 3,
           "slice": 1,
           "region_code": "kratie",
           "suggested_days": 1,
-          "rating": 4.4,
+          "rating": 6.3,
           "night": {
             "place_id": "KH::kratie",
             "coords": [
@@ -663,7 +687,7 @@
           },
           "visits": [
             {
-              "text": "Parada em Skun (\"Spiderville\") - o mercado desta pequena cidade é famoso pelas suas aranhas fritas servidas como petisco, você pode observar (ou provar) as tarântulas crocantes",
+              "text": "Parada em Skun («Spiderville») - o mercado desta pequena cidade é famoso pelas suas aranhas fritas servidas como petisco, você pode observar (ou provar) as tarântulas crocantes",
               "place_id": "",
               "visit_duration_min": 30
             },
@@ -679,14 +703,16 @@
               "place_id": "",
               "activity_duration_min": 75
             }
-          ]
+          ],
+          "stay_at": "KH::kratie",
+          "stay_nights": 1
         },
         {
           "day": 4,
           "slice": 1,
           "region_code": "kratie",
           "suggested_days": 1,
-          "rating": 4.4,
+          "rating": 6.3,
           "night": {
             "place_id": "KH::kratie",
             "coords": [
@@ -713,19 +739,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 340,
-            "drive_min": 390,
+            "distance_km": 326,
+            "drive_min": 283,
             "transport_mode": "car",
-            "road_type": "Estrada Nacional 7 depois Estrada Nacional 6",
-            "method": "heuristic"
-          }
+            "road_type": "Estrada nacional 7 e depois estrada nacional 6",
+            "method": "osrm"
+          },
+          "stay_at": "KH::kratie",
+          "stay_nights": 1
         },
         {
           "day": 5,
           "slice": 1,
           "region_code": "siem-reap",
           "suggested_days": 2,
-          "rating": 9.8,
+          "rating": 9.9,
           "night": {
             "place_id": "KH::siem-reap",
             "coords": [
@@ -755,14 +783,16 @@
               "place_id": "",
               "activity_duration_min": 90
             }
-          ]
+          ],
+          "stay_at": "KH::siem-reap",
+          "stay_nights": 2
         },
         {
           "day": 6,
           "slice": 1,
           "region_code": "angkor",
           "suggested_days": 2,
-          "rating": 9.8,
+          "rating": 9.9,
           "night": {
             "place_id": "KH::siem-reap",
             "coords": [
@@ -777,7 +807,7 @@
           },
           "visits": [
             {
-              "text": "Nascer do sol sobre Angkor Wat - chegada por volta das 5h, reflexo das cinco torres nos lagos; templo do século XII dedicado a Vishnu, maior edifício religioso do mundo (162 hectares)",
+              "text": "Nascer do sol sobre Angkor Wat - chegada por volta das 5h, reflexo das cinco torres nas lagoas; templo do século XII dedicado a Vishnu, maior edifício religioso do mundo (162 hectares)",
               "place_id": "",
               "visit_duration_min": 150
             },
@@ -787,7 +817,7 @@
               "visit_duration_min": 90
             },
             {
-              "text": "Ta Prohm - templo do século XII em estado semi-arruinado, raízes gigantes de figueiras-estranguleiras sobre as galerias, cenário do filme Tomb Raider (2001)",
+              "text": "Ta Prohm - templo do século XII em estado semi-arruinado, raízes gigantes de árvores kapok sobre as galerias, cenário do filme Tomb Raider (2001)",
               "place_id": "",
               "visit_duration_min": 75
             }
@@ -798,14 +828,16 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "KH::siem-reap",
+          "stay_nights": 1
         },
         {
           "day": 7,
           "slice": 1,
           "region_code": "angkor",
           "suggested_days": 2,
-          "rating": 9.8,
+          "rating": 9.9,
           "night": {
             "place_id": "KH::siem-reap",
             "coords": [
@@ -820,7 +852,7 @@
           },
           "visits": [
             {
-              "text": "Banteay Srei - templo em arenito rosa do século X a 25 km de Angkor, baixos-relevos mais finamente cinzelados da arte khmer, apelidado de \"a cidadela das mulheres\"",
+              "text": "Banteay Srei - templo em arenito rosa do século X a 25 km de Angkor, baixos-relevos mais finamente cinzelados da arte khmer, apelidado de «a cidadela das mulheres»",
               "place_id": "",
               "visit_duration_min": 75
             },
@@ -841,14 +873,16 @@
               "place_id": "",
               "activity_duration_min": 75
             }
-          ]
+          ],
+          "stay_at": "KH::siem-reap",
+          "stay_nights": 1
         },
         {
           "day": 8,
           "slice": 1,
           "region_code": "tonle-sap",
           "suggested_days": 2,
-          "rating": 9.8,
+          "rating": 9.9,
           "night": {
             "place_id": "KH::siem-reap",
             "coords": [
@@ -868,7 +902,7 @@
               "visit_duration_min": 90
             },
             {
-              "text": "Reserva ornitológica de Prek Toal - um dos sítios de aves aquáticas mais importantes do Sudeste Asiático, colónias de pelicanos-malhados, marabus e tantalos",
+              "text": "Reserva ornitológica de Prek Toal - um dos locais de aves aquáticas mais importantes do Sudeste Asiático, colónias de pelicanos-de-bico-manchado, marabus e tântalos; acesso de barco a partir do cais de Chong Kneas, conte com o dia inteiro a partir de Siem Reap",
               "place_id": "",
               "visit_duration_min": 90
             }
@@ -881,19 +915,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 170,
-            "drive_min": 210,
+            "distance_km": 172,
+            "drive_min": 127,
             "transport_mode": "car",
-            "road_type": "Estrada Nacional 6 depois estrada secundária",
-            "method": "heuristic"
-          }
+            "road_type": "Estrada nacional 6 e depois estrada secundária",
+            "method": "osrm"
+          },
+          "stay_at": "KH::siem-reap",
+          "stay_nights": 1
         },
         {
           "day": 9,
           "slice": 1,
           "region_code": "battambang",
           "suggested_days": 1.5,
-          "rating": 6.3,
+          "rating": 7.3,
           "night": {
             "place_id": "KH::battambang",
             "coords": [
@@ -920,25 +956,27 @@
               "activity_duration_min": 60
             },
             {
-              "text": "Espetáculo dos morcegos em Phnom Sampeau - por volta das 17h30, milhões de morcegos saem da gruta num fio negro contínuo durante 30 a 45 minutos",
+              "text": "Espetáculo dos morcegos em Phnom Sampeau - a cerca de meia hora de estrada de Battambang, por volta das 17h30 milhões de morcegos saem da gruta numa fita negra contínua durante 30 a 45 minutos",
               "place_id": "",
               "activity_duration_min": 60
             }
           ],
           "to_next_leg": {
-            "distance_km": 480,
-            "drive_min": 600,
+            "distance_km": 431,
+            "drive_min": 314,
             "transport_mode": "car",
-            "road_type": "Estrada Nacional 5 depois Estrada Nacional 4 via Phnom Penh",
-            "method": "heuristic"
-          }
+            "road_type": "Estrada nacional 5 e depois estrada nacional 4 via Phnom Penh",
+            "method": "osrm"
+          },
+          "stay_at": "KH::battambang",
+          "stay_nights": 1
         },
         {
           "day": 10,
           "slice": 1,
           "region_code": "kampot",
           "suggested_days": 1,
-          "rating": 6.7,
+          "rating": 7.1,
           "night": {
             "place_id": "KH::kampot",
             "coords": [
@@ -958,7 +996,7 @@
               "visit_duration_min": 60
             },
             {
-              "text": "La Plantation - quinta de pimenta de Kampot (IGP desde 2010), visita guiada às parcelas e degustação de pimenta preta, vermelha e branca fresca no pé",
+              "text": "La Plantation - quinta de pimenta de Kampot (IGP desde 2010), visita guiada às parcelas e degustação de pimenta preta, vermelha e branca fresca diretamente da planta; conte com meio dia de ida e volta a partir de Kampot",
               "place_id": "",
               "visit_duration_min": 75
             }
@@ -969,14 +1007,16 @@
               "place_id": "",
               "activity_duration_min": 90
             }
-          ]
+          ],
+          "stay_at": "KH::kampot",
+          "stay_nights": 1
         },
         {
           "day": 11,
           "slice": 1,
           "region_code": "kampot",
           "suggested_days": 1,
-          "rating": 6.7,
+          "rating": 7.1,
           "night": {
             "place_id": "KH::kampot",
             "coords": [
@@ -990,7 +1030,7 @@
           },
           "visits": [
             {
-              "text": "Monte Bokor (Parque Nacional de Preah Monivong) - estação de altitude a 1.080 m construída pelos franceses em 1922, você descobre o palácio abandonado, a igreja em ruína e o pagode Lok Yeay Mao com vista sobre o golfo da Tailândia",
+              "text": "Monte Bokor (Parque Nacional de Preah Monivong) - estação de altitude a 1.080 m construída pelos franceses em 1922, você descobre o Bokor Palace, restaurado e reaberto como hotel, a igreja em ruínas e a estátua gigante de Lok Yeay Mao com vista para o golfo da Tailândia; conte com uma ida e volta no mesmo dia a partir de Kampot",
               "place_id": "",
               "visit_duration_min": 120
             },
@@ -1006,14 +1046,16 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "KH::kampot",
+          "stay_nights": 1
         },
         {
           "day": 12,
           "slice": 1,
           "region_code": "kep",
           "suggested_days": 1,
-          "rating": 6.7,
+          "rating": 7.1,
           "night": {
             "place_id": "KH::kampot",
             "coords": [
@@ -1028,7 +1070,7 @@
           },
           "visits": [
             {
-              "text": "Mercado do caranguejo de Kep - mercado à beira-mar onde os pescadores vendem caranguejo azul vivo, você degusta-o salteado com pimenta verde de Kampot nos restaurantes anexos",
+              "text": "Mercado do caranguejo de Kep - a cerca de quarenta minutos de estrada de Kampot, mercado à beira-mar onde os pescadores vendem o caranguejo-azul vivo, que você degusta salteado com pimenta verde de Kampot nos restaurantes contíguos",
               "place_id": "",
               "visit_duration_min": 60
             },
@@ -1046,19 +1088,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 170,
-            "drive_min": 210,
+            "distance_km": 154,
+            "drive_min": 115,
             "transport_mode": "car",
-            "road_type": "Estrada Nacional 3",
-            "method": "heuristic"
-          }
+            "road_type": "Estrada nacional 3",
+            "method": "osrm"
+          },
+          "stay_at": "KH::kampot",
+          "stay_nights": 1
         },
         {
           "day": 13,
           "slice": 1,
           "region_code": "phnom-penh",
           "suggested_days": 2,
-          "rating": 8.9,
+          "rating": 9,
           "night": {
             "place_id": "KH::phnom-penh",
             "coords": [
@@ -1089,14 +1133,16 @@
               "place_id": "",
               "activity_duration_min": 90
             }
-          ]
+          ],
+          "stay_at": "KH::phnom-penh",
+          "stay_nights": 1
         },
         {
           "day": 14,
           "slice": 1,
           "region_code": "phnom-penh",
           "suggested_days": 2,
-          "rating": 8.9,
+          "rating": 9,
           "night": {
             "place_id": "KH::phnom-penh",
             "coords": [
@@ -1121,7 +1167,9 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "KH::phnom-penh",
+          "stay_nights": 1
         }
       ],
       "segments": [
@@ -1198,15 +1246,16 @@
         ]
       },
       "seo": {
-        "h1_title": "Grande Volta pelo Camboja: Mekong, Angkor, Battambang e Litoral Sul",
+        "h1_title": "Roteiro Camboja em 15 dias: Mekong, Angkor, Kampot e Kep",
         "intro_paragraph": "Esta grande volta de 15 dias desenha um circuito completo através do Camboja. Você parte de Phnom Penh, sobe o Mekong até Kratie para observar os golfinhos-do-irauádi, depois segue para os templos de Angkor via o sítio pré-angkoriano de Sambor Prei Kuk. Após quatro dias no parque arqueológico, faz escala em Battambang pela sua atmosfera colonial e o Comboio de Bambu, depois desce para sul para descobrir a pimenta de Kampot, os caranguejos de Kep e a montanha de Bokor. Um itinerário que cobre todas as facetas do país.",
-        "seo_hook": "Do Mekong aos templos perdidos, dos arrozais dourados às enseadas do golfo da Tailândia. O Camboja revela-se por inteiro numa volta de 15 dias.",
+        "seo_hook": "Em 15 dias, o roteiro sai de Phnom Penh, passa pelos golfinhos de Kratie, Angkor, Battambang e Kampot e retorna à capital pelo sul do Camboja.",
         "featured_list": [
-          "Phnom Penh: a capital vibra entre o Mekong e a memória.",
-          "Kratie: os golfinhos-do-irauádi sobem o rio ao crepúsculo.",
-          "Angkor: os templos surgem da selva ao nascer do sol.",
-          "Battambang: o Comboio de Bambu desliza através dos arrozais.",
-          "Kampot: a pimenta cresce nas colinas de frente para o golfo."
+          "Kratie: um barco leva aos golfinhos-do-irauádi, cerca de 90 neste trecho do Mekong",
+          "Angkor Wat: chegada por volta das 5h para ver as cinco torres refletidas nos lagos ao amanhecer",
+          "Ta Prohm: raízes gigantes cobrem as galerias, cenário do filme Tomb Raider",
+          "Battambang: o Trem de Bambu percorre cerca de 7 km de trilhos antigos entre arrozais",
+          "Kampot: La Plantation oferece degustação de pimenta preta, vermelha e branca fresca",
+          "Kep: os pescadores vendem caranguejo azul vivo no mercado à beira-mar"
         ],
         "places_taglines": {
           "KH::phnom-penh": "A capital pulsa entre o rio, o palácio e os mercados animados.",
@@ -1258,7 +1307,7 @@
       "dept_name": "Camboja",
       "title": "Camboja Fora dos Circuitos Turísticos: Mondulkiri, Ratanakiri e Costas Selvagens",
       "subtitle": "13 dias de aventura entre elefantes de Mondulkiri, lago vulcânico de Ratanakiri, golfinhos do Mekong e ilhas preservadas",
-      "notes": "O circuito termina em Koh Rong Samloem. Para o regresso, ferry para Sihanoukville (45 min) depois estrada ou voo interno para Phnom Penh (4h de estrada ou 45 min de voo). Preveja meio dia adicional para o trajeto de regresso.",
+      "notes": "O circuito termina em Koh Rong Samloem. Para o regresso, ferry para Sihanoukville (45 min), seguido de estrada ou voo interno para Phnom Penh (4h de estrada ou 45 min de voo). Preveja meio dia adicional para o trajeto de regresso.",
       "climate": "Melhor período: novembro a março, temperaturas de 22 a 30°C, seco e agradável nas montanhas de Mondulkiri e Ratanakiri. Evite maio a outubro (monção intensa, estradas de montanha intransitáveis, 300+ mm/mês). Abril muito quente (35°C+) antes das chuvas.",
       "specialties": [
         "Cozinha Bunong à base de arroz glutinoso e carne grelhada no fogo de lenha",
@@ -1288,7 +1337,7 @@
           "slice": 1,
           "region_code": "phnom-penh",
           "suggested_days": 2,
-          "rating": 8.9,
+          "rating": 9,
           "night": {
             "place_id": "KH::phnom-penh",
             "coords": [
@@ -1308,7 +1357,7 @@
               "visit_duration_min": 75
             },
             {
-              "text": "Mercado Central (Phsar Thmey) - pavilhão Art Déco dos anos 1930 com cúpula amarela característica, joias, tecidos e preparativos de última hora antes da viagem para o leste",
+              "text": "Mercado Central (Phsar Thmey) - pavilhão Art Déco dos anos 1930 com cúpula amarela característica, joias, tecidos e preparativos para a viagem rumo ao leste",
               "place_id": "",
               "visit_duration_min": 45
             }
@@ -1321,19 +1370,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 370,
-            "drive_min": 420,
+            "distance_km": 360,
+            "drive_min": 285,
             "transport_mode": "car",
-            "road_type": "Estrada nacional 7 depois estrada nacional 76",
-            "method": "heuristic"
-          }
+            "road_type": "Estrada nacional 7 e depois estrada nacional 76",
+            "method": "osrm"
+          },
+          "stay_at": "KH::phnom-penh",
+          "stay_nights": 1
         },
         {
           "day": 2,
           "slice": 1,
           "region_code": "mondulkiri",
           "suggested_days": 1,
-          "rating": 4.4,
+          "rating": 6.5,
           "night": {
             "place_id": "KH::sen-monorom",
             "coords": [
@@ -1353,7 +1404,7 @@
               "visit_duration_min": 30
             },
             {
-              "text": "Montanha Doh Kromom - duas colinas sagradas para os Bunong (a do Avô e a da Avó), mirante panorâmico sobre as colinas de Mondulkiri, ideal ao pôr do sol",
+              "text": "Montanha Doh Kromom - duas colinas sagradas para os Bunong (a do Avo e a da Avo), miradouro panoramico sobre as colinas de Mondulkiri, ideal ao por do sol",
               "place_id": "",
               "visit_duration_min": 60
             }
@@ -1364,14 +1415,16 @@
               "place_id": "",
               "activity_duration_min": 60
             }
-          ]
+          ],
+          "stay_at": "KH::sen-monorom",
+          "stay_nights": 2
         },
         {
           "day": 3,
           "slice": 1,
           "region_code": "mondulkiri",
           "suggested_days": 1,
-          "rating": 4.4,
+          "rating": 6.5,
           "night": {
             "place_id": "KH::sen-monorom",
             "coords": [
@@ -1397,14 +1450,16 @@
               "place_id": "",
               "activity_duration_min": 90
             }
-          ]
+          ],
+          "stay_at": "KH::sen-monorom",
+          "stay_nights": 1
         },
         {
           "day": 4,
           "slice": 1,
           "region_code": "mondulkiri",
           "suggested_days": 1,
-          "rating": 4.4,
+          "rating": 6.5,
           "night": {
             "place_id": "KH::sen-monorom",
             "coords": [
@@ -1419,12 +1474,12 @@
           },
           "visits": [
             {
-              "text": "Cascata de Bousra - a mais impressionante de Mondulkiri, a 35 km de Sen Monorom, dupla cascata de 30 metros mergulhando na selva, piscina natural para banho ao pé da queda",
+              "text": "Cascata de Bousra - a mais impressionante de Mondulkiri, a cerca de 43 km de Sen Monorom, 1 hora de carro; cascata dupla de 30 metros que mergulha na selva, com uma piscina natural para banho ao pé da queda",
               "place_id": "",
               "visit_duration_min": 90
             },
             {
-              "text": "Cascata de Dak Dam - na mesma estrada que Bousra, cenário de terra vermelha e colinas verdejantes, piscinas naturais para piquenique e banho",
+              "text": "Cascata de Dak Dam - cenário de terra vermelha e colinas verdejantes, com piscinas naturais para piquenique e banho; conte com um percurso separado de ida e volta a partir de Sen Monorom",
               "place_id": "",
               "visit_duration_min": 60
             }
@@ -1437,19 +1492,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 185,
-            "drive_min": 240,
+            "distance_km": 181,
+            "drive_min": 167,
             "transport_mode": "car",
-            "road_type": "Estrada que liga Sen Monorom a Banlung (recentemente asfaltada)",
-            "method": "heuristic"
-          }
+            "road_type": "Estrada de Sen Monorom a Banlung (asfaltada recentemente)",
+            "method": "osrm"
+          },
+          "stay_at": "KH::sen-monorom",
+          "stay_nights": 1
         },
         {
           "day": 5,
           "slice": 1,
           "region_code": "ratanakiri",
           "suggested_days": 1,
-          "rating": 5,
+          "rating": 6.1,
           "night": {
             "place_id": "KH::banlung",
             "coords": [
@@ -1480,14 +1537,16 @@
               "place_id": "",
               "activity_duration_min": 45
             }
-          ]
+          ],
+          "stay_at": "KH::banlung",
+          "stay_nights": 1
         },
         {
           "day": 6,
           "slice": 1,
           "region_code": "ratanakiri",
           "suggested_days": 1,
-          "rating": 5,
+          "rating": 6.1,
           "night": {
             "place_id": "KH::banlung",
             "coords": [
@@ -1523,14 +1582,16 @@
               "place_id": "",
               "activity_duration_min": 45
             }
-          ]
+          ],
+          "stay_at": "KH::banlung",
+          "stay_nights": 1
         },
         {
           "day": 7,
           "slice": 1,
           "region_code": "ratanakiri",
           "suggested_days": 1,
-          "rating": 5,
+          "rating": 6.1,
           "night": {
             "place_id": "KH::banlung",
             "coords": [
@@ -1558,19 +1619,21 @@
             }
           ],
           "to_next_leg": {
-            "distance_km": 280,
-            "drive_min": 330,
+            "distance_km": 244,
+            "drive_min": 207,
             "transport_mode": "car",
-            "road_type": "Estrada para Stung Treng depois estrada nacional 7 para Kratie",
-            "method": "heuristic"
-          }
+            "road_type": "Estrada em direção a Stung Treng e depois estrada nacional 7 em direção a Kratie",
+            "method": "osrm"
+          },
+          "stay_at": "KH::banlung",
+          "stay_nights": 1
         },
         {
           "day": 8,
           "slice": 1,
           "region_code": "kratie",
           "suggested_days": 1,
-          "rating": 4.4,
+          "rating": 6.3,
           "night": {
             "place_id": "KH::kratie",
             "coords": [
@@ -1590,32 +1653,34 @@
               "visit_duration_min": 45
             },
             {
-              "text": "Ilha de Koh Trong - ferry local para atravessar o Mekong, aldeia sobre pilares, pomares de toranjas e hortas numa atmosfera de fim do mundo",
+              "text": "Ilha de Koh Trong - ferry local para atravessar o Mekong, aldeia sobre palafitas, pomares de toranjas e hortas numa atmosfera de fim do mundo",
               "place_id": "",
               "visit_duration_min": 60
             }
           ],
           "activities": [
             {
-              "text": "Observação dos golfinhos-do-irauádi em Kampi - passeio de barco ao pôr do sol, cerca de 90 golfinhos de água doce vivem neste troço do Mekong, subindo à superfície para respirar",
+              "text": "Observação dos golfinhos-do-irrawaddy em Kampi - a cerca de 15 km de Kratie, 45 minutos de carro; passeio de barco ao pôr do sol para ver os cerca de 90 golfinhos de água doce que vivem neste troço do Mekong e sobem à superfície para respirar",
               "place_id": "",
               "activity_duration_min": 75
             }
           ],
           "to_next_leg": {
-            "distance_km": 345,
-            "drive_min": 390,
+            "distance_km": 395,
+            "drive_min": 317,
             "transport_mode": "car",
-            "road_type": "Estrada nacional 7 depois estrada nacional 4 para a costa",
-            "method": "heuristic"
-          }
+            "road_type": "Estrada nacional 7 e depois estrada nacional 4 em direção à costa",
+            "method": "osrm"
+          },
+          "stay_at": "KH::kratie",
+          "stay_nights": 1
         },
         {
           "day": 9,
           "slice": 1,
           "region_code": "kampot",
           "suggested_days": 1,
-          "rating": 6.7,
+          "rating": 7.1,
           "night": {
             "place_id": "KH::kampot",
             "coords": [
@@ -1635,7 +1700,7 @@
               "visit_duration_min": 60
             },
             {
-              "text": "La Plantation - quinta de pimenta de Kampot (IGP desde 2010), visita guiada e degustação de pimenta preta, vermelha e branca fresca",
+              "text": "La Plantation - quinta de pimenta de Kampot (IGP desde 2010), a cerca de quarenta minutos de carro de Kampot; visita guiada e degustação de pimenta preta, vermelha e branca fresca",
               "place_id": "",
               "visit_duration_min": 75
             }
@@ -1646,14 +1711,16 @@
               "place_id": "",
               "activity_duration_min": 90
             }
-          ]
+          ],
+          "stay_at": "KH::kampot",
+          "stay_nights": 1
         },
         {
           "day": 10,
           "slice": 1,
           "region_code": "kep",
           "suggested_days": 1,
-          "rating": 6.7,
+          "rating": 7.1,
           "night": {
             "place_id": "KH::kampot",
             "coords": [
@@ -1668,30 +1735,32 @@
           },
           "visits": [
             {
-              "text": "Monte Bokor - estação de altitude a 1 080 m, palácio abandonado dos anos 1920, igreja em ruínas e pagode Lok Yeay Mao com vista sobre o golfo da Tailândia",
+              "text": "Monte Bokor - estância de altitude a 1 080 m, com um antigo palácio da década de 1920 hoje restaurado, uma igreja em ruínas e a estátua de Lok Yeay Mao com vista para o golfo da Tailândia; a cerca de 27 km de Kampot, 1 hora de carro",
               "place_id": "",
               "visit_duration_min": 120
             },
             {
-              "text": "Mercado do caranguejo de Kep - caranguejo azul vivo apanhado pela manhã, você degusta-o salteado com pimenta verde de Kampot nos restaurantes à beira-mar",
+              "text": "Mercado do Caranguejo de Kep - a cerca de 26 km de Kampot, 25 minutos de carro; caranguejo-azul vivo pescado de manhã, servido salteado com pimenta verde de Kampot nos restaurantes à beira-mar",
               "place_id": "",
               "visit_duration_min": 60
             }
           ],
           "activities": [
             {
-              "text": "Parque Nacional de Kep - trilho de 8 km na floresta tropical sobranceiro ao mar, vistas sobre o golfo e a ilha de Phú Quốc no Vietname",
+              "text": "Parque Nacional de Kep - a cerca de 23 km de Kampot, 30 minutos de carro; trilho de 8 km pela floresta tropical sobranceira ao mar, com vistas para o golfo e para a ilha vietnamita de Phú Quốc",
               "place_id": "",
               "activity_duration_min": 90
             }
           ],
           "to_next_leg": {
             "distance_km": 130,
-            "drive_min": 180,
-            "transport_mode": "car",
-            "road_type": "Estrada nacional 3 para Sihanoukville depois ferry",
-            "method": "heuristic"
-          }
+            "drive_min": 300,
+            "transport_mode": "ferry",
+            "road_type": "ferry",
+            "method": "qualifie-ia"
+          },
+          "stay_at": "KH::kampot",
+          "stay_nights": 1
         },
         {
           "day": 11,
@@ -1729,7 +1798,9 @@
               "place_id": "",
               "activity_duration_min": 45
             }
-          ]
+          ],
+          "stay_at": "KH::koh-rong-samloem",
+          "stay_nights": 1
         },
         {
           "day": 12,
@@ -1758,7 +1829,7 @@
           ],
           "activities": [
             {
-              "text": "Caminhada na selva interior da ilha - trilho atravessando a floresta tropical ligando Saracen Bay a Sunset Beach, fauna endémica (lagartixas, borboletas, serpentes não venenosas)",
+              "text": "Trekking pela selva no interior da ilha - trilho que atravessa a floresta tropical e liga Saracen Bay a Sunset Beach, com fauna local (osgas, borboletas e cobras)",
               "place_id": "",
               "activity_duration_min": 90
             },
@@ -1767,7 +1838,9 @@
               "place_id": "",
               "activity_duration_min": 90
             }
-          ]
+          ],
+          "stay_at": "KH::koh-rong-samloem",
+          "stay_nights": 1
         }
       ],
       "segments": [
@@ -1842,15 +1915,16 @@
         ]
       },
       "seo": {
-        "h1_title": "Camboja Fora dos Circuitos Turísticos: Mondulkiri, Ratanakiri e Costas Selvagens",
-        "intro_paragraph": "Este circuito de 13 dias leva-o ao Camboja que a maioria dos viajantes nunca vê. Você deixa Phnom Penh para se juntar às colinas de Mondulkiri, apelidadas de Suíça do Camboja, onde caminha com elefantes na selva e visita aldeias Bunong. Continua para Ratanakiri e o seu lago vulcânico Yeak Laom de 700 mil anos, rodeado de tribos que vivem fora do tempo. Depois de uma paragem no Mekong em Kratie para ver os golfinhos-do-irauádi, você desce até às plantações de pimenta de Kampot e termina nas praias preservadas de Koh Rong Samloem. Uma viagem para quem quer ver a outra face do Camboja.",
-        "seo_hook": "Elefantes na bruma, lago sagrado no fundo de uma cratera, terra vermelha a perder de vista. O Camboja esconde os seus mais belos segredos longe dos templos.",
+        "h1_title": "Roteiro Camboja alternativo em 13 dias: Mondulkiri, Kratie",
+        "intro_paragraph": "Este circuito de 13 dias leva-o ao Camboja que a maioria dos viajantes nunca vê. Você deixa Phnom Penh rumo às colinas de Mondulkiri, apelidadas de Suíça do Camboja, onde caminha com elefantes na selva e visita aldeias Bunong. Continua para Ratanakiri e o seu lago vulcânico Yeak Laom de 700 mil anos, rodeado de tribos que vivem fora do tempo. Depois de uma paragem no Mekong em Kratie para ver os golfinhos-do-irrawaddy, você desce até às plantações de pimenta de Kampot e termina nas praias preservadas de Koh Rong Samloem. Uma viagem para quem quer ver a outra face do Camboja.",
+        "seo_hook": "O Camboja fora dos circuitos turísticos em 13 dias: elefantes de Mondulkiri, lago vulcânico de Ratanakiri, golfinhos de Kratie, Kampot e Koh Rong Samloem.",
         "featured_list": [
-          "Mondulkiri: os elefantes caminham em liberdade pela selva.",
-          "Ratanakiri: o lago vulcânico guarda as suas águas cristalinas há 700 mil anos.",
-          "Kratie: os golfinhos de água doce sobem o Mekong ao crepúsculo.",
-          "Kampot: a pimenta cresce nas colinas de frente para o golfo.",
-          "Koh Rong Samloem: o plâncton ilumina o mar nas noites sem lua."
+          "Elephant Valley Project: você caminha com elefantes em semiliberdade, sem montar.",
+          "Yeak Laom: este lago circular ocupa uma cratera de 700 mil anos.",
+          "Cascata de Bousra: queda dupla de 30 metros que cai na selva.",
+          "Kampi: cerca de 90 golfinhos do Irrawaddy vivem neste trecho do Mekong.",
+          "La Plantation: fazenda de pimenta de Kampot com degustação de preta, vermelha e branca.",
+          "Koh Rong Samloem: o plâncton bioluminescente brilha nas noites sem lua."
         ],
         "places_taglines": {
           "KH::phnom-penh": "A capital dá o pontapé de saída antes das terras selvagens.",
